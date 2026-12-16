@@ -806,9 +806,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/bar/faces/workspaces/PillsFace.qml
 
 
-### src/quickshell/bar/faces/workspaces/WorkspacesFace.qml
-
-
 ### src/quickshell/guide/general/LocationInfo.qml
 
 
@@ -1315,4 +1312,7 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L47 `sequence: &quot;Escape&quot;`; keys: ESCAPE (301056133394e94f)
 
 ### src/quickshell/widgets/faces/weather/WeatherFaceFull.qml
+
+
+### src/quickshell/bar/faces/workspaces/WorkspacesFace.qml
 

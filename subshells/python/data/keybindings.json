@@ -5963,11 +5963,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
-      "sha256": "d117f82d91bf0c37404accf8491a6066f4bbac645a43484d393e476d1591537a"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/guide/general/LocationInfo.qml",
       "sha256": "2186fefb7a17355641620b047f261f389d13364c1876fb20bf577114d72066fa"
     },
@@ -8058,6 +8053,11 @@
       "inventory": [],
       "path": "src/quickshell/widgets/faces/weather/WeatherFaceFull.qml",
       "sha256": "2f25aba369276ee66644f1b70e82404fd5c20551bcf1a781a57506253bdaec9b"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "sha256": "ddb10f7508751e856b4b20e9dbc772613c492a86842a3fdd04a6b87e74777ce4"
     }
   ]
 }
