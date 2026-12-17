@@ -497,6 +497,30 @@
       "sha": "da9f4f598d9b28cd3156513c1828feb65e48f1a3",
       "subject": "Merge pull request #184 from masshirodev/fix/settings-lost-on-startup",
       "url": "https://github.com/Blapples/SekaiPop/commit/da9f4f598d9b28cd3156513c1828feb65e48f1a3"
+    },
+    {
+      "author": "Masshiro",
+      "sha": "73a4e7a8def0304c344baef38b684ba03b227645",
+      "subject": "Calendar card: a disc size, reached from Edit Desktop, Settings and ipc (#189)",
+      "url": "https://github.com/Blapples/SekaiPop/commit/73a4e7a8def0304c344baef38b684ba03b227645"
+    },
+    {
+      "author": "Masshiro",
+      "sha": "b96f58b694704789362869b8ae5a613d8f4e9e26",
+      "subject": "Weather: air quality, with an off switch (#190)",
+      "url": "https://github.com/Blapples/SekaiPop/commit/b96f58b694704789362869b8ae5a613d8f4e9e26"
+    },
+    {
+      "author": "Masshiro",
+      "sha": "043d0c4a38fbf84f0966caba66e68fbf509f4a09",
+      "subject": "Calendar: Google Calendar events, read-only, through gcalcli (#191)",
+      "url": "https://github.com/Blapples/SekaiPop/commit/043d0c4a38fbf84f0966caba66e68fbf509f4a09"
+    },
+    {
+      "author": "Masshiro",
+      "sha": "eb0b04b73c57ebe7717b941855e791ef2413421c",
+      "subject": "Battery popup: connected Bluetooth devices and their levels (#192)",
+      "url": "https://github.com/Blapples/SekaiPop/commit/eb0b04b73c57ebe7717b941855e791ef2413421c"
     }
   ]
 }
