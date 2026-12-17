@@ -608,13 +608,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L1579 `IpcHandler {`; keys: dynamic (2b163cd768d629fe)
 
-### services/BluetoothStatus.qml
-
-- L28 `IpcHandler {`; keys: dynamic (6a482c7a10e62f49)
-
-### services/DateTime.qml
-
-
 ### services/Events.qml
 
 
@@ -868,10 +861,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L359 `IpcHandler {`; keys: dynamic (68ab05ba53204dce)
 
-### GlobalStates.qml
-
-- L674 `IpcHandler {`; keys: dynamic (0dda5385f9225e8c)
-
 ### modules/common/Config.qml
 
 
@@ -887,9 +876,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### modules/common/widgets/CavaSpectrum.qml
 
 
-### modules/common/widgets/SettingsSearchRegistry.qml
-
-
 ### modules/common/widgets/WallpaperCrossfader.qml
 
 
@@ -901,9 +887,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### modules/shared/regionSelector/RegionSelectorRouter.qml
 
 - L54 `IpcHandler {`; keys: dynamic (132f5fa545e02f7f)
-
-### services/AppSearch.qml
-
 
 ### services/Booru.qml
 
@@ -943,10 +926,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### services/Lume.qml
 
-
-### services/MprisController.qml
-
-- L1627 `IpcHandler {`; keys: dynamic (1858c03d62277fd8)
 
 ### services/Notifications.qml
 
@@ -1034,23 +1013,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L68 `Shortcut { sequences: [&quot;Ctrl+Z&quot;]; enabled: root.active &amp;&amp; IrisOptions.canUndo; onActivated: IrisOptions.undo() }`; keys: CTRL+Z (dd0aee546127a729)
 - L69 `Shortcut { sequences: [&quot;Ctrl+Shift+Z&quot;, &quot;Ctrl+Y&quot;]; enabled: root.active &amp;&amp; IrisOptions.canRedo; onActivated: IrisOptions.redo() }`; keys: CTRL+SHIFT+Z / CTRL+Y (48be3d7251e68ebe)
 
-### snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml
-
-- L73 `Shortcut {`; keys: dynamic (0f4fa359b73b51fc)
-- L75 `sequences: [StandardKey.Cancel]`; keys: dynamic (6ed493c4b2464a92)
-
-### snowarch/inir-hub:families/iris/settings/IrisSettings.qml
-
-- L710 `Shortcut {`; keys: dynamic (554f69dd1843f9a9)
-- L711 `sequence: &quot;Escape&quot;`; keys: ESCAPE (f8416227bd1f3759)
-- L724 `Shortcut { sequence: &quot;Ctrl+F&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: searchField.forceActiveFocus() }`; keys: CTRL+F (c748cbf470878d73)
-- L726 `Shortcut { sequences: [&quot;Ctrl+Z&quot;]; enabled: GlobalStates.settingsOverlayOpen &amp;&amp; IrisOptions.canUndo; onActivated: IrisOptions.undo() }`; keys: CTRL+Z (0854379538dc10f6)
-- L727 `Shortcut { sequences: [&quot;Ctrl+Shift+Z&quot;, &quot;Ctrl+Y&quot;]; enabled: GlobalStates.settingsOverlayOpen &amp;&amp; IrisOptions.canRedo; onActivated: IrisOptions.redo() }`; keys: CTRL+SHIFT+Z / CTRL+Y (6b787bbaa9780341)
-- L781 `Shortcut { sequence: &quot;Ctrl+Down&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(1) }`; keys: CTRL+DOWN (abdb321dec4b6b81)
-- L782 `Shortcut { sequence: &quot;Ctrl+Up&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(-1) }`; keys: CTRL+UP (956a2a75c9d14b72)
-- L783 `Shortcut { sequences: [&quot;Alt+Left&quot;, &quot;Ctrl+[&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goBack() }`; keys: ALT+LEFT / CTRL+[ (dfcc213599483ed3)
-- L784 `Shortcut { sequences: [&quot;Alt+Right&quot;, &quot;Ctrl+]&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goForward() }`; keys: ALT+RIGHT (331bc133bbd51e3f)
-
 ### snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml
 
 - L151 `Shortcut {`; keys: dynamic (d0ff5c50f5cd5162)
@@ -1070,3 +1032,41 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L101 `Shortcut { sequence: &quot;Alt+Left&quot;; enabled: root.morphOpen &amp;&amp; engine.source === &quot;library&quot; &amp;&amp; engine.canGoBack; onActivated: engine.goBack() }`; keys: ALT+LEFT (7b881c784dc08698)
 - L102 `Shortcut { sequence: &quot;Alt+Right&quot;; enabled: root.morphOpen &amp;&amp; engine.source === &quot;library&quot; &amp;&amp; engine.canGoForward; onActivated: engine.goForward() }`; keys: ALT+RIGHT (cec5c33652b69592)
 - L103 `Shortcut { sequence: &quot;Alt+Up&quot;; enabled: root.morphOpen &amp;&amp; engine.source === &quot;library&quot;; onActivated: engine.goUp() }`; keys: ALT+UP (f32ba21f09aaad4b)
+
+### GlobalStates.qml
+
+- L676 `IpcHandler {`; keys: dynamic (0dda5385f9225e8c)
+
+### modules/common/widgets/SettingsSearchRegistry.qml
+
+
+### services/AppSearch.qml
+
+
+### services/BluetoothStatus.qml
+
+- L30 `IpcHandler {`; keys: dynamic (6a482c7a10e62f49)
+
+### services/DateTime.qml
+
+
+### services/MprisController.qml
+
+- L1646 `IpcHandler {`; keys: dynamic (1858c03d62277fd8)
+
+### snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml
+
+- L73 `Shortcut {`; keys: dynamic (0f4fa359b73b51fc)
+- L75 `sequences: [StandardKey.Cancel]`; keys: dynamic (6ed493c4b2464a92)
+
+### snowarch/inir-hub:families/iris/settings/IrisSettings.qml
+
+- L710 `Shortcut {`; keys: dynamic (554f69dd1843f9a9)
+- L711 `sequence: &quot;Escape&quot;`; keys: ESCAPE (f8416227bd1f3759)
+- L724 `Shortcut { sequence: &quot;Ctrl+F&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: searchField.forceActiveFocus() }`; keys: CTRL+F (c748cbf470878d73)
+- L726 `Shortcut { sequences: [&quot;Ctrl+Z&quot;]; enabled: GlobalStates.settingsOverlayOpen &amp;&amp; IrisOptions.canUndo; onActivated: IrisOptions.undo() }`; keys: CTRL+Z (0854379538dc10f6)
+- L727 `Shortcut { sequences: [&quot;Ctrl+Shift+Z&quot;, &quot;Ctrl+Y&quot;]; enabled: GlobalStates.settingsOverlayOpen &amp;&amp; IrisOptions.canRedo; onActivated: IrisOptions.redo() }`; keys: CTRL+SHIFT+Z / CTRL+Y (6b787bbaa9780341)
+- L781 `Shortcut { sequence: &quot;Ctrl+Down&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(1) }`; keys: CTRL+DOWN (abdb321dec4b6b81)
+- L782 `Shortcut { sequence: &quot;Ctrl+Up&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(-1) }`; keys: CTRL+UP (956a2a75c9d14b72)
+- L783 `Shortcut { sequences: [&quot;Alt+Left&quot;, &quot;Ctrl+[&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goBack() }`; keys: ALT+LEFT / CTRL+[ (dfcc213599483ed3)
+- L784 `Shortcut { sequences: [&quot;Alt+Right&quot;, &quot;Ctrl+]&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goForward() }`; keys: ALT+RIGHT (331bc133bbd51e3f)

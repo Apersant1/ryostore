@@ -494,6 +494,11 @@
       "path": "services/deferred/AnimeService.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: coverSource (used by qml/inir/modules/iris/components/IrisBubbleFace.qml, qml/inir/modules/iris/state/AnimeWatch.qml, qml/inir/modules/iris/wallpaper/WallpaperContext.qml)",
       "target": "qml/inir/services/deferred/AnimeService.qml"
+    },
+    {
+      "path": "services/DateTime.qml",
+      "reason": "the Ryoku adapter lacks what merged files now use: uptimeDisplay (used by qml/inir/modules/iris/bar/island/IslandDashboard.qml, qml/inir/modules/iris/preview/scenes/IslandPageScene.qml, qml/inir/modules/iris/widgets/IrisProfileFace.qml and more)",
+      "target": "qml/inir/services/DateTime.qml"
     }
   ],
   "schema": 1

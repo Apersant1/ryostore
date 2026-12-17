@@ -884,12 +884,12 @@
     {
       "branch": "main",
       "repo": "snowarch/iNiR",
-      "revision": "b0f97e4d744cab89ca1be4244d8e125082c2fca9"
+      "revision": "f8484cada07aa27f04a52da40af4cf1e45dd923a"
     },
     {
       "branch": "main",
       "repo": "snowarch/inir-hub",
-      "revision": "1c38f0d803016833e197d0c8b1555ef2e7de7252"
+      "revision": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4"
     }
   ]
 }

@@ -3898,25 +3898,6 @@
       "sha256": "adfef3cc7d6bc80b5b084c7e3ef27a70d234e8a07511b8aab2624b07a73ec4ce"
     },
     {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "IpcHandler {",
-          "id": "6a482c7a10e62f49",
-          "line": 28,
-          "source": "services/BluetoothStatus.qml",
-          "target": "bluetooth"
-        }
-      ],
-      "path": "services/BluetoothStatus.qml",
-      "sha256": "4c32e50371ef091de3e792f29092085be44c2feb15001fb17542a7177bce5f01"
-    },
-    {
-      "inventory": [],
-      "path": "services/DateTime.qml",
-      "sha256": "e3811e8583f31b8e944a7b2f6fc00275cf23e412d9fee6d2c0df921961fcb798"
-    },
-    {
       "inventory": [],
       "path": "services/Events.qml",
       "sha256": "2b457e6ab33008ba482fc6bcec915b9f93704ddc0de482c82cf009e309d49e9e"
@@ -4946,20 +4927,6 @@
       "sha256": "d28e9dff50f1055feffb9f511b7f5faf08c2602de5bf7969d4e1ae85b1d0e3cf"
     },
     {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "IpcHandler {",
-          "id": "0dda5385f9225e8c",
-          "line": 674,
-          "source": "GlobalStates.qml",
-          "target": "zoom"
-        }
-      ],
-      "path": "GlobalStates.qml",
-      "sha256": "8e9526ce34f57505a64e7e31d11e8062ddfa98aa407ffd5fb34c3f5c5bf27e02"
-    },
-    {
       "inventory": [],
       "path": "modules/common/Config.qml",
       "sha256": "82d6a797df6f3552c476bf5730cf60b1300282f86821908f136c4e995e7dacdc"
@@ -4983,11 +4950,6 @@
       "inventory": [],
       "path": "modules/common/widgets/CavaSpectrum.qml",
       "sha256": "ddfcdb3e446030974dcf3234be36cb7dfc87fc781e2366ee41feb3352bfd7b11"
-    },
-    {
-      "inventory": [],
-      "path": "modules/common/widgets/SettingsSearchRegistry.qml",
-      "sha256": "dd84e55d3def10c2b98e30c3edda7fb1c6f8abb94f1130a0eae540578e9b4554"
     },
     {
       "inventory": [],
@@ -5027,11 +4989,6 @@
       ],
       "path": "modules/shared/regionSelector/RegionSelectorRouter.qml",
       "sha256": "245da9be85e5ff89165540b655c243ade004bd8fe9d76256e6da25054d9aba58"
-    },
-    {
-      "inventory": [],
-      "path": "services/AppSearch.qml",
-      "sha256": "afaae25ae725146ac0dc456c8384295d703dce4c96c5faa50e4dda1fa64cc4f8"
     },
     {
       "inventory": [],
@@ -5138,20 +5095,6 @@
       "inventory": [],
       "path": "services/Lume.qml",
       "sha256": "f765929fc85df8a41990191da50452112797c29bfddfa354495b4c29dd45d312"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "IpcHandler {",
-          "id": "1858c03d62277fd8",
-          "line": 1627,
-          "source": "services/MprisController.qml",
-          "target": "mpris"
-        }
-      ],
-      "path": "services/MprisController.qml",
-      "sha256": "3fecaea941e6f466b7bbf15598deeeb7545ceef9d70264ae257d98b2fd9009f5"
     },
     {
       "inventory": [
@@ -5507,103 +5450,6 @@
         {
           "chord": "",
           "definition": "Shortcut {",
-          "id": "0f4fa359b73b51fc",
-          "line": 73,
-          "source": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml"
-        },
-        {
-          "chord": "",
-          "definition": "sequences: [StandardKey.Cancel]",
-          "id": "6ed493c4b2464a92",
-          "line": 75,
-          "source": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml"
-        }
-      ],
-      "path": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
-      "sha256": "50933ed677cceaf1b6a1c1d20180730bb6f4746914005ab8519376df52f80f98"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "554f69dd1843f9a9",
-          "line": 710,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "ESCAPE",
-          "definition": "sequence: \"Escape\"",
-          "id": "f8416227bd1f3759",
-          "line": 711,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "CTRL+F",
-          "definition": "Shortcut { sequence: \"Ctrl+F\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: searchField.forceActiveFocus() }",
-          "id": "c748cbf470878d73",
-          "line": 724,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "CTRL+Z",
-          "definition": "Shortcut { sequences: [\"Ctrl+Z\"]; enabled: GlobalStates.settingsOverlayOpen && IrisOptions.canUndo; onActivated: IrisOptions.undo() }",
-          "id": "0854379538dc10f6",
-          "line": 726,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "CTRL+SHIFT+Z",
-          "chords": [
-            "CTRL+SHIFT+Z",
-            "CTRL+Y"
-          ],
-          "definition": "Shortcut { sequences: [\"Ctrl+Shift+Z\", \"Ctrl+Y\"]; enabled: GlobalStates.settingsOverlayOpen && IrisOptions.canRedo; onActivated: IrisOptions.redo() }",
-          "id": "6b787bbaa9780341",
-          "line": 727,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "CTRL+DOWN",
-          "definition": "Shortcut { sequence: \"Ctrl+Down\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(1) }",
-          "id": "abdb321dec4b6b81",
-          "line": 781,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "CTRL+UP",
-          "definition": "Shortcut { sequence: \"Ctrl+Up\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(-1) }",
-          "id": "956a2a75c9d14b72",
-          "line": 782,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "ALT+LEFT",
-          "chords": [
-            "ALT+LEFT",
-            "CTRL+["
-          ],
-          "definition": "Shortcut { sequences: [\"Alt+Left\", \"Ctrl+[\"]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goBack() }",
-          "id": "dfcc213599483ed3",
-          "line": 783,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        },
-        {
-          "chord": "ALT+RIGHT",
-          "definition": "Shortcut { sequences: [\"Alt+Right\", \"Ctrl+]\"]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goForward() }",
-          "id": "331bc133bbd51e3f",
-          "line": 784,
-          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
-        }
-      ],
-      "path": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
-      "sha256": "09ef687afb1faf196985ec2093d492ad23e06935856b839ee926fb3a4e8fbe99"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
           "id": "d0ff5c50f5cd5162",
           "line": 151,
           "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
@@ -5693,6 +5539,160 @@
       ],
       "path": "snowarch/inir-hub:families/iris/wallpaper/IrisWallpaperPicker.qml",
       "sha256": "cee40d856fc190d69bdd34004f5213425314158eea94d0659434746f2de9c739"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "0dda5385f9225e8c",
+          "line": 676,
+          "source": "GlobalStates.qml",
+          "target": "zoom"
+        }
+      ],
+      "path": "GlobalStates.qml",
+      "sha256": "7d3dd718348129c2b35807061f921461b15e8fb1da0aa8555d54010e3d33e8b8"
+    },
+    {
+      "inventory": [],
+      "path": "modules/common/widgets/SettingsSearchRegistry.qml",
+      "sha256": "b2460554fa4a601142e55eccba6dd5e0be386f14bde67540fff6d583751aaea0"
+    },
+    {
+      "inventory": [],
+      "path": "services/AppSearch.qml",
+      "sha256": "d927250a23daf31f1a9ddfa4fd8145f517520b95d79e2700d3d12b78a17b1f71"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "6a482c7a10e62f49",
+          "line": 30,
+          "source": "services/BluetoothStatus.qml",
+          "target": "bluetooth"
+        }
+      ],
+      "path": "services/BluetoothStatus.qml",
+      "sha256": "351d6a3c303905e6f8318da32a158de9a2567f1c1eeea46a19540eaa87ee4640"
+    },
+    {
+      "inventory": [],
+      "path": "services/DateTime.qml",
+      "sha256": "70f990807bf43c4ec2be360668900bd4afb9bab4bc92a3f965883c801496c5c1"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "1858c03d62277fd8",
+          "line": 1646,
+          "source": "services/MprisController.qml",
+          "target": "mpris"
+        }
+      ],
+      "path": "services/MprisController.qml",
+      "sha256": "13ef855a2d021f60afda62c01c5662099bc48dea14c74a34c44ae34a07c94490"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "0f4fa359b73b51fc",
+          "line": 73,
+          "source": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml"
+        },
+        {
+          "chord": "",
+          "definition": "sequences: [StandardKey.Cancel]",
+          "id": "6ed493c4b2464a92",
+          "line": 75,
+          "source": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml"
+        }
+      ],
+      "path": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
+      "sha256": "4c616c1aa692da75fc7bcc4811bdea97a1a192f81215087451f7ac4bf392542c"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "554f69dd1843f9a9",
+          "line": 710,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "f8416227bd1f3759",
+          "line": 711,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "CTRL+F",
+          "definition": "Shortcut { sequence: \"Ctrl+F\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: searchField.forceActiveFocus() }",
+          "id": "c748cbf470878d73",
+          "line": 724,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "CTRL+Z",
+          "definition": "Shortcut { sequences: [\"Ctrl+Z\"]; enabled: GlobalStates.settingsOverlayOpen && IrisOptions.canUndo; onActivated: IrisOptions.undo() }",
+          "id": "0854379538dc10f6",
+          "line": 726,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "CTRL+SHIFT+Z",
+          "chords": [
+            "CTRL+SHIFT+Z",
+            "CTRL+Y"
+          ],
+          "definition": "Shortcut { sequences: [\"Ctrl+Shift+Z\", \"Ctrl+Y\"]; enabled: GlobalStates.settingsOverlayOpen && IrisOptions.canRedo; onActivated: IrisOptions.redo() }",
+          "id": "6b787bbaa9780341",
+          "line": 727,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "CTRL+DOWN",
+          "definition": "Shortcut { sequence: \"Ctrl+Down\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(1) }",
+          "id": "abdb321dec4b6b81",
+          "line": 781,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "CTRL+UP",
+          "definition": "Shortcut { sequence: \"Ctrl+Up\"; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(-1) }",
+          "id": "956a2a75c9d14b72",
+          "line": 782,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "ALT+LEFT",
+          "chords": [
+            "ALT+LEFT",
+            "CTRL+["
+          ],
+          "definition": "Shortcut { sequences: [\"Alt+Left\", \"Ctrl+[\"]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goBack() }",
+          "id": "dfcc213599483ed3",
+          "line": 783,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        },
+        {
+          "chord": "ALT+RIGHT",
+          "definition": "Shortcut { sequences: [\"Alt+Right\", \"Ctrl+]\"]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goForward() }",
+          "id": "331bc133bbd51e3f",
+          "line": 784,
+          "source": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml"
+        }
+      ],
+      "path": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
+      "sha256": "63fa4ff3afde59ff57df961aa9f098d9b53bfbed2c81ef1c59b067b7c99a0461"
     }
   ]
 }

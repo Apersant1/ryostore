@@ -11067,6 +11067,216 @@
       "sha": "1c38f0d803016833e197d0c8b1555ef2e7de7252",
       "subject": "video-editor: enable Open With via desktop entry overrides (#75)",
       "url": "https://github.com/snowarch/inir-hub/commit/1c38f0d803016833e197d0c8b1555ef2e7de7252"
+    },
+    {
+      "author": "snowarch",
+      "sha": "4b07eb2369024d0967c783049c48dcc1fb5f476b",
+      "subject": "fix(lock): repair fingerprint PAM and localized settings",
+      "url": "https://github.com/snowarch/iNiR/commit/4b07eb2369024d0967c783049c48dcc1fb5f476b"
+    },
+    {
+      "author": "snowarch",
+      "sha": "0c258dca867e93a6459802b6625464ca841b75df",
+      "subject": "fix(l10n): complete every shell locale",
+      "url": "https://github.com/snowarch/iNiR/commit/0c258dca867e93a6459802b6625464ca841b75df"
+    },
+    {
+      "author": "yeggis",
+      "sha": "66f52b36595621b9f4e658e24fd4316b49cdca34",
+      "subject": "fix(i18n): load base translations before first paint",
+      "url": "https://github.com/snowarch/iNiR/commit/66f52b36595621b9f4e658e24fd4316b49cdca34"
+    },
+    {
+      "author": "snowarch",
+      "sha": "3cd6e67514176103b7bf74af54a6ebbbcbd92633",
+      "subject": "build(prebuilt): pin CLI 0.2.27 and Files 0.2.6",
+      "url": "https://github.com/snowarch/iNiR/commit/3cd6e67514176103b7bf74af54a6ebbbcbd92633"
+    },
+    {
+      "author": "Atrocity@Exhibition",
+      "sha": "b2406636707b3cf16952eee411d4c4c5ad30ed76",
+      "subject": "fix(audio): switch wireplumber's live default sink",
+      "url": "https://github.com/snowarch/iNiR/commit/b2406636707b3cf16952eee411d4c4c5ad30ed76"
+    },
+    {
+      "author": "Atrocity@Exhibition",
+      "sha": "ef86978c1a3b3106b1c6ddc0a54fbe0f0f41f0b9",
+      "subject": "fix(bluetooth): restore overview quick toggle width",
+      "url": "https://github.com/snowarch/iNiR/commit/ef86978c1a3b3106b1c6ddc0a54fbe0f0f41f0b9"
+    },
+    {
+      "author": "Atrocity@Exhibition",
+      "sha": "eb6a80f188265c43ba3e86f76f08bf1a96e65e19",
+      "subject": "fix(bluetooth): add missing overview toggle action",
+      "url": "https://github.com/snowarch/iNiR/commit/eb6a80f188265c43ba3e86f76f08bf1a96e65e19"
+    },
+    {
+      "author": "cnvls",
+      "sha": "465075de490de633ec13c858591557468baf91c0",
+      "subject": "feat(sounds): add material sound pack",
+      "url": "https://github.com/snowarch/iNiR/commit/465075de490de633ec13c858591557468baf91c0"
+    },
+    {
+      "author": "aneek0",
+      "sha": "e76c9177ec86e02a4dafbd439299b81b0b05afa7",
+      "subject": "fix(mixer): apply per-app volume to every stream of the app",
+      "url": "https://github.com/snowarch/iNiR/commit/e76c9177ec86e02a4dafbd439299b81b0b05afa7"
+    },
+    {
+      "author": "aneek0",
+      "sha": "60c21b7b33087d50404a08cc087cdd456c983277",
+      "subject": "fix(mixer): keep app list stable across metadata refreshes",
+      "url": "https://github.com/snowarch/iNiR/commit/60c21b7b33087d50404a08cc087cdd456c983277"
+    },
+    {
+      "author": "aneek0",
+      "sha": "0c4813c2c8f510a662dd66336fe5d7463ca4fe96",
+      "subject": "fix(search): skip extension tokens in fallback entry scoring",
+      "url": "https://github.com/snowarch/iNiR/commit/0c4813c2c8f510a662dd66336fe5d7463ca4fe96"
+    },
+    {
+      "author": "Xar0P",
+      "sha": "c3e031ea3b814b8e962fdbc7f2341f6eade6d8d3",
+      "subject": "fix(region): take keyboard focus after the capture",
+      "url": "https://github.com/snowarch/iNiR/commit/c3e031ea3b814b8e962fdbc7f2341f6eade6d8d3"
+    },
+    {
+      "author": "Xar0P",
+      "sha": "cabc3c4390e43e785a56466eeff94b7fa58e00df",
+      "subject": "fix(region): wait for every screen before taking focus",
+      "url": "https://github.com/snowarch/iNiR/commit/cabc3c4390e43e785a56466eeff94b7fa58e00df"
+    },
+    {
+      "author": "snowarch",
+      "sha": "4ceb65fa875d8521b85c73066f8db4768970e58d",
+      "subject": "fix(icons): load only validated hosts without a shell",
+      "url": "https://github.com/snowarch/iNiR/commit/4ceb65fa875d8521b85c73066f8db4768970e58d"
+    },
+    {
+      "author": "snowarch",
+      "sha": "2a12e960e3c6cf016790de870a4b7dd04970f373",
+      "subject": "fix(i18n): load translations before opening windows",
+      "url": "https://github.com/snowarch/iNiR/commit/2a12e960e3c6cf016790de870a4b7dd04970f373"
+    },
+    {
+      "author": "snowarch",
+      "sha": "f7470097f7c3923e1d5d2d91d9448de24fc3f0be",
+      "subject": "fix(bluetooth): restore the overview toggle",
+      "url": "https://github.com/snowarch/iNiR/commit/f7470097f7c3923e1d5d2d91d9448de24fc3f0be"
+    },
+    {
+      "author": "snowarch",
+      "sha": "14f2b97a016bbc500743388242759dc161e762af",
+      "subject": "fix(audio): update the live default device",
+      "url": "https://github.com/snowarch/iNiR/commit/14f2b97a016bbc500743388242759dc161e762af"
+    },
+    {
+      "author": "snowarch",
+      "sha": "bfaf9498e544112d7938cd84d1106276b436d504",
+      "subject": "fix(mixer): group playback streams by application",
+      "url": "https://github.com/snowarch/iNiR/commit/bfaf9498e544112d7938cd84d1106276b436d504"
+    },
+    {
+      "author": "snowarch",
+      "sha": "135833378626ad047454fb7037dbbf7a2bbca7eb",
+      "subject": "fix(region): wait for capture before taking focus",
+      "url": "https://github.com/snowarch/iNiR/commit/135833378626ad047454fb7037dbbf7a2bbca7eb"
+    },
+    {
+      "author": "snowarch",
+      "sha": "a3ee45fff94862d5ac7773ece689718ae4e9f391",
+      "subject": "fix(region): release pending captures on screen removal",
+      "url": "https://github.com/snowarch/iNiR/commit/a3ee45fff94862d5ac7773ece689718ae4e9f391"
+    },
+    {
+      "author": "snowarch",
+      "sha": "15732203427888a2421f415052f3d3f3bf6effd9",
+      "subject": "fix(audio): keep capture and playback controls separate",
+      "url": "https://github.com/snowarch/iNiR/commit/15732203427888a2421f415052f3d3f3bf6effd9"
+    },
+    {
+      "author": "snowarch",
+      "sha": "e5ac21bb5e7c12be0fd9785e91b37305001f1056",
+      "subject": "fix(bluetooth): ignore toggles without an adapter",
+      "url": "https://github.com/snowarch/iNiR/commit/e5ac21bb5e7c12be0fd9785e91b37305001f1056"
+    },
+    {
+      "author": "snowarch",
+      "sha": "4052df4d6e33794099ba4db0078fe3686c390818",
+      "subject": "fix(umbriel): select numbered workspaces by index",
+      "url": "https://github.com/snowarch/iNiR/commit/4052df4d6e33794099ba4db0078fe3686c390818"
+    },
+    {
+      "author": "snowarch",
+      "sha": "e0ce6b50441eb8b2f22bea04ea2b568e673105f5",
+      "subject": "build(prebuilt): pin cli 0.2.28 for easyeffects",
+      "url": "https://github.com/snowarch/iNiR/commit/e0ce6b50441eb8b2f22bea04ea2b568e673105f5"
+    },
+    {
+      "author": "snowarch",
+      "sha": "d752d1873ac1193235aaefe9f1aa6156c9ec1d2c",
+      "subject": "feat(sounds): add the optional material pack",
+      "url": "https://github.com/snowarch/iNiR/commit/d752d1873ac1193235aaefe9f1aa6156c9ec1d2c"
+    },
+    {
+      "author": "snowarch",
+      "sha": "3c885c03920288c5c4c35c175b7e4c1d9e344753",
+      "subject": "fix(theme): apply late terminal palette changes",
+      "url": "https://github.com/snowarch/iNiR/commit/3c885c03920288c5c4c35c175b7e4c1d9e344753"
+    },
+    {
+      "author": "snowarch",
+      "sha": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
+      "subject": "build(prebuilt): pin files 0.2.7 for portal saves",
+      "url": "https://github.com/snowarch/iNiR/commit/f8484cada07aa27f04a52da40af4cf1e45dd923a"
+    },
+    {
+      "author": "snowarch",
+      "sha": "a759242c8afb04eeeedb62a91c4fec908bf4fc2a",
+      "subject": "fix(i18n): localize family uptime and search",
+      "url": "https://github.com/snowarch/inir-hub/commit/a759242c8afb04eeeedb62a91c4fec908bf4fc2a"
+    },
+    {
+      "author": "snowarch",
+      "sha": "a0a60a758ae6474abf61165c73d9592e62284076",
+      "subject": "fix(l10n): complete and version family catalogues",
+      "url": "https://github.com/snowarch/inir-hub/commit/a0a60a758ae6474abf61165c73d9592e62284076"
+    },
+    {
+      "author": "snowarch",
+      "sha": "d8e7740ae56f1931f057a2b9dbc3f7ef5154d18b",
+      "subject": "fix(search): keep Nihil compatible with QML JS",
+      "url": "https://github.com/snowarch/inir-hub/commit/d8e7740ae56f1931f057a2b9dbc3f7ef5154d18b"
+    },
+    {
+      "author": "yimis-source",
+      "sha": "88383794bcb51ac2328661e2b4665bfb655b7320",
+      "subject": "fix(ii): drop compositor blur regions while the bar or dock is hidden",
+      "url": "https://github.com/snowarch/inir-hub/commit/88383794bcb51ac2328661e2b4665bfb655b7320"
+    },
+    {
+      "author": "yimis-source",
+      "sha": "6628b2bc24efacda6f384a15da3f0f90e100bfb9",
+      "subject": "fix(ii): keep the pill's blur region inside its surface while hidden",
+      "url": "https://github.com/snowarch/inir-hub/commit/6628b2bc24efacda6f384a15da3f0f90e100bfb9"
+    },
+    {
+      "author": "yimis-source",
+      "sha": "ad3267632fee063803333126fd09e6eb79c19d75",
+      "subject": "fix(ii): drop the vertical bar's blur regions while it is hidden",
+      "url": "https://github.com/snowarch/inir-hub/commit/ad3267632fee063803333126fd09e6eb79c19d75"
+    },
+    {
+      "author": "yimis-source",
+      "sha": "9dd980166ff09c85360b3e5adf1e7c523436b629",
+      "subject": "chore(ii): raise version to 2.36.37",
+      "url": "https://github.com/snowarch/inir-hub/commit/9dd980166ff09c85360b3e5adf1e7c523436b629"
+    },
+    {
+      "author": "snowarch",
+      "sha": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
+      "subject": "fix(ii): release blur regions on auto-hide",
+      "url": "https://github.com/snowarch/inir-hub/commit/84b8bd9db5f587b19bc32896a53b29de2d7b28d4"
     }
   ]
 }
