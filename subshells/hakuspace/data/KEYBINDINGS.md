@@ -509,11 +509,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L128 `bind=none,XF86MonBrightnessUp,spawn,$HOME/.local/bin/level_control.sh brightness-up`; keys: XF86MONBRIGHTNESSUP (7601d2d6e86833bf)
 - L129 `bind=none,XF86MonBrightnessDown,spawn,$HOME/.local/bin/level_control.sh brightness-down`; keys: XF86MONBRIGHTNESSDOWN (1707e3d0b5574af9)
 
-### src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml
-
-- L1389 `Shortcut {`; keys: dynamic (f09d6ff1e7fc748c)
-- L1390 `sequence: StandardKey.Cancel`; keys: dynamic (de56a75620d71ed4)
-
 ### src/home/.config/niri/keybinds.kdl
 
 - L11 `Mod+Shift+Slash { show-hotkey-overlay; }`; keys: SUPER+SHIFT+SLASH (7bbd7973e6f7e3ae)
@@ -609,9 +604,14 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L126 `Alt+Tab { next-window scope=&quot;all&quot;; }`; keys: ALT+TAB (9632af1aa1a86530)
 - L127 `Alt+Shift+Tab { previous-window scope=&quot;all&quot;; }`; keys: ALT+SHIFT+TAB (1e1ada7af6a89b8a)
 
+### src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml
+
+- L1348 `Shortcut {`; keys: dynamic (f09d6ff1e7fc748c)
+- L1349 `sequence: StandardKey.Cancel`; keys: dynamic (de56a75620d71ed4)
+
 ### src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml
 
-- L100 `Shortcut {`; keys: dynamic (dd261e852571a6f0)
-- L101 `sequences: [&quot;Ctrl+Left&quot;, &quot;Alt+Left&quot;]`; keys: CTRL+LEFT / ALT+LEFT (fb3323a339c72c42)
-- L109 `Shortcut {`; keys: dynamic (f4f4dad475fc2c92)
-- L110 `sequences: [&quot;Ctrl+Right&quot;, &quot;Alt+Right&quot;]`; keys: CTRL+RIGHT / ALT+RIGHT (d1696a37adecd892)
+- L113 `Shortcut {`; keys: dynamic (dd261e852571a6f0)
+- L114 `sequences: [&quot;Ctrl+Left&quot;, &quot;Alt+Left&quot;]`; keys: CTRL+LEFT / ALT+LEFT (fb3323a339c72c42)
+- L122 `Shortcut {`; keys: dynamic (f4f4dad475fc2c92)
+- L123 `sequences: [&quot;Ctrl+Right&quot;, &quot;Alt+Right&quot;]`; keys: CTRL+RIGHT / ALT+RIGHT (d1696a37adecd892)

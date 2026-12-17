@@ -371,6 +371,30 @@
       "sha": "1376199a7aa4dd641533b3344a33e61b59570e3d",
       "subject": "fix(agent): restore the last selected mode when reopening the panel",
       "url": "https://github.com/hakuimaku/hakuspace/commit/1376199a7aa4dd641533b3344a33e61b59570e3d"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "f7ed9d273fdcbf289b5b1563812f095e5a056797",
+      "subject": "feat(hakumenu): move sidebar controls into the Hub tab",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/f7ed9d273fdcbf289b5b1563812f095e5a056797"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "fc307d2cefe65a4381873618061ae52fb7a48ab3",
+      "subject": "core(record): include source labels, ports, and default state in json",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/fc307d2cefe65a4381873618061ae52fb7a48ab3"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "df6a946e14d742da8072f23e2c2bb6bfa10de4a6",
+      "subject": "hikai(record): display human-readable microphone labels and default state",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/df6a946e14d742da8072f23e2c2bb6bfa10de4a6"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
+      "subject": "feat(session): unify autostart across compositors",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/9b48bbc767065fc08e6eb969f078cbb73e1c2f8d"
     }
   ]
 }

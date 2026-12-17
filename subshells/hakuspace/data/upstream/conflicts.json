@@ -24,6 +24,16 @@
       "path": "src/home/.config/quickshell/hakuspace/services/Theme.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: agentPanelHeightRatio (used by qml/hakuspace/components/AgentPanel.qml); agentPanelMinHeight (used by qml/hakuspace/components/AgentPanel.qml); agentPanelMinWidth (used by qml/hakuspace/components/AgentPanel.qml); agentPanelWidthRatio (used by qml/hakuspace/components/AgentPanel.qml); agentTriggerHeight (used by qml/hakuspace/components/agent/AgentTrigger.qml); agentTriggerWidthRatio (used by qml/hakuspace/components/agent/AgentTrigger.qml)",
       "target": "qml/hakuspace/services/Theme.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/NavigationPanel.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/sidebar/SidebarControlCenter.qml"
     }
   ],
   "schema": 1

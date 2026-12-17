@@ -3725,26 +3725,6 @@
     {
       "inventory": [
         {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "f09d6ff1e7fc748c",
-          "line": 1389,
-          "source": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml"
-        },
-        {
-          "chord": "",
-          "definition": "sequence: StandardKey.Cancel",
-          "id": "de56a75620d71ed4",
-          "line": 1390,
-          "source": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml"
-        }
-      ],
-      "path": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml",
-      "sha256": "ad46ae8d4149e76e9ce1be9a0cd2e27331b793cbc1639fdbabf6f550229da052"
-    },
-    {
-      "inventory": [
-        {
           "chord": "SUPER+SHIFT+SLASH",
           "definition": "Mod+Shift+Slash { show-hotkey-overlay; }",
           "id": "7bbd7973e6f7e3ae",
@@ -4397,8 +4377,28 @@
         {
           "chord": "",
           "definition": "Shortcut {",
+          "id": "f09d6ff1e7fc748c",
+          "line": 1348,
+          "source": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml"
+        },
+        {
+          "chord": "",
+          "definition": "sequence: StandardKey.Cancel",
+          "id": "de56a75620d71ed4",
+          "line": 1349,
+          "source": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml"
+        }
+      ],
+      "path": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml",
+      "sha256": "5a8fbd623f470c65952c5c2553fbddf89d211e97870dc369e5154bace2e51518"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
           "id": "dd261e852571a6f0",
-          "line": 100,
+          "line": 113,
           "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         },
         {
@@ -4409,14 +4409,14 @@
           ],
           "definition": "sequences: [\"Ctrl+Left\", \"Alt+Left\"]",
           "id": "fb3323a339c72c42",
-          "line": 101,
+          "line": 114,
           "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         },
         {
           "chord": "",
           "definition": "Shortcut {",
           "id": "f4f4dad475fc2c92",
-          "line": 109,
+          "line": 122,
           "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         },
         {
@@ -4427,12 +4427,12 @@
           ],
           "definition": "sequences: [\"Ctrl+Right\", \"Alt+Right\"]",
           "id": "d1696a37adecd892",
-          "line": 110,
+          "line": 123,
           "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         }
       ],
       "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "sha256": "73c9dbb9f5903849854568e97e7434c7e1f378fd622fe8f1b3e8f8dcecf8f0db"
+      "sha256": "1ef6312958b59a8d8dc7ebf49506975cb5c8b8907fac95b0a88d2eda2989d9bb"
     }
   ]
 }
