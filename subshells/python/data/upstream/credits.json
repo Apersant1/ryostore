@@ -1686,6 +1686,18 @@
       "sha": "179d16582f9554cf434f20f2e940bee7e9f132b8",
       "subject": "fix(eq): stop only the channel test process the script started",
       "url": "https://github.com/ilyamiro/serpantinum/commit/179d16582f9554cf434f20f2e940bee7e9f132b8"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1",
+      "subject": "feat(cli): add translated --help to every command that never runs the command",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
+      "subject": "fix(presets): make the video wallpaper still in the shell when sharing instead of decoding it in the browser",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/8d9c1e3cf71621e6291d764cd2f2def939d98866"
     }
   ]
 }

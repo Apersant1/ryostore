@@ -1,6 +1,6 @@
 ## Upstream update: python
 
-- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [38c41759159e → 179d16582f95](https://github.com/ilyamiro/serpantinum/compare/38c41759159e835ac39914343722b67262b1f252...179d16582f9554cf434f20f2e940bee7e9f132b8)
+- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [179d16582f95 → 8d9c1e3cf716](https://github.com/ilyamiro/serpantinum/compare/179d16582f9554cf434f20f2e940bee7e9f132b8...8d9c1e3cf71621e6291d764cd2f2def939d98866)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -81,6 +81,8 @@ Resolve each file by hand, then run `tools/upstream.py resolve python <file>`.
 
 ### Warnings
 
+- Upstream changed the source of Ryoku adapter qml/scripts/cli_help.sh: src/scripts/cli_help.sh (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/scripts/gamma.sh: src/scripts/gamma.sh (Ryoku adapter (protected in schema 1).)
 - Derive on upstream head failed: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key &#x27;defaultWidthRatio&#x27;
 
 ### Review and acceptance
@@ -113,27 +115,47 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| install/requirements.json | outside port | shared | outside port |
-| nix/audio.nix | outside port | shared | outside port |
-| packaging/aur/serpantinum-git/PKGBUILD | outside port | shared | outside port |
-| packaging/aur/serpantinum/PKGBUILD | outside port | shared | outside port |
-| src/quickshell/bar/faces/focus/DefaultFace.qml | qml/bar/faces/focus/DefaultFace.qml | bar | merged; local changes preserved |
-| src/quickshell/bar/faces/workspaces/WorkspacesFace.qml | qml/bar/faces/workspaces/WorkspacesFace.qml | bar | merged; local changes preserved |
-| src/quickshell/media/equalizer.sh | qml/media/equalizer.sh | shared | conflict |
-
-### Changed shortcut definitions
-
-- src/quickshell/bar/faces/workspaces/WorkspacesFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+| bin/serpantinum | outside port | shared | outside port |
+| docs/cli/client.md | outside port | shared | outside port |
+| src/assets/languages/ar.json | qml/assets/languages/ar.json | shared | merged; local changes preserved |
+| src/assets/languages/az.json | qml/assets/languages/az.json | shared | merged; local changes preserved |
+| src/assets/languages/bg.json | qml/assets/languages/bg.json | shared | merged; local changes preserved |
+| src/assets/languages/bn.json | qml/assets/languages/bn.json | shared | merged; local changes preserved |
+| src/assets/languages/de.json | qml/assets/languages/de.json | shared | conflict |
+| src/assets/languages/en.json | qml/assets/languages/en.json | shared | conflict |
+| src/assets/languages/es.json | qml/assets/languages/es.json | shared | conflict |
+| src/assets/languages/fa.json | qml/assets/languages/fa.json | shared | merged; local changes preserved |
+| src/assets/languages/fr.json | qml/assets/languages/fr.json | shared | conflict |
+| src/assets/languages/hi.json | qml/assets/languages/hi.json | shared | merged; local changes preserved |
+| src/assets/languages/hr.json | qml/assets/languages/hr.json | shared | merged; local changes preserved |
+| src/assets/languages/hy.json | qml/assets/languages/hy.json | shared | merged; local changes preserved |
+| src/assets/languages/id.json | qml/assets/languages/id.json | shared | merged; local changes preserved |
+| src/assets/languages/it.json | qml/assets/languages/it.json | shared | conflict |
+| src/assets/languages/ja.json | qml/assets/languages/ja.json | shared | merged; local changes preserved |
+| src/assets/languages/ko.json | qml/assets/languages/ko.json | shared | merged; local changes preserved |
+| src/assets/languages/nl.json | qml/assets/languages/nl.json | shared | conflict |
+| src/assets/languages/pl.json | qml/assets/languages/pl.json | shared | conflict |
+| src/assets/languages/pt.json | qml/assets/languages/pt.json | shared | conflict |
+| src/assets/languages/ru.json | qml/assets/languages/ru.json | shared | conflict |
+| src/assets/languages/sr.json | qml/assets/languages/sr.json | shared | merged; local changes preserved |
+| src/assets/languages/tr.json | qml/assets/languages/tr.json | shared | merged; local changes preserved |
+| src/assets/languages/ua.json | qml/assets/languages/ua.json | shared | conflict |
+| src/assets/languages/vi.json | qml/assets/languages/vi.json | shared | merged; local changes preserved |
+| src/assets/languages/zh.json | qml/assets/languages/zh.json | shared | merged; local changes preserved |
+| src/assets/languages/zh_tw.json | qml/assets/languages/zh_tw.json | shared | merged; local changes preserved |
+| src/quickshell/singletons/system/CommunityPresets.qml | outside port | shared | excluded: Serpantinum&#x27;s settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through &#x27;ryoku-shell shells apply&#x27;, which the Theme tab already offers. |
+| src/scripts/cli_help.sh | qml/scripts/cli_help.sh | shared | Ryoku adapter |
+| src/scripts/gamma.sh | qml/scripts/gamma.sh | shared | Ryoku adapter |
+| src/scripts/location_manual.sh | outside port | shared | excluded: Weather and location come from Ryoku&#x27;s daemon weather service and Ryoku&#x27;s location and unit settings; this script&#x27;s own IP geolocation and fetch are not ported. |
+| src/scripts/volume.sh | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| website/src/pages/presets/upload.tsx | outside port | shared | outside port |
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [74971c47b6f5](https://github.com/ilyamiro/serpantinum/commit/74971c47b6f54b70704d7f9676e30e3119d54789) — ilyamiro: fix(bar): position workspaces and focus content by x/y so switching bar sides can&#x27;t freeze their size (#714)
-- [2b42afd5bd96](https://github.com/ilyamiro/serpantinum/commit/2b42afd5bd96e2195909563708d1beb1069e3488) — ilyamiro: chore(aur): bundle Ski 0.7.12
-- [c5153cce0b81](https://github.com/ilyamiro/serpantinum/commit/c5153cce0b817202e7d898a2d54d49a459451609) — ilyamiro: chore(install): require Ski 0.7.12
-- [ebee1a0112e5](https://github.com/ilyamiro/serpantinum/commit/ebee1a0112e58d57635f2c5040cc4cb8789bc2ee) — ilyamiro: chore: pin serpantinum-audio 0.4.2
-- [179d16582f95](https://github.com/ilyamiro/serpantinum/commit/179d16582f9554cf434f20f2e940bee7e9f132b8) — ilyamiro: fix(eq): stop only the channel test process the script started
+- [1ffcdfd26ebe](https://github.com/ilyamiro/serpantinum/commit/1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1) — ilyamiro: feat(cli): add translated --help to every command that never runs the command
+- [8d9c1e3cf716](https://github.com/ilyamiro/serpantinum/commit/8d9c1e3cf71621e6291d764cd2f2def939d98866) — ilyamiro: fix(presets): make the video wallpaper still in the shell when sharing instead of decoding it in the browser
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.
