@@ -4715,11 +4715,6 @@
     },
     {
       "inventory": [],
-      "path": "shell/plugins/panels/tailscale/Panel.qml",
-      "sha256": "48a995cf60884b6bc2f657eb927254172c393f2623ed524b94cddf1da863b082"
-    },
-    {
-      "inventory": [],
       "path": "shell/plugins/services/media/Service.qml",
       "sha256": "23e4c4fcd4d99fdac20cd812e5b61e2160b14f500f99416550f00c54c4460a0a"
     },
@@ -5231,6 +5226,11 @@
       "inventory": [],
       "path": "shell/plugins/panels/audio/Panel.qml",
       "sha256": "f3d92e579842961be381d3467df20c9281fb691aec9df4a1c99e8d8f132b3a05"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/panels/tailscale/Panel.qml",
+      "sha256": "03dc98826a4682770b534d5fd5ae6b057bdf10ca4bcdef403e0b16bd1633fe49"
     }
   ]
 }

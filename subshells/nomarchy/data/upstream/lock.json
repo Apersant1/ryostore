@@ -1,11 +1,11 @@
 {
   "files": {
     "bin/omarchy": {
-      "blob": "e9882f738ee31c1de04c004d945930041cebcf29",
+      "blob": "b19fb25e0d7af6b0d35e814c2aa096bcbcf75bba",
       "path": "bin/omarchy",
-      "sha256": "041e2b605b65c70b95d376cf4747598e5561a646089b5127568d53ca7b69b010",
-      "since": "d815d7bcb95b1631a2a7545b6619d6b6f4cccb0d",
-      "transformed": "041e2b605b65c70b95d376cf4747598e5561a646089b5127568d53ca7b69b010",
+      "sha256": "b67d6de17a6a082dd81c708724414ecceffac5c7360ec167dcb48e236f9120ee",
+      "since": "0a5bc4f10a3437b84b7739766c876c3cf923c907",
+      "transformed": "b67d6de17a6a082dd81c708724414ecceffac5c7360ec167dcb48e236f9120ee",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-agent": {
@@ -697,11 +697,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-tailscale-send": {
-      "blob": "6bbb827ffc7c99b163cfcb590ff422da94db5579",
+      "blob": "310f462a8cdd199e6e829a86a1537276654e3df0",
       "path": "bin/omarchy-tailscale-send",
-      "sha256": "dce32b076feeabc210787cded6270b6fce04f1d4cc58c2682b24bc06bf0ed42c",
-      "since": "9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b",
-      "transformed": "dce32b076feeabc210787cded6270b6fce04f1d4cc58c2682b24bc06bf0ed42c",
+      "sha256": "abe295df5a9d88f1317e0a232cda699e0c174b846c2dcba7f7fefdf17ee86a7f",
+      "since": "0a5bc4f10a3437b84b7739766c876c3cf923c907",
+      "transformed": "abe295df5a9d88f1317e0a232cda699e0c174b846c2dcba7f7fefdf17ee86a7f",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-theme-color": {

@@ -3420,6 +3420,228 @@
       "sha": "d815d7bcb95b1631a2a7545b6619d6b6f4cccb0d",
       "subject": "Merge pull request #17899 from ThePrimeagen/fix/install-cancel-defaults",
       "url": "https://github.com/basecamp/omarchy/commit/d815d7bcb95b1631a2a7545b6619d6b6f4cccb0d"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "20d202f620780e4c3daad1a22d3a43abd6413434",
+      "subject": "Report missing theme preview output filename as usage",
+      "url": "https://github.com/basecamp/omarchy/commit/20d202f620780e4c3daad1a22d3a43abd6413434"
+    },
+    {
+      "author": "Omabot",
+      "sha": "bc23225a6fd665197b4893472734cb6a82ee4b33",
+      "subject": "Run a sequence of actions in one desktop window",
+      "url": "https://github.com/basecamp/omarchy/commit/bc23225a6fd665197b4893472734cb6a82ee4b33"
+    },
+    {
+      "author": "Omabot",
+      "sha": "3d7d85dbacd93bcbd335e446f24d4c70bce50c62",
+      "subject": "Preserve desktop mode and report partially completed sequences",
+      "url": "https://github.com/basecamp/omarchy/commit/3d7d85dbacd93bcbd335e446f24d4c70bce50c62"
+    },
+    {
+      "author": "Omabot",
+      "sha": "6770fbfec030107f32f3e70e09f351c15fa7cb26",
+      "subject": "Preflight desktop sequences and guard each window action",
+      "url": "https://github.com/basecamp/omarchy/commit/6770fbfec030107f32f3e70e09f351c15fa7cb26"
+    },
+    {
+      "author": "Omabot",
+      "sha": "92741ae20ee6e4777d3a18bb8b0acc86dd8ae424",
+      "subject": "Restore piped input and guard sequence press fallbacks",
+      "url": "https://github.com/basecamp/omarchy/commit/92741ae20ee6e4777d3a18bb8b0acc86dd8ae424"
+    },
+    {
+      "author": "Omabot",
+      "sha": "336ddb3534ece00e7234007163324cbcbc965a32",
+      "subject": "Keep sequence keys in their pinned window",
+      "url": "https://github.com/basecamp/omarchy/commit/336ddb3534ece00e7234007163324cbcbc965a32"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "bb654d5eb5889a5128ccaef1f5ae3fc782293130",
+      "subject": "Allow bare invocation when a command's first alternative is optional",
+      "url": "https://github.com/basecamp/omarchy/commit/bb654d5eb5889a5128ccaef1f5ae3fc782293130"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "a0ee7e9a783f74a7efaa75fe8c85fb8e7b0223d5",
+      "subject": "Reject a third argument in tdl, tdlm, hdl and hdlm",
+      "url": "https://github.com/basecamp/omarchy/commit/a0ee7e9a783f74a7efaa75fe8c85fb8e7b0223d5"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "3138a5bb5715f5f2b7665ed1d3b48c16ac0cfc6c",
+      "subject": "Require exactly one channel argument in omarchy-channel-set",
+      "url": "https://github.com/basecamp/omarchy/commit/3138a5bb5715f5f2b7665ed1d3b48c16ac0cfc6c"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "b36c54ede4fd2aaa67c91e644452f4920cf0bff4",
+      "subject": "Refuse Tailscale sends cleanly when the tailscale CLI is missing",
+      "url": "https://github.com/basecamp/omarchy/commit/b36c54ede4fd2aaa67c91e644452f4920cf0bff4"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "fd6848166ffbdbdf6e90d9fff5838523cd088d85",
+      "subject": "Reject extra arguments to omarchy refresh pacman",
+      "url": "https://github.com/basecamp/omarchy/commit/fd6848166ffbdbdf6e90d9fff5838523cd088d85"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "f4a154927226b9283315300bb5a5dff1620c4d22",
+      "subject": "Reject extra arguments in omarchy-update-pkg-prune",
+      "url": "https://github.com/basecamp/omarchy/commit/f4a154927226b9283315300bb5a5dff1620c4d22"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "9e445dc5ce8e3cc319d85c8298894c0b6e0d407b",
+      "subject": "Reuse the sudo fixture in the prune regression test",
+      "url": "https://github.com/basecamp/omarchy/commit/9e445dc5ce8e3cc319d85c8298894c0b6e0d407b"
+    },
+    {
+      "author": "Omabot",
+      "sha": "f3fbe0ffedd940253548d06384cb8ef001000b1f",
+      "subject": "Merge quattro to preserve screenshot mapping and guard sequence actions",
+      "url": "https://github.com/basecamp/omarchy/commit/f3fbe0ffedd940253548d06384cb8ef001000b1f"
+    },
+    {
+      "author": "Omabot",
+      "sha": "6a19474df6ce35842f1ce0f1d7fc581f525aec98",
+      "subject": "Stream desktop changes with agent computer watch",
+      "url": "https://github.com/basecamp/omarchy/commit/6a19474df6ce35842f1ce0f1d7fc581f525aec98"
+    },
+    {
+      "author": "Omabot",
+      "sha": "750b86b0d9683bd65174f84ed2409413efc785cf",
+      "subject": "Focus text fields before falling back to a click",
+      "url": "https://github.com/basecamp/omarchy/commit/750b86b0d9683bd65174f84ed2409413efc785cf"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "759e716e71a3eb57f0ac5db12cd94b09f9776959",
+      "subject": "Keep the click fallback when accessibility focus does not stick",
+      "url": "https://github.com/basecamp/omarchy/commit/759e716e71a3eb57f0ac5db12cd94b09f9776959"
+    },
+    {
+      "author": "Omabot",
+      "sha": "64ab09095b3c328f1a99884ba6e021810108b362",
+      "subject": "Feed desktop watch events into a local Pi turn",
+      "url": "https://github.com/basecamp/omarchy/commit/64ab09095b3c328f1a99884ba6e021810108b362"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "47e52fdf5d1508245a01aec94baf93e8bb693b66",
+      "subject": "Merge pull request #22362 from omacom/fix/issue-22356",
+      "url": "https://github.com/basecamp/omarchy/commit/47e52fdf5d1508245a01aec94baf93e8bb693b66"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "f01772f8183a7b1f0610568878c093355ef0f9bb",
+      "subject": "Merge pull request #19482 from ThePrimeagen/fix/38d3d482-ca08-482a-88d1-d68c951995cc",
+      "url": "https://github.com/basecamp/omarchy/commit/f01772f8183a7b1f0610568878c093355ef0f9bb"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "471aa3489b870ac19f5fbf2ceb2f4346b663f53b",
+      "subject": "Merge pull request #20949 from ThePrimeagen/fix/d019efde-18af-444c-98c8-f74478a2e85f",
+      "url": "https://github.com/basecamp/omarchy/commit/471aa3489b870ac19f5fbf2ceb2f4346b663f53b"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "a2719a84badee622eba2c07c9dc253f05c522fa6",
+      "subject": "Merge pull request #20951 from ThePrimeagen/fix/2c4b927f-101b-469d-b1f9-ad4c3f3c064a",
+      "url": "https://github.com/basecamp/omarchy/commit/a2719a84badee622eba2c07c9dc253f05c522fa6"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "b34d0f9a9e0a5ccabe824e8eeffcd17fb22314b8",
+      "subject": "Merge pull request #21141 from ThePrimeagen/fix/a94d4ae4-3172-4613-a4b2-59f9f3490dc6",
+      "url": "https://github.com/basecamp/omarchy/commit/b34d0f9a9e0a5ccabe824e8eeffcd17fb22314b8"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "308f729008116cf2ffa4fc2b822124152df0606a",
+      "subject": "Update translations (#23470)",
+      "url": "https://github.com/basecamp/omarchy/commit/308f729008116cf2ffa4fc2b822124152df0606a"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "5157a3101e9863c7e40113e5ae2c6bc64111049f",
+      "subject": "Merge pull request #20838 from ThePrimeagen/fix/54fac12c-c1b3-46cb-802b-4efe9efe45c3",
+      "url": "https://github.com/basecamp/omarchy/commit/5157a3101e9863c7e40113e5ae2c6bc64111049f"
+    },
+    {
+      "author": "Omabot",
+      "sha": "c9b595124ab496cd0211e2593ecc34ef4fcf7079",
+      "subject": "Resolve every sequence key before acting",
+      "url": "https://github.com/basecamp/omarchy/commit/c9b595124ab496cd0211e2593ecc34ef4fcf7079"
+    },
+    {
+      "author": "Omabot",
+      "sha": "0a1bcd176b6861974e1a12d13396dc43a734174d",
+      "subject": "Scope desktop watch events to the mapped frame",
+      "url": "https://github.com/basecamp/omarchy/commit/0a1bcd176b6861974e1a12d13396dc43a734174d"
+    },
+    {
+      "author": "Omabot",
+      "sha": "4437068bc26d7f77ce8e48d885b2cc7851341842",
+      "subject": "Merge commit '0a1bcd176b' into HEAD",
+      "url": "https://github.com/basecamp/omarchy/commit/4437068bc26d7f77ce8e48d885b2cc7851341842"
+    },
+    {
+      "author": "Omabot",
+      "sha": "3b648d8b6c3575d5704e373a47e9f564fb2ea309",
+      "subject": "Warn when the Pi desktop watcher is killed",
+      "url": "https://github.com/basecamp/omarchy/commit/3b648d8b6c3575d5704e373a47e9f564fb2ea309"
+    },
+    {
+      "author": "Omabot",
+      "sha": "a705941fa09072b215de92f7a5b250c4cafcada7",
+      "subject": "Preflight sequence input for the target’s keyboard path",
+      "url": "https://github.com/basecamp/omarchy/commit/a705941fa09072b215de92f7a5b250c4cafcada7"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "29239a5bd91041f408aa17ce07e92cb4f918c2bb",
+      "subject": "Merge pull request #20839 from ThePrimeagen/fix/460c91ff-739d-40a4-8d48-19698ffe3ca9",
+      "url": "https://github.com/basecamp/omarchy/commit/29239a5bd91041f408aa17ce07e92cb4f918c2bb"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "27afb43ea10556cea39271680214b733006b94e4",
+      "subject": "Merge pull request #23416 from omacom/skydive-chromium-focus",
+      "url": "https://github.com/basecamp/omarchy/commit/27afb43ea10556cea39271680214b733006b94e4"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "f7d18ca7cebad83f2e3b3d115d1fab4c9f3a5310",
+      "subject": "Merge pull request #23414 from omacom/skydive-computer-watch",
+      "url": "https://github.com/basecamp/omarchy/commit/f7d18ca7cebad83f2e3b3d115d1fab4c9f3a5310"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "b67e36d6a32916c265ea60723971219ae68ceac4",
+      "subject": "Merge pull request #23422 from omacom/skydive-pi-watch",
+      "url": "https://github.com/basecamp/omarchy/commit/b67e36d6a32916c265ea60723971219ae68ceac4"
+    },
+    {
+      "author": "Omabot",
+      "sha": "842fde31637b99db8a9c571ff54a18205819f3c5",
+      "subject": "Keep sequence guards with Chromium focus-first fill",
+      "url": "https://github.com/basecamp/omarchy/commit/842fde31637b99db8a9c571ff54a18205819f3c5"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "0ce2787f2ba638e6f6a09ed2ebca1d4646b03508",
+      "subject": "Merge pull request #23386 from omacom/computer-amazing-desktop-sequence",
+      "url": "https://github.com/basecamp/omarchy/commit/0ce2787f2ba638e6f6a09ed2ebca1d4646b03508"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "0a5bc4f10a3437b84b7739766c876c3cf923c907",
+      "subject": "Keep tailscale connection rows the same height while switching (#23515)",
+      "url": "https://github.com/basecamp/omarchy/commit/0a5bc4f10a3437b84b7739766c876c3cf923c907"
     }
   ]
 }

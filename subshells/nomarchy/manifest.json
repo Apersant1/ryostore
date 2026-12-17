@@ -1310,7 +1310,7 @@
       "destination": "data/KEYBINDINGS.md",
       "install": true,
       "mode": "0644",
-      "sha256": "4461113d55c76f886fa306dc6662fe3e01b381a3e649b8b1cd3d57962b31955a",
+      "sha256": "7bb2f41ba17ca95cd91ef086951358fec38914327d4095dabe22534e341ef10c",
       "size": 106316,
       "source": "data/KEYBINDINGS.md"
     },
@@ -2374,7 +2374,7 @@
       "destination": "data/keybindings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "9355167aa2f6756e3f287683132697fc8d561882d52036279fd5223ad17d133e",
+      "sha256": "138166bc05222c89712a925f3db8d15fe76d37a135e6c22b8e5d5794de4e1f9b",
       "size": 200073,
       "source": "data/keybindings.json"
     },
@@ -2990,8 +2990,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "f390ba98e191f45811f78d379b0290ed9e5c5e534a7abecd6e5c700dc426c71b",
-      "size": 29475,
+      "sha256": "8d7f2adb73210bc95a006e3ccb2558046205e62d190b3898a6e22b3c8816acc7",
+      "size": 16724,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -3014,8 +3014,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6051aa1b98ed59377b7150ba031f0e604ee4e94c7dcf5440aeac5ac4f5bbbed1",
-      "size": 158270,
+      "sha256": "0dc40c36a30cd26024fe501a399a0b3f895d6808ee9c51041aee70e4da6a9a4f",
+      "size": 168541,
       "source": "data/upstream/credits.json"
     },
     {
@@ -3030,7 +3030,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "2a463c705bcb188ca9a76bc1378545abb0bca12e60212f101882b3b81202a0a8",
+      "sha256": "b77a4b3d1c32c85ff087b191da1458e50a32abf8826d54d30253921a2762f063",
       "size": 18616,
       "source": "data/upstream/integration.json"
     },
@@ -3038,7 +3038,7 @@
       "destination": "data/upstream/lock.json",
       "install": true,
       "mode": "0644",
-      "sha256": "079c07035090158b98c5e7684189c8fff5da489c7166e2e196f96b633cd97bc6",
+      "sha256": "f1ba227080d289db9ed7316477479ecac302c908d5929049d736bd76bc5e3139",
       "size": 225651,
       "source": "data/upstream/lock.json"
     },
@@ -3046,8 +3046,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ad48f6f1825df4d5d48900b0267d364851df12e127c4fbfdc7b94c01f10c78aa",
-      "size": 119154,
+      "sha256": "caf3aefe6b2c774480907f1475018d6f674d796d7872e3ecd7c95161038d35ad",
+      "size": 38852,
       "source": "data/upstream/report.json"
     },
     {
@@ -6597,7 +6597,7 @@
       ]
     },
     "desktop": {
-      "bytes": 25628693,
+      "bytes": 25545911,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",

@@ -745,9 +745,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/plugins/panels/network/Panel.qml
 
 
-### shell/plugins/panels/tailscale/Panel.qml
-
-
 ### shell/plugins/services/media/Service.qml
 
 
@@ -835,4 +832,7 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 
 ### shell/plugins/panels/audio/Panel.qml
+
+
+### shell/plugins/panels/tailscale/Panel.qml
 
