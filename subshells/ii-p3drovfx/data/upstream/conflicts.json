@@ -739,6 +739,21 @@
       "path": "services/maintenance/QuickshellRebuild.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/maintenance/QuickshellRebuild.qml"
+    },
+    {
+      "path": "apps/camera.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/apps/camera.qml"
+    },
+    {
+      "path": "apps/camera/CameraStore.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/camera/CameraStore.qml\", \"key\": \"loopbackPollTimer\"} with a reason in tools/behaviour-allowlist.json (Timer loopbackPollTimer)",
+      "target": "qml/apps/camera/CameraStore.qml"
+    },
+    {
+      "path": "services/PhoneCameraService.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/services/PhoneCameraService.qml"
     }
   ],
   "schema": 1

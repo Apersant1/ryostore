@@ -1468,6 +1468,42 @@
       "sha": "b91c7a30ab4931bbc1da22401331000387c996a7",
       "subject": "fix(file-manager): stop the sidebar section binding loop",
       "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b91c7a30ab4931bbc1da22401331000387c996a7"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "41b7fcc2fc756c7da38a42aaa9b44cad602a4986",
+      "subject": "fix(glass): resolve hyprglass build script path through symlinks",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/41b7fcc2fc756c7da38a42aaa9b44cad602a4986"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "445dbd484722c57516b829a7cb20289f8091ea40",
+      "subject": "feat(video-editor): show renders as a live notification and island progress bubble",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/445dbd484722c57516b829a7cb20289f8091ea40"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "281c2ce58dfe6dc6fcc1074f21a43cedcd815f27",
+      "subject": "feat(apps): add a camera app",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/281c2ce58dfe6dc6fcc1074f21a43cedcd815f27"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "3509c4f61363523b0dd9e704ff89803fc5cba7f9",
+      "subject": "feat(shelf): add phone media toggle to ii tools settings, dock, and desktop widget",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3509c4f61363523b0dd9e704ff89803fc5cba7f9"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "4dd62a542f4dba7fdaf8c2ea14ac6610c892f576",
+      "subject": "fix(file-manager): improve SMB mount diagnostics, share discovery, and mount matching",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4dd62a542f4dba7fdaf8c2ea14ac6610c892f576"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "subject": "fix(ii-link): make the phone webcam usable in browsers, faster and steady on rotation",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/03ade66922f6a0144de472cf92e91a7e0951706d"
     }
   ]
 }

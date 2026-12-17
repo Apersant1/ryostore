@@ -664,11 +664,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/apps/render_app_icons.py": {
-      "blob": "8ed495b3d7c6b81badf81e30c8a713c673b6d5fc",
+      "blob": "68249e651df427503943d5f52c816447d41a6517",
       "path": "scripts/apps/render_app_icons.py",
-      "sha256": "4b685afbfc525b71b8d451be9d8c390c24141e56f16a78d7886f4092a7019bc8",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "4b685afbfc525b71b8d451be9d8c390c24141e56f16a78d7886f4092a7019bc8",
+      "sha256": "23a6859fd6da9ba6775f406130c9486671805c7c7215ccc80f36415ba44c2929",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "23a6859fd6da9ba6775f406130c9486671805c7c7215ccc80f36415ba44c2929",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/apps/render_iitools_banner.py": {
@@ -1104,11 +1104,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/filemanager/net_mount_helper.py": {
-      "blob": "52561c9dfa66e92fcae2f34224d283e9f98f153d",
+      "blob": "5481a63302c903e32871dbaf50aea51e5ea02681",
       "path": "scripts/filemanager/net_mount_helper.py",
-      "sha256": "46693910ca3f3c84fe4370f12024854961536d2d61bd0b70cacb91d48489580d",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "46693910ca3f3c84fe4370f12024854961536d2d61bd0b70cacb91d48489580d",
+      "sha256": "b9b32c254838a3916b11e40a6e609dbb61da4da3f834368613f000d2123a1013",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "b9b32c254838a3916b11e40a6e609dbb61da4da3f834368613f000d2123a1013",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/filemanager/open_with_helper.py": {
@@ -1256,11 +1256,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/hyprglass/build-hyprglass-plugin.sh": {
-      "blob": "2e0f5281d13b4af2c28a49cd115c4453003d72a9",
+      "blob": "f0e630957f52af027c8bdd13c6bd5dd6cccfd166",
       "path": "scripts/hyprglass/build-hyprglass-plugin.sh",
-      "sha256": "e9450d46c6a4a875f1b87d0bcfc0ce0953deb2f2c59019564f108c1114f2733b",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "e9450d46c6a4a875f1b87d0bcfc0ce0953deb2f2c59019564f108c1114f2733b",
+      "sha256": "2df73a4c6c5a1cab5cd743133976d2dab9dc72e578aacb5af1e8a5301baacc27",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "2df73a4c6c5a1cab5cd743133976d2dab9dc72e578aacb5af1e8a5301baacc27",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/hyprland/drag_monitor.cpp": {
@@ -1365,6 +1365,14 @@
       "sha256": "7d1e5e872dc7dbcf14b08b0e937ddf4a7b743dbcb91deafcf1402489749fbf0d",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "7d1e5e872dc7dbcf14b08b0e937ddf4a7b743dbcb91deafcf1402489749fbf0d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/iiLink/ii_link_src/src/camera.rs": {
+      "blob": "ce33bfec9bcd7036911e745dbc1097003c8c3638",
+      "path": "scripts/iiLink/ii_link_src/src/camera.rs",
+      "sha256": "f6af77a06cf2b8999711520f3dcb59c6f85929b97c749a569d9c3b9fa04410a8",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "f6af77a06cf2b8999711520f3dcb59c6f85929b97c749a569d9c3b9fa04410a8",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/iiLink/ii_link_src/src/input.rs": {
@@ -2910,6 +2918,190 @@
       "transformed": "196bd73b2c08194d6dea4d0f3ee6d3e5f1120e67719ab20dfbfdeb34e4e2cda9",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/apps/camera/CameraAppBar.qml": {
+      "blob": "8f519e23727b0be304e30c09fa11a9649dc66efd",
+      "path": "apps/camera/CameraAppBar.qml",
+      "sha256": "8d2af7a3219d7488277c6ba53fd4d1c6171736367c24159a6c325a70f853fae1",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "f39c77503b021a3a62e25196f5cabad54817f49b9df95e98a87b431308e66197",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraDock.qml": {
+      "blob": "77a25dc09cf3e8edda2539a920a1a66b06c7263f",
+      "path": "apps/camera/CameraDock.qml",
+      "sha256": "ac125651f8283df6bc28b67afa76904d46c511769bebe993b35bf02e3f816336",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "b15947579540c7d1094d2d3b975f5d9437396164453a78fd0a77ef0761ab9ece",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraEmptyState.qml": {
+      "blob": "5fec262e736df64b75fb828420620cc5879c29eb",
+      "path": "apps/camera/CameraEmptyState.qml",
+      "sha256": "6b0a4e2187baca629ca6125354c73aef069f350b06f26cc6316e7bd3caf158d7",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "e12d9ee50c422a62d055ff901c47723657ab650d150280019e4294a7d73fe9d6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraFilterStrip.qml": {
+      "blob": "1155acbb03f3f65d891481dba40af2d02ad46811",
+      "path": "apps/camera/CameraFilterStrip.qml",
+      "sha256": "4700f6627bcda270f5191cb95becfe6375ae3b1bf39ab144aac70c8c9360d0f6",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "ef4544740cd0c5e9fa516a70d18dd73cf8d8f6df502bbf35ff6f2e93e04867e6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraInfoPills.qml": {
+      "blob": "ef815a5590681a220187835e4bf81d44b2551ecf",
+      "path": "apps/camera/CameraInfoPills.qml",
+      "sha256": "258c6704737922c3017885f4563637a6f7024729c3a60db1b035fa5a0a072213",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "1a2821f8a7b073da9f49475eebff7892fdcdf581ac48e344a6dcd3361717074e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraPhoneBridge.qml": {
+      "blob": "7a83f2cd21dfc5d7e59fa3620a75ecbef841cc44",
+      "path": "apps/camera/CameraPhoneBridge.qml",
+      "sha256": "d0f2d1be307d1e9066019f3e4e0ff7c46336906f87e09847d292faa669b31f04",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "d0f2d1be307d1e9066019f3e4e0ff7c46336906f87e09847d292faa669b31f04",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraQuickBar.qml": {
+      "blob": "bbd146a6313f6086f754b4ede65ae7c0f7402137",
+      "path": "apps/camera/CameraQuickBar.qml",
+      "sha256": "c04c65e714e0f999800d605728826a32ad5550153d183c838eef79504ef67820",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "3439496a559c9ccd36731c1650903a8c7c55a899a6f0584ae3cd6c1ddcfa62f7",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraSettingsSheet.qml": {
+      "blob": "a2a7119ca704cadd6deb911f5e2ad714b5df215c",
+      "path": "apps/camera/CameraSettingsSheet.qml",
+      "sha256": "c097022b725bbf2d024a2c0d382cfe06a320f1fec4e43d6321d9ce8eb383d87f",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "4133717a8c5ba1277ca8b839c6286de98655614b53ff8915a15e87f5d2acbc33",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraStyle.qml": {
+      "blob": "61e4d879c535fd831949ec0dc2767f39bcf138ff",
+      "path": "apps/camera/CameraStyle.qml",
+      "sha256": "a3fce88cdaaea75fb5ac3569a5b949e4fc9cc3e4053e218b13dc55989d0b770a",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "e9774d5191b6442a4d8da27a09505bd70c308f8c22c4bc737559d39bb160102d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraViewfinder.qml": {
+      "blob": "b6275d2b8e38e5d3338a56ec6ca5a626086a50a5",
+      "path": "apps/camera/CameraViewfinder.qml",
+      "sha256": "49fd9e90c3ac366ed9d22268f7f9af505d86eadf63c1fcd621a7d3766e0016ee",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "a923033ac1c725329d1f8c29df02717b7264d0a30f11b2c3271fa317f1dd8302",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/CameraZoomPill.qml": {
+      "blob": "a078193cb1c7391d063b5463acb71248159272ee",
+      "path": "apps/camera/CameraZoomPill.qml",
+      "sha256": "d971732c16a899772ed9ba7714cc8954f70cee88fc4d27b3cc32e6342656165c",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "482284c94558f65ba723c75b71c097ac0ca5b74b45857e44561d8c9d9f789151",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/INVENTORY.md": {
+      "blob": "5a70e6ac3d9e5514d73ba0e33db0ec521527c69a",
+      "path": "apps/camera/INVENTORY.md",
+      "sha256": "363eb963779961cd2e37f58e2392f3ba9afe3142a541c06c3c5dd02ab57c16d0",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "363eb963779961cd2e37f58e2392f3ba9afe3142a541c06c3c5dd02ab57c16d0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamButton.qml": {
+      "blob": "1e07e926ded6231a0716809a01556f9ab9ec0770",
+      "path": "apps/camera/components/CamButton.qml",
+      "sha256": "33a5b86273689489904ea94b96ad2a6f80f7a6c951120b5e429fb04ae98fec2a",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "ee2b8866c854a17e51454f0b880b8b1c166fc685b694e38402e6e2dcb1e0e362",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamChip.qml": {
+      "blob": "29de2cc978d82f3f62d055f0e3d7797e1d6079be",
+      "path": "apps/camera/components/CamChip.qml",
+      "sha256": "0cf5abdba4175a9fcea7ac4661eba02dd738ef83e0ae86197f0ef62b909fcdd5",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "25a772138fbfe177aad19576400a9b6a5e8bf02df82de56616f11fd9307eeb66",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamDeviceRow.qml": {
+      "blob": "fbc48a57f7ced04acd699b496046800314846cc7",
+      "path": "apps/camera/components/CamDeviceRow.qml",
+      "sha256": "0a3e6146bb4ea6b39d9ae79642724d2dd1273caa128518f1c22d988bfb6f63fb",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "dce2693d01e23f02446755f5b346ce2dc2bc6c9b4a9f8895848dbe555127f6c6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamFilterTile.qml": {
+      "blob": "5ab17e69b4c39d809c8a51f53d9d17ec4ac9215e",
+      "path": "apps/camera/components/CamFilterTile.qml",
+      "sha256": "2101caaddeddb89b5e142e9e3fefe8f16c9f8eddb0b99ee8cb391d49850a7f50",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "8f79dcee7e643464353fa2de3fae7ef5d69008ea15186bdfb5392552ef6777bc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamIconButton.qml": {
+      "blob": "147c46cb9d80845bf94770bb5f35e98696809a1a",
+      "path": "apps/camera/components/CamIconButton.qml",
+      "sha256": "455fc231ddfb37cf7c5393a73a8e73cca8fb1c13ed99c5dae93e7dded7a1ccef",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "eb6c8135ad8d18547f5d8c618bba61064b467119a20841ebfdacd9c5d1cbd4e2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamModeGroup.qml": {
+      "blob": "1953f1979515776ccb2da02d7b0226c143457a35",
+      "path": "apps/camera/components/CamModeGroup.qml",
+      "sha256": "b8729e1e17529d36f28ce48c7da782493f3e39ff4c379398c04ed4bac8c7c50e",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "ba566c872eef23ff432b912ae47b725f98a90b9c42e7ed19215da090f52197e0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamQuickToggle.qml": {
+      "blob": "4ef38a1e5b61d616f77a5ff9d8914e4ecb89527d",
+      "path": "apps/camera/components/CamQuickToggle.qml",
+      "sha256": "6b7e349d63933a3a77f13b42e14a50e488d47dafc5739cdb1c5edc1628370e04",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "cd0b2fe5d81b8c3dae2a96fba50a6780ca7c1f0d8dae606ca114d71c4a578e8c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamShutter.qml": {
+      "blob": "98f333c004c3ec9f1d6b3a2901eb15ceb5b33fa7",
+      "path": "apps/camera/components/CamShutter.qml",
+      "sha256": "d69721b2801697a03ae186d7a685e8d849af5e73b15cc5acfcc7168b02c7005e",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "76f1ddd7c3a8b2259d0862eab9556bc90e1db8600ebea9c74e31cf0f54f2dd92",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamStatusPill.qml": {
+      "blob": "90d1589f65ca4cd5cdf54616e4f82179eb24f9b3",
+      "path": "apps/camera/components/CamStatusPill.qml",
+      "sha256": "c4169386bb45aefba52aaf3b37726fb327bf2c439e809feac92f91745718600d",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "454e8f5fbc72514dc5593b78987752d84966745538dde09ceafcb4d345423cd6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamToggleRow.qml": {
+      "blob": "6eb75bb81b05e4bd98a26e9be5f711c52a358859",
+      "path": "apps/camera/components/CamToggleRow.qml",
+      "sha256": "e1ebc8ea1000cb675c1e9d90aac6d983e51f9b7232a04c399088957c6258f005",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "41dfda91c093356c9ea44b71f278df93ea7cf7162a55210dd5c2fab4ada6d842",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/camera/components/CamZoomSlider.qml": {
+      "blob": "4172e3607a75c80ba94658897faad8a19c7a0a79",
+      "path": "apps/camera/components/CamZoomSlider.qml",
+      "sha256": "855c078bda7eaaea8f788390742aa8607ec9d6deefe1e408a5eb13820bfd0b50",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "abd5bde5d1bc37d0e14f69cce8e9fdc48b7b2fadb564f3349d414f5060301a4d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/apps/clock.qml": {
       "blob": "58e4d768447195ac83240af4644bf80fbdc83879",
       "path": "apps/clock.qml",
@@ -3044,11 +3236,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/filemanager/chrome/ConnectServerSheet.qml": {
-      "blob": "652b4c7891520b33cd63a688dfa396a8c5af70ed",
+      "blob": "99daf3597b4670370e8909a2cd9d38cbc050a294",
       "path": "apps/filemanager/chrome/ConnectServerSheet.qml",
-      "sha256": "0c72107e4d54a393bdf49b0827d6bd0814c82c915386f98fbe7e60a2ac09de01",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "9e1a65d866b6e6fc2ad1d259ffc80f0babc9c823c136c1fd63f74a996325dd80",
+      "sha256": "5f82cb12e5655ece5a27638c2d83da287355fc1f3873fe8cf057c3e7ece2681f",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "407f5b7fb1529815fdeba4c7a9079a3642dbe763e04d7ffc7f533e90659ecfd5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/filemanager/chrome/FileManagerMenuHost.qml": {
@@ -4055,11 +4247,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/settingsApp/GlobalStates.qml": {
-      "blob": "e2be148ffebc7f58af88d0ecfdb9f0f7398c1f21",
+      "blob": "5859beedde51a9e6714ce5708bfbe48b509f960a",
       "path": "apps/settingsApp/GlobalStates.qml",
-      "sha256": "f428ff463ee9839071030ce5d341d5c22684ac7b265cc411622834bf4358fb85",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "90f29fecce88411a4cc07f8936a1b95fc369483cdbc5f31c82c269de16366824",
+      "sha256": "72fa0549a5803076afbb819ff77ac5850568baa9fe0e003dfcec88f26d0ee6d4",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "ccc106cfeb0f567730c4ac21372206a73f1832c026561c6a8fde4089e7990b4c",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/settingsApp/settings.qml": {
@@ -5916,6 +6108,22 @@
       "sha256": "ba297de36848e94824f4213c3da1fde8d20b82007462a03331be5175b41204fd",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "ba297de36848e94824f4213c3da1fde8d20b82007462a03331be5175b41204fd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/assets/icons/ii-camera-symbolic.svg": {
+      "blob": "1f2200fbafee4c74b3a72edfe3d56191181f0257",
+      "path": "assets/icons/ii-camera-symbolic.svg",
+      "sha256": "f09abae529d2df34a57c8ac931b988b73546396ddbf6762b50e488fc4b71786c",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "f09abae529d2df34a57c8ac931b988b73546396ddbf6762b50e488fc4b71786c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/assets/icons/ii-camera.svg": {
+      "blob": "ae16f85cabfb3cc926186ffcb7eae83f9f4c17cb",
+      "path": "assets/icons/ii-camera.svg",
+      "sha256": "36f8763750703467183e650eaf0de29daae7941397b1ffabcd903ac74d90468b",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "36f8763750703467183e650eaf0de29daae7941397b1ffabcd903ac74d90468b",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/assets/icons/ii-email-symbolic.svg": {
@@ -8175,11 +8383,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/Config.qml": {
-      "blob": "e0e7b73443a9dd1ccc277c94b5186c30359b301d",
+      "blob": "aa2bed4bcc6a7bace611226d1c0b9cf633e271f3",
       "path": "modules/common/Config.qml",
-      "sha256": "ee1b3d1d7c303bfc108e80ac0c59dbad9376b3d3c1cec4e03bec416b739e56b5",
-      "since": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "transformed": "c0ce09c374740193ad23657fc5c6313e6699b90dec1d3fc15a9f992ad0b9dbba",
+      "sha256": "06ec1224bf9e99306ee8f92fe8be9bde24696d14cf351118c1444199b543cd50",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "70613acdf4e98dffe02ad45ce17c47536eaa2c483a1cb279ec0a1ddc954f9224",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/DevToolsEngineHost.qml": {
@@ -8303,11 +8511,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/ShellActionRegistry.qml": {
-      "blob": "605d15ed3e505503edc8bd70479d6a17ac530ddc",
+      "blob": "421ef0f6f30de31bb4de165e40bc0e7baca37ff9",
       "path": "modules/common/ShellActionRegistry.qml",
-      "sha256": "d2c3303bebaf5bb2a671db7dd483a44b5cbf2fe51885ad5941a00af14ae0f010",
-      "since": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "transformed": "46e9cce67e19f6d531c23dcb02f2b54669401065050e9fa62b4ee9d09b3b3143",
+      "sha256": "6535a4858248ef4f86dc22fc32e5ea10ba2a1747785c0021a9200522510e2d85",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "635100e526a1972337baff47b59e73ba0d3b83152e3683839e993b554050a6a3",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/ShellModePolicy.qml": {
@@ -11471,11 +11679,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/LiveNotificationCard.qml": {
-      "blob": "8470fbfc6025bc5f9acf9e1d38838ca4c21674fd",
+      "blob": "46e785ec437f71456619fc9c33b4750d195c305a",
       "path": "modules/common/widgets/LiveNotificationCard.qml",
-      "sha256": "247f8bec1944c75672ffe235c51cf752bc93a2cf23ecfcba0771c88603aecc5e",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "6bcf4632dfdfdf6d5e49083ae1d2c3fedc4d482ac7ccedbab01e20b5b8b830ab",
+      "sha256": "6718a1d64e44878adb248ea1cdad665baab1e05ea6803e233907bf9429505645",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "fc7bc0e4e5b4fced4a2776ccf966ea07c31ccd13c03e19475b96b620d6b1a00b",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/LyricLine.qml": {
@@ -15094,11 +15302,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/utility/ShelfWidget.qml": {
-      "blob": "5ff2a7e8905d6f532ee22fd4dd17bc7c960c6a39",
+      "blob": "1ab1a0ea989ad21698b3209c8b90b401c140a346",
       "path": "modules/ii/background/widgets/utility/ShelfWidget.qml",
-      "sha256": "db17df695d8be352d17e95999b3bfa633aa3de2d12b875b85eefce37ee17efad",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "e580644f459f76539636cefb68816d220b9f166749f6196ca7d27b1f2e2bd636",
+      "sha256": "a914377ca8ae028130c6258ed64b758e6d045a801019bb8e1653b2a329f852ed",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "77c193395cf659ac68277da8e67c0935e7dd0fba76e591905a6c7389ef9a35a4",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/utility/ShelfWidget1x1.qml": {
@@ -18838,19 +19046,19 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dock/utilities/ShelfPanel.qml": {
-      "blob": "fca4bd129f77024d65154f51726761c46378dd47",
+      "blob": "c2ff3ffcb53b5cadab2728879ab28bb189f70a7f",
       "path": "modules/ii/dock/utilities/ShelfPanel.qml",
-      "sha256": "b7c3196dc4efd5f0bce5c7479aa643d2fcd8fce2ef497602489bec4c8288a684",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "6c0485d04f2766c2b1802cf5c65cbab2dc5a794a6503ba428319180a76636657",
+      "sha256": "04312f65a160987a2006cec8a338d32d6995cc01b81d50a3d3b46c2f33e9ca15",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "b8cf89523f649f5ef5f8e09fa3a3647f10f190afc1aa635dad17e48629d1eb5a",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dock/utilities/ShelfTile.qml": {
-      "blob": "837d063fc22ecf95033e391b67ef0c745e7297e1",
+      "blob": "6178a077085f480730bdf8f6c5028b548f97d715",
       "path": "modules/ii/dock/utilities/ShelfTile.qml",
-      "sha256": "8571e18fd970d741dd6e82053b8396b34de582f06324905c283208f9a6b0b9d7",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "793213fd24e2764127657445136bad44cb6a03c151a45c6aaebd8e6c4471d05a",
+      "sha256": "7f124c1401273874969b9363e22ba78e160fe16ee9bafc6e426668a72ec17f99",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "761adf1cff369c1959e13cbbb641d317c4a40e006bf2379deed49bf12602c6b6",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dock/utilities/SiteIcon.qml": {
@@ -19397,6 +19605,14 @@
       "transformed": "cd99f964d08b331ef20f6e56b69536af342a825319faee93388bae346c269d5e",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml": {
+      "blob": "8a8e152fd252d1a45f9a89fdec26e7948f287840",
+      "path": "modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml",
+      "sha256": "f3a56899ccc79ce9dec377535aeaa3c62b9a063a3fe7c031b015247bf88f85cc",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "603a5006bda915b46d98829dc6f46d20fda1103eb419e7d0d1d1715725f129f2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/ii/dynamicIsland/bubble/glances/RecordingGlance.qml": {
       "blob": "8a9177184a336d1335be58d721702c2a3bfe8c95",
       "path": "modules/ii/dynamicIsland/bubble/glances/RecordingGlance.qml",
@@ -19502,11 +19718,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dynamicIsland/core/IslandPolicy.qml": {
-      "blob": "8f4a7e4de8191146dc2c10fb39d6f314b5765a2b",
+      "blob": "e1da1c65e3b92f8e423477ed6e18f495c2591426",
       "path": "modules/ii/dynamicIsland/core/IslandPolicy.qml",
-      "sha256": "a0a499543f8629a54f852e98afbefe01299a9f33d359664ba21867486f182cfa",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "1754000b0501d74d307c7f85762b259e42ea6145578bb2229e7b48efee29f0a5",
+      "sha256": "341415e5a29c3ec49a23e5e746cadc979b6be0aff03bf45568aec5aca466cb1e",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "5b9492f32589ac8de19f18f1df4c0be238e3dedb915a90bb658e04fb83bd417d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dynamicIsland/core/IslandRegistry.qml": {
@@ -24025,6 +24241,14 @@
       "transformed": "2a4f7aa2490056df38bbdb295d4346232602de9b86e2f5d33be47262e5478764",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/ii/videoEditor/VideoEditor.qml": {
+      "blob": "9275b6a658914579a55be797c1f7017c3b696948",
+      "path": "modules/ii/videoEditor/VideoEditor.qml",
+      "sha256": "4dc4a7c68761165fce0020d11529809e571bd10503722b2003f6c39b90dc162f",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "634ea38f471eabdf0448b565f40272bbaef06dfbbed3f6642389c5298b95a3a7",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/ii/wallpaperSelector/ColorFilterToolbar.qml": {
       "blob": "50724aebf781cf77b8330e63a3667f9dc31d1d34",
       "path": "modules/ii/wallpaperSelector/ColorFilterToolbar.qml",
@@ -25009,11 +25233,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/devices/IiToolsConfig.qml": {
-      "blob": "1ba2e84636e08af454405940d063b0a8e008c4bf",
+      "blob": "cda22d6c837b2ee0ccc9bf1dee6cbe6337cd9270",
       "path": "modules/settings/configs/devices/IiToolsConfig.qml",
-      "sha256": "3f86a8a111fbae58c6925bbb7fc6003417d70a930228b6ced02470567591e889",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "cf323dbc2641ddacab03f62d1a437343c485c2ab6b44650b73686256215cc14a",
+      "sha256": "1c436acfa4545ca65737f6ab5c4797ec15410bf58e0bccdd282fd74bf38f904d",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "e09aedf83ade57fda5edf55106c225f19199253877ae65cb0b782bdbd77b8dc5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/devices/IiToolsPromoCard.qml": {
@@ -25713,11 +25937,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/hyprland/ShortcutsTab.qml": {
-      "blob": "5ce31e7259e4a20a824e203674d615450715c9ec",
+      "blob": "01d12645e7e2c0fad02e937bc83c7150dfe7b23a",
       "path": "modules/settings/configs/hyprland/ShortcutsTab.qml",
-      "sha256": "d1ce8b6befb84f3f1bbea22446abb80ad12d1cb03472bd918d36fe3440e4e27b",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "062584dab8b2e8156bd66b30ac250e5c7cb2572976eba88527663caa4e6901b1",
+      "sha256": "18e6b2339553635d1a46b866f562d4c233e17c94775b20c4e6626614f8749dab",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "45f9a03d56c800f3568bd246d62a54676c27252734de4180dc3fae4237a31d06",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/hyprland/ZscrollPluginCard.qml": {
@@ -29648,11 +29872,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/welcome/WelcomeShellAppsPage.qml": {
-      "blob": "02f263b82eebf2687352ae4ad32ca9da6b1dcb5e",
+      "blob": "9537d6f866be6f7c18c2c83a3a033213334efe41",
       "path": "modules/welcome/WelcomeShellAppsPage.qml",
-      "sha256": "68d0b3a128412a8ddd934ba691a81fdfca8062dc86df66a13b1b6224434de4a9",
-      "since": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "transformed": "36098f454b29b37c4760f0cd622a1613e363546377c59d1a06056f273c5abe08",
+      "sha256": "b4e8a4a1f8274cbfccb9e118bf78b9102213e31983b444c6910b3484c2da9800",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "2404af41d5c36332aab88ff713a1b480439a8aa764d670d0e81ed390f2939280",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/Ai.qml": {
@@ -30096,11 +30320,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/FileShelf.qml": {
-      "blob": "fd24b5975289f1233aac71955c17296ef917e93e",
+      "blob": "e6246a9f4878c9f2e64335656adbed719365de31",
       "path": "services/FileShelf.qml",
-      "sha256": "4fb83f89cddf92572fcc1a28deb95f5a373d276b8d1b38a17c2ea148dc716fe8",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "7a6bf65e08daeb1d4d2fab4bcec0c4be551423f783f929045c506952a29a0da5",
+      "sha256": "7ce6e22ae6b048419e90167c31c586d10da0267d2f0a572cb3455ca5cec3d611",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "06ea16bf70e04408dc661f5141a8902d9b7517671f868e883b324e5b2d645273",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/Fingerprint.qml": {
@@ -30368,11 +30592,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/IiCameraService.qml": {
-      "blob": "f0f07cde0f2dbe7ef8d8439e73a741ca79676fbb",
+      "blob": "97edf2815425c39f45a1dba75bd65c4921603e73",
       "path": "services/IiCameraService.qml",
-      "sha256": "55e13be3aa7fa2c89e59ca1ed12a383aa09d8417f00863e81c50206b1be03d86",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "68fc9c7d6456e2dd2bca7e28f23259338fd47f6c3dc7d11cef28ecd47e53fd6c",
+      "sha256": "dc7391a2735a0447b0d4a8d2bad636cac190d04e92c151c70d2daec98896e9b2",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "438a8470898c723fa11a9c9725c51210003f0ddf041ea5a15b1e55bfcefda8cd",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/IiIconPack.qml": {
@@ -32720,19 +32944,19 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/en_US.json": {
-      "blob": "8093412d6a7dd0a1e83d502aeb7e0ed0aa122df0",
+      "blob": "f39aaae8c650b0d16475d6a5223fef2f25f293d5",
       "path": "translations/en_US.json",
-      "sha256": "2484618a07933efd9d4ea6c3184672e3b6c9e1d498f77035615550a88a899528",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "2484618a07933efd9d4ea6c3184672e3b6c9e1d498f77035615550a88a899528",
+      "sha256": "4f4a7890286ad6bd3ceea10dfe19f22e36d60e82b89fdfadbd0473033aaa089e",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "4f4a7890286ad6bd3ceea10dfe19f22e36d60e82b89fdfadbd0473033aaa089e",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/pt_BR.json": {
-      "blob": "e81da03d952000a36f48e32718f4eededb86a53e",
+      "blob": "e4043a31f7d3b87bcd1d8d8153b2af1bd27e638f",
       "path": "translations/pt_BR.json",
-      "sha256": "9e56c80a0b1cbc3e7e9c6929c53999df28b096238b3e6dd8d3010ac219d5c5f9",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "9e56c80a0b1cbc3e7e9c6929c53999df28b096238b3e6dd8d3010ac219d5c5f9",
+      "sha256": "4d8fee467f4c21d523c933483f92128d5229d9c2bab2d2cb52af9aef746a6510",
+      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "transformed": "4d8fee467f4c21d523c933483f92128d5229d9c2bab2d2cb52af9aef746a6510",
       "upstream": "P3DROVFX/ii-p3drovfx"
     }
   },

@@ -4,32 +4,47 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "b91c7a30ab4931bbc1da22401331000387c996a7",
+  "acceptedRevision": "03ade66922f6a0144de472cf92e91a7e0951706d",
   "adopted": [
-    "qml/apps/filemanager/chrome/FileManagerMenuHost.qml",
-    "qml/apps/filemanager/hubs/FolderSpaceView.qml",
-    "qml/modules/common/widgets/M3ETreemapChart.qml",
-    "qml/services/calendarImports/GmailCalendarImport.qml",
-    "qml/services/calendarImports/OutlookCalendarImport.qml",
-    "qml/services/calendarImports/OutlookIcsImport.qml",
-    "qml/services/desktopTools/CommandsService.qml",
-    "qml/services/desktopTools/WorkspaceProfileService.qml",
-    "qml/services/imageBrowsers/BooruResponseData.qml",
-    "qml/services/imageBrowsers/WallpaperBrowser.qml",
-    "qml/services/imageBrowsers/WallpaperResponseData.qml"
+    "qml/apps/camera/CameraAppBar.qml",
+    "qml/apps/camera/CameraDock.qml",
+    "qml/apps/camera/CameraEmptyState.qml",
+    "qml/apps/camera/CameraFilterStrip.qml",
+    "qml/apps/camera/CameraInfoPills.qml",
+    "qml/apps/camera/CameraPhoneBridge.qml",
+    "qml/apps/camera/CameraQuickBar.qml",
+    "qml/apps/camera/CameraSettingsSheet.qml",
+    "qml/apps/camera/CameraStyle.qml",
+    "qml/apps/camera/CameraViewfinder.qml",
+    "qml/apps/camera/CameraZoomPill.qml",
+    "qml/apps/camera/INVENTORY.md",
+    "qml/apps/camera/components/CamButton.qml",
+    "qml/apps/camera/components/CamChip.qml",
+    "qml/apps/camera/components/CamDeviceRow.qml",
+    "qml/apps/camera/components/CamFilterTile.qml",
+    "qml/apps/camera/components/CamIconButton.qml",
+    "qml/apps/camera/components/CamModeGroup.qml",
+    "qml/apps/camera/components/CamQuickToggle.qml",
+    "qml/apps/camera/components/CamShutter.qml",
+    "qml/apps/camera/components/CamStatusPill.qml",
+    "qml/apps/camera/components/CamToggleRow.qml",
+    "qml/apps/camera/components/CamZoomSlider.qml",
+    "qml/assets/icons/ii-camera-symbolic.svg",
+    "qml/assets/icons/ii-camera.svg",
+    "qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml"
   ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "b91c7a30ab4931bbc1da22401331000387c996a7",
+  "candidate": "03ade66922f6a0144de472cf92e91a7e0951706d",
   "changes": [
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Upstream documentation, not part of the payload.",
-      "local": null,
-      "new": "apps/README.md",
-      "old": "apps/README.md",
+      "disposition": "shortcut review",
+      "local": "qml/GlobalStates.qml",
+      "new": "GlobalStates.qml",
+      "old": "GlobalStates.qml",
       "status": "M"
     },
     {
@@ -37,190 +52,310 @@
         "shared"
       ],
       "disposition": "shortcut review",
-      "local": "qml/apps/filemanager.qml",
-      "new": "apps/filemanager.qml",
-      "old": "apps/filemanager.qml",
-      "status": "M"
+      "local": "qml/apps/camera.qml",
+      "new": "apps/camera.qml",
+      "old": "apps/camera.qml",
+      "status": "A"
     },
     {
       "components": [
-        "shared"
+        "bar"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/FileManagerStore.qml",
-      "new": "apps/filemanager/FileManagerStore.qml",
-      "old": "apps/filemanager/FileManagerStore.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraAppBar.qml",
+      "new": "apps/camera/CameraAppBar.qml",
+      "old": "apps/camera/CameraAppBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraDock.qml",
+      "new": "apps/camera/CameraDock.qml",
+      "old": "apps/camera/CameraDock.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/apps/filemanager/chrome/FileManagerMenuHost.qml",
-      "new": "apps/filemanager/chrome/FileManagerMenuHost.qml",
-      "old": "apps/filemanager/chrome/FileManagerMenuHost.qml",
+      "local": "qml/apps/camera/CameraEmptyState.qml",
+      "new": "apps/camera/CameraEmptyState.qml",
+      "old": "apps/camera/CameraEmptyState.qml",
       "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/chrome/FileManagerOnboarding.qml",
-      "new": "apps/filemanager/chrome/FileManagerOnboarding.qml",
-      "old": "apps/filemanager/chrome/FileManagerOnboarding.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/chrome/FileManagerSidebar.qml",
-      "new": "apps/filemanager/chrome/FileManagerSidebar.qml",
-      "old": "apps/filemanager/chrome/FileManagerSidebar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/details/DetailsPanel.qml",
-      "new": "apps/filemanager/details/DetailsPanel.qml",
-      "old": "apps/filemanager/details/DetailsPanel.qml",
-      "status": "M"
     },
     {
       "components": [
         "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/apps/filemanager/hubs/FolderSpaceView.qml",
-      "new": "apps/filemanager/hubs/FolderSpaceView.qml",
-      "old": "apps/filemanager/hubs/FolderSpaceView.qml",
+      "local": "qml/apps/camera/CameraFilterStrip.qml",
+      "new": "apps/camera/CameraFilterStrip.qml",
+      "old": "apps/camera/CameraFilterStrip.qml",
       "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/hubs/WorkspacesView.qml",
-      "new": "apps/filemanager/hubs/WorkspacesView.qml",
-      "old": "apps/filemanager/hubs/WorkspacesView.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraInfoPills.qml",
+      "new": "apps/camera/CameraInfoPills.qml",
+      "old": "apps/camera/CameraInfoPills.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/views/FileTileDelegate.qml",
-      "new": "apps/filemanager/views/FileTileDelegate.qml",
-      "old": "apps/filemanager/views/FileTileDelegate.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/views/FolderView.qml",
-      "new": "apps/filemanager/views/FolderView.qml",
-      "old": "apps/filemanager/views/FolderView.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/views/PanesHost.qml",
-      "new": "apps/filemanager/views/PanesHost.qml",
-      "old": "apps/filemanager/views/PanesHost.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/apps/gallery.qml",
-      "new": "apps/gallery.qml",
-      "old": "apps/gallery.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraPhoneBridge.qml",
+      "new": "apps/camera/CameraPhoneBridge.qml",
+      "old": "apps/camera/CameraPhoneBridge.qml",
+      "status": "A"
     },
     {
       "components": [
         "bar"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/gallery/GalleryAppBar.qml",
-      "new": "apps/gallery/GalleryAppBar.qml",
-      "old": "apps/gallery/GalleryAppBar.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraQuickBar.qml",
+      "new": "apps/camera/CameraQuickBar.qml",
+      "old": "apps/camera/CameraQuickBar.qml",
+      "status": "A"
     },
     {
       "components": [
-        "shared"
+        "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/modules/common/Config.qml",
-      "new": "apps/modules/common/Config.qml",
-      "old": "apps/modules/common/Config.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "manual review",
-      "local": "qml/apps/modules/ii/contextMenu",
-      "new": "apps/modules/ii/contextMenu",
-      "old": "apps/modules/ii/contextMenu",
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraSettingsSheet.qml",
+      "new": "apps/camera/CameraSettingsSheet.qml",
+      "old": "apps/camera/CameraSettingsSheet.qml",
       "status": "A"
     },
     {
       "components": [
         "shared"
-      ],
-      "disposition": "manual review",
-      "local": "qml/apps/modules/ii/editMode/EditDragArea.qml",
-      "new": "apps/modules/ii/editMode/EditDragArea.qml",
-      "old": "apps/modules/ii/editMode/EditDragArea.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "manual review",
-      "local": "qml/apps/modules/ii/editMode/EditPanelRow.qml",
-      "new": "apps/modules/ii/editMode/EditPanelRow.qml",
-      "old": "apps/modules/ii/editMode/EditPanelRow.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "manual review",
-      "local": "qml/apps/services/ContextMenus.qml",
-      "new": "apps/services/ContextMenus.qml",
-      "old": "apps/services/ContextMenus.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
       ],
       "disposition": "conflict",
-      "local": "qml/apps/services/FileManagerService.qml",
-      "new": "apps/services/FileManagerService.qml",
-      "old": "apps/services/FileManagerService.qml",
+      "local": "qml/apps/camera/CameraStore.qml",
+      "new": "apps/camera/CameraStore.qml",
+      "old": "apps/camera/CameraStore.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraStyle.qml",
+      "new": "apps/camera/CameraStyle.qml",
+      "old": "apps/camera/CameraStyle.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraViewfinder.qml",
+      "new": "apps/camera/CameraViewfinder.qml",
+      "old": "apps/camera/CameraViewfinder.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/CameraZoomPill.qml",
+      "new": "apps/camera/CameraZoomPill.qml",
+      "old": "apps/camera/CameraZoomPill.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/INVENTORY.md",
+      "new": "apps/camera/INVENTORY.md",
+      "old": "apps/camera/INVENTORY.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamButton.qml",
+      "new": "apps/camera/components/CamButton.qml",
+      "old": "apps/camera/components/CamButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamChip.qml",
+      "new": "apps/camera/components/CamChip.qml",
+      "old": "apps/camera/components/CamChip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamDeviceRow.qml",
+      "new": "apps/camera/components/CamDeviceRow.qml",
+      "old": "apps/camera/components/CamDeviceRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamFilterTile.qml",
+      "new": "apps/camera/components/CamFilterTile.qml",
+      "old": "apps/camera/components/CamFilterTile.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamIconButton.qml",
+      "new": "apps/camera/components/CamIconButton.qml",
+      "old": "apps/camera/components/CamIconButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamModeGroup.qml",
+      "new": "apps/camera/components/CamModeGroup.qml",
+      "old": "apps/camera/components/CamModeGroup.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamQuickToggle.qml",
+      "new": "apps/camera/components/CamQuickToggle.qml",
+      "old": "apps/camera/components/CamQuickToggle.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamShutter.qml",
+      "new": "apps/camera/components/CamShutter.qml",
+      "old": "apps/camera/components/CamShutter.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamStatusPill.qml",
+      "new": "apps/camera/components/CamStatusPill.qml",
+      "old": "apps/camera/components/CamStatusPill.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamToggleRow.qml",
+      "new": "apps/camera/components/CamToggleRow.qml",
+      "old": "apps/camera/components/CamToggleRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/camera/components/CamZoomSlider.qml",
+      "new": "apps/camera/components/CamZoomSlider.qml",
+      "old": "apps/camera/components/CamZoomSlider.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
+      "local": null,
+      "new": "apps/camera/components/qmldir",
+      "old": "apps/camera/components/qmldir",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
+      "local": null,
+      "new": "apps/camera/qmldir",
+      "old": "apps/camera/qmldir",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/apps/filemanager/chrome/ConnectServerSheet.qml",
+      "new": "apps/filemanager/chrome/ConnectServerSheet.qml",
+      "old": "apps/filemanager/chrome/ConnectServerSheet.qml",
       "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/apps/settingsApp/GlobalStates.qml",
+      "new": "apps/settingsApp/GlobalStates.qml",
+      "old": "apps/settingsApp/GlobalStates.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/assets/icons/ii-camera-symbolic.svg",
+      "new": "assets/icons/ii-camera-symbolic.svg",
+      "old": "assets/icons/ii-camera-symbolic.svg",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/assets/icons/ii-camera.svg",
+      "new": "assets/icons/ii-camera.svg",
+      "old": "assets/icons/ii-camera.svg",
+      "status": "A"
     },
     {
       "components": [
@@ -247,9 +382,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/M3ESideSheetSlot.qml",
-      "new": "modules/common/widgets/M3ESideSheetSlot.qml",
-      "old": "modules/common/widgets/M3ESideSheetSlot.qml",
+      "local": "qml/modules/common/widgets/LiveNotificationCard.qml",
+      "new": "modules/common/widgets/LiveNotificationCard.qml",
+      "old": "modules/common/widgets/LiveNotificationCard.qml",
       "status": "M"
     },
     {
@@ -257,9 +392,39 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/M3ESunburstChart.qml",
-      "new": "modules/common/widgets/M3ESunburstChart.qml",
-      "old": "modules/common/widgets/M3ESunburstChart.qml",
+      "local": "qml/modules/ii/background/widgets/utility/ShelfWidget.qml",
+      "new": "modules/ii/background/widgets/utility/ShelfWidget.qml",
+      "old": "modules/ii/background/widgets/utility/ShelfWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/dock/utilities/ShelfPanel.qml",
+      "new": "modules/ii/dock/utilities/ShelfPanel.qml",
+      "old": "modules/ii/dock/utilities/ShelfPanel.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/dock/utilities/ShelfTile.qml",
+      "new": "modules/ii/dock/utilities/ShelfTile.qml",
+      "old": "modules/ii/dock/utilities/ShelfTile.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml",
+      "new": "modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml",
+      "old": "modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml",
       "status": "M"
     },
     {
@@ -267,10 +432,30 @@
         "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/common/widgets/M3ETreemapChart.qml",
-      "new": "modules/common/widgets/M3ETreemapChart.qml",
-      "old": "modules/common/widgets/M3ETreemapChart.qml",
+      "local": "qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml",
+      "new": "modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml",
+      "old": "modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml",
       "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/dynamicIsland/core/IslandPolicy.qml",
+      "new": "modules/ii/dynamicIsland/core/IslandPolicy.qml",
+      "old": "modules/ii/dynamicIsland/core/IslandPolicy.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/videoEditor/VideoEditor.qml",
+      "new": "modules/ii/videoEditor/VideoEditor.qml",
+      "old": "modules/ii/videoEditor/VideoEditor.qml",
+      "status": "M"
     },
     {
       "components": [
@@ -287,9 +472,19 @@
         "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/contextMenus/ContextMenusStage.qml",
-      "new": "modules/settings/configs/contextMenus/ContextMenusStage.qml",
-      "old": "modules/settings/configs/contextMenus/ContextMenusStage.qml",
+      "local": "qml/modules/settings/configs/devices/IiToolsConfig.qml",
+      "new": "modules/settings/configs/devices/IiToolsConfig.qml",
+      "old": "modules/settings/configs/devices/IiToolsConfig.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/hyprland/ShortcutsTab.qml",
+      "new": "modules/settings/configs/hyprland/ShortcutsTab.qml",
+      "old": "modules/settings/configs/hyprland/ShortcutsTab.qml",
       "status": "M"
     },
     {
@@ -307,9 +502,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "data/scripts/filemanager/spacelens_helper.py",
-      "new": "scripts/filemanager/spacelens_helper.py",
-      "old": "scripts/filemanager/spacelens_helper.py",
+      "local": "data/scripts/apps/render_app_icons.py",
+      "new": "scripts/apps/render_app_icons.py",
+      "old": "scripts/apps/render_app_icons.py",
       "status": "M"
     },
     {
@@ -317,9 +512,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "data/scripts/filemanager/system_integration.py",
-      "new": "scripts/filemanager/system_integration.py",
-      "old": "scripts/filemanager/system_integration.py",
+      "local": "data/scripts/filemanager/net_mount_helper.py",
+      "new": "scripts/filemanager/net_mount_helper.py",
+      "old": "scripts/filemanager/net_mount_helper.py",
       "status": "M"
     },
     {
@@ -327,9 +522,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "data/scripts/gallery/set_default_viewer.sh",
-      "new": "scripts/gallery/set_default_viewer.sh",
-      "old": "scripts/gallery/set_default_viewer.sh",
+      "local": "data/scripts/hyprglass/build-hyprglass-plugin.sh",
+      "new": "scripts/hyprglass/build-hyprglass-plugin.sh",
+      "old": "scripts/hyprglass/build-hyprglass-plugin.sh",
       "status": "M"
     },
     {
@@ -337,40 +532,79 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "data/scripts/texteditor/system_integration.sh",
-      "new": "scripts/texteditor/system_integration.sh",
-      "old": "scripts/texteditor/system_integration.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/services/ContextMenus.qml",
-      "new": "services/ContextMenus.qml",
-      "old": "services/ContextMenus.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/services/TaskbarApps.qml",
-      "new": "services/TaskbarApps.qml",
-      "old": "services/TaskbarApps.qml",
+      "local": "data/scripts/iiLink/ii_link_src/src/camera.rs",
+      "new": "scripts/iiLink/ii_link_src/src/camera.rs",
+      "old": "scripts/iiLink/ii_link_src/src/camera.rs",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: ii's entry point and startup services; Ryoku's entries (qml/components/bar/ii-p3drovfx, qml/extras, qml/components) load each panel instead.",
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
       "local": null,
-      "new": "shell.qml",
-      "old": "shell.qml",
+      "new": "scripts/tests/test_net_mount_helper.py",
+      "old": "scripts/tests/test_net_mount_helper.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/FileShelf.qml",
+      "new": "services/FileShelf.qml",
+      "old": "services/FileShelf.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/IiCameraService.qml",
+      "new": "services/IiCameraService.qml",
+      "old": "services/IiCameraService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/PhoneCameraService.qml",
+      "new": "services/PhoneCameraService.qml",
+      "old": "services/PhoneCameraService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/ProgressService.qml",
+      "new": "services/ProgressService.qml",
+      "old": "services/ProgressService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/translations/en_US.json",
+      "new": "translations/en_US.json",
+      "old": "translations/en_US.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/translations/pt_BR.json",
+      "new": "translations/pt_BR.json",
+      "old": "translations/pt_BR.json",
       "status": "M"
     },
     {
@@ -511,88 +745,6 @@
       "local": "qml/services/SpaceSessions.qml",
       "new": "services/SpaceSessions.qml",
       "old": "services/SpaceSessions.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/calendarImports/GmailCalendarImport.qml",
-      "new": "services/calendarImports/GmailCalendarImport.qml",
-      "old": "services/calendarImports/GmailCalendarImport.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/calendarImports/OutlookCalendarImport.qml",
-      "new": "services/calendarImports/OutlookCalendarImport.qml",
-      "old": "services/calendarImports/OutlookCalendarImport.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/calendarImports/OutlookIcsImport.qml",
-      "new": "services/calendarImports/OutlookIcsImport.qml",
-      "old": "services/calendarImports/OutlookIcsImport.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "desktop",
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/desktopTools/CommandsService.qml",
-      "new": "services/desktopTools/CommandsService.qml",
-      "old": "services/desktopTools/CommandsService.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "desktop",
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/desktopTools/WorkspaceProfileService.qml",
-      "new": "services/desktopTools/WorkspaceProfileService.qml",
-      "old": "services/desktopTools/WorkspaceProfileService.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/imageBrowsers/BooruResponseData.qml",
-      "new": "services/imageBrowsers/BooruResponseData.qml",
-      "old": "services/imageBrowsers/BooruResponseData.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/imageBrowsers/WallpaperBrowser.qml",
-      "new": "services/imageBrowsers/WallpaperBrowser.qml",
-      "old": "services/imageBrowsers/WallpaperBrowser.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/services/imageBrowsers/WallpaperResponseData.qml",
-      "new": "services/imageBrowsers/WallpaperResponseData.qml",
-      "old": "services/imageBrowsers/WallpaperResponseData.qml",
       "status": "A"
     },
     {
@@ -1346,340 +1498,207 @@
       "path": "services/maintenance/QuickshellRebuild.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/maintenance/QuickshellRebuild.qml"
+    },
+    {
+      "path": "apps/camera.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/apps/camera.qml"
+    },
+    {
+      "path": "apps/camera/CameraStore.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/camera/CameraStore.qml\", \"key\": \"loopbackPollTimer\"} with a reason in tools/behaviour-allowlist.json (Timer loopbackPollTimer)",
+      "target": "qml/apps/camera/CameraStore.qml"
+    },
+    {
+      "path": "services/PhoneCameraService.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/services/PhoneCameraService.qml"
     }
   ],
   "disabled": false,
   "keybindingChanges": [
-    {
-      "added": [
-        {
-          "chord": "CTRL+SHIFT+T",
-          "definition": "Shortcut { sequence: \"Ctrl+Shift+T\"; onActivated: store.reopenClosedTab() }",
-          "id": "dd4c2be24f440a87",
-          "line": 279,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+TAB",
-          "definition": "Shortcut { sequence: \"Ctrl+Tab\"; onActivated: store.cycleTab(1) }",
-          "id": "5c3ccb57dac8add5",
-          "line": 281,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+SHIFT+TAB",
-          "definition": "Shortcut { sequence: \"Ctrl+Shift+Tab\"; onActivated: store.cycleTab(-1) }",
-          "id": "1b529cf4871a7107",
-          "line": 282,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+BACKTAB",
-          "definition": "Shortcut { sequence: \"Ctrl+Backtab\"; onActivated: store.cycleTab(-1) }",
-          "id": "3ed14b26a7cd516f",
-          "line": 283,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+PGDOWN",
-          "definition": "Shortcut { sequence: \"Ctrl+PgDown\"; onActivated: store.cycleTab(1) }",
-          "id": "ba394174cd44b233",
-          "line": 284,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+PGUP",
-          "definition": "Shortcut { sequence: \"Ctrl+PgUp\"; onActivated: store.cycleTab(-1) }",
-          "id": "675d6237bbe1381c",
-          "line": 285,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+1",
-          "definition": "Shortcut { sequence: \"Alt+1\"; onActivated: store.switchTabIndex(1) }",
-          "id": "627a87afcf675969",
-          "line": 286,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+2",
-          "definition": "Shortcut { sequence: \"Alt+2\"; onActivated: store.switchTabIndex(2) }",
-          "id": "60e080c53875416c",
-          "line": 287,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+3",
-          "definition": "Shortcut { sequence: \"Alt+3\"; onActivated: store.switchTabIndex(3) }",
-          "id": "7958d355d92c34a7",
-          "line": 288,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+4",
-          "definition": "Shortcut { sequence: \"Alt+4\"; onActivated: store.switchTabIndex(4) }",
-          "id": "f71a3002a0f857f3",
-          "line": 289,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+5",
-          "definition": "Shortcut { sequence: \"Alt+5\"; onActivated: store.switchTabIndex(5) }",
-          "id": "178af765f616851d",
-          "line": 290,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+6",
-          "definition": "Shortcut { sequence: \"Alt+6\"; onActivated: store.switchTabIndex(6) }",
-          "id": "711b51cc652aea64",
-          "line": 291,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+7",
-          "definition": "Shortcut { sequence: \"Alt+7\"; onActivated: store.switchTabIndex(7) }",
-          "id": "20456e422081ff72",
-          "line": 292,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+8",
-          "definition": "Shortcut { sequence: \"Alt+8\"; onActivated: store.switchTabIndex(8) }",
-          "id": "48a684e8902db569",
-          "line": 293,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+9",
-          "definition": "Shortcut { sequence: \"Alt+9\"; onActivated: store.switchTabIndex(9) }",
-          "id": "55eef5d1f0b30712",
-          "line": 294,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+HOME",
-          "definition": "Shortcut { sequence: \"Alt+Home\"; onActivated: store.navigate(\"home\") }",
-          "id": "bc93eb0bbed524dc",
-          "line": 301,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+H",
-          "definition": "Shortcut { sequence: \"Ctrl+H\"; onActivated: { store.showHidden = !store.showHidden; store.scheduleSave(); } }",
-          "id": "441c49658fc72298",
-          "line": 302,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+B",
-          "definition": "Shortcut { sequence: \"Ctrl+B\"; onActivated: store.toggleSidebar() }",
-          "id": "932e95eaefe910d8",
-          "line": 303,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+I",
-          "definition": "Shortcut { sequence: \"Ctrl+I\"; onActivated: store.toggleDetailsPanel() }",
-          "id": "c8959f66a146f50e",
-          "line": 304,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "ALT+RETURN",
-          "definition": "Shortcut { sequence: \"Alt+Return\"; onActivated: store.toggleDetailsPanel() }",
-          "id": "71ba5257b0006679",
-          "line": 305,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+COMMA",
-          "definition": "Shortcut { sequence: \"Ctrl+,\"; onActivated: store.navigate(\"settings\") }",
-          "id": "9f80c129095ce354",
-          "line": 306,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "F3",
-          "definition": "Shortcut { sequence: \"F3\"; onActivated: store.toggleSplit() }",
-          "id": "b2a859a031a02d3b",
-          "line": 307,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "F5",
-          "definition": "Shortcut { sequence: \"F5\"; onActivated: { const fv = panesHost.activeFolderView(); if (fv) fv.reload(true); } }",
-          "id": "1e7a8c56e01749fb",
-          "line": 308,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "F6",
-          "definition": "Shortcut { sequence: \"F6\"; onActivated: store.toggleFocusOtherPane() }",
-          "id": "3868edd7d4575710",
-          "line": 309,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "fde95295edf5de45",
-          "line": 310,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "F4",
-          "definition": "sequence: \"F4\"",
-          "id": "99c739fd5381229b",
-          "line": 311,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "961f3580e254a28c",
-          "line": 320,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+SHIFT+C",
-          "definition": "sequence: \"Ctrl+Shift+C\"",
-          "id": "cb522aafe17d5a03",
-          "line": 321,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+1",
-          "definition": "Shortcut { sequence: \"Ctrl+1\"; enabled: root.fileShortcutsEnabled; onActivated: store.setPane({ view: \"grid\" }) }",
-          "id": "4a1747e833b1aef6",
-          "line": 332,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+2",
-          "definition": "Shortcut { sequence: \"Ctrl+2\"; enabled: root.fileShortcutsEnabled; onActivated: store.setPane({ view: \"list\" }) }",
-          "id": "85c852bac9716fa8",
-          "line": 333,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL",
-          "definition": "Shortcut { sequence: \"Ctrl++\"; enabled: root.fileShortcutsEnabled; onActivated: store.adjustTileSize(24) }",
-          "id": "5ada0a0976719aa1",
-          "line": 334,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+=",
-          "definition": "Shortcut { sequence: \"Ctrl+=\"; enabled: root.fileShortcutsEnabled; onActivated: store.adjustTileSize(24) }",
-          "id": "91d6e38733938ae3",
-          "line": 335,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+-",
-          "definition": "Shortcut { sequence: \"Ctrl+-\"; enabled: root.fileShortcutsEnabled; onActivated: store.adjustTileSize(-24) }",
-          "id": "d00b3133c6cd4166",
-          "line": 336,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+0",
-          "definition": "Shortcut { sequence: \"Ctrl+0\"; enabled: root.fileShortcutsEnabled; onActivated: store.adjustTileSize(0) }",
-          "id": "46e8e8734468b874",
-          "line": 337,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "f2fff6d18a71f364",
-          "line": 340,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+Z",
-          "definition": "sequence: \"Ctrl+Z\"",
-          "id": "c19f954491aff72a",
-          "line": 341,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "07b62affe4947e50",
-          "line": 345,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+R",
-          "definition": "sequence: \"Ctrl+R\"",
-          "id": "fca5743bb0095c25",
-          "line": 346,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "ba99db7ee4ead8ef",
-          "line": 355,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+D",
-          "definition": "sequence: \"Ctrl+D\"",
-          "id": "8e28bb0a6d07a16e",
-          "line": 356,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "3a89948d40625ddd",
-          "line": 365,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "CTRL+S",
-          "definition": "sequence: \"Ctrl+S\"",
-          "id": "5568153fe484548f",
-          "line": 366,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "01b570d747995375",
-          "line": 370,
-          "source": "apps/filemanager.qml"
-        },
-        {
-          "chord": "DELETE",
-          "definition": "sequence: \"Delete\"",
-          "id": "bd6496ada7da0e77",
-          "line": 371,
-          "source": "apps/filemanager.qml"
-        }
-      ],
-      "components": [
-        "shared"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/apps/filemanager.qml",
-      "new": "apps/filemanager.qml",
-      "old": "apps/filemanager.qml",
-      "removed": [],
-      "status": "M"
-    },
     {
       "added": [],
       "components": [
         "shared"
       ],
       "disposition": "shortcut review",
-      "local": "qml/apps/gallery.qml",
-      "new": "apps/gallery.qml",
-      "old": "apps/gallery.qml",
+      "local": "qml/GlobalStates.qml",
+      "new": "GlobalStates.qml",
+      "old": "GlobalStates.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "7c82eb2b0defb019",
+          "line": 78,
+          "source": "apps/camera.qml",
+          "target": "camera"
+        },
+        {
+          "chord": "SPACE",
+          "definition": "Shortcut { sequence: \"Space\"; onActivated: store.shutter() }",
+          "id": "7b90987147f92b4e",
+          "line": 328,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "RETURN",
+          "definition": "Shortcut { sequence: \"Return\"; onActivated: store.shutter() }",
+          "id": "16fcc4b01e806212",
+          "line": 329,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "ENTER",
+          "definition": "Shortcut { sequence: \"Enter\"; onActivated: store.shutter() }",
+          "id": "2424b9e2466dcb54",
+          "line": 330,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "Shortcut { sequence: \"Escape\"; onActivated: root.handleEscape() }",
+          "id": "408815c64a68f97a",
+          "line": 331,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "P",
+          "definition": "Shortcut { sequence: \"P\"; onActivated: store.setMode(\"photo\") }",
+          "id": "442a4054b89c1d2f",
+          "line": 332,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "V",
+          "definition": "Shortcut { sequence: \"V\"; onActivated: store.setMode(\"video\") }",
+          "id": "d2bada9bc0fa882c",
+          "line": 333,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "T",
+          "definition": "Shortcut { sequence: \"T\"; onActivated: store.cycleTimer() }",
+          "id": "a04245ab6cc275e2",
+          "line": 334,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "B",
+          "definition": "Shortcut { sequence: \"B\"; onActivated: store.toggleBurst() }",
+          "id": "55daeed6a5231b2a",
+          "line": 335,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "G",
+          "definition": "Shortcut { sequence: \"G\"; onActivated: store.toggleGrid() }",
+          "id": "6f3703e2c7c01a80",
+          "line": 336,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "M",
+          "definition": "Shortcut { sequence: \"M\"; onActivated: store.toggleMirror() }",
+          "id": "d9e2d0156faa6346",
+          "line": 337,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "F",
+          "definition": "Shortcut { sequence: \"F\"; onActivated: store.toggleFilterStrip() }",
+          "id": "8ddb1ea025d8d57f",
+          "line": 338,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "C",
+          "definition": "Shortcut { sequence: \"C\"; onActivated: if (!store.recording) store.cycleDevice() }",
+          "id": "3f02f78b81bea44b",
+          "line": 339,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut { sequence: \"+\"; onActivated: store.zoomIn() }",
+          "id": "059a015eaf10eda5",
+          "line": 340,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "=",
+          "definition": "Shortcut { sequence: \"=\"; onActivated: store.zoomIn() }",
+          "id": "7dc76eff542ef6ee",
+          "line": 341,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "-",
+          "definition": "Shortcut { sequence: \"-\"; onActivated: store.zoomOut() }",
+          "id": "ef45fe46f202533d",
+          "line": 342,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "0",
+          "definition": "Shortcut { sequence: \"0\"; onActivated: store.resetZoom() }",
+          "id": "0a0122639ba282af",
+          "line": 343,
+          "source": "apps/camera.qml"
+        },
+        {
+          "chord": "CTRL+COMMA",
+          "definition": "Shortcut { sequence: \"Ctrl+,\"; onActivated: store.toggleSheet() }",
+          "id": "0c94262fc2354011",
+          "line": 344,
+          "source": "apps/camera.qml"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/apps/camera.qml",
+      "new": "apps/camera.qml",
+      "old": "apps/camera.qml",
+      "removed": [],
+      "status": "A"
+    },
+    {
+      "added": [],
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/PhoneCameraService.qml",
+      "new": "services/PhoneCameraService.qml",
+      "old": "services/PhoneCameraService.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "6fd9b1723ceb1a63",
+          "line": 401,
+          "source": "services/ProgressService.qml",
+          "target": "fileTransfer"
+        }
+      ],
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/ProgressService.qml",
+      "new": "services/ProgressService.qml",
+      "old": "services/ProgressService.qml",
       "removed": [],
       "status": "M"
     },
@@ -2222,7 +2241,7 @@
     }
   ],
   "new": [],
-  "previous": "9de3d259a005e35610138c2304914a444b2af400",
+  "previous": "b91c7a30ab4931bbc1da22401331000387c996a7",
   "repository": "P3DROVFX/ii-p3drovfx",
   "schema": 2,
   "todo": [
@@ -2230,71 +2249,47 @@
   ],
   "upstreamCommits": [
     {
-      "author": "Scrimas",
-      "sha": "a8d98065369972d504fafc5cf16dff8555a43ca9",
-      "subject": "fix(file-manager): keep the revealed item above the selection bar",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a8d98065369972d504fafc5cf16dff8555a43ca9"
+      "author": "P3DROVFX",
+      "sha": "41b7fcc2fc756c7da38a42aaa9b44cad602a4986",
+      "subject": "fix(glass): resolve hyprglass build script path through symlinks",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/41b7fcc2fc756c7da38a42aaa9b44cad602a4986"
     },
     {
-      "author": "Scrimas",
-      "sha": "8475ad23b3cb0b39872ae77171d6796a6a0a3d2a",
-      "subject": "fix(file-manager): drop corner pills from file tiles",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/8475ad23b3cb0b39872ae77171d6796a6a0a3d2a"
+      "author": "P3DROVFX",
+      "sha": "445dbd484722c57516b829a7cb20289f8091ea40",
+      "subject": "feat(video-editor): show renders as a live notification and island progress bubble",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/445dbd484722c57516b829a7cb20289f8091ea40"
     },
     {
-      "author": "Scrimas",
-      "sha": "1feeef1cb592726b2e3b6679b7fb63dac92eeb69",
-      "subject": "feat(file-manager): route right-click menus through the menu registry",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/1feeef1cb592726b2e3b6679b7fb63dac92eeb69"
+      "author": "P3DROVFX",
+      "sha": "281c2ce58dfe6dc6fcc1074f21a43cedcd815f27",
+      "subject": "feat(apps): add a camera app",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/281c2ce58dfe6dc6fcc1074f21a43cedcd815f27"
     },
     {
-      "author": "Scrimas",
-      "sha": "ba1295ada3de722f9751c178e98d36d6c544337a",
-      "subject": "feat(file-manager): show what takes space in a folder from its status pill",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ba1295ada3de722f9751c178e98d36d6c544337a"
+      "author": "P3DROVFX",
+      "sha": "3509c4f61363523b0dd9e704ff89803fc5cba7f9",
+      "subject": "feat(shelf): add phone media toggle to ii tools settings, dock, and desktop widget",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3509c4f61363523b0dd9e704ff89803fc5cba7f9"
     },
     {
-      "author": "Scrimas",
-      "sha": "e89e7d6a4a0c348a472a941b0a3c2e868f22f987",
-      "subject": "fix(file-manager): slide the details sheet and glide the grid with it",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/e89e7d6a4a0c348a472a941b0a3c2e868f22f987"
+      "author": "P3DROVFX",
+      "sha": "4dd62a542f4dba7fdaf8c2ea14ac6610c892f576",
+      "subject": "fix(file-manager): improve SMB mount diagnostics, share discovery, and mount matching",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4dd62a542f4dba7fdaf8c2ea14ac6610c892f576"
     },
     {
-      "author": "Scrimas",
-      "sha": "3e9f6490524f0b7e9c11d709276489b906f592b6",
-      "subject": "fix(file-manager): glide on every side sheet and rail push, fix details shortcuts",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3e9f6490524f0b7e9c11d709276489b906f592b6"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "b155a254b09391028b1e46ce96d1d69950f4eb63",
-      "subject": "feat(file-manager): allow a themed icon in place of the built-in logo",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b155a254b09391028b1e46ce96d1d69950f4eb63"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "7e468f00f602c29e073cd1bef40ceddfc8fd4a9b",
-      "subject": "feat(apps): allow themed icons for every shell app",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/7e468f00f602c29e073cd1bef40ceddfc8fd4a9b"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "3c8f1f518f698a0f1a225ac4e5fb43a7cd6600ec",
-      "subject": "fix(file-manager): keep the type-ahead pill clear of the status pill",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3c8f1f518f698a0f1a225ac4e5fb43a7cd6600ec"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "subject": "fix(file-manager): stop the sidebar section binding loop",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b91c7a30ab4931bbc1da22401331000387c996a7"
+      "author": "P3DROVFX",
+      "sha": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "subject": "fix(ii-link): make the phone webcam usable in browsers, faster and steady on rotation",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/03ade66922f6a0144de472cf92e91a7e0951706d"
     }
   ],
   "upstreams": [
     {
-      "accepted": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "candidate": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "previous": "9de3d259a005e35610138c2304914a444b2af400",
+      "accepted": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "candidate": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "previous": "b91c7a30ab4931bbc1da22401331000387c996a7",
       "repo": "P3DROVFX/ii-p3drovfx"
     },
     {

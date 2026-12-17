@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [9de3d259a005 → b91c7a30ab49](https://github.com/P3DROVFX/ii-p3drovfx/compare/9de3d259a005e35610138c2304914a444b2af400...b91c7a30ab4931bbc1da22401331000387c996a7)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [b91c7a30ab49 → 03ade66922f6](https://github.com/P3DROVFX/ii-p3drovfx/compare/b91c7a30ab4931bbc1da22401331000387c996a7...03ade66922f6a0144de472cf92e91a7e0951706d)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -69,7 +69,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 - [ ] qml/modules/common/Appearance.qml (modules/common/Appearance.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/DevToolsRegistry.qml (modules/common/DevToolsRegistry.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/PanelSchedule.qml (modules/common/PanelSchedule.qml): not allowed by the store&#x27;s checks: repeating 8 ms Timer whose running (!root.hold &amp;&amp; root.canGrant) is not bound to visibility or activity; gate it on visibility or activity, or list {&quot;item&quot;: &quot;subshells/ii-p3drovfx&quot;, &quot;check&quot;: &quot;timer&quot;, &quot;file&quot;: &quot;qml/modules/common/PanelSchedule.qml&quot;, &quot;key&quot;: &quot;Timer@​3&quot;} with a reason in tools/behaviour-allowlist.json (Timer Timer@​3)
-- All 148 conflicts are retained in `data/upstream/report.json`.
+- All 151 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -79,17 +79,32 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 
 ### Adopted upstream files
 
-- qml/apps/filemanager/chrome/FileManagerMenuHost.qml
-- qml/apps/filemanager/hubs/FolderSpaceView.qml
-- qml/modules/common/widgets/M3ETreemapChart.qml
-- qml/services/calendarImports/GmailCalendarImport.qml
-- qml/services/calendarImports/OutlookCalendarImport.qml
-- qml/services/calendarImports/OutlookIcsImport.qml
-- qml/services/desktopTools/CommandsService.qml
-- qml/services/desktopTools/WorkspaceProfileService.qml
-- qml/services/imageBrowsers/BooruResponseData.qml
-- qml/services/imageBrowsers/WallpaperBrowser.qml
-- qml/services/imageBrowsers/WallpaperResponseData.qml
+- qml/apps/camera/CameraAppBar.qml
+- qml/apps/camera/CameraDock.qml
+- qml/apps/camera/CameraEmptyState.qml
+- qml/apps/camera/CameraFilterStrip.qml
+- qml/apps/camera/CameraInfoPills.qml
+- qml/apps/camera/CameraPhoneBridge.qml
+- qml/apps/camera/CameraQuickBar.qml
+- qml/apps/camera/CameraSettingsSheet.qml
+- qml/apps/camera/CameraStyle.qml
+- qml/apps/camera/CameraViewfinder.qml
+- qml/apps/camera/CameraZoomPill.qml
+- qml/apps/camera/INVENTORY.md
+- qml/apps/camera/components/CamButton.qml
+- qml/apps/camera/components/CamChip.qml
+- qml/apps/camera/components/CamDeviceRow.qml
+- qml/apps/camera/components/CamFilterTile.qml
+- qml/apps/camera/components/CamIconButton.qml
+- qml/apps/camera/components/CamModeGroup.qml
+- qml/apps/camera/components/CamQuickToggle.qml
+- qml/apps/camera/components/CamShutter.qml
+- qml/apps/camera/components/CamStatusPill.qml
+- qml/apps/camera/components/CamToggleRow.qml
+- qml/apps/camera/components/CamZoomSlider.qml
+- qml/assets/icons/ii-camera-symbolic.svg
+- qml/assets/icons/ii-camera.svg
+- qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml
 
 ### Review and acceptance
 
@@ -121,58 +136,60 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| apps/README.md | outside port | shared | excluded: Upstream documentation, not part of the payload. |
-| apps/filemanager.qml | qml/apps/filemanager.qml | shared | shortcut review |
-| apps/filemanager/FileManagerStore.qml | qml/apps/filemanager/FileManagerStore.qml | shared | merged; local changes preserved |
-| apps/filemanager/chrome/FileManagerMenuHost.qml | qml/apps/filemanager/chrome/FileManagerMenuHost.qml | shared | adopted |
-| apps/filemanager/chrome/FileManagerOnboarding.qml | qml/apps/filemanager/chrome/FileManagerOnboarding.qml | shared | merged; local changes preserved |
-| apps/filemanager/chrome/FileManagerSidebar.qml | qml/apps/filemanager/chrome/FileManagerSidebar.qml | bar | merged; local changes preserved |
-| apps/filemanager/details/DetailsPanel.qml | qml/apps/filemanager/details/DetailsPanel.qml | shared | merged; local changes preserved |
-| apps/filemanager/hubs/FolderSpaceView.qml | qml/apps/filemanager/hubs/FolderSpaceView.qml | shared | adopted |
-| apps/filemanager/hubs/WorkspacesView.qml | qml/apps/filemanager/hubs/WorkspacesView.qml | shared | merged; local changes preserved |
-| apps/filemanager/views/FileTileDelegate.qml | qml/apps/filemanager/views/FileTileDelegate.qml | shared | merged; local changes preserved |
-| apps/filemanager/views/FolderView.qml | qml/apps/filemanager/views/FolderView.qml | shared | merged; local changes preserved |
-| apps/filemanager/views/PanesHost.qml | qml/apps/filemanager/views/PanesHost.qml | shared | merged; local changes preserved |
-| apps/gallery.qml | qml/apps/gallery.qml | shared | shortcut review |
-| apps/gallery/GalleryAppBar.qml | qml/apps/gallery/GalleryAppBar.qml | bar | merged; local changes preserved |
-| apps/modules/common/Config.qml | qml/apps/modules/common/Config.qml | shared | merged; local changes preserved |
-| apps/modules/ii/contextMenu | qml/apps/modules/ii/contextMenu | shared | manual review |
-| apps/modules/ii/editMode/EditDragArea.qml | qml/apps/modules/ii/editMode/EditDragArea.qml | shared | manual review |
-| apps/modules/ii/editMode/EditPanelRow.qml | qml/apps/modules/ii/editMode/EditPanelRow.qml | shared | manual review |
-| apps/services/ContextMenus.qml | qml/apps/services/ContextMenus.qml | services | manual review |
-| apps/services/FileManagerService.qml | qml/apps/services/FileManagerService.qml | services | conflict |
+| GlobalStates.qml | qml/GlobalStates.qml | shared | shortcut review |
+| apps/camera.qml | qml/apps/camera.qml | shared | shortcut review |
+| apps/camera/CameraAppBar.qml | qml/apps/camera/CameraAppBar.qml | bar | adopted |
+| apps/camera/CameraDock.qml | qml/apps/camera/CameraDock.qml | dock | adopted |
+| apps/camera/CameraEmptyState.qml | qml/apps/camera/CameraEmptyState.qml | shared | adopted |
+| apps/camera/CameraFilterStrip.qml | qml/apps/camera/CameraFilterStrip.qml | shared | adopted |
+| apps/camera/CameraInfoPills.qml | qml/apps/camera/CameraInfoPills.qml | shared | adopted |
+| apps/camera/CameraPhoneBridge.qml | qml/apps/camera/CameraPhoneBridge.qml | shared | adopted |
+| apps/camera/CameraQuickBar.qml | qml/apps/camera/CameraQuickBar.qml | bar | adopted |
+| apps/camera/CameraSettingsSheet.qml | qml/apps/camera/CameraSettingsSheet.qml | settings | adopted |
+| apps/camera/CameraStore.qml | qml/apps/camera/CameraStore.qml | shared | conflict |
+| apps/camera/CameraStyle.qml | qml/apps/camera/CameraStyle.qml | shared | adopted |
+| apps/camera/CameraViewfinder.qml | qml/apps/camera/CameraViewfinder.qml | shared | adopted |
+| apps/camera/CameraZoomPill.qml | qml/apps/camera/CameraZoomPill.qml | shared | adopted |
+| apps/camera/INVENTORY.md | qml/apps/camera/INVENTORY.md | shared | adopted |
+| apps/camera/components/CamButton.qml | qml/apps/camera/components/CamButton.qml | shared | adopted |
+| apps/camera/components/CamChip.qml | qml/apps/camera/components/CamChip.qml | shared | adopted |
+| apps/camera/components/CamDeviceRow.qml | qml/apps/camera/components/CamDeviceRow.qml | shared | adopted |
+| apps/camera/components/CamFilterTile.qml | qml/apps/camera/components/CamFilterTile.qml | shared | adopted |
+| apps/camera/components/CamIconButton.qml | qml/apps/camera/components/CamIconButton.qml | shared | adopted |
+| apps/camera/components/CamModeGroup.qml | qml/apps/camera/components/CamModeGroup.qml | shared | adopted |
+| apps/camera/components/CamQuickToggle.qml | qml/apps/camera/components/CamQuickToggle.qml | shared | adopted |
+| apps/camera/components/CamShutter.qml | qml/apps/camera/components/CamShutter.qml | shared | adopted |
+| apps/camera/components/CamStatusPill.qml | qml/apps/camera/components/CamStatusPill.qml | shared | adopted |
+| apps/camera/components/CamToggleRow.qml | qml/apps/camera/components/CamToggleRow.qml | shared | adopted |
+| apps/camera/components/CamZoomSlider.qml | qml/apps/camera/components/CamZoomSlider.qml | shared | adopted |
+| apps/camera/components/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| apps/camera/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| apps/filemanager/chrome/ConnectServerSheet.qml | qml/apps/filemanager/chrome/ConnectServerSheet.qml | shared | merged; local changes preserved |
+| apps/settingsApp/GlobalStates.qml | qml/apps/settingsApp/GlobalStates.qml | settings | merged; local changes preserved |
+| assets/icons/ii-camera-symbolic.svg | qml/assets/icons/ii-camera-symbolic.svg | shared | adopted |
+| assets/icons/ii-camera.svg | qml/assets/icons/ii-camera.svg | shared | adopted |
 | modules/common/Config.qml | qml/modules/common/Config.qml | shared | merged; local changes preserved |
 | modules/common/ShellActionRegistry.qml | qml/modules/common/ShellActionRegistry.qml | shared | merged; local changes preserved |
-| modules/common/widgets/M3ESideSheetSlot.qml | qml/modules/common/widgets/M3ESideSheetSlot.qml | shared | merged; local changes preserved |
-| modules/common/widgets/M3ESunburstChart.qml | qml/modules/common/widgets/M3ESunburstChart.qml | shared | merged; local changes preserved |
-| modules/common/widgets/M3ETreemapChart.qml | qml/modules/common/widgets/M3ETreemapChart.qml | shared | adopted |
+| modules/common/widgets/LiveNotificationCard.qml | qml/modules/common/widgets/LiveNotificationCard.qml | shared | merged; local changes preserved |
+| modules/ii/background/widgets/utility/ShelfWidget.qml | qml/modules/ii/background/widgets/utility/ShelfWidget.qml | shared | merged; local changes preserved |
+| modules/ii/dock/utilities/ShelfPanel.qml | qml/modules/ii/dock/utilities/ShelfPanel.qml | dock | merged; local changes preserved |
+| modules/ii/dock/utilities/ShelfTile.qml | qml/modules/ii/dock/utilities/ShelfTile.qml | dock | merged; local changes preserved |
+| modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml | qml/modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml | shared | conflict |
+| modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml | qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml | shared | adopted |
+| modules/ii/dynamicIsland/core/IslandPolicy.qml | qml/modules/ii/dynamicIsland/core/IslandPolicy.qml | shared | merged; local changes preserved |
+| modules/ii/videoEditor/VideoEditor.qml | qml/modules/ii/videoEditor/VideoEditor.qml | shared | merged; local changes preserved |
 | modules/settings/configs/OverlaysConfig.qml | qml/modules/settings/configs/OverlaysConfig.qml | settings | conflict |
-| modules/settings/configs/contextMenus/ContextMenusStage.qml | qml/modules/settings/configs/contextMenus/ContextMenusStage.qml | settings | merged; local changes preserved |
-| modules/welcome/WelcomeShellAppsPage.qml | qml/modules/welcome/WelcomeShellAppsPage.qml | shared | merged; local changes preserved |
-| scripts/filemanager/spacelens_helper.py | data/scripts/filemanager/spacelens_helper.py | shared | merged; local changes preserved |
-| scripts/filemanager/system_integration.py | data/scripts/filemanager/system_integration.py | shared | merged; local changes preserved |
-| scripts/gallery/set_default_viewer.sh | data/scripts/gallery/set_default_viewer.sh | shared | merged; local changes preserved |
-| scripts/texteditor/system_integration.sh | data/scripts/texteditor/system_integration.sh | shared | merged; local changes preserved |
-| services/ContextMenus.qml | qml/services/ContextMenus.qml | services | merged; local changes preserved |
-| services/TaskbarApps.qml | qml/services/TaskbarApps.qml | bar, services | merged; local changes preserved |
-| shell.qml | outside port | shared | excluded: ii&#x27;s entry point and startup services; Ryoku&#x27;s entries (qml/components/bar/ii-p3drovfx, qml/extras, qml/components) load each panel instead. |
-| apps/calculator.qml | qml/apps/calculator.qml | shared | conflict |
-| apps/calendar/TimetableGrid.qml | qml/apps/calendar/TimetableGrid.qml | shared | conflict |
-| apps/notes.qml | qml/apps/notes.qml | shared | conflict |
-| apps/services/CalculatorService.qml | qml/apps/services/CalculatorService.qml | services | conflict |
-| apps/services/SpacesService.qml | qml/apps/services/SpacesService.qml | services | conflict |
-| apps/settingsApp/SettingsSession.qml | qml/apps/settingsApp/SettingsSession.qml | settings | conflict |
-| apps/texteditor.qml | qml/apps/texteditor.qml | shared | conflict |
-| apps/texteditor/editor/TeHighlighterBridge.qml | qml/apps/texteditor/editor/TeHighlighterBridge.qml | shared | conflict |
-| apps/vitals.qml | qml/apps/vitals.qml | shared | conflict |
-| apps/weather.qml | qml/apps/weather.qml | shared | conflict |
+| modules/settings/configs/devices/IiToolsConfig.qml | qml/modules/settings/configs/devices/IiToolsConfig.qml | settings | merged; local changes preserved |
+| modules/settings/configs/hyprland/ShortcutsTab.qml | qml/modules/settings/configs/hyprland/ShortcutsTab.qml | settings | merged; local changes preserved |
 
-All 58 file changes are retained in `data/upstream/report.json`.
+All 72 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
-- apps/filemanager.qml: 38 added/changed, 0 removed/changed definitions, listed in the report.
-- apps/gallery.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- GlobalStates.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
+- services/PhoneCameraService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/ProgressService.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/settingsApp/SettingsSession.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
@@ -188,16 +205,12 @@ All 58 file changes are retained in `data/upstream/report.json`.
 
 Upstream commits (original authors and links):
 
-- [a8d980653699](https://github.com/P3DROVFX/ii-p3drovfx/commit/a8d98065369972d504fafc5cf16dff8555a43ca9) — Scrimas: fix(file-manager): keep the revealed item above the selection bar
-- [8475ad23b3cb](https://github.com/P3DROVFX/ii-p3drovfx/commit/8475ad23b3cb0b39872ae77171d6796a6a0a3d2a) — Scrimas: fix(file-manager): drop corner pills from file tiles
-- [1feeef1cb592](https://github.com/P3DROVFX/ii-p3drovfx/commit/1feeef1cb592726b2e3b6679b7fb63dac92eeb69) — Scrimas: feat(file-manager): route right-click menus through the menu registry
-- [ba1295ada3de](https://github.com/P3DROVFX/ii-p3drovfx/commit/ba1295ada3de722f9751c178e98d36d6c544337a) — Scrimas: feat(file-manager): show what takes space in a folder from its status pill
-- [e89e7d6a4a0c](https://github.com/P3DROVFX/ii-p3drovfx/commit/e89e7d6a4a0c348a472a941b0a3c2e868f22f987) — Scrimas: fix(file-manager): slide the details sheet and glide the grid with it
-- [3e9f6490524f](https://github.com/P3DROVFX/ii-p3drovfx/commit/3e9f6490524f0b7e9c11d709276489b906f592b6) — Scrimas: fix(file-manager): glide on every side sheet and rail push, fix details shortcuts
-- [b155a254b093](https://github.com/P3DROVFX/ii-p3drovfx/commit/b155a254b09391028b1e46ce96d1d69950f4eb63) — Scrimas: feat(file-manager): allow a themed icon in place of the built-in logo
-- [7e468f00f602](https://github.com/P3DROVFX/ii-p3drovfx/commit/7e468f00f602c29e073cd1bef40ceddfc8fd4a9b) — Scrimas: feat(apps): allow themed icons for every shell app
-- [3c8f1f518f69](https://github.com/P3DROVFX/ii-p3drovfx/commit/3c8f1f518f698a0f1a225ac4e5fb43a7cd6600ec) — Scrimas: fix(file-manager): keep the type-ahead pill clear of the status pill
-- [b91c7a30ab49](https://github.com/P3DROVFX/ii-p3drovfx/commit/b91c7a30ab4931bbc1da22401331000387c996a7) — Scrimas: fix(file-manager): stop the sidebar section binding loop
+- [41b7fcc2fc75](https://github.com/P3DROVFX/ii-p3drovfx/commit/41b7fcc2fc756c7da38a42aaa9b44cad602a4986) — P3DROVFX: fix(glass): resolve hyprglass build script path through symlinks
+- [445dbd484722](https://github.com/P3DROVFX/ii-p3drovfx/commit/445dbd484722c57516b829a7cb20289f8091ea40) — P3DROVFX: feat(video-editor): show renders as a live notification and island progress bubble
+- [281c2ce58dfe](https://github.com/P3DROVFX/ii-p3drovfx/commit/281c2ce58dfe6dc6fcc1074f21a43cedcd815f27) — P3DROVFX: feat(apps): add a camera app
+- [3509c4f61363](https://github.com/P3DROVFX/ii-p3drovfx/commit/3509c4f61363523b0dd9e704ff89803fc5cba7f9) — P3DROVFX: feat(shelf): add phone media toggle to ii tools settings, dock, and desktop widget
+- [4dd62a542f4d](https://github.com/P3DROVFX/ii-p3drovfx/commit/4dd62a542f4dba7fdaf8c2ea14ac6610c892f576) — P3DROVFX: fix(file-manager): improve SMB mount diagnostics, share discovery, and mount matching
+- [03ade66922f6](https://github.com/P3DROVFX/ii-p3drovfx/commit/03ade66922f6a0144de472cf92e91a7e0951706d) — P3DROVFX: fix(ii-link): make the phone webcam usable in browsers, faster and steady on rotation
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.
