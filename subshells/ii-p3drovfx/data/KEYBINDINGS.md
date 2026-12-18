@@ -1782,3 +1782,8 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L222 `+ &#x27;exec python3 ${PreviewLogic.shellQuote(script)} --path ${PreviewLogic.shellQuote(wallpaper)} &#x27;`; keys: dynamic (8c39ec80d599bd97)
 - L223 `+ &#x27;--mode ${mode} --termscheme ${PreviewLogic.shellQuote(termscheme)} --blend_bg_fg &#x27;`; keys: dynamic (07cfda6eab197f9b)
 - L224 `+ &#x27;--all-previews ${PreviewLogic.shellQuote(out)} &#x27;`; keys: dynamic (819b7f29741f0ff6)
+
+### modules/common/quickToggles/AndroidQuickPanel.qml
+
+- L82 `Shortcut {`; keys: dynamic (f54d18ee8eebe541)
+- L83 `sequence: &quot;Escape&quot;`; keys: ESCAPE (e10e4d5af0b01c01)

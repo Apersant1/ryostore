@@ -1504,6 +1504,114 @@
       "sha": "03ade66922f6a0144de472cf92e91a7e0951706d",
       "subject": "fix(ii-link): make the phone webcam usable in browsers, faster and steady on rotation",
       "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/03ade66922f6a0144de472cf92e91a7e0951706d"
+    },
+    {
+      "author": "Tanishk",
+      "sha": "dc947023587fba08392690441dc70519d29d3b3d",
+      "subject": "fix(quickshell-build): fix ~WlDmaBufferQSGTexture segfault under basic loop",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/dc947023587fba08392690441dc70519d29d3b3d"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "23955e891d158e8a339b403a4321e0bd78d28a98",
+      "subject": "fix(file-manager): clear the type-ahead query on folder change",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/23955e891d158e8a339b403a4321e0bd78d28a98"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "6045fdef257b463d57632b5b2ae6df064ac32dd1",
+      "subject": "feat(file-manager): let users rename saved network servers",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6045fdef257b463d57632b5b2ae6df064ac32dd1"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "ab618a316e4262bd581f2c5b9586335228012fea",
+      "subject": "fix(island): skip hold to reveal on popups with buttons",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ab618a316e4262bd581f2c5b9586335228012fea"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8",
+      "subject": "fix(bar,desktop): align the default notification bell; keep desktop marquee when widgets are locked",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "ce7ef19c7451529f6d7feff6804437dcf86b6519",
+      "subject": "feat(desktop): put the widget and icon locks side by side",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ce7ef19c7451529f6d7feff6804437dcf86b6519"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "bda5a6c5138925d7ebdbd6e126b0da6b30dc7208",
+      "subject": "refactor(desktop): move both locks into the Icons & widgets page",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bda5a6c5138925d7ebdbd6e126b0da6b30dc7208"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "03bcebde0fada1f46b1032ef0a5e672b48946927",
+      "subject": "feat(bar): even, adjustable spacing for default-style widgets",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/03bcebde0fada1f46b1032ef0a5e672b48946927"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "c896b59578d8b4e37552c40730d4e6c73f34e472",
+      "subject": "feat(bar): ring design for the default Bluetooth devices widget",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/c896b59578d8b4e37552c40730d4e6c73f34e472"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "bccb16ab72300850e721cce9563609522d73bab5",
+      "subject": "perf(settings): defer heavy sections and async-load previews on slow subpages",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bccb16ab72300850e721cce9563609522d73bab5"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "48996590cdabd3b4b72ea3dc8eb7ff34f4f01414",
+      "subject": "fix(settings): use valid HyprToggle properties in Hyprland Shortcuts tab",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/48996590cdabd3b4b72ea3dc8eb7ff34f4f01414"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "ece37c800804a369828a0f98143b24df56a597ef",
+      "subject": "fix(quick-toggles): fix quick toggles page loading lag",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ece37c800804a369828a0f98143b24df56a597ef"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "a7d312ac39db93a089c2334ba880b956c40239b7",
+      "subject": "perf(search): prewarm the overview and flush pending results on Enter",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a7d312ac39db93a089c2334ba880b956c40239b7"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "cdc51ac006cffa3a0dc7c7ef4b648458994bc796",
+      "subject": "feat(settings): redesign Sound & Alerts in Material 3 Expressive",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cdc51ac006cffa3a0dc7c7ef4b648458994bc796"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "08fd0136a11373a5a00bc8d56d458f8eea632214",
+      "subject": "fix(widgets): keep desktop and lock widgets visible across local QML profiles and restored layouts",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/08fd0136a11373a5a00bc8d56d458f8eea632214"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "74837a7b7eedcf7faba71b28d0de05dc041a8c59",
+      "subject": "Merge remote-tracking branch 'origin/dev' into dev",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/74837a7b7eedcf7faba71b28d0de05dc041a8c59"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "cc05a56a41070f898370a14ab1c7549a6d88ed92",
+      "subject": "chore(ii-tools): set dnd sync with ii-tools false by default",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cc05a56a41070f898370a14ab1c7549a6d88ed92"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
+      "subject": "Merge pull request #211 from TanishkMalik01/fix/quickshell-dmabuf-null-gl-context",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fc176245bf67ef5cccdd0db9c01247c1c8f875a3"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [b91c7a30ab49 → 03ade66922f6](https://github.com/P3DROVFX/ii-p3drovfx/compare/b91c7a30ab4931bbc1da22401331000387c996a7...03ade66922f6a0144de472cf92e91a7e0951706d)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [03ade66922f6 → fc176245bf67](https://github.com/P3DROVFX/ii-p3drovfx/compare/03ade66922f6a0144de472cf92e91a7e0951706d...fc176245bf67ef5cccdd0db9c01247c1c8f875a3)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -69,7 +69,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 - [ ] qml/modules/common/Appearance.qml (modules/common/Appearance.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/DevToolsRegistry.qml (modules/common/DevToolsRegistry.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/PanelSchedule.qml (modules/common/PanelSchedule.qml): not allowed by the store&#x27;s checks: repeating 8 ms Timer whose running (!root.hold &amp;&amp; root.canGrant) is not bound to visibility or activity; gate it on visibility or activity, or list {&quot;item&quot;: &quot;subshells/ii-p3drovfx&quot;, &quot;check&quot;: &quot;timer&quot;, &quot;file&quot;: &quot;qml/modules/common/PanelSchedule.qml&quot;, &quot;key&quot;: &quot;Timer@​3&quot;} with a reason in tools/behaviour-allowlist.json (Timer Timer@​3)
-- All 151 conflicts are retained in `data/upstream/report.json`.
+- All 154 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -79,32 +79,15 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 
 ### Adopted upstream files
 
-- qml/apps/camera/CameraAppBar.qml
-- qml/apps/camera/CameraDock.qml
-- qml/apps/camera/CameraEmptyState.qml
-- qml/apps/camera/CameraFilterStrip.qml
-- qml/apps/camera/CameraInfoPills.qml
-- qml/apps/camera/CameraPhoneBridge.qml
-- qml/apps/camera/CameraQuickBar.qml
-- qml/apps/camera/CameraSettingsSheet.qml
-- qml/apps/camera/CameraStyle.qml
-- qml/apps/camera/CameraViewfinder.qml
-- qml/apps/camera/CameraZoomPill.qml
-- qml/apps/camera/INVENTORY.md
-- qml/apps/camera/components/CamButton.qml
-- qml/apps/camera/components/CamChip.qml
-- qml/apps/camera/components/CamDeviceRow.qml
-- qml/apps/camera/components/CamFilterTile.qml
-- qml/apps/camera/components/CamIconButton.qml
-- qml/apps/camera/components/CamModeGroup.qml
-- qml/apps/camera/components/CamQuickToggle.qml
-- qml/apps/camera/components/CamShutter.qml
-- qml/apps/camera/components/CamStatusPill.qml
-- qml/apps/camera/components/CamToggleRow.qml
-- qml/apps/camera/components/CamZoomSlider.qml
-- qml/assets/icons/ii-camera-symbolic.svg
-- qml/assets/icons/ii-camera.svg
-- qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml
+- qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml
+- qml/modules/settings/configs/sounds/SoundEventToggle.qml
+- qml/modules/settings/configs/sounds/SoundEventsPane.qml
+- qml/modules/settings/configs/sounds/SoundPaneAction.qml
+- qml/modules/settings/configs/sounds/SoundPaneHeader.qml
+- qml/modules/settings/configs/sounds/SoundThemePane.qml
+- qml/modules/settings/configs/sounds/SoundTile.qml
+- qml/modules/settings/configs/sounds/SoundsMainPane.qml
+- qml/modules/settings/configs/widgets/AppSoundRulesConfig.qml
 
 ### Review and acceptance
 
@@ -136,61 +119,62 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| GlobalStates.qml | qml/GlobalStates.qml | shared | shortcut review |
-| apps/camera.qml | qml/apps/camera.qml | shared | shortcut review |
-| apps/camera/CameraAppBar.qml | qml/apps/camera/CameraAppBar.qml | bar | adopted |
-| apps/camera/CameraDock.qml | qml/apps/camera/CameraDock.qml | dock | adopted |
-| apps/camera/CameraEmptyState.qml | qml/apps/camera/CameraEmptyState.qml | shared | adopted |
-| apps/camera/CameraFilterStrip.qml | qml/apps/camera/CameraFilterStrip.qml | shared | adopted |
-| apps/camera/CameraInfoPills.qml | qml/apps/camera/CameraInfoPills.qml | shared | adopted |
-| apps/camera/CameraPhoneBridge.qml | qml/apps/camera/CameraPhoneBridge.qml | shared | adopted |
-| apps/camera/CameraQuickBar.qml | qml/apps/camera/CameraQuickBar.qml | bar | adopted |
-| apps/camera/CameraSettingsSheet.qml | qml/apps/camera/CameraSettingsSheet.qml | settings | adopted |
-| apps/camera/CameraStore.qml | qml/apps/camera/CameraStore.qml | shared | conflict |
-| apps/camera/CameraStyle.qml | qml/apps/camera/CameraStyle.qml | shared | adopted |
-| apps/camera/CameraViewfinder.qml | qml/apps/camera/CameraViewfinder.qml | shared | adopted |
-| apps/camera/CameraZoomPill.qml | qml/apps/camera/CameraZoomPill.qml | shared | adopted |
-| apps/camera/INVENTORY.md | qml/apps/camera/INVENTORY.md | shared | adopted |
-| apps/camera/components/CamButton.qml | qml/apps/camera/components/CamButton.qml | shared | adopted |
-| apps/camera/components/CamChip.qml | qml/apps/camera/components/CamChip.qml | shared | adopted |
-| apps/camera/components/CamDeviceRow.qml | qml/apps/camera/components/CamDeviceRow.qml | shared | adopted |
-| apps/camera/components/CamFilterTile.qml | qml/apps/camera/components/CamFilterTile.qml | shared | adopted |
-| apps/camera/components/CamIconButton.qml | qml/apps/camera/components/CamIconButton.qml | shared | adopted |
-| apps/camera/components/CamModeGroup.qml | qml/apps/camera/components/CamModeGroup.qml | shared | adopted |
-| apps/camera/components/CamQuickToggle.qml | qml/apps/camera/components/CamQuickToggle.qml | shared | adopted |
-| apps/camera/components/CamShutter.qml | qml/apps/camera/components/CamShutter.qml | shared | adopted |
-| apps/camera/components/CamStatusPill.qml | qml/apps/camera/components/CamStatusPill.qml | shared | adopted |
-| apps/camera/components/CamToggleRow.qml | qml/apps/camera/components/CamToggleRow.qml | shared | adopted |
-| apps/camera/components/CamZoomSlider.qml | qml/apps/camera/components/CamZoomSlider.qml | shared | adopted |
-| apps/camera/components/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
-| apps/camera/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| apps/filemanager/FileManagerStore.qml | qml/apps/filemanager/FileManagerStore.qml | shared | merged; local changes preserved |
 | apps/filemanager/chrome/ConnectServerSheet.qml | qml/apps/filemanager/chrome/ConnectServerSheet.qml | shared | merged; local changes preserved |
-| apps/settingsApp/GlobalStates.qml | qml/apps/settingsApp/GlobalStates.qml | settings | merged; local changes preserved |
-| assets/icons/ii-camera-symbolic.svg | qml/assets/icons/ii-camera-symbolic.svg | shared | adopted |
-| assets/icons/ii-camera.svg | qml/assets/icons/ii-camera.svg | shared | adopted |
+| apps/filemanager/chrome/FileManagerSidebar.qml | qml/apps/filemanager/chrome/FileManagerSidebar.qml | bar | merged; local changes preserved |
+| apps/filemanager/views/FolderView.qml | qml/apps/filemanager/views/FolderView.qml | shared | merged; local changes preserved |
 | modules/common/Config.qml | qml/modules/common/Config.qml | shared | merged; local changes preserved |
-| modules/common/ShellActionRegistry.qml | qml/modules/common/ShellActionRegistry.qml | shared | merged; local changes preserved |
-| modules/common/widgets/LiveNotificationCard.qml | qml/modules/common/widgets/LiveNotificationCard.qml | shared | merged; local changes preserved |
-| modules/ii/background/widgets/utility/ShelfWidget.qml | qml/modules/ii/background/widgets/utility/ShelfWidget.qml | shared | merged; local changes preserved |
-| modules/ii/dock/utilities/ShelfPanel.qml | qml/modules/ii/dock/utilities/ShelfPanel.qml | dock | merged; local changes preserved |
-| modules/ii/dock/utilities/ShelfTile.qml | qml/modules/ii/dock/utilities/ShelfTile.qml | dock | merged; local changes preserved |
-| modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml | qml/modules/ii/dynamicIsland/bubble/AuxiliaryBubbleContent.qml | shared | conflict |
-| modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml | qml/modules/ii/dynamicIsland/bubble/glances/ProgressGlance.qml | shared | adopted |
-| modules/ii/dynamicIsland/core/IslandPolicy.qml | qml/modules/ii/dynamicIsland/core/IslandPolicy.qml | shared | merged; local changes preserved |
-| modules/ii/videoEditor/VideoEditor.qml | qml/modules/ii/videoEditor/VideoEditor.qml | shared | merged; local changes preserved |
-| modules/settings/configs/OverlaysConfig.qml | qml/modules/settings/configs/OverlaysConfig.qml | settings | conflict |
-| modules/settings/configs/devices/IiToolsConfig.qml | qml/modules/settings/configs/devices/IiToolsConfig.qml | settings | merged; local changes preserved |
-| modules/settings/configs/hyprland/ShortcutsTab.qml | qml/modules/settings/configs/hyprland/ShortcutsTab.qml | settings | merged; local changes preserved |
+| modules/common/SettingsPageRegistry.qml | qml/modules/common/SettingsPageRegistry.qml | settings | conflict |
+| modules/common/functions/WidgetPlacement.qml | qml/modules/common/functions/WidgetPlacement.qml | shared | merged; local changes preserved |
+| modules/common/quickToggles/AndroidQuickPanel.qml | qml/modules/common/quickToggles/AndroidQuickPanel.qml | shared | merged; local changes preserved |
+| modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml | qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml | shared | adopted |
+| modules/common/widgets/widgetCanvas/WidgetCanvas.qml | qml/modules/common/widgets/widgetCanvas/WidgetCanvas.qml | shared | merged; local changes preserved |
+| modules/ii/background/BackgroundWidgetsWindow.qml | qml/modules/ii/background/BackgroundWidgetsWindow.qml | shared | merged; local changes preserved |
+| modules/ii/background/desktopMenu/DesktopMenuCard.qml | qml/modules/ii/background/desktopMenu/DesktopMenuCard.qml | desktop | merged; local changes preserved |
+| modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml | qml/modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml | desktop | merged; local changes preserved |
+| modules/ii/background/shortcuts/DesktopFolderArt.qml | qml/modules/ii/background/shortcuts/DesktopFolderArt.qml | desktop | merged; local changes preserved |
+| modules/ii/background/shortcuts/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| modules/ii/background/widgets/WidgetStateManager.qml | qml/modules/ii/background/widgets/WidgetStateManager.qml | shared | merged; local changes preserved |
+| modules/ii/background/widgets/WidgetsRegistry.qml | qml/modules/ii/background/widgets/WidgetsRegistry.qml | shared | merged; local changes preserved |
+| modules/ii/bar/BarComponent.qml | qml/modules/ii/bar/BarComponent.qml | bar | merged; local changes preserved |
+| modules/ii/bar/registry/BarWidgetRegistry.qml | qml/modules/ii/bar/registry/BarWidgetRegistry.qml | bar | merged; local changes preserved |
+| modules/ii/bar/styles/FloatStyle.qml | qml/modules/ii/bar/styles/FloatStyle.qml | bar | merged; local changes preserved |
+| modules/ii/bar/styles/HugStyle.qml | qml/modules/ii/bar/styles/HugStyle.qml | bar | merged; local changes preserved |
+| modules/ii/bar/styles/RectStyle.qml | qml/modules/ii/bar/styles/RectStyle.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/activeWindow/ActiveWindow.qml | qml/modules/ii/bar/widgets/activeWindow/ActiveWindow.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml | qml/modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/battery/BatteryIndicator.qml | qml/modules/ii/bar/widgets/battery/BatteryIndicator.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml | qml/modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml | bar | conflict |
+| modules/ii/bar/widgets/clock/ClockWidget.qml | qml/modules/ii/bar/widgets/clock/ClockWidget.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml | qml/modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml | qml/modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/BellIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/BellIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml | qml/modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/MicIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/MicIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml | bar | merged; local changes preserved |
 
-All 72 file changes are retained in `data/upstream/report.json`.
+All 138 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
-- GlobalStates.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
-- services/PhoneCameraService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/ProgressService.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/common/quickToggles/AndroidQuickPanel.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/ii/dynamicIsland/styles/notch/NotchIsland.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/ii/overview/Overview.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/LauncherSearch.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
+- apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/settingsApp/SettingsSession.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/texteditor.qml: 38 added/changed, 0 removed/changed definitions, listed in the report.
@@ -205,12 +189,24 @@ All 72 file changes are retained in `data/upstream/report.json`.
 
 Upstream commits (original authors and links):
 
-- [41b7fcc2fc75](https://github.com/P3DROVFX/ii-p3drovfx/commit/41b7fcc2fc756c7da38a42aaa9b44cad602a4986) — P3DROVFX: fix(glass): resolve hyprglass build script path through symlinks
-- [445dbd484722](https://github.com/P3DROVFX/ii-p3drovfx/commit/445dbd484722c57516b829a7cb20289f8091ea40) — P3DROVFX: feat(video-editor): show renders as a live notification and island progress bubble
-- [281c2ce58dfe](https://github.com/P3DROVFX/ii-p3drovfx/commit/281c2ce58dfe6dc6fcc1074f21a43cedcd815f27) — P3DROVFX: feat(apps): add a camera app
-- [3509c4f61363](https://github.com/P3DROVFX/ii-p3drovfx/commit/3509c4f61363523b0dd9e704ff89803fc5cba7f9) — P3DROVFX: feat(shelf): add phone media toggle to ii tools settings, dock, and desktop widget
-- [4dd62a542f4d](https://github.com/P3DROVFX/ii-p3drovfx/commit/4dd62a542f4dba7fdaf8c2ea14ac6610c892f576) — P3DROVFX: fix(file-manager): improve SMB mount diagnostics, share discovery, and mount matching
-- [03ade66922f6](https://github.com/P3DROVFX/ii-p3drovfx/commit/03ade66922f6a0144de472cf92e91a7e0951706d) — P3DROVFX: fix(ii-link): make the phone webcam usable in browsers, faster and steady on rotation
+- [dc947023587f](https://github.com/P3DROVFX/ii-p3drovfx/commit/dc947023587fba08392690441dc70519d29d3b3d) — Tanishk: fix(quickshell-build): fix ~WlDmaBufferQSGTexture segfault under basic loop
+- [23955e891d15](https://github.com/P3DROVFX/ii-p3drovfx/commit/23955e891d158e8a339b403a4321e0bd78d28a98) — Scrimas: fix(file-manager): clear the type-ahead query on folder change
+- [6045fdef257b](https://github.com/P3DROVFX/ii-p3drovfx/commit/6045fdef257b463d57632b5b2ae6df064ac32dd1) — P3DROVFX: feat(file-manager): let users rename saved network servers
+- [ab618a316e42](https://github.com/P3DROVFX/ii-p3drovfx/commit/ab618a316e4262bd581f2c5b9586335228012fea) — P3DROVFX: fix(island): skip hold to reveal on popups with buttons
+- [704ba03bb05f](https://github.com/P3DROVFX/ii-p3drovfx/commit/704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8) — P3DROVFX: fix(bar,desktop): align the default notification bell; keep desktop marquee when widgets are locked
+- [ce7ef19c7451](https://github.com/P3DROVFX/ii-p3drovfx/commit/ce7ef19c7451529f6d7feff6804437dcf86b6519) — P3DROVFX: feat(desktop): put the widget and icon locks side by side
+- [bda5a6c51389](https://github.com/P3DROVFX/ii-p3drovfx/commit/bda5a6c5138925d7ebdbd6e126b0da6b30dc7208) — P3DROVFX: refactor(desktop): move both locks into the Icons &amp; widgets page
+- [03bcebde0fad](https://github.com/P3DROVFX/ii-p3drovfx/commit/03bcebde0fada1f46b1032ef0a5e672b48946927) — P3DROVFX: feat(bar): even, adjustable spacing for default-style widgets
+- [c896b59578d8](https://github.com/P3DROVFX/ii-p3drovfx/commit/c896b59578d8b4e37552c40730d4e6c73f34e472) — P3DROVFX: feat(bar): ring design for the default Bluetooth devices widget
+- [bccb16ab7230](https://github.com/P3DROVFX/ii-p3drovfx/commit/bccb16ab72300850e721cce9563609522d73bab5) — P3DROVFX: perf(settings): defer heavy sections and async-load previews on slow subpages
+- [48996590cdab](https://github.com/P3DROVFX/ii-p3drovfx/commit/48996590cdabd3b4b72ea3dc8eb7ff34f4f01414) — P3DROVFX: fix(settings): use valid HyprToggle properties in Hyprland Shortcuts tab
+- [ece37c800804](https://github.com/P3DROVFX/ii-p3drovfx/commit/ece37c800804a369828a0f98143b24df56a597ef) — P3DROVFX: fix(quick-toggles): fix quick toggles page loading lag
+- [a7d312ac39db](https://github.com/P3DROVFX/ii-p3drovfx/commit/a7d312ac39db93a089c2334ba880b956c40239b7) — P3DROVFX: perf(search): prewarm the overview and flush pending results on Enter
+- [cdc51ac006cf](https://github.com/P3DROVFX/ii-p3drovfx/commit/cdc51ac006cffa3a0dc7c7ef4b648458994bc796) — P3DROVFX: feat(settings): redesign Sound &amp; Alerts in Material 3 Expressive
+- [08fd0136a113](https://github.com/P3DROVFX/ii-p3drovfx/commit/08fd0136a11373a5a00bc8d56d458f8eea632214) — P3DROVFX: fix(widgets): keep desktop and lock widgets visible across local QML profiles and restored layouts
+- [74837a7b7eed](https://github.com/P3DROVFX/ii-p3drovfx/commit/74837a7b7eedcf7faba71b28d0de05dc041a8c59) — P3DROVFX: Merge remote-tracking branch &#x27;origin/dev&#x27; into dev
+- [cc05a56a4107](https://github.com/P3DROVFX/ii-p3drovfx/commit/cc05a56a41070f898370a14ab1c7549a6d88ed92) — P3DROVFX: chore(ii-tools): set dnd sync with ii-tools false by default
+- [fc176245bf67](https://github.com/P3DROVFX/ii-p3drovfx/commit/fc176245bf67ef5cccdd0db9c01247c1c8f875a3) — Pedro Lucas: Merge pull request #211 from TanishkMalik01/fix/quickshell-dmabuf-null-gl-context
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

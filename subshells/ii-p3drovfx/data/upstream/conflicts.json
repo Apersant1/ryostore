@@ -754,6 +754,21 @@
       "path": "services/PhoneCameraService.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/PhoneCameraService.qml"
+    },
+    {
+      "path": "modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml"
+    },
+    {
+      "path": "modules/settings/configs/widgets/SoundEventsConfig.qml",
+      "reason": "removed or moved upstream but still listed in the Ryoku adapter qml/modules/settings/configs/widgets/qmldir; update both by hand",
+      "target": "qml/modules/settings/configs/widgets/SoundEventsConfig.qml"
+    },
+    {
+      "path": "modules/settings/configs/widgets/SoundStatusHeader.qml",
+      "reason": "removed or moved upstream but still listed in the Ryoku adapter qml/modules/settings/configs/widgets/qmldir; update both by hand",
+      "target": "qml/modules/settings/configs/widgets/SoundStatusHeader.qml"
     }
   ],
   "schema": 1

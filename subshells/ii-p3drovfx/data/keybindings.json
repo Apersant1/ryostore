@@ -12383,6 +12383,26 @@
       ],
       "path": "services/ThemePreviewCache.qml",
       "sha256": "f4e3b8b72183bdd307131f3cb31a56af588892ee2161a25417d7367b6976eb7f"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "f54d18ee8eebe541",
+          "line": 82,
+          "source": "modules/common/quickToggles/AndroidQuickPanel.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "e10e4d5af0b01c01",
+          "line": 83,
+          "source": "modules/common/quickToggles/AndroidQuickPanel.qml"
+        }
+      ],
+      "path": "modules/common/quickToggles/AndroidQuickPanel.qml",
+      "sha256": "2f476be4d992f5b1474d4ee632c47ddc671fb3c5c32f1d2b29dbc01f62677c57"
     }
   ]
 }
