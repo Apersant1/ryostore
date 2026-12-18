@@ -4,20 +4,25 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
-  "adopted": [],
+  "acceptedRevision": "ac92aef823f1e54854f447a4b00846f973a2926d",
+  "adopted": [
+    "qml/hakuspace/components/WorkareaTooltipHost.qml",
+    "qml/hakuspace/components/base/FloatingTooltip.qml",
+    "qml/hakuspace/components/settings/WindowManagementCard.qml",
+    "qml/hakuspace/components/hakumenu/ControlCenter.qml"
+  ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
+  "candidate": "ac92aef823f1e54854f447a4b00846f973a2926d",
   "changes": [
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Upstream documentation and screenshots; README.md credits the project and links them.",
+      "disposition": "excluded: Repository metadata.",
       "local": null,
-      "new": "docs/management.md",
-      "old": "docs/management.md",
+      "new": ".gitignore",
+      "old": ".gitignore",
       "status": "M"
     },
     {
@@ -26,9 +31,99 @@
       ],
       "disposition": "excluded: Upstream documentation and screenshots; README.md credits the project and links them.",
       "local": null,
-      "new": "docs/vietnamese/VN_management.md",
-      "old": "docs/vietnamese/VN_management.md",
+      "new": "docs/core/hyprland-floating.md",
+      "old": "docs/core/hyprland-floating.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream documentation and screenshots; README.md credits the project and links them.",
+      "local": null,
+      "new": "docs/hikai.md",
+      "old": "docs/hikai.md",
       "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream documentation and screenshots; README.md credits the project and links them.",
+      "local": null,
+      "new": "docs/vietnamese/hikai.md",
+      "old": "docs/vietnamese/hikai.md",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Installer, updater and packaging; the Ryoku store installs the item.",
+      "local": null,
+      "new": "rollback.sh",
+      "old": "rollback.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/.hakuspace-core.json",
+      "old": "src/core/.hakuspace-core.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/.hakuspace-settings-owner.json",
+      "old": "src/core/.hakuspace-settings-owner.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/.hakuspace-settings.json",
+      "old": "src/core/.hakuspace-settings.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/classic/appbar_layer.py",
+      "old": "src/core/classic/appbar_layer.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/classic/hm_setting.sh",
+      "old": "src/core/classic/hm_setting.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/classic/window_mode_settings.py",
+      "old": "src/core/classic/window_mode_settings.py",
+      "status": "A"
     },
     {
       "components": [
@@ -46,8 +141,8 @@
       ],
       "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
       "local": null,
-      "new": "src/core/shared/clipboard_ctl.sh",
-      "old": "src/core/shared/clipboard_ctl.sh",
+      "new": "src/core/shared/apply_style.sh",
+      "old": "src/core/shared/apply_style.sh",
       "status": "M"
     },
     {
@@ -56,9 +151,59 @@
       ],
       "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
       "local": null,
-      "new": "src/core/shared/record_ctl.sh",
-      "old": "src/core/shared/record_ctl.sh",
+      "new": "src/core/shared/gen_style.sh",
+      "old": "src/core/shared/gen_style.sh",
       "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/shared/hyprland_minimize.py",
+      "old": "src/core/shared/hyprland_minimize.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/shared/hyprland_mode_ctl.py",
+      "old": "src/core/shared/hyprland_mode_ctl.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/shared/hyprland_mode_ctl.sh",
+      "old": "src/core/shared/hyprland_mode_ctl.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/shared/hyprland_titlebar_style.py",
+      "old": "src/core/shared/hyprland_titlebar_style.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
+      "local": null,
+      "new": "src/core/shared/hyprland_window_policy.py",
+      "old": "src/core/shared/hyprland_window_policy.py",
+      "status": "A"
     },
     {
       "components": [
@@ -76,38 +221,49 @@
       ],
       "disposition": "excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config.",
       "local": null,
-      "new": "src/home/.config/hypr/config/autostart.lua",
-      "old": "src/home/.config/hypr/config/autostart.lua",
+      "new": "src/home/.config/hypr/config/keybinding.lua",
+      "old": "src/home/.config/hypr/config/keybinding.lua",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/DockBar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/DockBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/DockBar.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config.",
+      "disposition": "excluded: Ryoku hosts each part from its own entry (qml/components/bar/hakuspace and qml/components/<kind>/<id>, with the floating utilities in qml/components/shared/Utilities.qml), so the upstream ShellRoot and its per-screen surface list are not loaded.",
       "local": null,
-      "new": "src/home/.config/labwc/autostart",
-      "old": "src/home/.config/labwc/autostart",
+      "new": "src/home/.config/quickshell/hakuspace/components/EphemeralSurfaces.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/EphemeralSurfaces.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/LeftBar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/LeftBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/LeftBar.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config.",
-      "local": null,
-      "new": "src/home/.config/mango/autostart.conf",
-      "old": "src/home/.config/mango/autostart.conf",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config.",
-      "local": null,
-      "new": "src/home/.config/niri/autostart.kdl",
-      "old": "src/home/.config/niri/autostart.kdl",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/LevelOsdOverlay.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/LevelOsdOverlay.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/LevelOsdOverlay.qml",
       "status": "M"
     },
     {
@@ -124,31 +280,221 @@
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "disposition": "excluded: Upstream's own popup stack. Ryoku keeps the notification server and the popup column; the hakuspace-notification contribution draws each banner with upstream's NotificationCard.",
       "local": null,
-      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/RecordSourcePage.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/RecordSourcePage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/NotificationPopup.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/NotificationPopup.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/hakuspace/components/hakumenu/ControlCenter.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarControlCenter.qml",
-      "status": "R084"
+      "disposition": "excluded: Upstream's own popup stack. Ryoku keeps the notification server and the popup column; the hakuspace-notification contribution draws each banner with upstream's NotificationCard.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/NotificationPopupFlare.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/NotificationPopupFlare.qml",
+      "status": "M"
     },
     {
       "components": [
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/ControlSlider.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlSlider.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarControlSlider.qml",
-      "status": "R100"
+      "local": "qml/hakuspace/components/RoundedScreen.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/RoundedScreen.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/RoundedScreen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/Taskbar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/Taskbar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/Taskbar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/TopBar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/TopBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/TopBar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/WindowNavigatorOverlay.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/WindowNavigatorOverlay.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/WindowNavigatorOverlay.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/WorkareaTooltipHost.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/WorkareaTooltipHost.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/WorkareaTooltipHost.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/appbar/AppBarContent.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarContent.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarContent.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/appbar/AppBarTooltip.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarTooltip.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarTooltip.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/bar/LeftStatusModules.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/bar/LeftStatusModules.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/bar/LeftStatusModules.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/bar/StatusModules.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/bar/StatusModules.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/bar/StatusModules.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/bar/TrayMenuController.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/bar/TrayMenuController.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/bar/TrayMenuController.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/base/FlarePanelWindow.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/base/FlarePanelWindow.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/base/FlarePanelWindow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/base/FloatingTooltip.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/base/FloatingTooltip.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/base/FloatingTooltip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/base/TooltipLayer.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/base/TooltipLayer.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/base/TooltipLayer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardFlareSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardFlareSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardFlareSurface.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardTooltipLayer.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardTooltipLayer.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardTooltipLayer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dock/DockFlareSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dock/DockFlareSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dock/DockFlareSurface.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/editor/EditorToolButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/editor/EditorToolButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/editor/EditorToolButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/flare/FlareGeometry.js",
+      "new": "src/home/.config/quickshell/hakuspace/components/flare/FlareGeometry.js",
+      "old": "src/home/.config/quickshell/hakuspace/components/flare/FlareGeometry.js",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/flare/FlareSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/flare/FlareSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/flare/FlareSurface.qml",
+      "status": "M"
     },
     {
       "components": [
@@ -157,47 +503,37 @@
       "disposition": "merged; local changes preserved",
       "local": "qml/hakuspace/components/hakumenu/ControlTooltip.qml",
       "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlTooltip.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarControlTooltip.qml",
-      "status": "R100"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/HakuMenuAttachedFlare.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuAttachedFlare.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuAttachedFlare.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlTooltip.qml",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/HakuMenuContent.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuContent.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuContent.qml",
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/GeneralSettingsPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/GeneralSettingsPage.qml",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/HakuMenuGeometry.js",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuGeometry.js",
-      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuGeometry.js",
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/PowerSessionSettingsPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/PowerSessionSettingsPage.qml",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SessionSettingsPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SessionSettingsPage.qml",
       "status": "M"
     },
     {
@@ -205,9 +541,79 @@
         "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/settings/HakuMenuAnimationPreview.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/settings/HakuMenuAnimationPreview.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/settings/HakuMenuAnimationPreview.qml",
+      "local": "qml/hakuspace/components/settings/SettingsTooltip.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTooltip.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTooltip.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/WallpaperSettingsPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/WallpaperSettingsPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/settings/WindowManagementCard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/WindowManagementCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/WindowManagementCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarFlareSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarFlareSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarFlareSurface.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Wallpaper folder, video and cache settings now live with Ryogami and the item's Hub settings page.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperSettingsPopover.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperSettingsPopover.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/config/Defaults.js",
+      "new": "src/home/.config/quickshell/hakuspace/config/Defaults.js",
+      "old": "src/home/.config/quickshell/hakuspace/config/Defaults.js",
       "status": "M"
     },
     {
@@ -232,12 +638,76 @@
     },
     {
       "components": [
-        "shared"
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/Cava.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/Cava.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/Cava.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock",
+        "services"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/config/UiCatalog.js",
-      "new": "src/home/.config/quickshell/hakuspace/config/UiCatalog.js",
-      "old": "src/home/.config/quickshell/hakuspace/config/UiCatalog.js",
+      "local": "qml/hakuspace/services/DockAppModel.js",
+      "new": "src/home/.config/quickshell/hakuspace/services/DockAppModel.js",
+      "old": "src/home/.config/quickshell/hakuspace/services/DockAppModel.js",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock",
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/DockApps.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "conflict",
+      "local": "qml/hakuspace/services/HyprlandWindowActions.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/HyprlandWindowActions.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/HyprlandWindowActions.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/services/ScreenGeometry.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/ScreenGeometry.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/ScreenGeometry.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings",
+        "services"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/services/SettingsStore.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/SettingsStore.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings",
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/ShellSettingsStore.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml",
       "status": "M"
     },
     {
@@ -254,11 +724,82 @@
       "components": [
         "services"
       ],
-      "disposition": "conflict",
-      "local": "qml/hakuspace/services/UiState.qml",
-      "new": "src/home/.config/quickshell/hakuspace/services/UiState.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/UiState.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/services/TooltipManager.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/TooltipManager.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/TooltipManager.qml",
       "status": "M"
+    },
+    {
+      "components": [
+        "settings",
+        "services"
+      ],
+      "disposition": "conflict",
+      "local": "qml/hakuspace/services/WindowModeSettings.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/WindowModeSettings.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/WindowModeSettings.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/WindowNavigator.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/services/WindowNavigatorModel.js",
+      "new": "src/home/.config/quickshell/hakuspace/services/WindowNavigatorModel.js",
+      "old": "src/home/.config/quickshell/hakuspace/services/WindowNavigatorModel.js",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/qmldir",
+      "new": "src/home/.config/quickshell/hakuspace/services/qmldir",
+      "old": "src/home/.config/quickshell/hakuspace/services/qmldir",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku hosts each part from its own entry (qml/components/bar/hakuspace and qml/components/<kind>/<id>, with the floating utilities in qml/components/shared/Utilities.qml), so the upstream ShellRoot and its per-screen surface list are not loaded.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/shell.qml",
+      "old": "src/home/.config/quickshell/hakuspace/shell.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "tests/hikai/leftbar/harness/leftbar.qml",
+      "old": "tests/hikai/leftbar/harness/leftbar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "tests/test_hyprland_mode.py",
+      "old": "tests/test_hyprland_mode.py",
+      "status": "A"
     },
     {
       "components": [
@@ -266,9 +807,19 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "tests/test_settings_visual.py",
-      "old": "tests/test_settings_visual.py",
+      "new": "tests/test_settings_protocol.py",
+      "old": "tests/test_settings_protocol.py",
       "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/hakumenu/ControlCenter.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
+      "status": "A"
     }
   ],
   "conflicts": [
@@ -306,10 +857,544 @@
       "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
       "reason": "overlapping upstream and local edits",
       "target": "qml/hakuspace/components/sidebar/SidebarControlCenter.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/services/HyprlandWindowActions.qml",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/hakuspace\", \"check\": \"compositor\", \"file\": \"qml/hakuspace/services/HyprlandWindowActions.qml\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/hakuspace/services/HyprlandWindowActions.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/services/WindowModeSettings.qml",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/hakuspace\", \"check\": \"compositor\", \"file\": \"qml/hakuspace/services/WindowModeSettings.qml\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/hakuspace/services/WindowModeSettings.qml"
     }
   ],
   "disabled": false,
   "keybindingChanges": [
+    {
+      "added": [
+        {
+          "chord": "SUPER+Q",
+          "definition": "hl.bind(mainMod .. \" + Q\", hl.dsp.exec_cmd(\"kitty\"))",
+          "id": "0b5820ff396816b8",
+          "line": 17,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+C",
+          "definition": "hl.bind(mainMod .. \" + C\", hl.dsp.window.close())",
+          "id": "746388d35d7d8d5c",
+          "line": 18,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+E",
+          "definition": "hl.bind(mainMod .. \" + E\", hl.dsp.exec_cmd(\"xdg-open $HOME\"))",
+          "id": "dd222aeecec9d237",
+          "line": 19,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SPACE",
+          "definition": "hl.bind(mainMod .. \" + Space\", hl.dsp.exec_cmd(\"$HOME/.local/bin/launcher.sh drun\"))",
+          "id": "54d98bc9f17e4506",
+          "line": 20,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+B",
+          "definition": "hl.bind(mainMod .. \" + B\", hl.dsp.exec_cmd(\"$HOME/.local/bin/open_browser.sh\"))",
+          "id": "40afb01d7ea98eef",
+          "line": 21,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SLASH",
+          "definition": "hl.bind(mainMod .. \" + SLASH\", hl.dsp.exec_cmd(\"$HOME/.local/bin/launcher.sh emoji\"))",
+          "id": "942fa597d23a770f",
+          "line": 22,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+R",
+          "definition": "hl.bind(mainMod .. \" + R\", hl.dsp.exec_cmd(\"$HOME/.local/bin/temp_note.sh\"))",
+          "id": "413e8ac7cb32f0af",
+          "line": 23,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+I",
+          "definition": "hl.bind(mainMod .. \" + I\", hl.dsp.exec_cmd(\"$HOME/.local/bin/settings_manager.sh\"))",
+          "id": "88222d1185d5d551",
+          "line": 24,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+N",
+          "definition": "hl.bind(mainMod .. \" + N\", hl.dsp.exec_cmd(\"$HOME/.local/bin/notif.sh toggle\"))",
+          "id": "89eb83008b93036b",
+          "line": 25,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+CTRL+SHIFT+ESCAPE",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + CTRL + ESCAPE\", hl.dsp.exec_cmd(\"$HOME/.local/bin/haku_backend.sh --recover-if-hikai\"),",
+          "id": "171fd61a4fcf5167",
+          "line": 26,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+V",
+          "definition": "hl.bind(mainMod .. \" + V\",    hl.dsp.exec_cmd(\"$HOME/.local/bin/clipboard_menu.sh\"))",
+          "id": "d2f889f262ac35e3",
+          "line": 29,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+V",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + V\", hl.dsp.exec_cmd(\"$HOME/.local/bin/clipboard_menu.sh --wipe\"))",
+          "id": "5c1aeb3bd6fb950c",
+          "line": 30,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+K",
+          "definition": "hl.bind(mainMod .. \" + K\",         hl.dsp.exec_cmd(\"$HOME/.local/bin/display_share.sh\"))",
+          "id": "a1d1f83ac4da4f4c",
+          "line": 31,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+O",
+          "definition": "hl.bind(mainMod .. \" + O\",         hl.dsp.exec_cmd(\"$HOME/.local/bin/record.sh\"))",
+          "id": "9a1d004810e5c299",
+          "line": 32,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+O",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + O\", hl.dsp.exec_cmd(\"$HOME/.local/bin/record.sh --select\"))",
+          "id": "496e1422aaeb8d68",
+          "line": 33,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+TAB",
+          "definition": "hl.bind(mainMod .. \" + TAB\",   hl.dsp.exec_cmd(\"$HOME/.local/bin/hakumenu.sh\"))",
+          "id": "2b7a663bc8171a0f",
+          "line": 34,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+GRAVE",
+          "definition": "hl.bind(mainMod .. \" + GRAVE\", hl.dsp.exec_cmd(\"$HOME/.local/bin/navigation.sh toggle\"))",
+          "id": "cbbaaa3c1c8032bb",
+          "line": 35,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+Y",
+          "definition": "hl.bind(mainMod .. \" + Y\",     hl.dsp.exec_cmd(\"$HOME/.local/bin/wallpaper_select.sh --simple\"))",
+          "id": "3064021085b754c9",
+          "line": 36,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+Y",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + Y\", hl.dsp.exec_cmd(\"$HOME/.local/bin/wallpaper_select.sh --shell\"))",
+          "id": "56464e1889c6733e",
+          "line": 37,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+E",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + E\", hl.dsp.exec_cmd(\"$HOME/.local/bin/exit.sh\"))",
+          "id": "9459745ad4e2c83b",
+          "line": 38,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+Q",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + Q\", hl.dsp.exec_cmd(\"$HOME/.local/bin/shutdown.sh\"))",
+          "id": "b5ab024e914dc6d3",
+          "line": 39,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+T",
+          "definition": "hl.bind(mainMod .. \" + T\",     hl.dsp.exec_cmd(\"$HOME/.local/bin/cava_manager.sh\"))",
+          "id": "46d74d67426f1cd3",
+          "line": 41,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+T",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + T\", hl.dsp.exec_cmd(\"$HOME/.local/bin/cava_manager.sh --position\"))",
+          "id": "822a3ba56ce75b38",
+          "line": 42,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+P",
+          "definition": "hl.bind(mainMod .. \" + P\", hl.dsp.exec_cmd(\"$HOME/.local/bin/screenshot.sh\"))",
+          "id": "fe765120517704e8",
+          "line": 43,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+P",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + P\", hl.dsp.exec_cmd(\"$HOME/.local/bin/screenshot.sh --fullscreen\"))",
+          "id": "8a5978425121aefa",
+          "line": 44,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+Z",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + Z\", hl.dsp.exec_cmd(\"$HOME/.local/bin/statusbar_manager.sh --cycle\"))",
+          "id": "6a23f143d16a1e1d",
+          "line": 46,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+Z",
+          "definition": "hl.bind(mainMod .. \" + Z\", hl.dsp.exec_cmd(\"$HOME/.local/bin/taskbar_manager.sh --toggle\"))",
+          "id": "ac4d2642e6d0e634",
+          "line": 47,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+CTRL+Z",
+          "definition": "hl.bind(mainMod .. \" + CTRL + Z\", hl.dsp.exec_cmd(\"$HOME/.local/bin/statusbar_manager.sh --toggle\"))",
+          "id": "42ecb49f7afeeeba",
+          "line": 48,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "ALT+TAB",
+          "definition": "hl.bind(\"ALT + TAB\", function() windowNavigator(\"next\") end)",
+          "id": "b2553839aee84a87",
+          "line": 67,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "ALT+SHIFT+TAB",
+          "definition": "hl.bind(\"ALT + SHIFT + TAB\", function() windowNavigator(\"previous\") end)",
+          "id": "20d3125fe27a5745",
+          "line": 68,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "ALT+ALT_L",
+          "definition": "hl.bind(\"ALT + ALT_L\", function() windowNavigator(\"commit\") end, { release = true, transparent = true, ignore_mods = true, non_consuming = true })",
+          "id": "d25dbe9ce67558be",
+          "line": 70,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "ALT+ALT_R",
+          "definition": "hl.bind(\"ALT + ALT_R\", function() windowNavigator(\"commit\") end, { release = true, transparent = true, ignore_mods = true, non_consuming = true })",
+          "id": "64588f1c4fdc6d32",
+          "line": 71,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+W",
+          "definition": "hl.bind(mainMod .. \" + W\", hl.dsp.window.float({ action = \"toggle\" }))",
+          "id": "59c49d20968f2f5e",
+          "line": 74,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+F",
+          "definition": "hl.bind(mainMod .. \" + F\", hl.dsp.window.fullscreen({ mode = \"maximized\", action = \"toggle\" }))",
+          "id": "f543095ada9f61e8",
+          "line": 75,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+F",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + F\", hl.dsp.window.fullscreen({ mode = \"fullscreen\", action = \"toggle\" }))",
+          "id": "3d1b27541626b5e1",
+          "line": 76,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+D",
+          "definition": "hl.bind(mainMod .. \" + D\", hl.dsp.layout(\"colresize +0.1\"))",
+          "id": "40eef5e85669a79d",
+          "line": 79,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+D",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + D\", hl.dsp.layout(\"colresize -0.1\"))",
+          "id": "c5f9797d6214cec9",
+          "line": 80,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+A",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + A\", hl.dsp.layout(\"swapcol l\"))",
+          "id": "8ae5765ace5bf696",
+          "line": 82,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+LEFT",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + left\", hl.dsp.layout(\"swapcol l\"))",
+          "id": "9a06fa4c20b39777",
+          "line": 83,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+S",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + S\", hl.dsp.layout(\"swapcol r\"))",
+          "id": "f23b64ed7bbc7991",
+          "line": 84,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+RIGHT",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + right\", hl.dsp.layout(\"swapcol r\"))",
+          "id": "c2eb99a66b7c0c97",
+          "line": 85,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+Z",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + Z\", hl.dsp.layout(\"consume\"))",
+          "id": "4c8246dd434a4fc2",
+          "line": 86,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+LEFT",
+          "definition": "hl.bind(mainMod .. \" + left\",  hl.dsp.focus({ direction = \"left\" }))",
+          "id": "26ab518f1e145681",
+          "line": 89,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+RIGHT",
+          "definition": "hl.bind(mainMod .. \" + right\", hl.dsp.focus({ direction = \"right\" }))",
+          "id": "4b1a7c68764469a7",
+          "line": 90,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+UP",
+          "definition": "hl.bind(mainMod .. \" + up\",    hl.dsp.focus({ direction = \"up\" }))",
+          "id": "2fc618942c25901c",
+          "line": 91,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+DOWN",
+          "definition": "hl.bind(mainMod .. \" + down\",  hl.dsp.focus({ direction = \"down\" }))",
+          "id": "66b119004d0128f6",
+          "line": 92,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+A",
+          "definition": "hl.bind(mainMod .. \" + A\",     hl.dsp.focus({ direction = \"left\" }))",
+          "id": "ac5c47b5d78f5f33",
+          "line": 94,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+S",
+          "definition": "hl.bind(mainMod .. \" + S\",     hl.dsp.focus({ direction = \"right\" }))",
+          "id": "07d63466bba551cc",
+          "line": 95,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER",
+          "definition": "hl.bind(mainMod .. \" + \" .. key,             hl.dsp.focus({ workspace = i}))",
+          "id": "bad0ea48464dbc19",
+          "line": 101,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + \" .. key,     hl.dsp.window.move({ workspace = i }))",
+          "id": "f9699102e8e3ea47",
+          "line": 102,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+X",
+          "definition": "hl.bind(mainMod .. \" + X\",             hl.dsp.workspace.toggle_special(\"magic\"))",
+          "id": "a05d389e73f10397",
+          "line": 106,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+GRAVE",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + GRAVE\", hl.dsp.window.move({ workspace = \"special:magic\" }))",
+          "id": "822f346971faaebb",
+          "line": 107,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MOUSE_DOWN",
+          "definition": "hl.bind(mainMod .. \" + mouse_down\", hl.dsp.focus({ workspace = \"r+1\" }))",
+          "id": "343228906246eae1",
+          "line": 110,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MOUSE_UP",
+          "definition": "hl.bind(mainMod .. \" + mouse_up\",   hl.dsp.focus({ workspace = \"r-1\" }))",
+          "id": "b91456c2a5b0f024",
+          "line": 111,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MOUSE:272",
+          "definition": "hl.bind(mainMod .. \" + mouse:272\", hl.dsp.window.drag(),   { mouse = true })",
+          "id": "a74d4875f5cf1498",
+          "line": 114,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MOUSE:273",
+          "definition": "hl.bind(mainMod .. \" + mouse:273\", hl.dsp.window.resize(), { mouse = true })",
+          "id": "a03ac5abb02a984c",
+          "line": 115,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIORAISEVOLUME",
+          "definition": "hl.bind(\"XF86AudioRaiseVolume\", hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-up\"),       { locked = true, repeating = true })",
+          "id": "384302ef11bb5f2f",
+          "line": 118,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOLOWERVOLUME",
+          "definition": "hl.bind(\"XF86AudioLowerVolume\", hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-down\"),     { locked = true, repeating = true })",
+          "id": "0e3b8928bdcaa38e",
+          "line": 119,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOMUTE",
+          "definition": "hl.bind(\"XF86AudioMute\",        hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-mute\"),     { locked = true, repeating = true })",
+          "id": "49bbcb0db420debb",
+          "line": 120,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOMICMUTE",
+          "definition": "hl.bind(\"XF86AudioMicMute\",     hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh mic-mute\"),        { locked = true, repeating = true })",
+          "id": "a6a34945161e2694",
+          "line": 121,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSUP",
+          "definition": "hl.bind(\"XF86MonBrightnessUp\",  hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh brightness-up\"),   { locked = true, repeating = true })",
+          "id": "4d9cdff7201c885c",
+          "line": 122,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86MONBRIGHTNESSDOWN",
+          "definition": "hl.bind(\"XF86MonBrightnessDown\",hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh brightness-down\"), { locked = true, repeating = true })",
+          "id": "f268118a9aa1bde9",
+          "line": 123,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIONEXT",
+          "definition": "hl.bind(\"XF86AudioNext\",  hl.dsp.exec_cmd(\"playerctl next\"),       { locked = true })",
+          "id": "9a3e1741cf68bf27",
+          "line": 126,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOPAUSE",
+          "definition": "hl.bind(\"XF86AudioPause\", hl.dsp.exec_cmd(\"playerctl play-pause\"), { locked = true })",
+          "id": "dad782a29e3951bf",
+          "line": 127,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOPLAY",
+          "definition": "hl.bind(\"XF86AudioPlay\",  hl.dsp.exec_cmd(\"playerctl play-pause\"), { locked = true })",
+          "id": "114b970ed5fc2ba3",
+          "line": 128,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "XF86AUDIOPREV",
+          "definition": "hl.bind(\"XF86AudioPrev\",  hl.dsp.exec_cmd(\"playerctl previous\"),   { locked = true })",
+          "id": "8e8b810e90e87758",
+          "line": 129,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+F1",
+          "definition": "hl.bind(mainMod .. \" + F1\", function ()",
+          "id": "345e80706a2131b8",
+          "line": 133,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+L",
+          "definition": "hl.bind(mainMod .. \" + L\", function ()",
+          "id": "9ec65258814c06fc",
+          "line": 152,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+U",
+          "definition": "hl.bind(mainMod .. \" + U\", zoom)",
+          "id": "1698785701072407",
+          "line": 203,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+EQUAL",
+          "definition": "hl.bind(mainMod .. \" + equal\", function() zoom(0.5) end)",
+          "id": "8ae706bf9f8421e6",
+          "line": 204,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MINUS",
+          "definition": "hl.bind(mainMod .. \" + minus\", function() zoom(-0.5) end)",
+          "id": "61031d96f728f776",
+          "line": 205,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+MOUSE:274",
+          "definition": "hl.bind(mainMod .. \" + mouse:274\", function() zoom(-0.5) end)",
+          "id": "998d2ef17a8e73bc",
+          "line": 206,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        },
+        {
+          "chord": "SUPER+SHIFT+MOUSE:274",
+          "definition": "hl.bind(mainMod .. \" + SHIFT + mouse:274\", function() zoom(0.5) end)",
+          "id": "96fe9144e9db5ca4",
+          "line": 207,
+          "source": "src/home/.config/hypr/config/keybinding.lua"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config.",
+      "local": null,
+      "new": "src/home/.config/hypr/config/keybinding.lua",
+      "old": "src/home/.config/hypr/config/keybinding.lua",
+      "removed": [],
+      "status": "M"
+    },
     {
       "added": [],
       "components": [
@@ -328,9 +1413,21 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/services/WindowNavigator.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
       "removed": [],
       "status": "M"
     }
@@ -383,45 +1480,104 @@
     }
   ],
   "new": [],
-  "previous": "1376199a7aa4dd641533b3344a33e61b59570e3d",
+  "previous": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
   "repository": "hakuimaku/hakuspace",
   "schema": 2,
   "todo": [],
   "upstreamCommits": [
     {
       "author": "hakuimaku",
-      "sha": "f7ed9d273fdcbf289b5b1563812f095e5a056797",
-      "subject": "feat(hakumenu): move sidebar controls into the Hub tab",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/f7ed9d273fdcbf289b5b1563812f095e5a056797"
+      "sha": "728fb7cce1ede25c81090f58da6f33747efc5d8d",
+      "subject": "hikai: add workarea edge border and shadow for frame and flare surfaces",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/728fb7cce1ede25c81090f58da6f33747efc5d8d"
     },
     {
       "author": "hakuimaku",
-      "sha": "fc307d2cefe65a4381873618061ae52fb7a48ab3",
-      "subject": "core(record): include source labels, ports, and default state in json",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/fc307d2cefe65a4381873618061ae52fb7a48ab3"
+      "sha": "fd8613c6ef6c6f18d96711d3ec28a362d7fd70ba",
+      "subject": "hikai: replace flare MultiEffect shadows with zero-FBO vector strokes",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/fd8613c6ef6c6f18d96711d3ec28a362d7fd70ba"
     },
     {
       "author": "hakuimaku",
-      "sha": "df6a946e14d742da8072f23e2c2bb6bfa10de4a6",
-      "subject": "hikai(record): display human-readable microphone labels and default state",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/df6a946e14d742da8072f23e2c2bb6bfa10de4a6"
+      "sha": "64292ac9dc1b015e77e9a72c8e7ee1450861724b",
+      "subject": "hikai: reduce idle surface footprint and standardize tooltip policy",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/64292ac9dc1b015e77e9a72c8e7ee1450861724b"
     },
     {
       "author": "hakuimaku",
-      "sha": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
-      "subject": "feat(session): unify autostart across compositors",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/9b48bbc767065fc08e6eb969f078cbb73e1c2f8d"
+      "sha": "20e1e66572dfdf95bd0f12d23b545daea411ac4a",
+      "subject": "feat(hyprland): add opt-in floating window mode",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/20e1e66572dfdf95bd0f12d23b545daea411ac4a"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "47ad4b2ab227263ba3b0c8786449d271880ee9de",
+      "subject": "hikai(theme): add window titlebar button color tokens",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/47ad4b2ab227263ba3b0c8786449d271880ee9de"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "519b35c8238fbd621a52486242dea38315b20bc5",
+      "subject": "core(hyprland): refine floating mode titlebar, snap, maximize, and geometry",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/519b35c8238fbd621a52486242dea38315b20bc5"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "227a845996b34147ff57bdc1f43cc09fee49730e",
+      "subject": "hikai(settings): remove routine autosave status messages",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/227a845996b34147ff57bdc1f43cc09fee49730e"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "217d28fe054c097533b8cf7a54fa1eb1d62ac872",
+      "subject": "hikai(dock): expand dockbar full width on maximized windows",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/217d28fe054c097533b8cf7a54fa1eb1d62ac872"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "d62edd60c954ae4d5af1f3d0dd2000d20b2cc495",
+      "subject": "hikai(leftbar): align side flares and modules to bottom inset",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/d62edd60c954ae4d5af1f3d0dd2000d20b2cc495"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "b10afa4a034b98d5301a8d3565c8997b32d6048b",
+      "subject": "hikai(navigator): speed up alt-tab focus and activation",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/b10afa4a034b98d5301a8d3565c8997b32d6048b"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "5df8a2f7dc9ec10a25b76478ae51618a155117f2",
+      "subject": "hyprland: cache shell backend in window navigator keybind",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/5df8a2f7dc9ec10a25b76478ae51618a155117f2"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "c88bba4618206aa9de98b8ceaead81c9c59b9a08",
+      "subject": "core(hyprland): add floating mode policy and titlebar unit tests",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/c88bba4618206aa9de98b8ceaead81c9c59b9a08"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "ac92aef823f1e54854f447a4b00846f973a2926d",
+      "subject": "hikai(settings): update preference schema version in protocol test",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/ac92aef823f1e54854f447a4b00846f973a2926d"
     }
   ],
   "upstreams": [
     {
-      "accepted": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
-      "candidate": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
-      "previous": "1376199a7aa4dd641533b3344a33e61b59570e3d",
+      "accepted": "ac92aef823f1e54854f447a4b00846f973a2926d",
+      "candidate": "ac92aef823f1e54854f447a4b00846f973a2926d",
+      "previous": "9b48bbc767065fc08e6eb969f078cbb73e1c2f8d",
       "repo": "hakuimaku/hakuspace"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/Theme.qml: src/home/.config/quickshell/hakuspace/services/Theme.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)"
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/Cava.qml: src/home/.config/quickshell/hakuspace/services/Cava.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/DockApps.qml: src/home/.config/quickshell/hakuspace/services/DockApps.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/ShellSettingsStore.qml: src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/Theme.qml: src/home/.config/quickshell/hakuspace/services/Theme.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/WindowNavigator.qml: src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/qmldir: src/home/.config/quickshell/hakuspace/services/qmldir (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)"
   ]
 }

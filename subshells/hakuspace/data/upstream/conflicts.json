@@ -34,6 +34,16 @@
       "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
       "reason": "overlapping upstream and local edits",
       "target": "qml/hakuspace/components/sidebar/SidebarControlCenter.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/services/HyprlandWindowActions.qml",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/hakuspace\", \"check\": \"compositor\", \"file\": \"qml/hakuspace/services/HyprlandWindowActions.qml\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/hakuspace/services/HyprlandWindowActions.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/services/WindowModeSettings.qml",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/hakuspace\", \"check\": \"compositor\", \"file\": \"qml/hakuspace/services/WindowModeSettings.qml\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/hakuspace/services/WindowModeSettings.qml"
     }
   ],
   "schema": 1
