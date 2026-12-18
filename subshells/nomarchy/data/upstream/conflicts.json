@@ -129,6 +129,11 @@
       "path": "shell/plugins/panels/audio/Panel.qml",
       "reason": "overlapping upstream and local edits",
       "target": "qml/plugins/panels/audio/Panel.qml"
+    },
+    {
+      "path": "shell/plugins/agents/README.md",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/plugins/agents/README.md"
     }
   ],
   "schema": 1

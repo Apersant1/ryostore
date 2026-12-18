@@ -695,9 +695,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/Commons/Util.qml
 
 
-### shell/plugins/agents/Panel.qml
-
-
 ### shell/plugins/bar/Bar.qml
 
 
@@ -734,11 +731,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/plugins/panels/bluetooth/Panel.qml
 
 
-### shell/plugins/panels/elsewhen/Model.js
-
-- L973 `+ &quot;&amp;latitude=&quot; + points.map(function(p) { return p.lat }).join(&quot;,&quot;)`; keys: dynamic (6cf39c8047e3314e)
-- L974 `+ &quot;&amp;longitude=&quot; + points.map(function(p) { return p.lon }).join(&quot;,&quot;)`; keys: dynamic (06065b26163a82b4)
-
 ### shell/plugins/panels/elsewhen/Panel.qml
 
 
@@ -753,10 +745,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### shell/services/PluginRegistry.qml
 
-
-### shell/shell.qml
-
-- L1917 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
 
 ### default/hypr/bindings/utilities.lua
 
@@ -828,11 +816,23 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L153 `o.bind(&quot;SUPER + CTRL + ALT + Z&quot;, &quot;Reset zoom&quot;, function()`; keys: SUPER+CTRL+ALT+Z (2a1c201a241b093b)
 - L157 `o.bind(&quot;SUPER + CTRL + L&quot;, &quot;Lock system&quot;, &quot;omarchy-system-lock&quot;)`; keys: SUPER+CTRL+L (a8061b2ee9ae664a)
 
-### shell/plugins/notifications/Service.qml
-
-
 ### shell/plugins/panels/audio/Panel.qml
 
 
+### shell/plugins/agents/Panel.qml
+
+
+### shell/plugins/notifications/Service.qml
+
+
+### shell/plugins/panels/elsewhen/Model.js
+
+- L970 `+ &quot;&amp;latitude=&quot; + points.map(function(p) { return p.lat }).join(&quot;,&quot;)`; keys: dynamic (6cf39c8047e3314e)
+- L971 `+ &quot;&amp;longitude=&quot; + points.map(function(p) { return p.lon }).join(&quot;,&quot;)`; keys: dynamic (06065b26163a82b4)
+
 ### shell/plugins/panels/tailscale/Panel.qml
 
+
+### shell/shell.qml
+
+- L1918 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)

@@ -4523,11 +4523,6 @@
     },
     {
       "inventory": [],
-      "path": "shell/plugins/agents/Panel.qml",
-      "sha256": "471867f521bec7d08cc58058c4c92b4b6e901fc12a2d6f29209a4840c86604c6"
-    },
-    {
-      "inventory": [],
       "path": "shell/plugins/bar/Bar.qml",
       "sha256": "dadbd0c47eee29057df841a28fc12046b734d1cfe9bf7031c9e38ca88e7437b9"
     },
@@ -4684,26 +4679,6 @@
       "sha256": "afe356faf03126e86d5792eab6fa648d0dc11d49c56574c0be3123ee4b9d85e5"
     },
     {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "+ \"&latitude=\" + points.map(function(p) { return p.lat }).join(\",\")",
-          "id": "6cf39c8047e3314e",
-          "line": 973,
-          "source": "shell/plugins/panels/elsewhen/Model.js"
-        },
-        {
-          "chord": "",
-          "definition": "+ \"&longitude=\" + points.map(function(p) { return p.lon }).join(\",\")",
-          "id": "06065b26163a82b4",
-          "line": 974,
-          "source": "shell/plugins/panels/elsewhen/Model.js"
-        }
-      ],
-      "path": "shell/plugins/panels/elsewhen/Model.js",
-      "sha256": "713fa204c722b009f6ef6333c0d926e3021b29d9ff6bbb31392fd42878e92f92"
-    },
-    {
       "inventory": [],
       "path": "shell/plugins/panels/elsewhen/Panel.qml",
       "sha256": "f0f5fff116cb4cc144971afa50c84901e97c67896109705e56d2d53bc1eec94d"
@@ -4727,20 +4702,6 @@
       "inventory": [],
       "path": "shell/services/PluginRegistry.qml",
       "sha256": "cd6449f4bd5410ad4d786a5462f2c9c9dac5d0160e40b59c3d4954387262988e"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "GlobalShortcut {",
-          "id": "794b25910b67a28a",
-          "line": 1917,
-          "name": "modelData.name",
-          "source": "shell/shell.qml"
-        }
-      ],
-      "path": "shell/shell.qml",
-      "sha256": "19ed0593867632ee52767c24de163d024f4093eb66ac33232157e373f253b82c"
     },
     {
       "inventory": [
@@ -5219,18 +5180,57 @@
     },
     {
       "inventory": [],
-      "path": "shell/plugins/notifications/Service.qml",
-      "sha256": "24c50779add3170839d33893463c7794203b2fb1748c887fc9faf2f11d84231c"
-    },
-    {
-      "inventory": [],
       "path": "shell/plugins/panels/audio/Panel.qml",
       "sha256": "f3d92e579842961be381d3467df20c9281fb691aec9df4a1c99e8d8f132b3a05"
     },
     {
       "inventory": [],
+      "path": "shell/plugins/agents/Panel.qml",
+      "sha256": "52771076440f9e41f5e0caae34aa44be30acd93a57f78fbb0e33c619f4bb5076"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/notifications/Service.qml",
+      "sha256": "ad62ac4369cdbe5c404ab7d205bc789baf142c3d44da5c61675a0afcdc14d185"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "+ \"&latitude=\" + points.map(function(p) { return p.lat }).join(\",\")",
+          "id": "6cf39c8047e3314e",
+          "line": 970,
+          "source": "shell/plugins/panels/elsewhen/Model.js"
+        },
+        {
+          "chord": "",
+          "definition": "+ \"&longitude=\" + points.map(function(p) { return p.lon }).join(\",\")",
+          "id": "06065b26163a82b4",
+          "line": 971,
+          "source": "shell/plugins/panels/elsewhen/Model.js"
+        }
+      ],
+      "path": "shell/plugins/panels/elsewhen/Model.js",
+      "sha256": "58daf3700f388c9fe9c7c6c3c22769ff00d40a6ebe12615e85de601dc80c4467"
+    },
+    {
+      "inventory": [],
       "path": "shell/plugins/panels/tailscale/Panel.qml",
-      "sha256": "03dc98826a4682770b534d5fd5ae6b057bdf10ca4bcdef403e0b16bd1633fe49"
+      "sha256": "e7bca26278f57b6e9c09133b81601aaf485f7016585bdd5b5e5827deea229513"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "794b25910b67a28a",
+          "line": 1918,
+          "name": "modelData.name",
+          "source": "shell/shell.qml"
+        }
+      ],
+      "path": "shell/shell.qml",
+      "sha256": "d13f15000ad667efca06a6b48c1ad4d8dbe6176e4250023004bbeb4add66a624"
     }
   ]
 }
