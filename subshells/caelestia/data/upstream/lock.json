@@ -201,11 +201,11 @@
       "upstream": "caelestia-dots/shell"
     },
     "data/source/plugin/Config/utilitiesconfig.hpp": {
-      "blob": "4b09b17ccba28f42ecf2435eb54ae1d36c08aec8",
+      "blob": "d580b92a09fb42960bcca1fbbf8bf607899fc68a",
       "path": "plugin/src/Caelestia/Config/utilitiesconfig.hpp",
-      "sha256": "6c829f348557977f7f44cd5e033b8d70477e4390edf8932047544f79752fd344",
-      "since": "18e5e002c5504e32842fa5d7e0af997f24a8779e",
-      "transformed": "6c829f348557977f7f44cd5e033b8d70477e4390edf8932047544f79752fd344",
+      "sha256": "3f4beebfefb016700f58b1bce6e284d25741ca32c5112c92dbae395fea5f482d",
+      "since": "39fab9b5c7d8d8e3544af9396e4936eaea29ce45",
+      "transformed": "3f4beebfefb016700f58b1bce6e284d25741ca32c5112c92dbae395fea5f482d",
       "upstream": "caelestia-dots/shell"
     },
     "data/source/schemes/caelestia/default/dark.txt": {

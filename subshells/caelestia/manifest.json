@@ -686,8 +686,8 @@
       "destination": "data/source/plugin/Config/utilitiesconfig.hpp",
       "install": true,
       "mode": "0644",
-      "sha256": "6c829f348557977f7f44cd5e033b8d70477e4390edf8932047544f79752fd344",
-      "size": 3329,
+      "sha256": "3f4beebfefb016700f58b1bce6e284d25741ca32c5112c92dbae395fea5f482d",
+      "size": 3351,
       "source": "data/source/plugin/Config/utilitiesconfig.hpp"
     },
     {
@@ -926,8 +926,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "38bb79f1993579be7715706142d3213c80c1080d2759701cb398977eda172159",
-      "size": 2951,
+      "sha256": "82db24537f1486549bf40fbe26bdb285c2cb8b35defd55f0da603f9cc4d3d2d4",
+      "size": 3024,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -942,8 +942,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "31d45a71f1e85305ab58d588500a1a73e0ebdbb7a714f647849e123093c3e1be",
-      "size": 2498,
+      "sha256": "a2c6e15d15989e32a2d6e2a7f9a2595a4e73ebe0e28dfa6fa43feac1f46388e7",
+      "size": 3310,
       "source": "data/upstream/credits.json"
     },
     {
@@ -958,7 +958,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "5cf405929f371a8f1442e45524fe855ce0c2c758916c1a8f1c7e915e98ae9a74",
+      "sha256": "83933a8fa7c19e21e53ef2b4c3dd572cc61205f4876cf0a1939bacc908aa6e4b",
       "size": 15234,
       "source": "data/upstream/integration.json"
     },
@@ -966,7 +966,7 @@
       "destination": "data/upstream/lock.json",
       "install": true,
       "mode": "0644",
-      "sha256": "2ee45edc900be442244feba0bcbc4feb6626a557b2d9cb852406a2b5d4850f06",
+      "sha256": "bf2e4ff295839a45e0dbf0aecb81bfb93b24b998de0b1b812c521397787a3c60",
       "size": 144916,
       "source": "data/upstream/lock.json"
     },
@@ -974,8 +974,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b4e2f5f09a3143a5ccc4f5834414337dfbdc3308dba71e2c2da65ce2d15449da",
-      "size": 5465,
+      "sha256": "3611ad784a0578654d03126a68cf1071b3afe9c2ab00cdad208b530ba263e439",
+      "size": 4510,
       "source": "data/upstream/report.json"
     },
     {
@@ -4809,7 +4809,7 @@
       ]
     },
     "desktop": {
-      "bytes": 6914302,
+      "bytes": 6914254,
       "files": [
         "data/KEYBINDINGS.md",
         "data/colorschemes/caelestia-catppuccin-frappe.json",

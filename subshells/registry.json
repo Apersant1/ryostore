@@ -186,7 +186,7 @@
       "downloadPaused": true,
       "id": "caelestia",
       "manifest": "manifest.json",
-      "manifestSha256": "24859fb83b8943b1bfc36f9b02b04e9485e68dd28691d8fbfcbe2790cf29b572",
+      "manifestSha256": "64ce1121e90f3ff6580ddd3c745e8c31476e92afab6cf5439a2fe70eedc153fd",
       "name": "Caelestia",
       "official": false,
       "origin": "upstream",
@@ -312,7 +312,7 @@
           "name": "Tokyonight"
         },
         "desktop": {
-          "bytes": 6914302,
+          "bytes": 6914254,
           "files": 581,
           "name": "Caelestia"
         },

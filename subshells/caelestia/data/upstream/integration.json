@@ -260,12 +260,12 @@
     {
       "branch": "main",
       "repo": "caelestia-dots/shell",
-      "revision": "e2548b68985bd4f5103e58b34c1eb519b9192842"
+      "revision": "39fab9b5c7d8d8e3544af9396e4936eaea29ce45"
     },
     {
       "branch": "main",
       "repo": "caelestia-dots/cli",
-      "revision": "567814da9271772869e4d19cc3c06f37e70566b5"
+      "revision": "86d44cad45a50c8bb210659d4aef75f36f7cf136"
     }
   ]
 }
