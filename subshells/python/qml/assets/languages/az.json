@@ -571,7 +571,10 @@
             "morph": "Dəyişən ifadəli formalar",
             "trace": "Hərəkətli impulslu bağlı düyünlər",
             "christmas": "Parlayan yeni il lampalarından girlyanda",
-            "christmas_2": "Aktiv iş sahəsində açılan bükülmüş hədiyyələr"
+            "christmas_2": "Aktiv iş sahəsində açılan bükülmüş hədiyyələr",
+            "pills": "Minimal həb göstəriciləri",
+            "numbers": "Nömrələnmiş indekslər",
+            "pacman": "Animasiyalı arkada nöqtələri"
           },
           "name": "İş sahələri"
         },
@@ -595,7 +598,11 @@
               "pill": "Kapsul",
               "christmas": "Milad"
             },
-            "christmas": "Bənövşəyarpaq və qar yağışı ilə bayram saatı"
+            "christmas": "Bənövşəyarpaq və qar yağışı ilə bayram saatı",
+            "classic": "Səliqəli üst-üstə düzülmüş saat və tarix",
+            "material": "Diaqonal qalın vurğu rəqəmləri",
+            "badge": "Kapsul formalı bölünmüş kartlar",
+            "pill": "Yığcam rəngli saat həbi"
           }
         },
         "info": "Video çəkilişi/vaxtölçən",
@@ -1031,6 +1038,10 @@
           "default": "Aktiv pəncərə başlığı ilə ulduz nişanı düyməsi",
           "prism": "Spektral parıltı və sınma dalğalı şüşə kapsul"
         }
+      },
+      "height": {
+        "title": "Panel hündürlüyü",
+        "desc": "Panelin hündürlüyünü faizlə təyin edin"
       }
     },
     "theme": {
@@ -1158,7 +1169,8 @@
           "classic": "Klassik",
           "grid": "Şəbəkə",
           "gallery": "Qalereya"
-        }
+        },
+        "none": "Divar kağızı seçilməyib"
       },
       "element_opacity": {
         "title": "Element şəffaflığı",
@@ -1296,7 +1308,8 @@
         "pink": "Çəhrayı",
         "flamingo": "Flaminqo",
         "rosewater": "Gül suyu"
-      }
+      },
+      "edit_title": "Fərdi mövzunu redaktə et"
     },
     "wellbeing": {
       "desktop": "İş masası",
@@ -1456,7 +1469,8 @@
         "shuffle": "Tətbiqləri qarışdır",
         "empty": "Tətbiq rəfinə heç bir tətbiq əlavə edilməyib",
         "enter_edit": "Düzəliş et",
-        "exit_edit": "Düzəliş rejimindən çıx"
+        "exit_edit": "Düzəliş rejimindən çıx",
+        "desc": "Dokda göstərilən tətbiqləri konfiqurasiya edin və təşkil edin"
       },
       "picker": {
         "search": "Tətbiq axtar...",
@@ -1744,7 +1758,11 @@
     "search_hint": "{provider} ilə axtarmaq üçün yazın",
     "tab_windows": "Pəncərələr",
     "placeholder_windows": "Açıq pəncərələrdə axtar...",
-    "window_workspace": "İş sahəsi {ws}"
+    "window_workspace": "İş sahəsi {ws}",
+    "calc_result": "Hesablama nəticəsi (köçürmək üçün Enter)",
+    "command_hint": "İcra etmək üçün əmr yazın",
+    "command_run": "Əmri icra et: {cmd}",
+    "no_emojis_found": "Emoji tapılmadı"
   },
   "calendar": {
     "loading": "Yüklənir...",
@@ -2195,7 +2213,8 @@
       "green": "Yaşıl",
       "blue": "Mavi",
       "purple": "Bənövşəyi",
-      "pink": "Çəhrayı"
+      "pink": "Çəhrayı",
+      "history": "Tarixçə"
     }
   },
   "weather": {
@@ -2929,7 +2948,8 @@
       "sddm_no_backend": "/usr/local/bin, /usr/bin və ya /bin içində nə Xorg, nə də giriş ekranı üçün dəstəklənən Wayland kompozitoru (kwin_wayland/weston) tapıldı.",
       "sddm_skipped": "SDDM quraşdırılması ötürüldü: istifadə oluna bilən ekran serveri və ya giriş kompozitoru tapılmadı. Cari ekran meneceri dəyişdirilmədi.",
       "waiting_lock": "Arxa plan yeniləməsinin bitməsi gözlənilir...",
-      "links_failed": "{dir} qovluğunda əmr keçidləri yaradıla bilmədi. Onları düzəltmək üçün serpantinum update əmrini işə salın."
+      "links_failed": "{dir} qovluğunda əmr keçidləri yaradıla bilmədi. Onları düzəltmək üçün serpantinum update əmrini işə salın.",
+      "keyboard_options_lost": "Bu klaviatura seçimlərini saxlamaq mümkün olmadı: {options}"
     },
     "audio": {
       "building": "Bu sistem üçün hazır səs mühərriki yoxdur, mənbədən qurulur...",
@@ -3144,17 +3164,29 @@
     "cancel": "Ləğv et"
   },
   "osd": {
-    "keyboard_layout": "Klaviatura düzümü"
+    "keyboard_layout": "Klaviatura düzümü",
+    "airplane_mode": "Təyyarə rejimi",
+    "capslock": "Caps Lock",
+    "numlock": "Num Lock",
+    "on": "Aktiv",
+    "off": "Deaktiv"
   },
   "whatsnew": {
     "title": "Yeniliklər",
     "exit": "Çıx",
     "notes": {
-      "prism_focus": "Fokus modulu üçün yeni Prism görünüşü",
-      "preset_leaderboard": "Yükləmə, bəyənmə və ya trendə görə sıralanan preset müəllifləri reytinqi",
-      "dock_reorder": "Panel dokundakı tətbiqləri sürükləyərək yenidən sıralayın",
-      "gallery_drag": "Qalereya divar kağızı seçicisində sürükləyərək sürüşdürmə",
-      "performance": "Performans təkmilləşdirmələri: bütün qabıqda daha az CPU və yaddaş istifadəsi"
+      "cli_timers": "CLI-da taymer, saniyəölçən və Pomodoro əmrləri",
+      "cli_help": "Hər serpantinum əmri üçün tərcümə olunmuş --help",
+      "bangla": "Benqal dilinə tərcümə",
+      "fixes": "Xəta düzəlişləri və performans təkmilləşdirmələri"
+    },
+    "christmas": {
+      "question": "Yeni il hazır parametri tətbiq edilsin?",
+      "description": "Bütün qabıq boyunca bayram rəngləri, qarlı divar kağızı və bəzəklər. İstədiyiniz vaxt Parametrlərdən geri qayıda bilərsiniz.",
+      "applied": "Yeni iliniz mübarək!",
+      "yes": "Bəli, bayram havası yarat",
+      "title": "Yeni il yeniləməsi",
+      "no": "Xeyr, təşəkkürlər"
     }
   }
 }

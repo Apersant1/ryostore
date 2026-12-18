@@ -571,7 +571,10 @@
             "morph": "富有表現力的變形圖形",
             "trace": "帶流動脈衝的連接節點",
             "christmas": "閃亮聖誕燈泡花環",
-            "christmas_2": "在目前工作區打開的包裝禮物"
+            "christmas_2": "在目前工作區打開的包裝禮物",
+            "pills": "極簡膠囊指示器",
+            "numbers": "帶編號的索引",
+            "pacman": "動畫街機圓點"
           },
           "name": "工作區"
         },
@@ -595,7 +598,11 @@
               "pill": "膠囊",
               "christmas": "聖誕"
             },
-            "christmas": "帶冬青與飄雪的節慶時鐘"
+            "christmas": "帶冬青與飄雪的節慶時鐘",
+            "classic": "整齊堆疊的時間與日期",
+            "material": "斜向粗體強調數字",
+            "badge": "膠囊形分段卡片",
+            "pill": "精簡的彩色時間膠囊"
           }
         },
         "info": "錄影/計時器",
@@ -1031,6 +1038,10 @@
           "default": "星形圖示按鈕與作用中視窗標題",
           "prism": "帶有光譜焦散與折射光波的二向色玻璃膠囊"
         }
+      },
+      "height": {
+        "title": "列高度",
+        "desc": "以百分比設定列的高度"
       }
     },
     "theme": {
@@ -1158,7 +1169,8 @@
           "classic": "經典",
           "grid": "網格",
           "gallery": "藝廊"
-        }
+        },
+        "none": "未選擇桌布"
       },
       "element_opacity": {
         "title": "元素不透明度",
@@ -1296,7 +1308,8 @@
         "pink": "粉紅",
         "flamingo": "紅鶴",
         "rosewater": "玫瑰水"
-      }
+      },
+      "edit_title": "編輯自訂主題"
     },
     "wellbeing": {
       "desktop": "桌面",
@@ -1456,7 +1469,8 @@
         "shuffle": "隨機排列應用程式",
         "empty": "尚未為 Dock 設定任何應用程式",
         "enter_edit": "編輯",
-        "exit_edit": "結束編輯模式"
+        "exit_edit": "結束編輯模式",
+        "desc": "設定並整理顯示在 Dock 中的應用程式"
       },
       "picker": {
         "search": "搜尋應用程式...",
@@ -1744,7 +1758,11 @@
     "search_hint": "輸入內容以使用 {provider} 搜尋",
     "tab_windows": "視窗",
     "placeholder_windows": "搜尋已開啟的視窗...",
-    "window_workspace": "工作區 {ws}"
+    "window_workspace": "工作區 {ws}",
+    "calc_result": "計算結果(按 Enter 複製)",
+    "command_hint": "輸入要執行的指令",
+    "command_run": "執行指令:{cmd}",
+    "no_emojis_found": "找不到表情符號"
   },
   "calendar": {
     "loading": "載入中...",
@@ -2195,7 +2213,8 @@
       "green": "綠",
       "blue": "藍",
       "purple": "紫",
-      "pink": "粉紅"
+      "pink": "粉紅",
+      "history": "歷史記錄"
     }
   },
   "weather": {
@@ -2911,7 +2930,8 @@
       "sddm_no_backend": "在 /usr/local/bin、/usr/bin 或 /bin 中既找不到 Xorg，也找不到登入畫面支援的 Wayland 合成器（kwin_wayland/weston）。",
       "sddm_skipped": "已略過 SDDM 設定：找不到可用的顯示伺服器或登入合成器。目前的顯示管理器保持不變。",
       "waiting_lock": "正在等待背景更新完成...",
-      "links_failed": "無法在 {dir} 中建立指令連結。請執行 serpantinum update 進行修復。"
+      "links_failed": "無法在 {dir} 中建立指令連結。請執行 serpantinum update 進行修復。",
+      "keyboard_options_lost": "無法保留以下鍵盤選項：{options}"
     },
     "audio": {
       "building": "此系統沒有預先編譯的音訊引擎，正在從原始碼建置...",
@@ -3144,17 +3164,29 @@
     "cancel": "取消"
   },
   "osd": {
-    "keyboard_layout": "鍵盤配置"
+    "keyboard_layout": "鍵盤配置",
+    "airplane_mode": "飛航模式",
+    "capslock": "大寫鎖定",
+    "numlock": "數字鎖定",
+    "on": "開",
+    "off": "關"
   },
   "whatsnew": {
     "title": "新功能",
     "exit": "退出",
     "notes": {
-      "prism_focus": "專注模組新增 Prism 外觀",
-      "preset_leaderboard": "預設作者排行榜，可依下載量、按讚數或熱門程度排序",
-      "dock_reorder": "拖曳以重新排列列 Dock 中的應用程式",
-      "gallery_drag": "圖庫桌布選擇器支援拖曳捲動",
-      "performance": "效能改進：降低整個 Shell 的 CPU 與記憶體用量"
+      "cli_timers": "CLI 新增計時器、碼錶和番茄鐘指令",
+      "cli_help": "所有 serpantinum 指令的 --help 皆已翻譯",
+      "bangla": "孟加拉語翻譯",
+      "fixes": "錯誤修正與效能改善"
+    },
+    "christmas": {
+      "question": "套用聖誕預設?",
+      "description": "整個 Shell 都會呈現節慶色彩、雪景桌布與裝飾。你可以隨時在設定中切換回來。",
+      "applied": "聖誕快樂!",
+      "yes": "是,換上節慶氛圍",
+      "title": "聖誕更新",
+      "no": "不用了"
     }
   }
 }

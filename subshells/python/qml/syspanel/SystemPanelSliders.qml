@@ -146,6 +146,7 @@ HyperionShape.StyleRect {
         }
 
         RowLayout {
+            visible: Brightness.available
             Layout.fillWidth: true
             spacing: panel.s(10)
 

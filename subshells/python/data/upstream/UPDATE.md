@@ -1,6 +1,6 @@
 ## Upstream update: python
 
-- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [179d16582f95 → 8d9c1e3cf716](https://github.com/ilyamiro/serpantinum/compare/179d16582f9554cf434f20f2e940bee7e9f132b8...8d9c1e3cf71621e6291d764cd2f2def939d98866)
+- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [8d9c1e3cf716 → 1d66ea8a6c1a](https://github.com/ilyamiro/serpantinum/compare/8d9c1e3cf71621e6291d764cd2f2def939d98866...1d66ea8a6c1ad083c06436241842225063590608)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -68,7 +68,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve python <file>`.
 - [ ] qml/reusables/inputs/Input.qml (src/quickshell/reusables/inputs/Input.qml): overlapping upstream and local edits
 - [ ] qml/reusables/inputs/LyricsPicker.qml (src/quickshell/reusables/inputs/LyricsPicker.qml): overlapping upstream and local edits
 - [ ] qml/reusables/inputs/NumberSelector.qml (src/quickshell/reusables/inputs/NumberSelector.qml): overlapping upstream and local edits
-- All 86 conflicts are retained in `data/upstream/report.json`.
+- All 102 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -81,8 +81,16 @@ Resolve each file by hand, then run `tools/upstream.py resolve python <file>`.
 
 ### Warnings
 
-- Upstream changed the source of Ryoku adapter qml/scripts/cli_help.sh: src/scripts/cli_help.sh (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter qml/scripts/gamma.sh: src/scripts/gamma.sh (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/panels/Host.qml: src/quickshell/Main.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/singletons/environment/Gamma.qml: src/quickshell/singletons/environment/Gamma.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/environment/Location.qml: src/quickshell/singletons/environment/Location.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/environment/Weather.qml: src/quickshell/singletons/environment/Weather.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/system/Brightness.qml: src/quickshell/singletons/system/Brightness.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/system/Compositor.qml: src/quickshell/singletons/system/Compositor.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/system/Config.qml: src/quickshell/singletons/system/Config.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/system/Updater.qml: src/quickshell/singletons/system/Updater.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/singletons/theme/ThemeBackend.qml: src/quickshell/singletons/theme/ThemeBackend.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
+- Upstream changed the source of Ryoku adapter qml/scripts/system/power.sh: src/scripts/system/power.sh (Ryoku adapter (protected in schema 1).)
 - Derive on upstream head failed: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key &#x27;defaultWidthRatio&#x27;
 
 ### Review and acceptance
@@ -115,8 +123,16 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| bin/serpantinum | outside port | shared | outside port |
-| docs/cli/client.md | outside port | shared | outside port |
+| CHANGELOG.md | outside port | shared | outside port |
+| docs/FAQ.md | outside port | shared | outside port |
+| flake.lock | outside port | shared | outside port |
+| install/modules/deploy.sh | outside port | shared | outside port |
+| install/tests/apptheme_test.py | outside port | shared | outside port |
+| install/tests/deploy_config_test.sh | outside port | shared | outside port |
+| install/tui.py | outside port | shared | outside port |
+| nix/core.nix | outside port | shared | outside port |
+| packaging/aur/serpantinum-git/PKGBUILD | outside port | shared | outside port |
+| packaging/aur/serpantinum/PKGBUILD | outside port | shared | outside port |
 | src/assets/languages/ar.json | qml/assets/languages/ar.json | shared | merged; local changes preserved |
 | src/assets/languages/az.json | qml/assets/languages/az.json | shared | merged; local changes preserved |
 | src/assets/languages/bg.json | qml/assets/languages/bg.json | shared | merged; local changes preserved |
@@ -143,19 +159,95 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 | src/assets/languages/vi.json | qml/assets/languages/vi.json | shared | merged; local changes preserved |
 | src/assets/languages/zh.json | qml/assets/languages/zh.json | shared | merged; local changes preserved |
 | src/assets/languages/zh_tw.json | qml/assets/languages/zh_tw.json | shared | merged; local changes preserved |
-| src/quickshell/singletons/system/CommunityPresets.qml | outside port | shared | excluded: Serpantinum&#x27;s settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through &#x27;ryoku-shell shells apply&#x27;, which the Theme tab already offers. |
-| src/scripts/cli_help.sh | qml/scripts/cli_help.sh | shared | Ryoku adapter |
-| src/scripts/gamma.sh | qml/scripts/gamma.sh | shared | Ryoku adapter |
-| src/scripts/location_manual.sh | outside port | shared | excluded: Weather and location come from Ryoku&#x27;s daemon weather service and Ryoku&#x27;s location and unit settings; this script&#x27;s own IP geolocation and fetch are not ported. |
-| src/scripts/volume.sh | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
-| website/src/pages/presets/upload.tsx | outside port | shared | outside port |
+| src/assets/matugen/apps/alacritty/alacritty.toml | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/foot/foot-legacy.ini | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/foot/foot.ini | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/ghostty/ghostty | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/kitty/kitty.conf | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/konsole/Serpantinum.colorscheme | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/rio/serpantinum.toml | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/vscode/colors.json | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/assets/matugen/apps/wezterm/serpantinum.toml | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+
+All 234 file changes are retained in `data/upstream/report.json`.
+
+### Changed shortcut definitions
+
+- src/quickshell/Main.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/bar/Bar.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/bar/faces/timedate/BadgeFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/bar/faces/workspaces/WorkspacesFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/calendar/CalendarPopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/DockTab.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/GuidePopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/bar/modules/BarModulesSettings.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/general/LocationInfo.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/notifications/NotificationsSoundSection.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/notifications/NotificationsTab.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/wellbeing/WellbeingState.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/media/MusicEqView.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/media/MusicEqualizerState.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/media/MusicPlayerState.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/media/MusicPopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/network/NetworkCardLayer.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/network/NetworkPopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/notifications/Notification.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/notifications/NotificationManager.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/popouts/SideMusicPopout.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/popouts/TrayBase.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/quickactions/Floating.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/quickactions/actions/Calculator.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/quickactions/actions/DrawAction.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/quickactions/actions/Notes.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/behavior/ScreenPositionSelector.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/display/NotificationBox.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/guide/SettingsRow.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/inputs/Dropdown.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/inputs/FilePicker.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/inputs/Input.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/inputs/Switch.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/reusables/inputs/TimeSelector.qml: 4 added/changed, 4 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/audio/Lyrics.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/audio/MprisController.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/audio/Sounds.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/environment/Gamma.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/system/AppMatcher.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/system/Config.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/system/FocusTimer.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/system/I18n.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/system/Updater.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/theme/ThemeBackend.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/widgetcontrols/OsdController.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/volume/VolumePopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/widgets/faces/github/GithubFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/widgets/faces/music/MusicFaceLyrics.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/widgets/faces/notes/NotesFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [1ffcdfd26ebe](https://github.com/ilyamiro/serpantinum/commit/1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1) — ilyamiro: feat(cli): add translated --help to every command that never runs the command
-- [8d9c1e3cf716](https://github.com/ilyamiro/serpantinum/commit/8d9c1e3cf71621e6291d764cd2f2def939d98866) — ilyamiro: fix(presets): make the video wallpaper still in the shell when sharing instead of decoding it in the browser
+- [cf66e3a8326a](https://github.com/ilyamiro/serpantinum/commit/cf66e3a8326ae3c5b6f787865c88747eed730b6c) — ilyamiro: fix(brightness): hide the slider when no display can be controlled
+- [b9e7c9bd046b](https://github.com/ilyamiro/serpantinum/commit/b9e7c9bd046b0a58a76e86ed9ff0b7379503abde) — ilyamiro: fix(notifications): take over from mako, dunst and other standalone daemons while the shell runs
+- [70b3a6d14330](https://github.com/ilyamiro/serpantinum/commit/70b3a6d14330db6af269db08700200fb621fd086) — ilyamiro: fix(install): keep the keyboard layouts in use when writing compositor configs
+- [f4c34d63789d](https://github.com/ilyamiro/serpantinum/commit/f4c34d63789d4b4217cdb3e71fa61d0015cbc397) — ilyamiro: chore: pin serpantinum-core 0.12.0
+- [71513f2e4fa5](https://github.com/ilyamiro/serpantinum/commit/71513f2e4fa5180a0f38d798d8b20f08ae6ea660) — ilyamiro: fix(suspend): wait for the lock screen and refuse to suspend if it never appears
+- [6464ca82acb8](https://github.com/ilyamiro/serpantinum/commit/6464ca82acb89a992408e7d922a9b501e19eeeed) — ilyamiro: fix(screenshot): never overwrite captures taken in the same second and use a private temp file
+- [44e34e354d19](https://github.com/ilyamiro/serpantinum/commit/44e34e354d197c81ab5e7d937f9651e851fe6b91) — ilyamiro: fix(shell): pass runtime values to shell commands as arguments instead of splicing them into scripts
+- [ddffad1ee89a](https://github.com/ilyamiro/serpantinum/commit/ddffad1ee89ad8897af726847ef8fa18c548c235) — ilyamiro: fix(i18n): add 28 missing translation keys to every language and drop unused Serbian extras
+- [a45b98fe0040](https://github.com/ilyamiro/serpantinum/commit/a45b98fe00406279df13c3262fcfb5f5810b7c1f) — ilyamiro: refactor(power): share one fallback chain between poweroff and reboot
+- [f9294c18f383](https://github.com/ilyamiro/serpantinum/commit/f9294c18f383b9a46d5903806693dacd73b604d6) — ilyamiro: refactor(shell): build compositor output and network actions as argv and drop unused shell helpers
+- [95351e9d19e2](https://github.com/ilyamiro/serpantinum/commit/95351e9d19e286be9477e685e384c0baf973f688) — ilyamiro: fix(scripts): catch specific exceptions and report unexpected failures instead of swallowing everything
+- [f75da75d8644](https://github.com/ilyamiro/serpantinum/commit/f75da75d8644900eaec527c867940b4a4cf685a2) — ilyamiro: refactor(shell): drop typeof guards on singletons, log swallowed errors and play sounds without a shell
+- [4b2aa73ba6ec](https://github.com/ilyamiro/serpantinum/commit/4b2aa73ba6ec1cf39f1deed0e33473ae413b48bd) — ilyamiro: fix(wallpaper): retry DDG requests that fail with a ValueError like before
+- [f2eae69acaa5](https://github.com/ilyamiro/serpantinum/commit/f2eae69acaa52d8ebc363220c6df0821f3945433) — ilyamiro: fix(screenshot): fall back to the old temp path when mktemp is unavailable
+- [d9ba9484867a](https://github.com/ilyamiro/serpantinum/commit/d9ba9484867a77888eec08afe3094a4e20131ad5) — ilyamiro: feat(whatsnew): add 2.7.4 release notes
+- [1ef8f80b86c7](https://github.com/ilyamiro/serpantinum/commit/1ef8f80b86c7c11413aaea291e3cceaefe6d51bf) — ilyamiro: chore: release 2.7.4
+- [b14d80dfcaf8](https://github.com/ilyamiro/serpantinum/commit/b14d80dfcaf8dccf0aa2c36815f9f84c9c56d1bf) — ilyamiro: fix(theme): give terminals the theme&#x27;s real ANSI hues instead of Material roles (#721)
+- [dafea80c7ed8](https://github.com/ilyamiro/serpantinum/commit/dafea80c7ed842b15608f285de28719e4db2335a) — ilyamiro: fix(lock): scale text widgets by height so a wider battery label doesn&#x27;t shrink them
+- [54689a450aea](https://github.com/ilyamiro/serpantinum/commit/54689a450aeaafc9f25d16ab9d41d576c8a6e9ea) — ilyamiro: fix(theme): fill in the empty Nightfox theme with its upstream palette
+- [1d66ea8a6c1a](https://github.com/ilyamiro/serpantinum/commit/1d66ea8a6c1ad083c06436241842225063590608) — ilyamiro: chore: update flake.lock
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

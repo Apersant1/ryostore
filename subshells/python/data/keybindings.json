@@ -5963,11 +5963,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/guide/general/LocationInfo.qml",
-      "sha256": "2186fefb7a17355641620b047f261f389d13364c1876fb20bf577114d72066fa"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/network/NetworkControls.qml",
       "sha256": "905d4bbe992f58bfbcfac6c7ee3f17965c2691cf6a33e82fc4314b02f7050c90"
     },
@@ -5978,62 +5973,8 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/popouts/SideMusicPopout.qml",
-      "sha256": "f96aff32ae272c2d28dc83d4e7ce45440ec1b17585cecaea8f312bcbcc864522"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/popouts/TrayBase.qml",
-      "sha256": "0739fc0c61140e22cd7de2de89f07f40cf8cdff6f974c86d309c2e54f893ef0b"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "delegate: Shortcut {",
-          "id": "6553efe41184532a",
-          "line": 669,
-          "source": "src/quickshell/quickactions/actions/Calculator.qml"
-        },
-        {
-          "chord": "",
-          "definition": "sequence: modelData.seq",
-          "id": "2456e4e70b19727d",
-          "line": 671,
-          "source": "src/quickshell/quickactions/actions/Calculator.qml"
-        },
-        {
-          "chord": "RETURN",
-          "definition": "Shortcut { enabled: root.shortcutsEnabled; sequence: \"Return\"; onActivated: root.handle(\"equals\") }",
-          "id": "d2fc4eec42423b30",
-          "line": 676,
-          "source": "src/quickshell/quickactions/actions/Calculator.qml"
-        },
-        {
-          "chord": "ENTER",
-          "definition": "Shortcut { enabled: root.shortcutsEnabled; sequence: \"Enter\"; onActivated: root.handle(\"equals\") }",
-          "id": "5d6b7078ff346491",
-          "line": 677,
-          "source": "src/quickshell/quickactions/actions/Calculator.qml"
-        }
-      ],
-      "path": "src/quickshell/quickactions/actions/Calculator.qml",
-      "sha256": "4edfbbbb46975fd2cc0fa8d46f8380beefd141fc2604a79f60ccf8be91ec5cca"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/quickactions/actions/Notes.qml",
-      "sha256": "d96e5b1188d47fc4669d2293b4bd1afacd47c9ed637adea82ccfcd6a3b7e6f29"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/quickactions/actions/Timer.qml",
       "sha256": "741b1fccb5c7c028f978aff7a65d529401d55f76a5fae4c4aa4afe86b879bd93"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
-      "sha256": "e49ce9ce196fac0bc3341418a33ed331108345eb7c8a9f3d09e765fee30a6446"
     },
     {
       "inventory": [
@@ -6054,86 +5995,6 @@
       ],
       "path": "src/quickshell/reusables/display/focustimer/FocusStopwatchPanel.qml",
       "sha256": "39c2cfcb6271bd0115d6a96355e6c0941f9e52c88f4b85fa65c7fa6d8dbc22e2"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "2e6c66108c344e08",
-          "line": 116,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "ESCAPE",
-          "definition": "sequence: \"Escape\"",
-          "id": "cf03f115f5832534",
-          "line": 117,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "8622aa92c4494eeb",
-          "line": 122,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "TAB",
-          "definition": "sequence: \"Tab\"",
-          "id": "d3047f141f6b1f82",
-          "line": 123,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "197e4e1ec9a31a54",
-          "line": 131,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "BACKTAB",
-          "chords": [
-            "BACKTAB",
-            "SHIFT+TAB"
-          ],
-          "definition": "sequences: [\"Backtab\", \"Shift+Tab\"]",
-          "id": "d3770cd1c332d0a5",
-          "line": 132,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "e073b2583452da20",
-          "line": 141,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        },
-        {
-          "chord": "RETURN",
-          "chords": [
-            "RETURN",
-            "ENTER"
-          ],
-          "definition": "sequences: [\"Return\", \"Enter\"]",
-          "id": "bb7e1b89b9296346",
-          "line": 142,
-          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
-        }
-      ],
-      "path": "src/quickshell/reusables/inputs/FilePicker.qml",
-      "sha256": "a7bdc6c9b20e6353d268f58256ba034782ad01c7599c6630860a4c93c9bfc5bc"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/singletons/audio/Sounds.qml",
-      "sha256": "b7e2386cd83df808ba5417a6221f11c3b757bcec6aa0a25db4f88ceaf04d1616"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/singletons/system/AppMatcher.qml",
-      "sha256": "2be0e868cfffe4b5365172ea3f1608f8528bc2a04c84fd9ed7881ff7af43702b"
     },
     {
       "inventory": [],
@@ -7360,20 +7221,6 @@
       "inventory": [
         {
           "chord": "",
-          "definition": "IpcHandler {",
-          "id": "77ffe7b3330a6397",
-          "line": 62,
-          "source": "src/quickshell/Main.qml",
-          "target": "main"
-        }
-      ],
-      "path": "src/quickshell/Main.qml",
-      "sha256": "f8c2dffe93f9fa1d157bbb64f2b79b739d919eb0248affab32a42991792169f0"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
           "definition": "Shortcut {",
           "id": "c7a3ecdf69987fe3",
           "line": 102,
@@ -7402,13 +7249,157 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
-      "sha256": "7f5372caa5ee97a1931df0f23b0658bf7457ff18986d9c9b8ea080096b75db8c"
+      "path": "src/quickshell/bar/faces/wifi/WifiFace.qml",
+      "sha256": "c974017d566751fe23cecd121856210f51fca9574e38bdc9a1ba4c41e914c067"
     },
     {
       "inventory": [],
-      "path": "src/quickshell/bar/faces/wifi/WifiFace.qml",
-      "sha256": "c974017d566751fe23cecd121856210f51fca9574e38bdc9a1ba4c41e914c067"
+      "path": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "sha256": "e2d65e079e038ee080a3873841221c05b06d1c8c68dc10e301eb0726b7b35a92"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/network/NetworkCoreLayer.qml",
+      "sha256": "ab92c6181ca10ba3c3e7e99e154da9e06fddb3b2df5d93cadab3ab2bb193b86f"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/notifications/NotificationPopups.qml",
+      "sha256": "aaebdf008f5735ce88ac8bbcdaa9ba032703dfe7cfb8baf8734916876491d377"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/notifications/types/Screenshot.qml",
+      "sha256": "07dab8c1228ae3d2a5a7d4e4b46edd676b8e440883000edfe52c4270828644d2"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/reusables/display/GlassFill.qml",
+      "sha256": "4240d6c47e9b19865aa959a2dbfc39f467ed9f0a1c3f906e38d6a9fa8ebac226"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "RETURN",
+          "definition": "Shortcut { enabled: root.visible && root.isActiveTab; sequence: \"Return\"; onActivated: root.toggle() }",
+          "id": "fc627579c6cc9561",
+          "line": 30,
+          "source": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml"
+        },
+        {
+          "chord": "ENTER",
+          "definition": "Shortcut { enabled: root.visible && root.isActiveTab; sequence: \"Enter\"; onActivated: root.toggle() }",
+          "id": "a21fcd1b9aeaa152",
+          "line": 31,
+          "source": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml"
+        }
+      ],
+      "path": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml",
+      "sha256": "a633b65ec0b5e1d56fda2f37edc9c3717d1edc29b0d0a924fd061caf4daccb22"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "RETURN",
+          "definition": "Shortcut { enabled: root.visible && root.isActiveTab && !root.isEditingTime; sequence: \"Return\"; onActivated: root.toggle() }",
+          "id": "d7c099c8e50276bc",
+          "line": 48,
+          "source": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml"
+        },
+        {
+          "chord": "ENTER",
+          "definition": "Shortcut { enabled: root.visible && root.isActiveTab && !root.isEditingTime; sequence: \"Enter\"; onActivated: root.toggle() }",
+          "id": "949cea42fe087c2f",
+          "line": 49,
+          "source": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml"
+        }
+      ],
+      "path": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml",
+      "sha256": "6f71665bce6342c17cff5c9762db262311641d5dd9d46ec73d09eee5a13d4e55"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/reusables/inputs/NumberSelector.qml",
+      "sha256": "f062e3a1e6ce3f9f95dcd47fd5053ce91844f3d170cc4a035fcb50a5f2ccc5ae"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/reusables/media/Visualizer.qml",
+      "sha256": "9c49c70c706121e4b028fcc8dba6532f99f817102f71ccaab999652167bc3375"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/singletons/info/SysData.qml",
+      "sha256": "afb2a3402d946cd0e579fb2fa753e7cb4dfc34e34bae8b91572ebd11a07cd5bf"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/singletons/info/SystemInfo.qml",
+      "sha256": "df5d6019075a8c9595f0d004fada0747d780813f5a8bfbcece235e8aa01f11c9"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/singletons/system/Caching.qml",
+      "sha256": "c4e0b8620daa468cd3ec8e512f5cc30fcfa0ec9c82e365cf3bc75ed1decd4296"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/syspanel/SystemPanelQuickActions.qml",
+      "sha256": "7c824a67fc8a279413e2098698f7b02adee4ac20f995c0d68f68902ffab6050b"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/widgets/faces/clock/ClockFaceMaterialAnalog.qml",
+      "sha256": "ca5854607bb35fa5d3f4ef1c6ae93336b84734a94e01e7a832c0942cdb79f7e2"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "21d15d9d2011bb50",
+          "line": 45,
+          "source": "src/quickshell/widgets/faces/timer/TimerFace.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "301056133394e94f",
+          "line": 47,
+          "source": "src/quickshell/widgets/faces/timer/TimerFace.qml"
+        }
+      ],
+      "path": "src/quickshell/widgets/faces/timer/TimerFace.qml",
+      "sha256": "13ff09e130d9def4a1f403190e4b3e67b4b2fb92975cc7949a7a1a22317ba19f"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/widgets/faces/weather/WeatherFaceFull.qml",
+      "sha256": "2f25aba369276ee66644f1b70e82404fd5c20551bcf1a781a57506253bdaec9b"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "77ffe7b3330a6397",
+          "line": 62,
+          "source": "src/quickshell/Main.qml",
+          "target": "main"
+        }
+      ],
+      "path": "src/quickshell/Main.qml",
+      "sha256": "47f0915869c45569bdfa988fbdc5eb9d707f2934d629e39061d0e37b6e843209"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
+      "sha256": "fc209e75a1bffa46c1c89315adcd302120fcb31e6b4bf0af31ebced059848844"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "sha256": "9d7b43656febdeb0645c75f2ab58c9ae167cf2159ba8b1600d80e7ba7bdd643d"
     },
     {
       "inventory": [
@@ -7442,12 +7433,12 @@
         }
       ],
       "path": "src/quickshell/calendar/CalendarPopup.qml",
-      "sha256": "8f3521299b9b4a593b3f27b94e6788db4cdbbcbf774c7d0b6d8283daf49142d4"
+      "sha256": "5903055665aa1f4f5978a65aeca942b877fa08d87820770df6cf3455689de28a"
     },
     {
       "inventory": [],
       "path": "src/quickshell/guide/DockTab.qml",
-      "sha256": "0fe910d620d18f8676b2b50fa3fd49bc577699fe41030091aca6eb02f0ed3ccb"
+      "sha256": "459245f82c5b1e100eb892c4bcc08fea934b32bcbfce9853263f43992052a438"
     },
     {
       "inventory": [
@@ -7455,21 +7446,21 @@
           "chord": "",
           "definition": "Shortcut {",
           "id": "30defca3e1cc3295",
-          "line": 1150,
+          "line": 1148,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
           "chord": "CTRL+K",
           "definition": "sequences: [StandardKey.Find, \"Ctrl+K\"]",
           "id": "6d136c5062389a25",
-          "line": 1151,
+          "line": 1149,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
           "chord": "",
           "definition": "Shortcut {",
           "id": "da8ff02059d6a7b6",
-          "line": 1155,
+          "line": 1153,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
@@ -7480,14 +7471,14 @@
           ],
           "definition": "sequences: [\"Ctrl+PgDown\", \"Ctrl+Tab\"]",
           "id": "54b54a97c452f7fb",
-          "line": 1156,
+          "line": 1154,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
           "chord": "",
           "definition": "Shortcut {",
           "id": "33833b0fa6bfd0c4",
-          "line": 1160,
+          "line": 1158,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
@@ -7498,46 +7489,46 @@
           ],
           "definition": "sequences: [\"Ctrl+PgUp\", \"Ctrl+Shift+Tab\"]",
           "id": "0760cdb64106e57f",
-          "line": 1161,
+          "line": 1159,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
           "chord": "",
           "definition": "Shortcut {",
           "id": "4743fce7964e9f94",
-          "line": 1165,
+          "line": 1163,
           "source": "src/quickshell/guide/GuidePopup.qml"
         },
         {
           "chord": "CTRL+Q",
           "definition": "sequences: [StandardKey.Close, \"Ctrl+Q\"]",
           "id": "152a6f5fda1f20d9",
-          "line": 1166,
+          "line": 1164,
           "source": "src/quickshell/guide/GuidePopup.qml"
         }
       ],
       "path": "src/quickshell/guide/GuidePopup.qml",
-      "sha256": "d0910f8f381e837c776ea30d7f587e7d080c8caa656daefa0b462432c3566e40"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/guide/bar/general/BarGeneralState.qml",
-      "sha256": "e2d65e079e038ee080a3873841221c05b06d1c8c68dc10e301eb0726b7b35a92"
+      "sha256": "c135fd6142dd8a2316280b996131ae9e08061726066948fdeb8cf0cf3e477614"
     },
     {
       "inventory": [],
       "path": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
-      "sha256": "8fe4a158bb69e595e8c535b98e4705bf7ef9de33e297e461dc3ab54463294197"
+      "sha256": "eb0bb8c6ac5641e12484691eb3de094256478206e38b99b11cdb139031c93f4f"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/guide/general/LocationInfo.qml",
+      "sha256": "5ce2805d8c5934538a02137a8632c59e160f0d699ba0d64c3879110c94b5b095"
     },
     {
       "inventory": [],
       "path": "src/quickshell/guide/notifications/NotificationsSoundSection.qml",
-      "sha256": "5c06aa1a1e7c7b6ea71fa7f981ec38e03c775006e3e517bdc58f2bdb761d2f9c"
+      "sha256": "81b787ea4b8e7863c3bddfd3b8e4de76989a61f54f40c30cda5fccb2c53f3648"
     },
     {
       "inventory": [],
       "path": "src/quickshell/guide/notifications/NotificationsTab.qml",
-      "sha256": "3a5f3033c29538f331a312a3dd2b98c3cf7d1e401776d1909e7a3afa514740f8"
+      "sha256": "b17f34788a5d4325f5cfd0854144318510a61c21d86886e1627567bdb9bccbd1"
     },
     {
       "inventory": [
@@ -7571,22 +7562,22 @@
         }
       ],
       "path": "src/quickshell/guide/wellbeing/WellbeingState.qml",
-      "sha256": "055ce0ed03ceb53145930de273bbc908b1f456faa274ce1ba80f75659b3f638e"
+      "sha256": "6147c8e7cc3d3900b784c36d2176aa4cfb86b5ecd1f584049a60e30e06184edd"
     },
     {
       "inventory": [],
       "path": "src/quickshell/media/MusicEqView.qml",
-      "sha256": "f6030fbbcb9dd6516ca09a63922dce999b857a3b840738cd56566fc6dafc876e"
+      "sha256": "db03df07169b294cd5f6f0b681b54f6a12a794c93df4d703752b325901286338"
     },
     {
       "inventory": [],
       "path": "src/quickshell/media/MusicEqualizerState.qml",
-      "sha256": "e99aede2359d2e27ae9f813156eaff6d6b2c0f9c5df40cb36acbddc5a3aec3fa"
+      "sha256": "473c172490e5d34ef388e583b264353e5f61ce3ede254978767a1d403e164e74"
     },
     {
       "inventory": [],
       "path": "src/quickshell/media/MusicPlayerState.qml",
-      "sha256": "d03bcc45a836deb34ba6a87f331477a7222ca74766070e27d5a278e74538e154"
+      "sha256": "526f0b633fab75283b8529f7b9c3c03fdeaf03b7aa827b6a36e7a3da03b07d62"
     },
     {
       "inventory": [
@@ -7620,17 +7611,12 @@
         }
       ],
       "path": "src/quickshell/media/MusicPopup.qml",
-      "sha256": "7f9cd9828992adcac2813f93b25e24f7fe2461e67b2181f74b08c9cd7cd6b5ea"
+      "sha256": "aaf7e6bb7d447f45eb58f5e53bb7fdaceea027c3d0b6a7e386d3c44b32262f82"
     },
     {
       "inventory": [],
       "path": "src/quickshell/network/NetworkCardLayer.qml",
-      "sha256": "a63ce0520a2dc68e0f000abf59bb6df9b87984cf62bd9fc50ac3ba22fb357637"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/network/NetworkCoreLayer.qml",
-      "sha256": "ab92c6181ca10ba3c3e7e99e154da9e06fddb3b2df5d93cadab3ab2bb193b86f"
+      "sha256": "7b33f008f76532586bc51532b470c0843e6e31b7b20c2715d86bb1e670d39fc2"
     },
     {
       "inventory": [
@@ -7638,39 +7624,39 @@
           "chord": "",
           "definition": "Shortcut {",
           "id": "ce0144a27b3a94d7",
-          "line": 523,
+          "line": 519,
           "source": "src/quickshell/network/NetworkPopup.qml"
         },
         {
           "chord": "TAB",
           "definition": "sequence: \"Tab\"",
           "id": "324df281eae1a771",
-          "line": 524,
+          "line": 520,
           "source": "src/quickshell/network/NetworkPopup.qml"
         }
       ],
       "path": "src/quickshell/network/NetworkPopup.qml",
-      "sha256": "e196ce84bc304df9ca9f207ccc9d9359fccaeda3ce65f9ed7740bb8ff576d66c"
+      "sha256": "e373eef680dfdbe9e7578b5dd1d2cdea6767133de28f51c823978c0d2b95ac14"
     },
     {
       "inventory": [],
       "path": "src/quickshell/notifications/Notification.qml",
-      "sha256": "aa5b51eabd893e7aaf0c8b2c4198c5b2f51c8378190a8a3382bc788c8e6c7e93"
+      "sha256": "e117a050a7894ac1b1de5990ad6c0d5e8eaa0711a7a67f0fc7fbc05f0ae8d5c5"
     },
     {
       "inventory": [],
       "path": "src/quickshell/notifications/NotificationManager.qml",
-      "sha256": "af59a983dab683437841b9452a52fd0ed6adc56e8d4bb10f8a81419b8a5e724f"
+      "sha256": "4da29b3c07f4edf62dd649c453d2e480a9ce63254b3ece851a1d3fdf294e280a"
     },
     {
       "inventory": [],
-      "path": "src/quickshell/notifications/NotificationPopups.qml",
-      "sha256": "aaebdf008f5735ce88ac8bbcdaa9ba032703dfe7cfb8baf8734916876491d377"
+      "path": "src/quickshell/popouts/SideMusicPopout.qml",
+      "sha256": "d19900b1d6ae95214e60db5cf64768240a91e2e8e0e2a75f9e49e1855018e576"
     },
     {
       "inventory": [],
-      "path": "src/quickshell/notifications/types/Screenshot.qml",
-      "sha256": "07dab8c1228ae3d2a5a7d4e4b46edd676b8e440883000edfe52c4270828644d2"
+      "path": "src/quickshell/popouts/TrayBase.qml",
+      "sha256": "1b48773c22af4d3307166d5eef36a42567d2e84cf4fbfc066431d782188d7c2f"
     },
     {
       "inventory": [
@@ -7781,7 +7767,41 @@
         }
       ],
       "path": "src/quickshell/quickactions/Floating.qml",
-      "sha256": "4fc4efd218bb53dfbc87525f344df59221aa79ed54f93bc4e05c97eb09eaba4c"
+      "sha256": "066cabe1779c86169b0eb9fe0372bfb62945fc2f444d494a19021a54c6f13b90"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "delegate: Shortcut {",
+          "id": "6553efe41184532a",
+          "line": 669,
+          "source": "src/quickshell/quickactions/actions/Calculator.qml"
+        },
+        {
+          "chord": "",
+          "definition": "sequence: modelData.seq",
+          "id": "2456e4e70b19727d",
+          "line": 671,
+          "source": "src/quickshell/quickactions/actions/Calculator.qml"
+        },
+        {
+          "chord": "RETURN",
+          "definition": "Shortcut { enabled: root.shortcutsEnabled; sequence: \"Return\"; onActivated: root.handle(\"equals\") }",
+          "id": "d2fc4eec42423b30",
+          "line": 676,
+          "source": "src/quickshell/quickactions/actions/Calculator.qml"
+        },
+        {
+          "chord": "ENTER",
+          "definition": "Shortcut { enabled: root.shortcutsEnabled; sequence: \"Enter\"; onActivated: root.handle(\"equals\") }",
+          "id": "5d6b7078ff346491",
+          "line": 677,
+          "source": "src/quickshell/quickactions/actions/Calculator.qml"
+        }
+      ],
+      "path": "src/quickshell/quickactions/actions/Calculator.qml",
+      "sha256": "d52154d2076533fd7d3925a6a8775d2b72d87c37f29d075a319499ea4261c8c5"
     },
     {
       "inventory": [
@@ -7801,161 +7821,181 @@
         }
       ],
       "path": "src/quickshell/quickactions/actions/DrawAction.qml",
-      "sha256": "593e0f128d8dd4cc8d7ddd5d54d7c0c4302cd0c39ccddf3e5eb957d9f83727b3"
+      "sha256": "30b43091f9de8d77ee5b98dcdd76c648876a3683820c1f9ca1fe698401fd55e7"
     },
     {
       "inventory": [],
-      "path": "src/quickshell/reusables/display/GlassFill.qml",
-      "sha256": "4240d6c47e9b19865aa959a2dbfc39f467ed9f0a1c3f906e38d6a9fa8ebac226"
+      "path": "src/quickshell/quickactions/actions/Notes.qml",
+      "sha256": "822c5db0e83ed7395f22d5c211ca3b26a01c57b2c8e7413b3c90f21e2783c1cb"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
+      "sha256": "1f1163f27e5434b5e7c2597ad5f78d52881c83ae33c0811aa9d2ecfc63efbfee"
     },
     {
       "inventory": [],
       "path": "src/quickshell/reusables/display/NotificationBox.qml",
-      "sha256": "8b46afbd20411f97b5d1d2d154765d10a3719e8c8d142d606e624bb7987abcd0"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "RETURN",
-          "definition": "Shortcut { enabled: root.visible && root.isActiveTab; sequence: \"Return\"; onActivated: root.toggle() }",
-          "id": "fc627579c6cc9561",
-          "line": 30,
-          "source": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml"
-        },
-        {
-          "chord": "ENTER",
-          "definition": "Shortcut { enabled: root.visible && root.isActiveTab; sequence: \"Enter\"; onActivated: root.toggle() }",
-          "id": "a21fcd1b9aeaa152",
-          "line": 31,
-          "source": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml"
-        }
-      ],
-      "path": "src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml",
-      "sha256": "a633b65ec0b5e1d56fda2f37edc9c3717d1edc29b0d0a924fd061caf4daccb22"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "RETURN",
-          "definition": "Shortcut { enabled: root.visible && root.isActiveTab && !root.isEditingTime; sequence: \"Return\"; onActivated: root.toggle() }",
-          "id": "d7c099c8e50276bc",
-          "line": 48,
-          "source": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml"
-        },
-        {
-          "chord": "ENTER",
-          "definition": "Shortcut { enabled: root.visible && root.isActiveTab && !root.isEditingTime; sequence: \"Enter\"; onActivated: root.toggle() }",
-          "id": "949cea42fe087c2f",
-          "line": 49,
-          "source": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml"
-        }
-      ],
-      "path": "src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml",
-      "sha256": "6f71665bce6342c17cff5c9762db262311641d5dd9d46ec73d09eee5a13d4e55"
+      "sha256": "cc2db6328a5b0b488ad0cc852c7f0a81c951370a9f148207e3127e8fb93c4c4e"
     },
     {
       "inventory": [],
       "path": "src/quickshell/reusables/guide/SettingsRow.qml",
-      "sha256": "774cb1192024c8c362ed968394dfa5fa19785d3d37b4d9b921d386c133746af1"
+      "sha256": "3fa528a2e003a55f3096dd9b7e1d76666ae96be6829e9a59ec7e6618257dac5f"
     },
     {
       "inventory": [],
       "path": "src/quickshell/reusables/inputs/Dropdown.qml",
-      "sha256": "f995e21555682f79121e2d2c39cace716413a7595400f7bf9deecc92e86183a7"
+      "sha256": "3a25da934f0a4f36b26de645f2fb7d313b4d2c791d45e54dbf91ff5bb1af39f2"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "2e6c66108c344e08",
+          "line": 116,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "cf03f115f5832534",
+          "line": 117,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "8622aa92c4494eeb",
+          "line": 122,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "TAB",
+          "definition": "sequence: \"Tab\"",
+          "id": "d3047f141f6b1f82",
+          "line": 123,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "197e4e1ec9a31a54",
+          "line": 131,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "BACKTAB",
+          "chords": [
+            "BACKTAB",
+            "SHIFT+TAB"
+          ],
+          "definition": "sequences: [\"Backtab\", \"Shift+Tab\"]",
+          "id": "d3770cd1c332d0a5",
+          "line": 132,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "e073b2583452da20",
+          "line": 141,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        },
+        {
+          "chord": "RETURN",
+          "chords": [
+            "RETURN",
+            "ENTER"
+          ],
+          "definition": "sequences: [\"Return\", \"Enter\"]",
+          "id": "bb7e1b89b9296346",
+          "line": 142,
+          "source": "src/quickshell/reusables/inputs/FilePicker.qml"
+        }
+      ],
+      "path": "src/quickshell/reusables/inputs/FilePicker.qml",
+      "sha256": "ac280673eca02a02126a2a58cd789107461965aba61edbe69823030e9e8e2eb2"
     },
     {
       "inventory": [],
       "path": "src/quickshell/reusables/inputs/Input.qml",
-      "sha256": "73db21a55ccacd48c6e6aeb39814221d74ebfee53bb50c5edeaa83bb1d83134d"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/reusables/inputs/NumberSelector.qml",
-      "sha256": "f062e3a1e6ce3f9f95dcd47fd5053ce91844f3d170cc4a035fcb50a5f2ccc5ae"
+      "sha256": "637132b36589d85f0572ef8e9cd192de8111d5bd0f9a5354982c5ebe755b6875"
     },
     {
       "inventory": [],
       "path": "src/quickshell/reusables/inputs/Switch.qml",
-      "sha256": "e1da837ee8f00cb257d20211ec1863ba0210aa376a465eba194ad480a5c9eafb"
+      "sha256": "aabe3eeb3c8d9a3805b457e7925a7f6701d209a443b1634515e2698754d9b8f8"
     },
     {
       "inventory": [
         {
           "chord": "LEFT",
-          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Left\"; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.switchSound); } }",
-          "id": "559f23df888b9c7d",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Left\"; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }",
+          "id": "53f2fcc46dd5fe55",
           "line": 118,
           "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
         },
         {
           "chord": "RIGHT",
-          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Right\"; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.switchSound); } }",
-          "id": "12a40e63280cbaf7",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Right\"; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }",
+          "id": "a55298a5b91097df",
           "line": 119,
           "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
         },
         {
           "chord": "UP",
-          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Up\"; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.tickSound); } }",
-          "id": "ade2f80ee622d201",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Up\"; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }",
+          "id": "7a5bf45921389c74",
           "line": 120,
           "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
         },
         {
           "chord": "DOWN",
-          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Down\"; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.tickSound); } }",
-          "id": "ff91ea6fd84bf463",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Down\"; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }",
+          "id": "9f9ee3ed93b4b658",
           "line": 121,
           "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
         }
       ],
       "path": "src/quickshell/reusables/inputs/TimeSelector.qml",
-      "sha256": "f85554eaf274d1ec8a4200b73603bc9c675a7382f3b1b6130919202008189e89"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/reusables/media/Visualizer.qml",
-      "sha256": "9c49c70c706121e4b028fcc8dba6532f99f817102f71ccaab999652167bc3375"
+      "sha256": "b4c90fd087722507eb148dc49ebfa06e5a566b4274b1dcbff4ad300fc51bf71e"
     },
     {
       "inventory": [],
       "path": "src/quickshell/singletons/audio/Lyrics.qml",
-      "sha256": "59ac0d2fba5d35ab2325c0c51731187e8432245a16a31971f666a8172370d468"
+      "sha256": "7c27ceb3a89a69721bf90e8127c423187ce5d5a2b58c76e4a3298a30d033234d"
     },
     {
       "inventory": [],
       "path": "src/quickshell/singletons/audio/MprisController.qml",
-      "sha256": "7b166f9478bb587800473ff7c3c46a06333fea6faff08d3c8b221ae9df18632d"
+      "sha256": "850e03a470b71d6ef645a08bbf405cde1ddef512ea358cbac41cc290843107a5"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/singletons/audio/Sounds.qml",
+      "sha256": "de05e526505c82e92226b1aa7afb6d7f5ddeaef0a6eed87f13c7cac57573bfa8"
     },
     {
       "inventory": [],
       "path": "src/quickshell/singletons/environment/Gamma.qml",
-      "sha256": "794472eaa0981824a6b08f0d2d4931fa58f8384cc42ad0c0c4a38ba90af86918"
+      "sha256": "16d280210976ceec1f26b99a3afbfa7829bdc9436db2498ab254fef33cd0d81c"
     },
     {
       "inventory": [],
-      "path": "src/quickshell/singletons/info/SysData.qml",
-      "sha256": "afb2a3402d946cd0e579fb2fa753e7cb4dfc34e34bae8b91572ebd11a07cd5bf"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/singletons/info/SystemInfo.qml",
-      "sha256": "df5d6019075a8c9595f0d004fada0747d780813f5a8bfbcece235e8aa01f11c9"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/singletons/system/Caching.qml",
-      "sha256": "c4e0b8620daa468cd3ec8e512f5cc30fcfa0ec9c82e365cf3bc75ed1decd4296"
+      "path": "src/quickshell/singletons/system/AppMatcher.qml",
+      "sha256": "280dfb0f8812f08ea55048d8ee432e3ef952e84ae209ce2d0b1673180f8c14ed"
     },
     {
       "inventory": [],
       "path": "src/quickshell/singletons/system/Config.qml",
-      "sha256": "e73ec42a7dafc2f1e8aa4fd67a1c5ec3bd72497be1c505424c4b419c3bdc4b49"
+      "sha256": "2717dd82a7f017cb24b334df3eb8ddf995b5b8b79c1068691b1bb328556d3f6c"
     },
     {
       "inventory": [],
       "path": "src/quickshell/singletons/system/I18n.qml",
-      "sha256": "24834d45c9f9aaa71f1093a53f940e63bc06951863b8041daad827b4540a3cbd"
+      "sha256": "22f31d429108086c15d4675b7751f37b5579c3abbf467077ab854449dcc38ca9"
     },
     {
       "inventory": [
@@ -7963,7 +8003,7 @@
           "chord": "",
           "definition": "IpcHandler {",
           "id": "25e81a73530785a0",
-          "line": 225,
+          "line": 223,
           "source": "src/quickshell/singletons/theme/ThemeBackend.qml",
           "target": "theme"
         },
@@ -7971,18 +8011,13 @@
           "chord": "",
           "definition": "IpcHandler {",
           "id": "fcc8c33d83d338e3",
-          "line": 233,
+          "line": 231,
           "source": "src/quickshell/singletons/theme/ThemeBackend.qml",
           "target": "fonts"
         }
       ],
       "path": "src/quickshell/singletons/theme/ThemeBackend.qml",
-      "sha256": "63b218fc2861ba77c88cfbc0b5d603515f1c7c96c0bbab890c2e81d42af1c00d"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/syspanel/SystemPanelQuickActions.qml",
-      "sha256": "7c824a67fc8a279413e2098698f7b02adee4ac20f995c0d68f68902ffab6050b"
+      "sha256": "3cfe49207d3fdc00c9cae751984358e4b9014a6c22a14851e4dd682a7d0aaf8a"
     },
     {
       "inventory": [
@@ -8002,62 +8037,27 @@
         }
       ],
       "path": "src/quickshell/volume/VolumePopup.qml",
-      "sha256": "531266631064b3596254b678cd805725cfe918dba865dd6ed20b4832badca1ec"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/widgets/faces/clock/ClockFaceMaterialAnalog.qml",
-      "sha256": "ca5854607bb35fa5d3f4ef1c6ae93336b84734a94e01e7a832c0942cdb79f7e2"
+      "sha256": "d95cd2ff16c71baa96d1a47f7c986b06434178acade5c95b31fda19906f609b7"
     },
     {
       "inventory": [],
       "path": "src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml",
-      "sha256": "311feaee742cfb325dfc061b5f0c4cc04a38d6e9b866b8f70ccc6f044d08631a"
+      "sha256": "3c45d9062b8f8c2b60b53099ad57d433bb68b67076e5f59231d14b9a048ddfce"
     },
     {
       "inventory": [],
       "path": "src/quickshell/widgets/faces/github/GithubFace.qml",
-      "sha256": "691494796f59e39271e1eb3a4dec843dfdaed9aa9ef3e35f36d677e3b3a1273d"
+      "sha256": "3a9b7c06202383875a27e3beaafc3a0da0d1b0246bdbced7cbe13656696c8e4c"
     },
     {
       "inventory": [],
       "path": "src/quickshell/widgets/faces/music/MusicFaceLyrics.qml",
-      "sha256": "fa7fdd529d43690edcd1b9bcd17edab3232d575be7d5b4fede8edc4d7669a454"
+      "sha256": "9048421d3fd737fa9d6743d626ac43eb774acb6493a8050c546c81efa0fa062a"
     },
     {
       "inventory": [],
       "path": "src/quickshell/widgets/faces/notes/NotesFace.qml",
-      "sha256": "e182f6860f26b85ff88f6104109eca07e2be3ad200a730919ec528fff409e7a5"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "21d15d9d2011bb50",
-          "line": 45,
-          "source": "src/quickshell/widgets/faces/timer/TimerFace.qml"
-        },
-        {
-          "chord": "ESCAPE",
-          "definition": "sequence: \"Escape\"",
-          "id": "301056133394e94f",
-          "line": 47,
-          "source": "src/quickshell/widgets/faces/timer/TimerFace.qml"
-        }
-      ],
-      "path": "src/quickshell/widgets/faces/timer/TimerFace.qml",
-      "sha256": "13ff09e130d9def4a1f403190e4b3e67b4b2fb92975cc7949a7a1a22317ba19f"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/widgets/faces/weather/WeatherFaceFull.qml",
-      "sha256": "2f25aba369276ee66644f1b70e82404fd5c20551bcf1a781a57506253bdaec9b"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
-      "sha256": "ddb10f7508751e856b4b20e9dbc772613c492a86842a3fdd04a6b87e74777ce4"
+      "sha256": "7c6502d9e86370f3df57c914dd07ad06aaf9a2824fde7cd497f6494edb987978"
     }
   ]
 }

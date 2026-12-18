@@ -4,11 +4,11 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
+  "acceptedRevision": "1d66ea8a6c1ad083c06436241842225063590608",
   "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
+  "candidate": "1d66ea8a6c1ad083c06436241842225063590608",
   "changes": [
     {
       "components": [
@@ -16,8 +16,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "bin/serpantinum",
-      "old": "bin/serpantinum",
+      "new": "CHANGELOG.md",
+      "old": "CHANGELOG.md",
       "status": "M"
     },
     {
@@ -26,8 +26,88 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "docs/cli/client.md",
-      "old": "docs/cli/client.md",
+      "new": "docs/FAQ.md",
+      "old": "docs/FAQ.md",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "flake.lock",
+      "old": "flake.lock",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/modules/deploy.sh",
+      "old": "install/modules/deploy.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/tests/apptheme_test.py",
+      "old": "install/tests/apptheme_test.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/tests/deploy_config_test.sh",
+      "old": "install/tests/deploy_config_test.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/tui.py",
+      "old": "install/tui.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "nix/core.nix",
+      "old": "nix/core.nix",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "packaging/aur/serpantinum-git/PKGBUILD",
+      "old": "packaging/aur/serpantinum-git/PKGBUILD",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "packaging/aur/serpantinum/PKGBUILD",
+      "old": "packaging/aur/serpantinum/PKGBUILD",
       "status": "M"
     },
     {
@@ -294,6 +374,1480 @@
       "components": [
         "shared"
       ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/alacritty/alacritty.toml",
+      "old": "src/assets/matugen/apps/alacritty/alacritty.toml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/foot/foot-legacy.ini",
+      "old": "src/assets/matugen/apps/foot/foot-legacy.ini",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/foot/foot.ini",
+      "old": "src/assets/matugen/apps/foot/foot.ini",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/ghostty/ghostty",
+      "old": "src/assets/matugen/apps/ghostty/ghostty",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/kitty/kitty.conf",
+      "old": "src/assets/matugen/apps/kitty/kitty.conf",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/konsole/Serpantinum.colorscheme",
+      "old": "src/assets/matugen/apps/konsole/Serpantinum.colorscheme",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/rio/serpantinum.toml",
+      "old": "src/assets/matugen/apps/rio/serpantinum.toml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/vscode/colors.json",
+      "old": "src/assets/matugen/apps/vscode/colors.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/wezterm/serpantinum.toml",
+      "old": "src/assets/matugen/apps/wezterm/serpantinum.toml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/zellij/serpantinum.kdl",
+      "old": "src/assets/matugen/apps/zellij/serpantinum.kdl",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/themes/Nightfox.json",
+      "new": "src/assets/themes/Nightfox.json",
+      "old": "src/assets/themes/Nightfox.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/panels/Host.qml",
+      "new": "src/quickshell/Main.qml",
+      "old": "src/quickshell/Main.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/bar/Bar.qml",
+      "new": "src/quickshell/bar/Bar.qml",
+      "old": "src/quickshell/bar/Bar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/BarFaceBase.qml",
+      "new": "src/quickshell/bar/BarFaceBase.qml",
+      "old": "src/quickshell/bar/BarFaceBase.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/BarLayout.qml",
+      "new": "src/quickshell/bar/BarLayout.qml",
+      "old": "src/quickshell/bar/BarLayout.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/BarModule.qml",
+      "new": "src/quickshell/bar/BarModule.qml",
+      "old": "src/quickshell/bar/BarModule.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "conflict",
+      "local": "qml/bar/BarModuleRegistry.qml",
+      "new": "src/quickshell/bar/BarModuleRegistry.qml",
+      "old": "src/quickshell/bar/BarModuleRegistry.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/dock/BarDockButton.qml",
+      "new": "src/quickshell/bar/faces/dock/BarDockButton.qml",
+      "old": "src/quickshell/bar/faces/dock/BarDockButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/dock/BarDockFace.qml",
+      "new": "src/quickshell/bar/faces/dock/BarDockFace.qml",
+      "old": "src/quickshell/bar/faces/dock/BarDockFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "conflict",
+      "local": "qml/bar/faces/info/InfoFace.qml",
+      "new": "src/quickshell/bar/faces/info/InfoFace.qml",
+      "old": "src/quickshell/bar/faces/info/InfoFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/left/ActionsFace.qml",
+      "new": "src/quickshell/bar/faces/left/ActionsFace.qml",
+      "old": "src/quickshell/bar/faces/left/ActionsFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/sysmon/SysMonFace.qml",
+      "new": "src/quickshell/bar/faces/sysmon/SysMonFace.qml",
+      "old": "src/quickshell/bar/faces/sysmon/SysMonFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/timedate/BadgeFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/timedate/ClassicFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/ClassicFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/ClassicFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "conflict",
+      "local": "qml/bar/faces/timedate/MaterialFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/MaterialFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/MaterialFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/timedate/PillFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/PillFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/PillFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/timedate/TimeDateFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/TimeDateFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/TimeDateFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "conflict",
+      "local": "qml/bar/faces/vis/VisFace.qml",
+      "new": "src/quickshell/bar/faces/vis/VisFace.qml",
+      "old": "src/quickshell/bar/faces/vis/VisFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/workspaces/WorkspacesFace.qml",
+      "new": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "old": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/calendar/CalendarPopup.qml",
+      "new": "src/quickshell/calendar/CalendarPopup.qml",
+      "old": "src/quickshell/calendar/CalendarPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/calendar/Dashboard.qml",
+      "new": "src/quickshell/calendar/Dashboard.qml",
+      "old": "src/quickshell/calendar/Dashboard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's clipboard owns Super+V; Serpantinum's clipboard window is not ported.",
+      "local": null,
+      "new": "src/quickshell/clipboard/Clipboard.qml",
+      "old": "src/quickshell/clipboard/Clipboard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "conflict",
+      "local": "qml/dock/PythonDock.qml",
+      "new": "src/quickshell/dock/Dock.qml",
+      "old": "src/quickshell/dock/Dock.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/dock/DockContainer.qml",
+      "old": "src/quickshell/dock/DockContainer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Its changes are inlined into the Ryoku dock adapter qml/dock/PythonDock.qml, which draws the dock items itself.",
+      "local": null,
+      "new": "src/quickshell/dock/DockItemButton.qml",
+      "old": "src/quickshell/dock/DockItemButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/dock/DockWindow.qml",
+      "old": "src/quickshell/dock/DockWindow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/dock/DockWindowApps.qml",
+      "old": "src/quickshell/dock/DockWindowApps.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/dock/DockWindowState.qml",
+      "old": "src/quickshell/dock/DockWindowState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/AboutTab.qml",
+      "new": "src/quickshell/guide/AboutTab.qml",
+      "old": "src/quickshell/guide/AboutTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/DockTab.qml",
+      "new": "src/quickshell/guide/DockTab.qml",
+      "old": "src/quickshell/guide/DockTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/GuidePopup.qml",
+      "new": "src/quickshell/guide/GuidePopup.qml",
+      "old": "src/quickshell/guide/GuidePopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/WelcomeTab.qml",
+      "new": "src/quickshell/guide/WelcomeTab.qml",
+      "old": "src/quickshell/guide/WelcomeTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/general/BarDragBox.qml",
+      "new": "src/quickshell/guide/bar/general/BarDragBox.qml",
+      "old": "src/quickshell/guide/bar/general/BarDragBox.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarDockAppPicker.qml",
+      "new": "src/quickshell/guide/bar/modules/BarDockAppPicker.qml",
+      "old": "src/quickshell/guide/bar/modules/BarDockAppPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarDockAppsEditor.qml",
+      "new": "src/quickshell/guide/bar/modules/BarDockAppsEditor.qml",
+      "old": "src/quickshell/guide/bar/modules/BarDockAppsEditor.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/bar/modules/BarModuleStyleCard.qml",
+      "new": "src/quickshell/guide/bar/modules/BarModuleStyleCard.qml",
+      "old": "src/quickshell/guide/bar/modules/BarModuleStyleCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide",
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
+      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarTimeDateCard.qml",
+      "new": "src/quickshell/guide/bar/modules/BarTimeDateCard.qml",
+      "old": "src/quickshell/guide/bar/modules/BarTimeDateCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/DisplayMainState.qml",
+      "old": "src/quickshell/guide/display/DisplayMainState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/DisplayWidgetsState.qml",
+      "old": "src/quickshell/guide/display/DisplayWidgetsState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/SavePresetPopup.qml",
+      "old": "src/quickshell/guide/display/SavePresetPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/WidgetItemCard.qml",
+      "old": "src/quickshell/guide/display/WidgetItemCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/WidgetMonitorCard.qml",
+      "old": "src/quickshell/guide/display/WidgetMonitorCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/WidgetPresetCard.qml",
+      "old": "src/quickshell/guide/display/WidgetPresetCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/guide/display/WidgetPresetMiniWidget.qml",
+      "old": "src/quickshell/guide/display/WidgetPresetMiniWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
+      "local": null,
+      "new": "src/quickshell/guide/general/CommunityPresetCard.qml",
+      "old": "src/quickshell/guide/general/CommunityPresetCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/general/GeneralAudioSection.qml",
+      "new": "src/quickshell/guide/general/GeneralAudioSection.qml",
+      "old": "src/quickshell/guide/general/GeneralAudioSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
+      "local": null,
+      "new": "src/quickshell/guide/general/GeneralPresetsTab.qml",
+      "old": "src/quickshell/guide/general/GeneralPresetsTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/general/GeneralTab.qml",
+      "new": "src/quickshell/guide/general/GeneralTab.qml",
+      "old": "src/quickshell/guide/general/GeneralTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Weather source, units and alert settings; Ryoku's weather service and its location and unit settings own them (the Location section opens them).",
+      "local": null,
+      "new": "src/quickshell/guide/general/GeneralWeatherTab.qml",
+      "old": "src/quickshell/guide/general/GeneralWeatherTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/general/LocationInfo.qml",
+      "new": "src/quickshell/guide/general/LocationInfo.qml",
+      "old": "src/quickshell/guide/general/LocationInfo.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide",
+        "settings"
+      ],
+      "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
+      "local": null,
+      "new": "src/quickshell/guide/general/SettingsPresetCard.qml",
+      "old": "src/quickshell/guide/general/SettingsPresetCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/notifications/NotificationStyleCard.qml",
+      "new": "src/quickshell/guide/notifications/NotificationStyleCard.qml",
+      "old": "src/quickshell/guide/notifications/NotificationStyleCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/notifications/NotificationsSoundSection.qml",
+      "new": "src/quickshell/guide/notifications/NotificationsSoundSection.qml",
+      "old": "src/quickshell/guide/notifications/NotificationsSoundSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/notifications/NotificationsTab.qml",
+      "new": "src/quickshell/guide/notifications/NotificationsTab.qml",
+      "old": "src/quickshell/guide/notifications/NotificationsTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/notifications/SoundPicker.qml",
+      "new": "src/quickshell/guide/notifications/SoundPicker.qml",
+      "old": "src/quickshell/guide/notifications/SoundPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Ryoshot owns screen capture and its settings.",
+      "local": null,
+      "new": "src/quickshell/guide/screenshot/ScreenshotTab.qml",
+      "old": "src/quickshell/guide/screenshot/ScreenshotTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Font picker of ThemeAppearanceSection; Ryoku's Fonts page owns fonts.",
+      "local": null,
+      "new": "src/quickshell/guide/theme/FontPicker.qml",
+      "old": "src/quickshell/guide/theme/FontPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/theme/ThemeAppearanceSection.qml",
+      "new": "src/quickshell/guide/theme/ThemeAppearanceSection.qml",
+      "old": "src/quickshell/guide/theme/ThemeAppearanceSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
+      "local": null,
+      "new": "src/quickshell/guide/theme/ThemeCommunityBanner.qml",
+      "old": "src/quickshell/guide/theme/ThemeCommunityBanner.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/theme/ThemePresetTile.qml",
+      "new": "src/quickshell/guide/theme/ThemePresetTile.qml",
+      "old": "src/quickshell/guide/theme/ThemePresetTile.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/theme/ThemeTabState.qml",
+      "new": "src/quickshell/guide/theme/ThemeTabState.qml",
+      "old": "src/quickshell/guide/theme/ThemeTabState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/quickshell/guide/wallpaper/WallpaperDirRow.qml",
+      "old": "src/quickshell/guide/wallpaper/WallpaperDirRow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/quickshell/guide/wallpaper/WallpaperPreview.qml",
+      "old": "src/quickshell/guide/wallpaper/WallpaperPreview.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/wellbeing/WellbeingState.qml",
+      "new": "src/quickshell/guide/wellbeing/WellbeingState.qml",
+      "old": "src/quickshell/guide/wellbeing/WellbeingState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Idle handling stays Ryoku's.",
+      "local": null,
+      "new": "src/quickshell/idle/Idle.qml",
+      "old": "src/quickshell/idle/Idle.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "launcher"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/launcher/Launcher.qml",
+      "old": "src/quickshell/launcher/Launcher.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/Lock.qml",
+      "old": "src/quickshell/lock/Lock.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/LockScreen.qml",
+      "old": "src/quickshell/lock/LockScreen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/redactor/LockLayoutStore.qml",
+      "old": "src/quickshell/lock/redactor/LockLayoutStore.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/redactor/LockLayoutView.qml",
+      "old": "src/quickshell/lock/redactor/LockLayoutView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/redactor/LockScene.qml",
+      "old": "src/quickshell/lock/redactor/LockScene.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicAudioView.qml",
+      "new": "src/quickshell/media/MusicAudioView.qml",
+      "old": "src/quickshell/media/MusicAudioView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicBottomHeader.qml",
+      "new": "src/quickshell/media/MusicBottomHeader.qml",
+      "old": "src/quickshell/media/MusicBottomHeader.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicEqView.qml",
+      "new": "src/quickshell/media/MusicEqView.qml",
+      "old": "src/quickshell/media/MusicEqView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicEqualizerState.qml",
+      "new": "src/quickshell/media/MusicEqualizerState.qml",
+      "old": "src/quickshell/media/MusicEqualizerState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicPlayerState.qml",
+      "new": "src/quickshell/media/MusicPlayerState.qml",
+      "old": "src/quickshell/media/MusicPlayerState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/media/MusicPopup.qml",
+      "new": "src/quickshell/media/MusicPopup.qml",
+      "old": "src/quickshell/media/MusicPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/network/NetworkCardLayer.qml",
+      "new": "src/quickshell/network/NetworkCardLayer.qml",
+      "old": "src/quickshell/network/NetworkCardLayer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/network/NetworkPopup.qml",
+      "new": "src/quickshell/network/NetworkPopup.qml",
+      "old": "src/quickshell/network/NetworkPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/notifications/Notification.qml",
+      "new": "src/quickshell/notifications/Notification.qml",
+      "old": "src/quickshell/notifications/Notification.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/notifications/NotificationManager.qml",
+      "new": "src/quickshell/notifications/NotificationManager.qml",
+      "old": "src/quickshell/notifications/NotificationManager.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/polkit/Polkit.qml",
+      "old": "src/quickshell/polkit/Polkit.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/polkit/PolkitService.qml",
+      "old": "src/quickshell/polkit/PolkitService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "desktop"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/popouts/DesktopMenu.qml",
+      "old": "src/quickshell/popouts/DesktopMenu.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/popouts/DockAppMenu.qml",
+      "old": "src/quickshell/popouts/DockAppMenu.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/popouts/Osd.qml",
+      "new": "src/quickshell/popouts/Osd.qml",
+      "old": "src/quickshell/popouts/Osd.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/popouts/SideMusicPopout.qml",
+      "new": "src/quickshell/popouts/SideMusicPopout.qml",
+      "old": "src/quickshell/popouts/SideMusicPopout.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/popouts/TrayBase.qml",
+      "new": "src/quickshell/popouts/TrayBase.qml",
+      "old": "src/quickshell/popouts/TrayBase.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/quickactions/Floating.qml",
+      "new": "src/quickshell/quickactions/Floating.qml",
+      "old": "src/quickshell/quickactions/Floating.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/quickactions/actions/Calculator.qml",
+      "new": "src/quickshell/quickactions/actions/Calculator.qml",
+      "old": "src/quickshell/quickactions/actions/Calculator.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/quickactions/actions/DrawAction.qml",
+      "new": "src/quickshell/quickactions/actions/DrawAction.qml",
+      "old": "src/quickshell/quickactions/actions/DrawAction.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/quickactions/actions/Notes.qml",
+      "new": "src/quickshell/quickactions/actions/Notes.qml",
+      "old": "src/quickshell/quickactions/actions/Notes.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/behavior/Draggable.qml",
+      "new": "src/quickshell/reusables/behavior/Draggable.qml",
+      "old": "src/quickshell/reusables/behavior/Draggable.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/behavior/ScreenPositionSelector.qml",
+      "new": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
+      "old": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/reusables/buttons/CanvasIconButton.qml",
+      "old": "src/quickshell/reusables/buttons/CanvasIconButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/buttons/ClickButton.qml",
+      "new": "src/quickshell/reusables/buttons/ClickButton.qml",
+      "old": "src/quickshell/reusables/buttons/ClickButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/buttons/FillButton.qml",
+      "new": "src/quickshell/reusables/buttons/FillButton.qml",
+      "old": "src/quickshell/reusables/buttons/FillButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/buttons/IconButton.qml",
+      "new": "src/quickshell/reusables/buttons/IconButton.qml",
+      "old": "src/quickshell/reusables/buttons/IconButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/display/FlipIcon.qml",
+      "new": "src/quickshell/reusables/display/FlipIcon.qml",
+      "old": "src/quickshell/reusables/display/FlipIcon.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/display/ImageBox.qml",
+      "new": "src/quickshell/reusables/display/ImageBox.qml",
+      "old": "src/quickshell/reusables/display/ImageBox.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/display/MaterialDigitGrid.qml",
+      "new": "src/quickshell/reusables/display/MaterialDigitGrid.qml",
+      "old": "src/quickshell/reusables/display/MaterialDigitGrid.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/display/NotificationBox.qml",
+      "new": "src/quickshell/reusables/display/NotificationBox.qml",
+      "old": "src/quickshell/reusables/display/NotificationBox.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/display/SystemUsageCard.qml",
+      "new": "src/quickshell/reusables/display/SystemUsageCard.qml",
+      "old": "src/quickshell/reusables/display/SystemUsageCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/display/SystemUsageCircle.qml",
+      "new": "src/quickshell/reusables/display/SystemUsageCircle.qml",
+      "old": "src/quickshell/reusables/display/SystemUsageCircle.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/display/SystemUsageGraph.qml",
+      "new": "src/quickshell/reusables/display/SystemUsageGraph.qml",
+      "old": "src/quickshell/reusables/display/SystemUsageGraph.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/guide/ConfigSection.qml",
+      "new": "src/quickshell/reusables/guide/ConfigSection.qml",
+      "old": "src/quickshell/reusables/guide/ConfigSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/guide/DragChipEditor.qml",
+      "new": "src/quickshell/reusables/guide/DragChipEditor.qml",
+      "old": "src/quickshell/reusables/guide/DragChipEditor.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide",
+        "settings"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/guide/SettingsRow.qml",
+      "new": "src/quickshell/reusables/guide/SettingsRow.qml",
+      "old": "src/quickshell/reusables/guide/SettingsRow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/Checkbox.qml",
+      "new": "src/quickshell/reusables/inputs/Checkbox.qml",
+      "old": "src/quickshell/reusables/inputs/Checkbox.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/Dropdown.qml",
+      "new": "src/quickshell/reusables/inputs/Dropdown.qml",
+      "old": "src/quickshell/reusables/inputs/Dropdown.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/FilePicker.qml",
+      "new": "src/quickshell/reusables/inputs/FilePicker.qml",
+      "old": "src/quickshell/reusables/inputs/FilePicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/ImagePicker.qml",
+      "new": "src/quickshell/reusables/inputs/ImagePicker.qml",
+      "old": "src/quickshell/reusables/inputs/ImagePicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/Input.qml",
+      "new": "src/quickshell/reusables/inputs/Input.qml",
+      "old": "src/quickshell/reusables/inputs/Input.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/LyricsPicker.qml",
+      "new": "src/quickshell/reusables/inputs/LyricsPicker.qml",
+      "old": "src/quickshell/reusables/inputs/LyricsPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/MonitorSelector.qml",
+      "new": "src/quickshell/reusables/inputs/MonitorSelector.qml",
+      "old": "src/quickshell/reusables/inputs/MonitorSelector.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/reusables/inputs/PasswordInput.qml",
+      "old": "src/quickshell/reusables/inputs/PasswordInput.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/SearchableListPicker.qml",
+      "new": "src/quickshell/reusables/inputs/SearchableListPicker.qml",
+      "old": "src/quickshell/reusables/inputs/SearchableListPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/Switch.qml",
+      "new": "src/quickshell/reusables/inputs/Switch.qml",
+      "old": "src/quickshell/reusables/inputs/Switch.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/TimeSelector.qml",
+      "new": "src/quickshell/reusables/inputs/TimeSelector.qml",
+      "old": "src/quickshell/reusables/inputs/TimeSelector.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/Toggle.qml",
+      "new": "src/quickshell/reusables/inputs/Toggle.qml",
+      "old": "src/quickshell/reusables/inputs/Toggle.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/media/LyricsView.qml",
+      "new": "src/quickshell/reusables/media/LyricsView.qml",
+      "old": "src/quickshell/reusables/media/LyricsView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/media/WavySeekBar.qml",
+      "new": "src/quickshell/reusables/media/WavySeekBar.qml",
+      "old": "src/quickshell/reusables/media/WavySeekBar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoshot owns screen capture and the colour picker.",
+      "local": null,
+      "new": "src/quickshell/screenshot/ColorPickerOverlay.qml",
+      "old": "src/quickshell/screenshot/ColorPickerOverlay.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoshot owns screen capture and the colour picker.",
+      "local": null,
+      "new": "src/quickshell/screenshot/ScreenshotOverlay.qml",
+      "old": "src/quickshell/screenshot/ScreenshotOverlay.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's own start-up splash.",
+      "local": null,
+      "new": "src/quickshell/serp/Start.qml",
+      "old": "src/quickshell/serp/Start.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/Lyrics.qml",
+      "new": "src/quickshell/singletons/audio/Lyrics.qml",
+      "old": "src/quickshell/singletons/audio/Lyrics.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/MprisController.qml",
+      "new": "src/quickshell/singletons/audio/MprisController.qml",
+      "old": "src/quickshell/singletons/audio/MprisController.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/Sounds.qml",
+      "new": "src/quickshell/singletons/audio/Sounds.qml",
+      "old": "src/quickshell/singletons/audio/Sounds.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Gamma.qml",
+      "new": "src/quickshell/singletons/environment/Gamma.qml",
+      "old": "src/quickshell/singletons/environment/Gamma.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Weather comes from Ryoku's daemon weather service; Serpantinum's government weather-alert fetcher (curl to national alert services) is not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/environment/GovAlerts.qml",
+      "old": "src/quickshell/singletons/environment/GovAlerts.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Location.qml",
+      "new": "src/quickshell/singletons/environment/Location.qml",
+      "old": "src/quickshell/singletons/environment/Location.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Weather.qml",
+      "new": "src/quickshell/singletons/environment/Weather.qml",
+      "old": "src/quickshell/singletons/environment/Weather.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Weather comes from Ryoku's daemon weather service; Serpantinum's weather-alert poller is not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/environment/WeatherAlerts.qml",
+      "old": "src/quickshell/singletons/environment/WeatherAlerts.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/system/AppMatcher.qml",
+      "new": "src/quickshell/singletons/system/AppMatcher.qml",
+      "old": "src/quickshell/singletons/system/AppMatcher.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/system/Brightness.qml",
+      "new": "src/quickshell/singletons/system/Brightness.qml",
+      "old": "src/quickshell/singletons/system/Brightness.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
       "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
       "local": null,
       "new": "src/quickshell/singletons/system/CommunityPresets.qml",
@@ -305,29 +1859,29 @@
         "shared"
       ],
       "disposition": "Ryoku adapter",
-      "local": "qml/scripts/cli_help.sh",
-      "new": "src/scripts/cli_help.sh",
-      "old": "src/scripts/cli_help.sh",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/scripts/gamma.sh",
-      "new": "src/scripts/gamma.sh",
-      "old": "src/scripts/gamma.sh",
+      "local": "qml/singletons/system/Compositor.qml",
+      "new": "src/quickshell/singletons/system/Compositor.qml",
+      "old": "src/quickshell/singletons/system/Compositor.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Weather and location come from Ryoku's daemon weather service and Ryoku's location and unit settings; this script's own IP geolocation and fetch are not ported.",
-      "local": null,
-      "new": "src/scripts/location_manual.sh",
-      "old": "src/scripts/location_manual.sh",
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/system/Config.qml",
+      "new": "src/quickshell/singletons/system/Config.qml",
+      "old": "src/quickshell/singletons/system/Config.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/system/DateTime.qml",
+      "new": "src/quickshell/singletons/system/DateTime.qml",
+      "old": "src/quickshell/singletons/system/DateTime.qml",
       "status": "M"
     },
     {
@@ -336,8 +1890,468 @@
       ],
       "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
       "local": null,
-      "new": "src/scripts/volume.sh",
-      "old": "src/scripts/volume.sh",
+      "new": "src/quickshell/singletons/system/FirstLaunch.qml",
+      "old": "src/quickshell/singletons/system/FirstLaunch.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/singletons/system/FocusTimer.qml",
+      "new": "src/quickshell/singletons/system/FocusTimer.qml",
+      "old": "src/quickshell/singletons/system/FocusTimer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/singletons/system/I18n.qml",
+      "new": "src/quickshell/singletons/system/I18n.qml",
+      "old": "src/quickshell/singletons/system/I18n.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/KeyboardLayout.qml",
+      "old": "src/quickshell/singletons/system/KeyboardLayout.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/RecordingState.qml",
+      "old": "src/quickshell/singletons/system/RecordingState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/SysNotif.qml",
+      "old": "src/quickshell/singletons/system/SysNotif.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/UmbrielState.qml",
+      "old": "src/quickshell/singletons/system/UmbrielState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/system/Updater.qml",
+      "new": "src/quickshell/singletons/system/Updater.qml",
+      "old": "src/quickshell/singletons/system/Updater.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's release notes window; Ryoku shows item updates in Settings.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/WhatsNew.qml",
+      "old": "src/quickshell/singletons/system/WhatsNew.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/WindowTracker.qml",
+      "old": "src/quickshell/singletons/system/WindowTracker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/theme/AppTheming.qml",
+      "old": "src/quickshell/singletons/theme/AppTheming.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/theme/Matugen.qml",
+      "old": "src/quickshell/singletons/theme/Matugen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/theme/ThemeBackend.qml",
+      "new": "src/quickshell/singletons/theme/ThemeBackend.qml",
+      "old": "src/quickshell/singletons/theme/ThemeBackend.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/theme/Wallpaper.qml",
+      "old": "src/quickshell/singletons/theme/Wallpaper.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "conflict",
+      "local": "qml/singletons/widgetcontrols/DockAppMenuController.qml",
+      "new": "src/quickshell/singletons/widgetcontrols/DockAppMenuController.qml",
+      "old": "src/quickshell/singletons/widgetcontrols/DockAppMenuController.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/singletons/widgetcontrols/OsdController.qml",
+      "new": "src/quickshell/singletons/widgetcontrols/OsdController.qml",
+      "old": "src/quickshell/singletons/widgetcontrols/OsdController.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/singletons/widgetcontrols/ShellRouter.qml",
+      "new": "src/quickshell/singletons/widgetcontrols/ShellRouter.qml",
+      "old": "src/quickshell/singletons/widgetcontrols/ShellRouter.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/syspanel/SystemPanel.qml",
+      "new": "src/quickshell/syspanel/SystemPanel.qml",
+      "old": "src/quickshell/syspanel/SystemPanel.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/syspanel/SystemPanelPowerActions.qml",
+      "new": "src/quickshell/syspanel/SystemPanelPowerActions.qml",
+      "old": "src/quickshell/syspanel/SystemPanelPowerActions.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/syspanel/SystemPanelSliders.qml",
+      "new": "src/quickshell/syspanel/SystemPanelSliders.qml",
+      "old": "src/quickshell/syspanel/SystemPanelSliders.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/volume/VolumePopup.qml",
+      "new": "src/quickshell/volume/VolumePopup.qml",
+      "old": "src/quickshell/volume/VolumePopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/quickshell/wallpaper/WallpaperEngine.qml",
+      "old": "src/quickshell/wallpaper/WallpaperEngine.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/quickshell/wallpaper/WallpaperPicker.qml",
+      "old": "src/quickshell/wallpaper/WallpaperPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's release notes window; Ryoku shows item updates in Settings.",
+      "local": null,
+      "new": "src/quickshell/whatsnew/ReleaseNotes.qml",
+      "old": "src/quickshell/whatsnew/ReleaseNotes.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/widgets/SelectionOutline.qml",
+      "old": "src/quickshell/widgets/SelectionOutline.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/widgets/Widget.qml",
+      "old": "src/quickshell/widgets/Widget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/WidgetRegistry.qml",
+      "new": "src/quickshell/widgets/WidgetRegistry.qml",
+      "old": "src/quickshell/widgets/WidgetRegistry.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: The lock screen's clock; Ryoku's lock screen owns locking.",
+      "local": null,
+      "new": "src/quickshell/widgets/faces/clock/ClockFaceLockscreen.qml",
+      "old": "src/quickshell/widgets/faces/clock/ClockFaceLockscreen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/widgets/faces/clock/ClockFaceMaterial.qml",
+      "new": "src/quickshell/widgets/faces/clock/ClockFaceMaterial.qml",
+      "old": "src/quickshell/widgets/faces/clock/ClockFaceMaterial.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "new": "src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "old": "src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/widgets/faces/github/GithubData.qml",
+      "new": "src/quickshell/widgets/faces/github/GithubData.qml",
+      "old": "src/quickshell/widgets/faces/github/GithubData.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/github/GithubFace.qml",
+      "new": "src/quickshell/widgets/faces/github/GithubFace.qml",
+      "old": "src/quickshell/widgets/faces/github/GithubFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/music/MusicFaceLyrics.qml",
+      "new": "src/quickshell/widgets/faces/music/MusicFaceLyrics.qml",
+      "old": "src/quickshell/widgets/faces/music/MusicFaceLyrics.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/music/MusicFaceLyricsSimple.qml",
+      "new": "src/quickshell/widgets/faces/music/MusicFaceLyricsSimple.qml",
+      "old": "src/quickshell/widgets/faces/music/MusicFaceLyricsSimple.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/notes/NotesFace.qml",
+      "new": "src/quickshell/widgets/faces/notes/NotesFace.qml",
+      "old": "src/quickshell/widgets/faces/notes/NotesFace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's desktop widget editor and picker; Ryoku's Stage Editor places Python's desktop faces.",
+      "local": null,
+      "new": "src/quickshell/widgets/redactor/RedactorWorkspace.qml",
+      "old": "src/quickshell/widgets/redactor/RedactorWorkspace.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's desktop widget editor and picker; Ryoku's Stage Editor places Python's desktop faces.",
+      "local": null,
+      "new": "src/quickshell/widgets/redactor/WidgetProxy.qml",
+      "old": "src/quickshell/widgets/redactor/WidgetProxy.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/scripts/screenshot.sh",
+      "old": "src/scripts/screenshot.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/scripts/system/power.sh",
+      "new": "src/scripts/system/power.sh",
+      "old": "src/scripts/system/power.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/scripts/system/poweroff.sh",
+      "old": "src/scripts/system/poweroff.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/scripts/system/reboot.sh",
+      "old": "src/scripts/system/reboot.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/scripts/system/suspend.sh",
+      "old": "src/scripts/system/suspend.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/scripts/theming/apptheme.py",
+      "old": "src/scripts/theming/apptheme.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/scripts/wallpaper/download_wallpaper.py",
+      "old": "src/scripts/wallpaper/download_wallpaper.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/scripts/wallpaper/get_ddg_links.py",
+      "old": "src/scripts/wallpaper/get_ddg_links.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/scripts/wallpaper/get_wallhaven_links.py",
+      "old": "src/scripts/wallpaper/get_wallhaven_links.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryogami owns wallpapers; Serpantinum's wallpaper engine, picker and wallpaper settings are not ported.",
+      "local": null,
+      "new": "src/scripts/wallpaper/search_worker.py",
+      "old": "src/scripts/wallpaper/search_worker.py",
       "status": "M"
     },
     {
@@ -346,8 +2360,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "website/src/pages/presets/upload.tsx",
-      "old": "website/src/pages/presets/upload.tsx",
+      "new": "version.txt",
+      "old": "version.txt",
       "status": "M"
     }
   ],
@@ -781,10 +2795,762 @@
       "path": "src/quickshell/singletons/theme/ThemeBackend.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: accentColor (used by qml/bar/BarFaceBase.qml, qml/guide/bar/modules/BarWorkspacesCard.qml, qml/reusables/inputs/AccentSelector.qml); isAccentValue (used by qml/bar/BarFaceBase.qml, qml/guide/bar/modules/BarModulesSettings.qml)",
       "target": "qml/singletons/theme/ThemeBackend.qml"
+    },
+    {
+      "path": "src/assets/themes/Nightfox.json",
+      "reason": "Ryoku's themes and widgets can no longer be read from it: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key 'defaultWidthRatio'",
+      "target": "qml/assets/themes/Nightfox.json"
+    },
+    {
+      "path": "src/quickshell/bar/faces/timedate/MaterialFace.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/bar/faces/timedate/MaterialFace.qml"
+    },
+    {
+      "path": "src/quickshell/guide/WelcomeTab.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/WelcomeTab.qml"
+    },
+    {
+      "path": "src/quickshell/guide/notifications/SoundPicker.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/notifications/SoundPicker.qml"
+    },
+    {
+      "path": "src/quickshell/guide/theme/ThemeAppearanceSection.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/theme/ThemeAppearanceSection.qml"
+    },
+    {
+      "path": "src/quickshell/media/MusicAudioView.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/media/MusicAudioView.qml"
+    },
+    {
+      "path": "src/quickshell/media/MusicPlayerState.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/media/MusicPlayerState.qml"
+    },
+    {
+      "path": "src/quickshell/network/NetworkCardLayer.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/network/NetworkCardLayer.qml"
+    },
+    {
+      "path": "src/quickshell/quickactions/Floating.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/quickactions/Floating.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/display/MaterialDigitGrid.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/display/MaterialDigitGrid.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/inputs/MonitorSelector.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/inputs/MonitorSelector.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/media/LyricsView.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/media/LyricsView.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/system/I18n.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/singletons/system/I18n.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/widgetcontrols/ShellRouter.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/singletons/widgetcontrols/ShellRouter.qml"
+    },
+    {
+      "path": "src/quickshell/widgets/faces/music/MusicFaceLyricsSimple.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/widgets/faces/music/MusicFaceLyricsSimple.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/system/Brightness.qml",
+      "reason": "the Ryoku adapter lacks what merged files now use: available (used by qml/syspanel/SystemPanelSliders.qml); isBacklight (used by qml/syspanel/SystemPanel.qml)",
+      "target": "qml/singletons/system/Brightness.qml"
     }
   ],
   "disabled": false,
-  "keybindingChanges": [],
+  "keybindingChanges": [
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/panels/Host.qml",
+      "new": "src/quickshell/Main.qml",
+      "old": "src/quickshell/Main.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "bar"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/bar/Bar.qml",
+      "new": "src/quickshell/bar/Bar.qml",
+      "old": "src/quickshell/bar/Bar.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/timedate/BadgeFace.qml",
+      "new": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
+      "old": "src/quickshell/bar/faces/timedate/BadgeFace.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/workspaces/WorkspacesFace.qml",
+      "new": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "old": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/calendar/CalendarPopup.qml",
+      "new": "src/quickshell/calendar/CalendarPopup.qml",
+      "old": "src/quickshell/calendar/CalendarPopup.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "dock",
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/DockTab.qml",
+      "new": "src/quickshell/guide/DockTab.qml",
+      "old": "src/quickshell/guide/DockTab.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/GuidePopup.qml",
+      "new": "src/quickshell/guide/GuidePopup.qml",
+      "old": "src/quickshell/guide/GuidePopup.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "bar",
+        "guide",
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
+      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/general/LocationInfo.qml",
+      "new": "src/quickshell/guide/general/LocationInfo.qml",
+      "old": "src/quickshell/guide/general/LocationInfo.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/notifications/NotificationsSoundSection.qml",
+      "new": "src/quickshell/guide/notifications/NotificationsSoundSection.qml",
+      "old": "src/quickshell/guide/notifications/NotificationsSoundSection.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/notifications/NotificationsTab.qml",
+      "new": "src/quickshell/guide/notifications/NotificationsTab.qml",
+      "old": "src/quickshell/guide/notifications/NotificationsTab.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/wellbeing/WellbeingState.qml",
+      "new": "src/quickshell/guide/wellbeing/WellbeingState.qml",
+      "old": "src/quickshell/guide/wellbeing/WellbeingState.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicEqView.qml",
+      "new": "src/quickshell/media/MusicEqView.qml",
+      "old": "src/quickshell/media/MusicEqView.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicEqualizerState.qml",
+      "new": "src/quickshell/media/MusicEqualizerState.qml",
+      "old": "src/quickshell/media/MusicEqualizerState.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/media/MusicPlayerState.qml",
+      "new": "src/quickshell/media/MusicPlayerState.qml",
+      "old": "src/quickshell/media/MusicPlayerState.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/media/MusicPopup.qml",
+      "new": "src/quickshell/media/MusicPopup.qml",
+      "old": "src/quickshell/media/MusicPopup.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/network/NetworkCardLayer.qml",
+      "new": "src/quickshell/network/NetworkCardLayer.qml",
+      "old": "src/quickshell/network/NetworkCardLayer.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/network/NetworkPopup.qml",
+      "new": "src/quickshell/network/NetworkPopup.qml",
+      "old": "src/quickshell/network/NetworkPopup.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/notifications/Notification.qml",
+      "new": "src/quickshell/notifications/Notification.qml",
+      "old": "src/quickshell/notifications/Notification.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/notifications/NotificationManager.qml",
+      "new": "src/quickshell/notifications/NotificationManager.qml",
+      "old": "src/quickshell/notifications/NotificationManager.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/popouts/SideMusicPopout.qml",
+      "new": "src/quickshell/popouts/SideMusicPopout.qml",
+      "old": "src/quickshell/popouts/SideMusicPopout.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/popouts/TrayBase.qml",
+      "new": "src/quickshell/popouts/TrayBase.qml",
+      "old": "src/quickshell/popouts/TrayBase.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/quickactions/Floating.qml",
+      "new": "src/quickshell/quickactions/Floating.qml",
+      "old": "src/quickshell/quickactions/Floating.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/quickactions/actions/Calculator.qml",
+      "new": "src/quickshell/quickactions/actions/Calculator.qml",
+      "old": "src/quickshell/quickactions/actions/Calculator.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/quickactions/actions/DrawAction.qml",
+      "new": "src/quickshell/quickactions/actions/DrawAction.qml",
+      "old": "src/quickshell/quickactions/actions/DrawAction.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/quickactions/actions/Notes.qml",
+      "new": "src/quickshell/quickactions/actions/Notes.qml",
+      "old": "src/quickshell/quickactions/actions/Notes.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/behavior/ScreenPositionSelector.qml",
+      "new": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
+      "old": "src/quickshell/reusables/behavior/ScreenPositionSelector.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/display/NotificationBox.qml",
+      "new": "src/quickshell/reusables/display/NotificationBox.qml",
+      "old": "src/quickshell/reusables/display/NotificationBox.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "guide",
+        "settings"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/guide/SettingsRow.qml",
+      "new": "src/quickshell/reusables/guide/SettingsRow.qml",
+      "old": "src/quickshell/reusables/guide/SettingsRow.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/Dropdown.qml",
+      "new": "src/quickshell/reusables/inputs/Dropdown.qml",
+      "old": "src/quickshell/reusables/inputs/Dropdown.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/FilePicker.qml",
+      "new": "src/quickshell/reusables/inputs/FilePicker.qml",
+      "old": "src/quickshell/reusables/inputs/FilePicker.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/reusables/inputs/Input.qml",
+      "new": "src/quickshell/reusables/inputs/Input.qml",
+      "old": "src/quickshell/reusables/inputs/Input.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/Switch.qml",
+      "new": "src/quickshell/reusables/inputs/Switch.qml",
+      "old": "src/quickshell/reusables/inputs/Switch.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "LEFT",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Left\"; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }",
+          "id": "53f2fcc46dd5fe55",
+          "line": 118,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "RIGHT",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Right\"; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }",
+          "id": "a55298a5b91097df",
+          "line": 119,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "UP",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Up\"; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }",
+          "id": "7a5bf45921389c74",
+          "line": 120,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "DOWN",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Down\"; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }",
+          "id": "9f9ee3ed93b4b658",
+          "line": 121,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/reusables/inputs/TimeSelector.qml",
+      "new": "src/quickshell/reusables/inputs/TimeSelector.qml",
+      "old": "src/quickshell/reusables/inputs/TimeSelector.qml",
+      "removed": [
+        {
+          "chord": "LEFT",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Left\"; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.switchSound); } }",
+          "id": "559f23df888b9c7d",
+          "line": 118,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "RIGHT",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Right\"; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.switchSound); } }",
+          "id": "12a40e63280cbaf7",
+          "line": 119,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "UP",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Up\"; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.tickSound); } }",
+          "id": "ade2f80ee622d201",
+          "line": 120,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        },
+        {
+          "chord": "DOWN",
+          "definition": "Shortcut { enabled: root.enabled && root.isActive && !root.isEditing; sequence: \"Down\"; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); if (typeof Sounds !== \"undefined\") Sounds.playSfx(root.tickSound); } }",
+          "id": "ff91ea6fd84bf463",
+          "line": 121,
+          "source": "src/quickshell/reusables/inputs/TimeSelector.qml"
+        }
+      ],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/Lyrics.qml",
+      "new": "src/quickshell/singletons/audio/Lyrics.qml",
+      "old": "src/quickshell/singletons/audio/Lyrics.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/MprisController.qml",
+      "new": "src/quickshell/singletons/audio/MprisController.qml",
+      "old": "src/quickshell/singletons/audio/MprisController.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/audio/Sounds.qml",
+      "new": "src/quickshell/singletons/audio/Sounds.qml",
+      "old": "src/quickshell/singletons/audio/Sounds.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Gamma.qml",
+      "new": "src/quickshell/singletons/environment/Gamma.qml",
+      "old": "src/quickshell/singletons/environment/Gamma.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/singletons/system/AppMatcher.qml",
+      "new": "src/quickshell/singletons/system/AppMatcher.qml",
+      "old": "src/quickshell/singletons/system/AppMatcher.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/system/Config.qml",
+      "new": "src/quickshell/singletons/system/Config.qml",
+      "old": "src/quickshell/singletons/system/Config.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "a7e1386b85b427e5",
+          "line": 400,
+          "source": "src/quickshell/singletons/system/FocusTimer.qml",
+          "target": "timer"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/singletons/system/FocusTimer.qml",
+      "new": "src/quickshell/singletons/system/FocusTimer.qml",
+      "old": "src/quickshell/singletons/system/FocusTimer.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/singletons/system/I18n.qml",
+      "new": "src/quickshell/singletons/system/I18n.qml",
+      "old": "src/quickshell/singletons/system/I18n.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/system/Updater.qml",
+      "new": "src/quickshell/singletons/system/Updater.qml",
+      "old": "src/quickshell/singletons/system/Updater.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/theme/ThemeBackend.qml",
+      "new": "src/quickshell/singletons/theme/ThemeBackend.qml",
+      "old": "src/quickshell/singletons/theme/ThemeBackend.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/singletons/widgetcontrols/OsdController.qml",
+      "new": "src/quickshell/singletons/widgetcontrols/OsdController.qml",
+      "old": "src/quickshell/singletons/widgetcontrols/OsdController.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/volume/VolumePopup.qml",
+      "new": "src/quickshell/volume/VolumePopup.qml",
+      "old": "src/quickshell/volume/VolumePopup.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "new": "src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "old": "src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/github/GithubFace.qml",
+      "new": "src/quickshell/widgets/faces/github/GithubFace.qml",
+      "old": "src/quickshell/widgets/faces/github/GithubFace.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/music/MusicFaceLyrics.qml",
+      "new": "src/quickshell/widgets/faces/music/MusicFaceLyrics.qml",
+      "old": "src/quickshell/widgets/faces/music/MusicFaceLyrics.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/widgets/faces/notes/NotesFace.qml",
+      "new": "src/quickshell/widgets/faces/notes/NotesFace.qml",
+      "old": "src/quickshell/widgets/faces/notes/NotesFace.qml",
+      "removed": [],
+      "status": "M"
+    }
+  ],
   "localCommits": [
     {
       "author": "carlos",
@@ -918,7 +3684,7 @@
     }
   ],
   "new": [],
-  "previous": "179d16582f9554cf434f20f2e940bee7e9f132b8",
+  "previous": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
   "repository": "ilyamiro/serpantinum",
   "schema": 2,
   "todo": [
@@ -930,28 +3696,144 @@
   "upstreamCommits": [
     {
       "author": "ilyamiro",
-      "sha": "1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1",
-      "subject": "feat(cli): add translated --help to every command that never runs the command",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/1ffcdfd26ebe586b63292eebc5884b5b44d1e7e1"
+      "sha": "cf66e3a8326ae3c5b6f787865c88747eed730b6c",
+      "subject": "fix(brightness): hide the slider when no display can be controlled",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/cf66e3a8326ae3c5b6f787865c88747eed730b6c"
     },
     {
       "author": "ilyamiro",
-      "sha": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
-      "subject": "fix(presets): make the video wallpaper still in the shell when sharing instead of decoding it in the browser",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/8d9c1e3cf71621e6291d764cd2f2def939d98866"
+      "sha": "b9e7c9bd046b0a58a76e86ed9ff0b7379503abde",
+      "subject": "fix(notifications): take over from mako, dunst and other standalone daemons while the shell runs",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/b9e7c9bd046b0a58a76e86ed9ff0b7379503abde"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "70b3a6d14330db6af269db08700200fb621fd086",
+      "subject": "fix(install): keep the keyboard layouts in use when writing compositor configs",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/70b3a6d14330db6af269db08700200fb621fd086"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f4c34d63789d4b4217cdb3e71fa61d0015cbc397",
+      "subject": "chore: pin serpantinum-core 0.12.0",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f4c34d63789d4b4217cdb3e71fa61d0015cbc397"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "71513f2e4fa5180a0f38d798d8b20f08ae6ea660",
+      "subject": "fix(suspend): wait for the lock screen and refuse to suspend if it never appears",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/71513f2e4fa5180a0f38d798d8b20f08ae6ea660"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "6464ca82acb89a992408e7d922a9b501e19eeeed",
+      "subject": "fix(screenshot): never overwrite captures taken in the same second and use a private temp file",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/6464ca82acb89a992408e7d922a9b501e19eeeed"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "44e34e354d197c81ab5e7d937f9651e851fe6b91",
+      "subject": "fix(shell): pass runtime values to shell commands as arguments instead of splicing them into scripts",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/44e34e354d197c81ab5e7d937f9651e851fe6b91"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "ddffad1ee89ad8897af726847ef8fa18c548c235",
+      "subject": "fix(i18n): add 28 missing translation keys to every language and drop unused Serbian extras",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ddffad1ee89ad8897af726847ef8fa18c548c235"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "a45b98fe00406279df13c3262fcfb5f5810b7c1f",
+      "subject": "refactor(power): share one fallback chain between poweroff and reboot",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/a45b98fe00406279df13c3262fcfb5f5810b7c1f"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f9294c18f383b9a46d5903806693dacd73b604d6",
+      "subject": "refactor(shell): build compositor output and network actions as argv and drop unused shell helpers",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f9294c18f383b9a46d5903806693dacd73b604d6"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "95351e9d19e286be9477e685e384c0baf973f688",
+      "subject": "fix(scripts): catch specific exceptions and report unexpected failures instead of swallowing everything",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/95351e9d19e286be9477e685e384c0baf973f688"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f75da75d8644900eaec527c867940b4a4cf685a2",
+      "subject": "refactor(shell): drop typeof guards on singletons, log swallowed errors and play sounds without a shell",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f75da75d8644900eaec527c867940b4a4cf685a2"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "4b2aa73ba6ec1cf39f1deed0e33473ae413b48bd",
+      "subject": "fix(wallpaper): retry DDG requests that fail with a ValueError like before",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/4b2aa73ba6ec1cf39f1deed0e33473ae413b48bd"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f2eae69acaa52d8ebc363220c6df0821f3945433",
+      "subject": "fix(screenshot): fall back to the old temp path when mktemp is unavailable",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f2eae69acaa52d8ebc363220c6df0821f3945433"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "d9ba9484867a77888eec08afe3094a4e20131ad5",
+      "subject": "feat(whatsnew): add 2.7.4 release notes",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/d9ba9484867a77888eec08afe3094a4e20131ad5"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1ef8f80b86c7c11413aaea291e3cceaefe6d51bf",
+      "subject": "chore: release 2.7.4",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1ef8f80b86c7c11413aaea291e3cceaefe6d51bf"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "b14d80dfcaf8dccf0aa2c36815f9f84c9c56d1bf",
+      "subject": "fix(theme): give terminals the theme's real ANSI hues instead of Material roles (#721)",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/b14d80dfcaf8dccf0aa2c36815f9f84c9c56d1bf"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "dafea80c7ed842b15608f285de28719e4db2335a",
+      "subject": "fix(lock): scale text widgets by height so a wider battery label doesn't shrink them",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/dafea80c7ed842b15608f285de28719e4db2335a"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "54689a450aeaafc9f25d16ab9d41d576c8a6e9ea",
+      "subject": "fix(theme): fill in the empty Nightfox theme with its upstream palette",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/54689a450aeaafc9f25d16ab9d41d576c8a6e9ea"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1d66ea8a6c1ad083c06436241842225063590608",
+      "subject": "chore: update flake.lock",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1d66ea8a6c1ad083c06436241842225063590608"
     }
   ],
   "upstreams": [
     {
-      "accepted": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
-      "candidate": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
-      "previous": "179d16582f9554cf434f20f2e940bee7e9f132b8",
+      "accepted": "1d66ea8a6c1ad083c06436241842225063590608",
+      "candidate": "1d66ea8a6c1ad083c06436241842225063590608",
+      "previous": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
       "repo": "ilyamiro/serpantinum"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter qml/scripts/cli_help.sh: src/scripts/cli_help.sh (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/scripts/gamma.sh: src/scripts/gamma.sh (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter qml/panels/Host.qml: src/quickshell/Main.qml (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/environment/Gamma.qml: src/quickshell/singletons/environment/Gamma.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/environment/Location.qml: src/quickshell/singletons/environment/Location.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/environment/Weather.qml: src/quickshell/singletons/environment/Weather.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/system/Brightness.qml: src/quickshell/singletons/system/Brightness.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/system/Compositor.qml: src/quickshell/singletons/system/Compositor.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/system/Config.qml: src/quickshell/singletons/system/Config.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/system/Updater.qml: src/quickshell/singletons/system/Updater.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/singletons/theme/ThemeBackend.qml: src/quickshell/singletons/theme/ThemeBackend.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
+    "Upstream changed the source of Ryoku adapter qml/scripts/system/power.sh: src/scripts/system/power.sh (Ryoku adapter (protected in schema 1).)",
     "Derive on upstream head failed: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key 'defaultWidthRatio'"
   ]
 }

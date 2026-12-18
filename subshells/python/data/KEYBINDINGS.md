@@ -806,58 +806,19 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/bar/faces/workspaces/PillsFace.qml
 
 
-### src/quickshell/guide/general/LocationInfo.qml
-
-
 ### src/quickshell/network/NetworkControls.qml
 
 
 ### src/quickshell/notifications/types/Update.qml
 
 
-### src/quickshell/popouts/SideMusicPopout.qml
-
-
-### src/quickshell/popouts/TrayBase.qml
-
-
-### src/quickshell/quickactions/actions/Calculator.qml
-
-- L669 `delegate: Shortcut {`; keys: dynamic (6553efe41184532a)
-- L671 `sequence: modelData.seq`; keys: dynamic (2456e4e70b19727d)
-- L676 `Shortcut { enabled: root.shortcutsEnabled; sequence: &quot;Return&quot;; onActivated: root.handle(&quot;equals&quot;) }`; keys: RETURN (d2fc4eec42423b30)
-- L677 `Shortcut { enabled: root.shortcutsEnabled; sequence: &quot;Enter&quot;; onActivated: root.handle(&quot;equals&quot;) }`; keys: ENTER (5d6b7078ff346491)
-
-### src/quickshell/quickactions/actions/Notes.qml
-
-
 ### src/quickshell/quickactions/actions/Timer.qml
-
-
-### src/quickshell/reusables/behavior/ScreenPositionSelector.qml
 
 
 ### src/quickshell/reusables/display/focustimer/FocusStopwatchPanel.qml
 
 - L28 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Return&quot;; onActivated: root.toggle() }`; keys: RETURN (31fd20d61b69aa78)
 - L29 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Enter&quot;; onActivated: root.toggle() }`; keys: ENTER (f1735f32e6f259e8)
-
-### src/quickshell/reusables/inputs/FilePicker.qml
-
-- L116 `Shortcut {`; keys: dynamic (2e6c66108c344e08)
-- L117 `sequence: &quot;Escape&quot;`; keys: ESCAPE (cf03f115f5832534)
-- L122 `Shortcut {`; keys: dynamic (8622aa92c4494eeb)
-- L123 `sequence: &quot;Tab&quot;`; keys: TAB (d3047f141f6b1f82)
-- L131 `Shortcut {`; keys: dynamic (197e4e1ec9a31a54)
-- L132 `sequences: [&quot;Backtab&quot;, &quot;Shift+Tab&quot;]`; keys: BACKTAB / SHIFT+TAB (d3770cd1c332d0a5)
-- L141 `Shortcut {`; keys: dynamic (e073b2583452da20)
-- L142 `sequences: [&quot;Return&quot;, &quot;Enter&quot;]`; keys: RETURN / ENTER (bb7e1b89b9296346)
-
-### src/quickshell/singletons/audio/Sounds.qml
-
-
-### src/quickshell/singletons/system/AppMatcher.qml
-
 
 ### src/quickshell/singletons/system/Updater.qml
 
@@ -1090,10 +1051,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L206 `Shortcut {`; keys: dynamic (b0023ce68b13fdae)
 - L207 `sequence: String(index + 1)`; keys: dynamic (82d7c41021609db8)
 
-### src/quickshell/Main.qml
-
-- L62 `IpcHandler {`; keys: dynamic (77ffe7b3330a6397)
-
 ### src/quickshell/ShellOverlayWindow.qml
 
 - L102 `Shortcut {`; keys: dynamic (c7a3ecdf69987fe3)
@@ -1105,10 +1062,71 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/bar/faces/media/MediaFace.qml
 
 
+### src/quickshell/bar/faces/wifi/WifiFace.qml
+
+
+### src/quickshell/guide/bar/general/BarGeneralState.qml
+
+
+### src/quickshell/network/NetworkCoreLayer.qml
+
+
+### src/quickshell/notifications/NotificationPopups.qml
+
+
+### src/quickshell/notifications/types/Screenshot.qml
+
+
+### src/quickshell/reusables/display/GlassFill.qml
+
+
+### src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml
+
+- L30 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Return&quot;; onActivated: root.toggle() }`; keys: RETURN (fc627579c6cc9561)
+- L31 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Enter&quot;; onActivated: root.toggle() }`; keys: ENTER (a21fcd1b9aeaa152)
+
+### src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml
+
+- L48 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab &amp;&amp; !root.isEditingTime; sequence: &quot;Return&quot;; onActivated: root.toggle() }`; keys: RETURN (d7c099c8e50276bc)
+- L49 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab &amp;&amp; !root.isEditingTime; sequence: &quot;Enter&quot;; onActivated: root.toggle() }`; keys: ENTER (949cea42fe087c2f)
+
+### src/quickshell/reusables/inputs/NumberSelector.qml
+
+
+### src/quickshell/reusables/media/Visualizer.qml
+
+
+### src/quickshell/singletons/info/SysData.qml
+
+
+### src/quickshell/singletons/info/SystemInfo.qml
+
+
+### src/quickshell/singletons/system/Caching.qml
+
+
+### src/quickshell/syspanel/SystemPanelQuickActions.qml
+
+
+### src/quickshell/widgets/faces/clock/ClockFaceMaterialAnalog.qml
+
+
+### src/quickshell/widgets/faces/timer/TimerFace.qml
+
+- L45 `Shortcut {`; keys: dynamic (21d15d9d2011bb50)
+- L47 `sequence: &quot;Escape&quot;`; keys: ESCAPE (301056133394e94f)
+
+### src/quickshell/widgets/faces/weather/WeatherFaceFull.qml
+
+
+### src/quickshell/Main.qml
+
+- L62 `IpcHandler {`; keys: dynamic (77ffe7b3330a6397)
+
 ### src/quickshell/bar/faces/timedate/BadgeFace.qml
 
 
-### src/quickshell/bar/faces/wifi/WifiFace.qml
+### src/quickshell/bar/faces/workspaces/WorkspacesFace.qml
 
 
 ### src/quickshell/calendar/CalendarPopup.qml
@@ -1123,19 +1141,19 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### src/quickshell/guide/GuidePopup.qml
 
-- L1150 `Shortcut {`; keys: dynamic (30defca3e1cc3295)
-- L1151 `sequences: [StandardKey.Find, &quot;Ctrl+K&quot;]`; keys: CTRL+K (6d136c5062389a25)
-- L1155 `Shortcut {`; keys: dynamic (da8ff02059d6a7b6)
-- L1156 `sequences: [&quot;Ctrl+PgDown&quot;, &quot;Ctrl+Tab&quot;]`; keys: CTRL+PGDOWN / CTRL+TAB (54b54a97c452f7fb)
-- L1160 `Shortcut {`; keys: dynamic (33833b0fa6bfd0c4)
-- L1161 `sequences: [&quot;Ctrl+PgUp&quot;, &quot;Ctrl+Shift+Tab&quot;]`; keys: CTRL+PGUP / CTRL+SHIFT+TAB (0760cdb64106e57f)
-- L1165 `Shortcut {`; keys: dynamic (4743fce7964e9f94)
-- L1166 `sequences: [StandardKey.Close, &quot;Ctrl+Q&quot;]`; keys: CTRL+Q (152a6f5fda1f20d9)
-
-### src/quickshell/guide/bar/general/BarGeneralState.qml
-
+- L1148 `Shortcut {`; keys: dynamic (30defca3e1cc3295)
+- L1149 `sequences: [StandardKey.Find, &quot;Ctrl+K&quot;]`; keys: CTRL+K (6d136c5062389a25)
+- L1153 `Shortcut {`; keys: dynamic (da8ff02059d6a7b6)
+- L1154 `sequences: [&quot;Ctrl+PgDown&quot;, &quot;Ctrl+Tab&quot;]`; keys: CTRL+PGDOWN / CTRL+TAB (54b54a97c452f7fb)
+- L1158 `Shortcut {`; keys: dynamic (33833b0fa6bfd0c4)
+- L1159 `sequences: [&quot;Ctrl+PgUp&quot;, &quot;Ctrl+Shift+Tab&quot;]`; keys: CTRL+PGUP / CTRL+SHIFT+TAB (0760cdb64106e57f)
+- L1163 `Shortcut {`; keys: dynamic (4743fce7964e9f94)
+- L1164 `sequences: [StandardKey.Close, &quot;Ctrl+Q&quot;]`; keys: CTRL+Q (152a6f5fda1f20d9)
 
 ### src/quickshell/guide/bar/modules/BarModulesSettings.qml
+
+
+### src/quickshell/guide/general/LocationInfo.qml
 
 
 ### src/quickshell/guide/notifications/NotificationsSoundSection.qml
@@ -1170,13 +1188,10 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/network/NetworkCardLayer.qml
 
 
-### src/quickshell/network/NetworkCoreLayer.qml
-
-
 ### src/quickshell/network/NetworkPopup.qml
 
-- L523 `Shortcut {`; keys: dynamic (ce0144a27b3a94d7)
-- L524 `sequence: &quot;Tab&quot;`; keys: TAB (324df281eae1a771)
+- L519 `Shortcut {`; keys: dynamic (ce0144a27b3a94d7)
+- L520 `sequence: &quot;Tab&quot;`; keys: TAB (324df281eae1a771)
 
 ### src/quickshell/notifications/Notification.qml
 
@@ -1184,10 +1199,10 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/notifications/NotificationManager.qml
 
 
-### src/quickshell/notifications/NotificationPopups.qml
+### src/quickshell/popouts/SideMusicPopout.qml
 
 
-### src/quickshell/notifications/types/Screenshot.qml
+### src/quickshell/popouts/TrayBase.qml
 
 
 ### src/quickshell/quickactions/Floating.qml
@@ -1208,26 +1223,26 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L613 `Shortcut {`; keys: dynamic (88c2437ff4134f84)
 - L615 `sequence: &quot;Escape&quot;`; keys: ESCAPE (9253994b0f4ebe6f)
 
+### src/quickshell/quickactions/actions/Calculator.qml
+
+- L669 `delegate: Shortcut {`; keys: dynamic (6553efe41184532a)
+- L671 `sequence: modelData.seq`; keys: dynamic (2456e4e70b19727d)
+- L676 `Shortcut { enabled: root.shortcutsEnabled; sequence: &quot;Return&quot;; onActivated: root.handle(&quot;equals&quot;) }`; keys: RETURN (d2fc4eec42423b30)
+- L677 `Shortcut { enabled: root.shortcutsEnabled; sequence: &quot;Enter&quot;; onActivated: root.handle(&quot;equals&quot;) }`; keys: ENTER (5d6b7078ff346491)
+
 ### src/quickshell/quickactions/actions/DrawAction.qml
 
 - L241 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Ctrl+Z&quot;; onActivated: root.undo() }`; keys: CTRL+Z (44d34b4078bfd2fd)
 - L242 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Ctrl+Shift+Z&quot;; onActivated: root.redo() }`; keys: CTRL+SHIFT+Z (c03c9c72cd99ab4f)
 
-### src/quickshell/reusables/display/GlassFill.qml
+### src/quickshell/quickactions/actions/Notes.qml
+
+
+### src/quickshell/reusables/behavior/ScreenPositionSelector.qml
 
 
 ### src/quickshell/reusables/display/NotificationBox.qml
 
-
-### src/quickshell/reusables/display/focustimer/FocusPomodoroPanel.qml
-
-- L30 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Return&quot;; onActivated: root.toggle() }`; keys: RETURN (fc627579c6cc9561)
-- L31 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab; sequence: &quot;Enter&quot;; onActivated: root.toggle() }`; keys: ENTER (a21fcd1b9aeaa152)
-
-### src/quickshell/reusables/display/focustimer/FocusTimerPanel.qml
-
-- L48 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab &amp;&amp; !root.isEditingTime; sequence: &quot;Return&quot;; onActivated: root.toggle() }`; keys: RETURN (d7c099c8e50276bc)
-- L49 `Shortcut { enabled: root.visible &amp;&amp; root.isActiveTab &amp;&amp; !root.isEditingTime; sequence: &quot;Enter&quot;; onActivated: root.toggle() }`; keys: ENTER (949cea42fe087c2f)
 
 ### src/quickshell/reusables/guide/SettingsRow.qml
 
@@ -1235,10 +1250,18 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/reusables/inputs/Dropdown.qml
 
 
+### src/quickshell/reusables/inputs/FilePicker.qml
+
+- L116 `Shortcut {`; keys: dynamic (2e6c66108c344e08)
+- L117 `sequence: &quot;Escape&quot;`; keys: ESCAPE (cf03f115f5832534)
+- L122 `Shortcut {`; keys: dynamic (8622aa92c4494eeb)
+- L123 `sequence: &quot;Tab&quot;`; keys: TAB (d3047f141f6b1f82)
+- L131 `Shortcut {`; keys: dynamic (197e4e1ec9a31a54)
+- L132 `sequences: [&quot;Backtab&quot;, &quot;Shift+Tab&quot;]`; keys: BACKTAB / SHIFT+TAB (d3770cd1c332d0a5)
+- L141 `Shortcut {`; keys: dynamic (e073b2583452da20)
+- L142 `sequences: [&quot;Return&quot;, &quot;Enter&quot;]`; keys: RETURN / ENTER (bb7e1b89b9296346)
+
 ### src/quickshell/reusables/inputs/Input.qml
-
-
-### src/quickshell/reusables/inputs/NumberSelector.qml
 
 
 ### src/quickshell/reusables/inputs/Switch.qml
@@ -1246,13 +1269,10 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### src/quickshell/reusables/inputs/TimeSelector.qml
 
-- L118 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Left&quot;; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== &quot;undefined&quot;) Sounds.playSfx(root.switchSound); } }`; keys: LEFT (559f23df888b9c7d)
-- L119 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Right&quot;; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); if (typeof Sounds !== &quot;undefined&quot;) Sounds.playSfx(root.switchSound); } }`; keys: RIGHT (12a40e63280cbaf7)
-- L120 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Up&quot;; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); if (typeof Sounds !== &quot;undefined&quot;) Sounds.playSfx(root.tickSound); } }`; keys: UP (ade2f80ee622d201)
-- L121 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Down&quot;; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); if (typeof Sounds !== &quot;undefined&quot;) Sounds.playSfx(root.tickSound); } }`; keys: DOWN (ff91ea6fd84bf463)
-
-### src/quickshell/reusables/media/Visualizer.qml
-
+- L118 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Left&quot;; onActivated: { root.activeSegment = Math.max(0, root.activeSegment - 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }`; keys: LEFT (53f2fcc46dd5fe55)
+- L119 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Right&quot;; onActivated: { let maxSeg = root.showSeconds ? 2 : 1; root.activeSegment = Math.min(maxSeg, root.activeSegment + 1); root.segmentChanged(root.activeSegment); root.pulseActiveSegment(); Sounds.playSfx(root.switchSound); } }`; keys: RIGHT (a55298a5b91097df)
+- L120 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Up&quot;; onActivated: { root.adjustSegment(1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }`; keys: UP (7a5bf45921389c74)
+- L121 `Shortcut { enabled: root.enabled &amp;&amp; root.isActive &amp;&amp; !root.isEditing; sequence: &quot;Down&quot;; onActivated: { root.adjustSegment(-1); root.pulseActiveSegment(); Sounds.playSfx(root.tickSound); } }`; keys: DOWN (9f9ee3ed93b4b658)
 
 ### src/quickshell/singletons/audio/Lyrics.qml
 
@@ -1260,16 +1280,13 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/singletons/audio/MprisController.qml
 
 
+### src/quickshell/singletons/audio/Sounds.qml
+
+
 ### src/quickshell/singletons/environment/Gamma.qml
 
 
-### src/quickshell/singletons/info/SysData.qml
-
-
-### src/quickshell/singletons/info/SystemInfo.qml
-
-
-### src/quickshell/singletons/system/Caching.qml
+### src/quickshell/singletons/system/AppMatcher.qml
 
 
 ### src/quickshell/singletons/system/Config.qml
@@ -1280,19 +1297,13 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### src/quickshell/singletons/theme/ThemeBackend.qml
 
-- L225 `IpcHandler {`; keys: dynamic (25e81a73530785a0)
-- L233 `IpcHandler {`; keys: dynamic (fcc8c33d83d338e3)
-
-### src/quickshell/syspanel/SystemPanelQuickActions.qml
-
+- L223 `IpcHandler {`; keys: dynamic (25e81a73530785a0)
+- L231 `IpcHandler {`; keys: dynamic (fcc8c33d83d338e3)
 
 ### src/quickshell/volume/VolumePopup.qml
 
 - L69 `Shortcut {`; keys: dynamic (9230480dafb84731)
 - L70 `sequence: &quot;Tab&quot;`; keys: TAB (850224d0fd1832ab)
-
-### src/quickshell/widgets/faces/clock/ClockFaceMaterialAnalog.qml
-
 
 ### src/quickshell/widgets/faces/clock/ClockFaceMaterialLumen.qml
 
@@ -1304,15 +1315,4 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 
 ### src/quickshell/widgets/faces/notes/NotesFace.qml
-
-
-### src/quickshell/widgets/faces/timer/TimerFace.qml
-
-- L45 `Shortcut {`; keys: dynamic (21d15d9d2011bb50)
-- L47 `sequence: &quot;Escape&quot;`; keys: ESCAPE (301056133394e94f)
-
-### src/quickshell/widgets/faces/weather/WeatherFaceFull.qml
-
-
-### src/quickshell/bar/faces/workspaces/WorkspacesFace.qml
 

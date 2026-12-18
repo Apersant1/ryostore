@@ -429,6 +429,86 @@
       "path": "src/quickshell/singletons/theme/ThemeBackend.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: accentColor (used by qml/bar/BarFaceBase.qml, qml/guide/bar/modules/BarWorkspacesCard.qml, qml/reusables/inputs/AccentSelector.qml); isAccentValue (used by qml/bar/BarFaceBase.qml, qml/guide/bar/modules/BarModulesSettings.qml)",
       "target": "qml/singletons/theme/ThemeBackend.qml"
+    },
+    {
+      "path": "src/assets/themes/Nightfox.json",
+      "reason": "Ryoku's themes and widgets can no longer be read from it: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key 'defaultWidthRatio'",
+      "target": "qml/assets/themes/Nightfox.json"
+    },
+    {
+      "path": "src/quickshell/bar/faces/timedate/MaterialFace.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/bar/faces/timedate/MaterialFace.qml"
+    },
+    {
+      "path": "src/quickshell/guide/WelcomeTab.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/WelcomeTab.qml"
+    },
+    {
+      "path": "src/quickshell/guide/notifications/SoundPicker.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/notifications/SoundPicker.qml"
+    },
+    {
+      "path": "src/quickshell/guide/theme/ThemeAppearanceSection.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/guide/theme/ThemeAppearanceSection.qml"
+    },
+    {
+      "path": "src/quickshell/media/MusicAudioView.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/media/MusicAudioView.qml"
+    },
+    {
+      "path": "src/quickshell/media/MusicPlayerState.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/media/MusicPlayerState.qml"
+    },
+    {
+      "path": "src/quickshell/network/NetworkCardLayer.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/network/NetworkCardLayer.qml"
+    },
+    {
+      "path": "src/quickshell/quickactions/Floating.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/quickactions/Floating.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/display/MaterialDigitGrid.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/display/MaterialDigitGrid.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/inputs/MonitorSelector.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/inputs/MonitorSelector.qml"
+    },
+    {
+      "path": "src/quickshell/reusables/media/LyricsView.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/reusables/media/LyricsView.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/system/I18n.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/singletons/system/I18n.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/widgetcontrols/ShellRouter.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/singletons/widgetcontrols/ShellRouter.qml"
+    },
+    {
+      "path": "src/quickshell/widgets/faces/music/MusicFaceLyricsSimple.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/widgets/faces/music/MusicFaceLyricsSimple.qml"
+    },
+    {
+      "path": "src/quickshell/singletons/system/Brightness.qml",
+      "reason": "the Ryoku adapter lacks what merged files now use: available (used by qml/syspanel/SystemPanelSliders.qml); isBacklight (used by qml/syspanel/SystemPanel.qml)",
+      "target": "qml/singletons/system/Brightness.qml"
     }
   ],
   "schema": 1

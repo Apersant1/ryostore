@@ -122,7 +122,7 @@ MusicEqualizerState {
     Text {
         id: eqMeasureText
         visible: false
-        text: popupRoot.eqData && popupRoot.eqData.pending ? (typeof I18n !== "undefined" ? I18n.t("music.eq.apply") : "Apply") : (typeof I18n !== "undefined" ? I18n.t("music.eq.saved") : "Saved")
+        text: popupRoot.eqData && popupRoot.eqData.pending ? (I18n.t("music.eq.apply")) : (I18n.t("music.eq.saved"))
         font.family: ThemeBackend.fontFamily
         font.pixelSize: popupRoot.s(11.5)
         font.bold: true
@@ -131,7 +131,7 @@ MusicEqualizerState {
     Text {
         id: lyricsMeasureText
         visible: false
-        text: typeof I18n !== "undefined" ? I18n.t("music.select_local_file", "Select file") : "Select file"
+        text: I18n.t("music.select_local_file", "Select file")
         font.family: ThemeBackend.fontFamily
         font.pixelSize: popupRoot.s(11.5)
         font.bold: true
@@ -140,7 +140,7 @@ MusicEqualizerState {
     Text {
         id: resetMeasureText
         visible: false
-        text: typeof I18n !== "undefined" ? I18n.t("music.audio.reset", "Reset") : "Reset"
+        text: I18n.t("music.audio.reset", "Reset")
         font.family: ThemeBackend.fontFamily
         font.pixelSize: popupRoot.s(11.5)
         font.bold: true
@@ -150,8 +150,8 @@ MusicEqualizerState {
         id: testMeasureText
         visible: false
         text: popupRoot.audioTestRunning
-            ? (typeof I18n !== "undefined" ? I18n.t("music.audio.stop_test", "Stop") : "Stop")
-            : (typeof I18n !== "undefined" ? I18n.t("music.audio.test", "Test") : "Test")
+            ? (I18n.t("music.audio.stop_test", "Stop"))
+            : (I18n.t("music.audio.test", "Test"))
         font.family: ThemeBackend.fontFamily
         font.pixelSize: popupRoot.s(11.5)
         font.bold: true
@@ -160,7 +160,7 @@ MusicEqualizerState {
     Text {
         id: dynamicMeasureText
         visible: false
-        text: typeof I18n !== "undefined" ? I18n.t("music.eq.dynamic", "Dynamic") : "Dynamic"
+        text: I18n.t("music.eq.dynamic", "Dynamic")
         font.family: ThemeBackend.fontFamily
         font.pixelSize: popupRoot.s(11.5)
         font.bold: true

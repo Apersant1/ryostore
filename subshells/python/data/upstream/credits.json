@@ -1698,6 +1698,126 @@
       "sha": "8d9c1e3cf71621e6291d764cd2f2def939d98866",
       "subject": "fix(presets): make the video wallpaper still in the shell when sharing instead of decoding it in the browser",
       "url": "https://github.com/ilyamiro/serpantinum/commit/8d9c1e3cf71621e6291d764cd2f2def939d98866"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "cf66e3a8326ae3c5b6f787865c88747eed730b6c",
+      "subject": "fix(brightness): hide the slider when no display can be controlled",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/cf66e3a8326ae3c5b6f787865c88747eed730b6c"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "b9e7c9bd046b0a58a76e86ed9ff0b7379503abde",
+      "subject": "fix(notifications): take over from mako, dunst and other standalone daemons while the shell runs",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/b9e7c9bd046b0a58a76e86ed9ff0b7379503abde"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "70b3a6d14330db6af269db08700200fb621fd086",
+      "subject": "fix(install): keep the keyboard layouts in use when writing compositor configs",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/70b3a6d14330db6af269db08700200fb621fd086"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f4c34d63789d4b4217cdb3e71fa61d0015cbc397",
+      "subject": "chore: pin serpantinum-core 0.12.0",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f4c34d63789d4b4217cdb3e71fa61d0015cbc397"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "71513f2e4fa5180a0f38d798d8b20f08ae6ea660",
+      "subject": "fix(suspend): wait for the lock screen and refuse to suspend if it never appears",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/71513f2e4fa5180a0f38d798d8b20f08ae6ea660"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "6464ca82acb89a992408e7d922a9b501e19eeeed",
+      "subject": "fix(screenshot): never overwrite captures taken in the same second and use a private temp file",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/6464ca82acb89a992408e7d922a9b501e19eeeed"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "44e34e354d197c81ab5e7d937f9651e851fe6b91",
+      "subject": "fix(shell): pass runtime values to shell commands as arguments instead of splicing them into scripts",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/44e34e354d197c81ab5e7d937f9651e851fe6b91"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "ddffad1ee89ad8897af726847ef8fa18c548c235",
+      "subject": "fix(i18n): add 28 missing translation keys to every language and drop unused Serbian extras",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ddffad1ee89ad8897af726847ef8fa18c548c235"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "a45b98fe00406279df13c3262fcfb5f5810b7c1f",
+      "subject": "refactor(power): share one fallback chain between poweroff and reboot",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/a45b98fe00406279df13c3262fcfb5f5810b7c1f"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f9294c18f383b9a46d5903806693dacd73b604d6",
+      "subject": "refactor(shell): build compositor output and network actions as argv and drop unused shell helpers",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f9294c18f383b9a46d5903806693dacd73b604d6"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "95351e9d19e286be9477e685e384c0baf973f688",
+      "subject": "fix(scripts): catch specific exceptions and report unexpected failures instead of swallowing everything",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/95351e9d19e286be9477e685e384c0baf973f688"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f75da75d8644900eaec527c867940b4a4cf685a2",
+      "subject": "refactor(shell): drop typeof guards on singletons, log swallowed errors and play sounds without a shell",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f75da75d8644900eaec527c867940b4a4cf685a2"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "4b2aa73ba6ec1cf39f1deed0e33473ae413b48bd",
+      "subject": "fix(wallpaper): retry DDG requests that fail with a ValueError like before",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/4b2aa73ba6ec1cf39f1deed0e33473ae413b48bd"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f2eae69acaa52d8ebc363220c6df0821f3945433",
+      "subject": "fix(screenshot): fall back to the old temp path when mktemp is unavailable",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f2eae69acaa52d8ebc363220c6df0821f3945433"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "d9ba9484867a77888eec08afe3094a4e20131ad5",
+      "subject": "feat(whatsnew): add 2.7.4 release notes",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/d9ba9484867a77888eec08afe3094a4e20131ad5"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1ef8f80b86c7c11413aaea291e3cceaefe6d51bf",
+      "subject": "chore: release 2.7.4",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1ef8f80b86c7c11413aaea291e3cceaefe6d51bf"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "b14d80dfcaf8dccf0aa2c36815f9f84c9c56d1bf",
+      "subject": "fix(theme): give terminals the theme's real ANSI hues instead of Material roles (#721)",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/b14d80dfcaf8dccf0aa2c36815f9f84c9c56d1bf"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "dafea80c7ed842b15608f285de28719e4db2335a",
+      "subject": "fix(lock): scale text widgets by height so a wider battery label doesn't shrink them",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/dafea80c7ed842b15608f285de28719e4db2335a"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "54689a450aeaafc9f25d16ab9d41d576c8a6e9ea",
+      "subject": "fix(theme): fill in the empty Nightfox theme with its upstream palette",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/54689a450aeaafc9f25d16ab9d41d576c8a6e9ea"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1d66ea8a6c1ad083c06436241842225063590608",
+      "subject": "chore: update flake.lock",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1d66ea8a6c1ad083c06436241842225063590608"
     }
   ]
 }
