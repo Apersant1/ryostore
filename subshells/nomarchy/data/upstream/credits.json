@@ -4524,6 +4524,60 @@
       "sha": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
       "subject": "Update translations (#23645)",
       "url": "https://github.com/basecamp/omarchy/commit/b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e"
+    },
+    {
+      "author": "Naeem Malik",
+      "sha": "33c5f9487dcf7f8e795eea907718084c6e98230b",
+      "subject": "feat(ollama): pick ollama-vulkan on Apple Silicon Macs",
+      "url": "https://github.com/basecamp/omarchy/commit/33c5f9487dcf7f8e795eea907718084c6e98230b"
+    },
+    {
+      "author": "Naeem Malik",
+      "sha": "676c76f060fb2af5d37555e1ffc7708cbbdab39c",
+      "subject": "test(ollama): isolate PATH in Apple install test",
+      "url": "https://github.com/basecamp/omarchy/commit/676c76f060fb2af5d37555e1ffc7708cbbdab39c"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "3c1bf53482ae70a7faaac2846899f5e227a0c7c5",
+      "subject": "Drop unused stat setup from the Ollama install test",
+      "url": "https://github.com/basecamp/omarchy/commit/3c1bf53482ae70a7faaac2846899f5e227a0c7c5"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "7412676c53b5336198e68dd789fb5d3ac1b7d36e",
+      "subject": "Disable spurious PCIe Wi-Fi and ADSP GLINK sleep wakeups across Qualcomm laptops (#23634)",
+      "url": "https://github.com/basecamp/omarchy/commit/7412676c53b5336198e68dd789fb5d3ac1b7d36e"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "8c31a0dee981bf08fc5e1be055cb5dded17bff59",
+      "subject": "Switch away from the current theme before removing it (#19493)",
+      "url": "https://github.com/basecamp/omarchy/commit/8c31a0dee981bf08fc5e1be055cb5dded17bff59"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "0f51a87d296cc63c7ff83ebe4f4bc6fe67dc559b",
+      "subject": "Make the root menu and dock app grid mutually exclusive (#20844)",
+      "url": "https://github.com/basecamp/omarchy/commit/0f51a87d296cc63c7ff83ebe4f4bc6fe67dc559b"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "be4bf5620ad69ca132a78f13349dca96d231567a",
+      "subject": "Report invalid OSD payloads instead of claiming success (#20846)",
+      "url": "https://github.com/basecamp/omarchy/commit/be4bf5620ad69ca132a78f13349dca96d231567a"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "12aab4e9ccaf62b907d13be356c881f7afa251e9",
+      "subject": "Let a failed bridge sign-in be retried instead of locking the button (#23560)",
+      "url": "https://github.com/basecamp/omarchy/commit/12aab4e9ccaf62b907d13be356c881f7afa251e9"
+    },
+    {
+      "author": "Marcelo Alcantara",
+      "sha": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+      "subject": "Merge pull request #22268 from malik-na/ollama-vulkan-apple",
+      "url": "https://github.com/basecamp/omarchy/commit/9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17"
     }
   ]
 }

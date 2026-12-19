@@ -835,4 +835,4 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### shell/shell.qml
 
-- L1918 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
+- L1923 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)

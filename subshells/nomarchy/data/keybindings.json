@@ -5216,7 +5216,7 @@
     {
       "inventory": [],
       "path": "shell/plugins/panels/tailscale/Panel.qml",
-      "sha256": "e7bca26278f57b6e9c09133b81601aaf485f7016585bdd5b5e5827deea229513"
+      "sha256": "80dac178dd170aa83cbdfda967b5d8a92fab3c7060672f7ed0916ac29bc29789"
     },
     {
       "inventory": [
@@ -5224,13 +5224,13 @@
           "chord": "",
           "definition": "GlobalShortcut {",
           "id": "794b25910b67a28a",
-          "line": 1918,
+          "line": 1923,
           "name": "modelData.name",
           "source": "shell/shell.qml"
         }
       ],
       "path": "shell/shell.qml",
-      "sha256": "d13f15000ad667efca06a6b48c1ad4d8dbe6176e4250023004bbeb4add66a624"
+      "sha256": "996c6e07047939edf752bb07e7c148a82dcca39a037350eccdfc76181ae248eb"
     }
   ]
 }

@@ -728,6 +728,14 @@
       "transformed": "52fc4a53f474eb98cd03505268cf0c2ac4a6198e6997d703e0d86cc41fece634",
       "upstream": "basecamp/omarchy"
     },
+    "bin/omarchy-theme-remove": {
+      "blob": "37f948f52a6a79a0167daf47a53da9037781cb64",
+      "path": "bin/omarchy-theme-remove",
+      "sha256": "197bb7c8211fee45cc076d9da3b1c7b17e90d8795b8f9d9d3b3d9ad9d22b1b39",
+      "since": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+      "transformed": "197bb7c8211fee45cc076d9da3b1c7b17e90d8795b8f9d9d3b3d9ad9d22b1b39",
+      "upstream": "basecamp/omarchy"
+    },
     "bin/omarchy-theme-set": {
       "blob": "abe9518bfcec334cdabd9b2c0037ece78f3c798f",
       "path": "bin/omarchy-theme-set",
@@ -1656,11 +1664,11 @@
       "upstream": "basecamp/omarchy"
     },
     "data/default/omarchy/omarchy-menu.jsonc": {
-      "blob": "04482e1f52755f1b843454372c3169077d32ae7d",
+      "blob": "f6b39e067977feadb771a468c194890ad5cf4374",
       "path": "default/omarchy/omarchy-menu.jsonc",
-      "sha256": "48ab66fd39ecfdeaedd3cc5479a8b7e2c0b823b1a377476a3aaf7decb61cf19a",
-      "since": "d815d7bcb95b1631a2a7545b6619d6b6f4cccb0d",
-      "transformed": "48ab66fd39ecfdeaedd3cc5479a8b7e2c0b823b1a377476a3aaf7decb61cf19a",
+      "sha256": "025ddcf904533299d3e0eca8e4dca9624c7c0d6a06a014a81cd8ab452e871de8",
+      "since": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+      "transformed": "025ddcf904533299d3e0eca8e4dca9624c7c0d6a06a014a81cd8ab452e871de8",
       "upstream": "basecamp/omarchy"
     },
     "data/default/omarchy/shortcuts": {
@@ -2104,11 +2112,11 @@
       "upstream": "basecamp/omarchy"
     },
     "qml/Host.qml": {
-      "blob": "3ea8b24be6c2d2d1e7f283e4ade41f08654b4d10",
+      "blob": "cd91ac0c93159d5dbc7009b435db45e0bccd44b3",
       "path": "shell/shell.qml",
-      "sha256": "d13f15000ad667efca06a6b48c1ad4d8dbe6176e4250023004bbeb4add66a624",
-      "since": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
-      "transformed": "48f5d7344ae4a816c02f58e4442265560cb658d8ed16faf6c83be30b609c0d94",
+      "sha256": "996c6e07047939edf752bb07e7c148a82dcca39a037350eccdfc76181ae248eb",
+      "since": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+      "transformed": "b1869c76dc4bb0b8d970993c79b22962c7f39331ab45eb8acb38376a73684ff0",
       "upstream": "basecamp/omarchy"
     },
     "qml/covers/StartupCover.qml": {
@@ -3488,11 +3496,11 @@
       "upstream": "basecamp/omarchy"
     },
     "qml/plugins/osd/Osd.qml": {
-      "blob": "34b85cc7bb78aa39e53dbe2236f26135c65d410d",
+      "blob": "0afd619a3413e09d6c396fc0653528ce59473537",
       "path": "shell/plugins/osd/Osd.qml",
-      "sha256": "d742cbf09fe3b72cba72218317cb7fe2ab4d5d5e814423289fc8f252dea84659",
-      "since": "d815d7bcb95b1631a2a7545b6619d6b6f4cccb0d",
-      "transformed": "66632c30d2ff0161225ceb065c273a1d90b15abc23a4fabc77e984432cdd72d1",
+      "sha256": "3c0cc66ff351812626a61b654cde6f55b9df940727e507819cbb7b6aff83fac6",
+      "since": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+      "transformed": "cad21600dc87c1fecdfa02906a15a68e1e9de181903f976be73ba5be17ba60f2",
       "upstream": "basecamp/omarchy"
     },
     "qml/plugins/osd/OsdModel.js": {

@@ -6544,7 +6544,7 @@
       "downloadPaused": true,
       "id": "nomarchy",
       "manifest": "manifest.json",
-      "manifestSha256": "10d53f21c65630c52eb700533610c10b9e1a60c89f1fc637798f589190fcca5d",
+      "manifestSha256": "b0b0c71a9fd85d871fa2515030da4b4853c40cec832e5b89ffe20d268ed7b6dc",
       "metadata": {
         "standaloneBar": true
       },
@@ -6553,7 +6553,7 @@
       "origin": "upstream",
       "parts": {
         "bar": {
-          "bytes": 8421938,
+          "bytes": 8422012,
           "files": 594,
           "name": "Nomarchy"
         },
@@ -6678,7 +6678,7 @@
           "name": "White"
         },
         "desktop": {
-          "bytes": 25743097,
+          "bytes": 25608959,
           "files": 726,
           "name": "Nomarchy"
         },
@@ -6698,7 +6698,7 @@
           "name": "Nomarchy"
         },
         "osd/nomarchy-osd": {
-          "bytes": 4031719,
+          "bytes": 4031793,
           "files": 170,
           "name": "Nomarchy"
         },
