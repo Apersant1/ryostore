@@ -12403,6 +12403,40 @@
       ],
       "path": "modules/common/quickToggles/AndroidQuickPanel.qml",
       "sha256": "2f476be4d992f5b1474d4ee632c47ddc671fb3c5c32f1d2b29dbc01f62677c57"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "${HKBESCAPELUASTRING(COMBO)}",
+          "definition": "out.push(`${indent}hl.bind(\"${hkbEscapeLuaString(combo)}\", function() end${optsStr})`);",
+          "id": "b86482631ced96a4",
+          "line": 19946,
+          "source": "modules/common/functions/devtools.js"
+        },
+        {
+          "chord": "${HKBESCAPELUASTRING(COMBO)}",
+          "definition": "out.push(`${indent}hl.bind(\"${hkbEscapeLuaString(combo)}\", ${actionRes.expr}${optsStr})`);",
+          "id": "bd5fbf1a7db4e3ea",
+          "line": 19951,
+          "source": "modules/common/functions/devtools.js"
+        },
+        {
+          "chord": "${HKBESCAPELUASTRING(COMBO)}",
+          "definition": "out.push(`${indent}-- hl.bind(\"${hkbEscapeLuaString(combo)}\", \"${hkbEscapeLuaString(e.dispatcher)}\"${dispArg}${optsStr})`);",
+          "id": "00a4041371a3fb07",
+          "line": 19954,
+          "source": "modules/common/functions/devtools.js"
+        },
+        {
+          "chord": "NO VALID KEYBINDS FOUND. USE LUA HL.BIND(...), HYPRLAND.CONF (BIND = ...), OR SUPER+KEY: DISPATCHER [ARG].",
+          "definition": "error: \"No valid keybinds found. Use Lua hl.bind(...), hyprland.conf (bind = ...), or Super+Key: dispatcher [arg].\"",
+          "id": "1cd8f5a8848aee3c",
+          "line": 20083,
+          "source": "modules/common/functions/devtools.js"
+        }
+      ],
+      "path": "modules/common/functions/devtools.js",
+      "sha256": "cd3abbc8e71b056d3614f370e2b6a2ff6dd8ef9efc7bd4941522adce7e522e92"
     }
   ]
 }

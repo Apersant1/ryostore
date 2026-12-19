@@ -4,62 +4,15 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
+  "acceptedRevision": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
   "adopted": [
-    "qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml",
-    "qml/modules/settings/configs/sounds/SoundEventToggle.qml",
-    "qml/modules/settings/configs/sounds/SoundEventsPane.qml",
-    "qml/modules/settings/configs/sounds/SoundPaneAction.qml",
-    "qml/modules/settings/configs/sounds/SoundPaneHeader.qml",
-    "qml/modules/settings/configs/sounds/SoundThemePane.qml",
-    "qml/modules/settings/configs/sounds/SoundTile.qml",
-    "qml/modules/settings/configs/sounds/SoundsMainPane.qml",
-    "qml/modules/settings/configs/widgets/AppSoundRulesConfig.qml"
+    "qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
+    "qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml"
   ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
+  "candidate": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
   "changes": [
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/FileManagerStore.qml",
-      "new": "apps/filemanager/FileManagerStore.qml",
-      "old": "apps/filemanager/FileManagerStore.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/chrome/ConnectServerSheet.qml",
-      "new": "apps/filemanager/chrome/ConnectServerSheet.qml",
-      "old": "apps/filemanager/chrome/ConnectServerSheet.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/chrome/FileManagerSidebar.qml",
-      "new": "apps/filemanager/chrome/FileManagerSidebar.qml",
-      "old": "apps/filemanager/chrome/FileManagerSidebar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/apps/filemanager/views/FolderView.qml",
-      "new": "apps/filemanager/views/FolderView.qml",
-      "old": "apps/filemanager/views/FolderView.qml",
-      "status": "M"
-    },
     {
       "components": [
         "shared"
@@ -72,12 +25,12 @@
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/modules/common/SettingsPageRegistry.qml",
-      "new": "modules/common/SettingsPageRegistry.qml",
-      "old": "modules/common/SettingsPageRegistry.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/LocalPreferences.qml",
+      "new": "modules/common/LocalPreferences.qml",
+      "old": "modules/common/LocalPreferences.qml",
       "status": "M"
     },
     {
@@ -85,589 +38,40 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/functions/WidgetPlacement.qml",
-      "new": "modules/common/functions/WidgetPlacement.qml",
-      "old": "modules/common/functions/WidgetPlacement.qml",
+      "local": "qml/modules/common/functions/devtools.js",
+      "new": "modules/common/functions/devtools.js",
+      "old": "modules/common/functions/devtools.js",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "services"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/quickToggles/AndroidQuickPanel.qml",
-      "new": "modules/common/quickToggles/AndroidQuickPanel.qml",
-      "old": "modules/common/quickToggles/AndroidQuickPanel.qml",
+      "local": "qml/modules/common/startup/DeferredServices.qml",
+      "new": "modules/common/startup/DeferredServices.qml",
+      "old": "modules/common/startup/DeferredServices.qml",
       "status": "M"
     },
     {
       "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml",
-      "new": "modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml",
-      "old": "modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/widgetCanvas/WidgetCanvas.qml",
-      "new": "modules/common/widgets/widgetCanvas/WidgetCanvas.qml",
-      "old": "modules/common/widgets/widgetCanvas/WidgetCanvas.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/BackgroundWidgetsWindow.qml",
-      "new": "modules/ii/background/BackgroundWidgetsWindow.qml",
-      "old": "modules/ii/background/BackgroundWidgetsWindow.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "desktop"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/desktopMenu/DesktopMenuCard.qml",
-      "new": "modules/ii/background/desktopMenu/DesktopMenuCard.qml",
-      "old": "modules/ii/background/desktopMenu/DesktopMenuCard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "desktop"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml",
-      "new": "modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml",
-      "old": "modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "desktop"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/shortcuts/DesktopFolderArt.qml",
-      "new": "modules/ii/background/shortcuts/DesktopFolderArt.qml",
-      "old": "modules/ii/background/shortcuts/DesktopFolderArt.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
-      "local": null,
-      "new": "modules/ii/background/shortcuts/qmldir",
-      "old": "modules/ii/background/shortcuts/qmldir",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/widgets/WidgetStateManager.qml",
-      "new": "modules/ii/background/widgets/WidgetStateManager.qml",
-      "old": "modules/ii/background/widgets/WidgetStateManager.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/background/widgets/WidgetsRegistry.qml",
-      "new": "modules/ii/background/widgets/WidgetsRegistry.qml",
-      "old": "modules/ii/background/widgets/WidgetsRegistry.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/BarComponent.qml",
-      "new": "modules/ii/bar/BarComponent.qml",
-      "old": "modules/ii/bar/BarComponent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/registry/BarWidgetRegistry.qml",
-      "new": "modules/ii/bar/registry/BarWidgetRegistry.qml",
-      "old": "modules/ii/bar/registry/BarWidgetRegistry.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/styles/FloatStyle.qml",
-      "new": "modules/ii/bar/styles/FloatStyle.qml",
-      "old": "modules/ii/bar/styles/FloatStyle.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/styles/HugStyle.qml",
-      "new": "modules/ii/bar/styles/HugStyle.qml",
-      "old": "modules/ii/bar/styles/HugStyle.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/styles/RectStyle.qml",
-      "new": "modules/ii/bar/styles/RectStyle.qml",
-      "old": "modules/ii/bar/styles/RectStyle.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/activeWindow/ActiveWindow.qml",
-      "new": "modules/ii/bar/widgets/activeWindow/ActiveWindow.qml",
-      "old": "modules/ii/bar/widgets/activeWindow/ActiveWindow.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml",
-      "new": "modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml",
-      "old": "modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/battery/BatteryIndicator.qml",
-      "new": "modules/ii/bar/widgets/battery/BatteryIndicator.qml",
-      "old": "modules/ii/bar/widgets/battery/BatteryIndicator.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml",
-      "new": "modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml",
-      "old": "modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/clock/ClockWidget.qml",
-      "new": "modules/ii/bar/widgets/clock/ClockWidget.qml",
-      "old": "modules/ii/bar/widgets/clock/ClockWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml",
-      "new": "modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml",
-      "old": "modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "new": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "old": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml",
-      "new": "modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml",
-      "old": "modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "new": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "old": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/BellIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/BellIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/BellIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/MicIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/MicIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/MicIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml",
-      "new": "modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml",
-      "old": "modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/date/DateWidget.qml",
-      "new": "modules/ii/bar/widgets/date/DateWidget.qml",
-      "old": "modules/ii/bar/widgets/date/DateWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/keyboard/ExpressiveKeyboardLayout.qml",
-      "new": "modules/ii/bar/widgets/keyboard/ExpressiveKeyboardLayout.qml",
-      "old": "modules/ii/bar/widgets/keyboard/ExpressiveKeyboardLayout.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/keyboard/KeyboardLayoutWidget.qml",
-      "new": "modules/ii/bar/widgets/keyboard/KeyboardLayoutWidget.qml",
-      "old": "modules/ii/bar/widgets/keyboard/KeyboardLayoutWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/keyboard/SculptKeyboardLayout.qml",
-      "new": "modules/ii/bar/widgets/keyboard/SculptKeyboardLayout.qml",
-      "old": "modules/ii/bar/widgets/keyboard/SculptKeyboardLayout.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/media/Media.qml",
-      "new": "modules/ii/bar/widgets/media/Media.qml",
-      "old": "modules/ii/bar/widgets/media/Media.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/networkSpeed/NetworkSpeedWidget.qml",
-      "new": "modules/ii/bar/widgets/networkSpeed/NetworkSpeedWidget.qml",
-      "old": "modules/ii/bar/widgets/networkSpeed/NetworkSpeedWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/notifications/NotificationsButton.qml",
-      "new": "modules/ii/bar/widgets/notifications/NotificationsButton.qml",
-      "old": "modules/ii/bar/widgets/notifications/NotificationsButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/passwordManager/PasswordManagerWidget.qml",
-      "new": "modules/ii/bar/widgets/passwordManager/PasswordManagerWidget.qml",
-      "old": "modules/ii/bar/widgets/passwordManager/PasswordManagerWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/policies/PoliciesPanelButton.qml",
-      "new": "modules/ii/bar/widgets/policies/PoliciesPanelButton.qml",
-      "old": "modules/ii/bar/widgets/policies/PoliciesPanelButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/portWatcher/PortWatcherWidget.qml",
-      "new": "modules/ii/bar/widgets/portWatcher/PortWatcherWidget.qml",
-      "old": "modules/ii/bar/widgets/portWatcher/PortWatcherWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/power/PowerButton.qml",
-      "new": "modules/ii/bar/widgets/power/PowerButton.qml",
-      "old": "modules/ii/bar/widgets/power/PowerButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/resources/Resources.qml",
-      "new": "modules/ii/bar/widgets/resources/Resources.qml",
-      "old": "modules/ii/bar/widgets/resources/Resources.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/search/SearchBarWidget.qml",
-      "new": "modules/ii/bar/widgets/search/SearchBarWidget.qml",
-      "old": "modules/ii/bar/widgets/search/SearchBarWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/timer/TimerWidget.qml",
-      "new": "modules/ii/bar/widgets/timer/TimerWidget.qml",
-      "old": "modules/ii/bar/widgets/timer/TimerWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/tray/ExpressiveSystemTray.qml",
-      "new": "modules/ii/bar/widgets/tray/ExpressiveSystemTray.qml",
-      "old": "modules/ii/bar/widgets/tray/ExpressiveSystemTray.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/tray/SysTray.qml",
-      "new": "modules/ii/bar/widgets/tray/SysTray.qml",
-      "old": "modules/ii/bar/widgets/tray/SysTray.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/utilButtons/UtilButtons.qml",
-      "new": "modules/ii/bar/widgets/utilButtons/UtilButtons.qml",
-      "old": "modules/ii/bar/widgets/utilButtons/UtilButtons.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/weather/SculptWeatherDaylight.qml",
-      "new": "modules/ii/bar/widgets/weather/SculptWeatherDaylight.qml",
-      "old": "modules/ii/bar/widgets/weather/SculptWeatherDaylight.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/weather/WeatherBar.qml",
-      "new": "modules/ii/bar/widgets/weather/WeatherBar.qml",
-      "old": "modules/ii/bar/widgets/weather/WeatherBar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
+        "bar",
         "dock"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/dock/utilities/UtilityPreview.qml",
-      "new": "modules/ii/dock/utilities/UtilityPreview.qml",
-      "old": "modules/ii/dock/utilities/UtilityPreview.qml",
+      "local": "qml/modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
+      "new": "modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
+      "old": "modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/widgets/tray/SysTrayItem.qml",
+      "new": "modules/ii/bar/widgets/tray/SysTrayItem.qml",
+      "old": "modules/ii/bar/widgets/tray/SysTrayItem.qml",
       "status": "M"
     },
     {
@@ -675,69 +79,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/dynamicIsland/bubble/AuxiliaryBubble.qml",
-      "new": "modules/ii/dynamicIsland/bubble/AuxiliaryBubble.qml",
-      "old": "modules/ii/dynamicIsland/bubble/AuxiliaryBubble.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/dynamicIsland/core/IslandRegistry.qml",
-      "new": "modules/ii/dynamicIsland/core/IslandRegistry.qml",
-      "old": "modules/ii/dynamicIsland/core/IslandRegistry.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "new": "modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "old": "modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "desktop"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/editMode/EditDesktopIconsPage.qml",
-      "new": "modules/ii/editMode/EditDesktopIconsPage.qml",
-      "old": "modules/ii/editMode/EditDesktopIconsPage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/editMode/EditModeDrawer.qml",
-      "new": "modules/ii/editMode/EditModeDrawer.qml",
-      "old": "modules/ii/editMode/EditModeDrawer.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/editMode/EditWidgetMenu.qml",
-      "new": "modules/ii/editMode/EditWidgetMenu.qml",
-      "old": "modules/ii/editMode/EditWidgetMenu.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/modules/ii/overview/Overview.qml",
-      "new": "modules/ii/overview/Overview.qml",
-      "old": "modules/ii/overview/Overview.qml",
+      "local": "qml/modules/ii/overview/AppGridWidget.qml",
+      "new": "modules/ii/overview/AppGridWidget.qml",
+      "old": "modules/ii/overview/AppGridWidget.qml",
       "status": "M"
     },
     {
@@ -745,19 +89,9 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/overview/SearchBar.qml",
-      "new": "modules/ii/overview/SearchBar.qml",
-      "old": "modules/ii/overview/SearchBar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/ii/overview/SearchWidget.qml",
-      "new": "modules/ii/overview/SearchWidget.qml",
-      "old": "modules/ii/overview/SearchWidget.qml",
+      "local": "qml/modules/ii/sidebarPolicies/phone/Phone.qml",
+      "new": "modules/ii/sidebarPolicies/phone/Phone.qml",
+      "old": "modules/ii/sidebarPolicies/phone/Phone.qml",
       "status": "M"
     },
     {
@@ -765,9 +99,9 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/sidebarDashboard/SidebarDashboardContent.qml",
-      "new": "modules/ii/sidebarDashboard/SidebarDashboardContent.qml",
-      "old": "modules/ii/sidebarDashboard/SidebarDashboardContent.qml",
+      "local": "qml/modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
+      "new": "modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
+      "old": "modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
       "status": "M"
     },
     {
@@ -775,92 +109,9 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/BatteryIndicator.qml",
-      "new": "modules/ii/verticalBar/BatteryIndicator.qml",
-      "old": "modules/ii/verticalBar/BatteryIndicator.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/VerticalBarContent.qml",
-      "new": "modules/ii/verticalBar/VerticalBarContent.qml",
-      "old": "modules/ii/verticalBar/VerticalBarContent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/VerticalClockWidget.qml",
-      "new": "modules/ii/verticalBar/VerticalClockWidget.qml",
-      "old": "modules/ii/verticalBar/VerticalClockWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/VerticalKeyboardLayoutWidget.qml",
-      "new": "modules/ii/verticalBar/VerticalKeyboardLayoutWidget.qml",
-      "old": "modules/ii/verticalBar/VerticalKeyboardLayoutWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/VerticalMedia.qml",
-      "new": "modules/ii/verticalBar/VerticalMedia.qml",
-      "old": "modules/ii/verticalBar/VerticalMedia.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/verticalBar/VerticalTimerWidget.qml",
-      "new": "modules/ii/verticalBar/VerticalTimerWidget.qml",
-      "old": "modules/ii/verticalBar/VerticalTimerWidget.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/BarConfig.qml",
-      "new": "modules/settings/configs/BarConfig.qml",
-      "old": "modules/settings/configs/BarConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/DockConfig.qml",
-      "new": "modules/settings/configs/DockConfig.qml",
-      "old": "modules/settings/configs/DockConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "launcher",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/LauncherConfig.qml",
-      "new": "modules/settings/configs/LauncherConfig.qml",
-      "old": "modules/settings/configs/LauncherConfig.qml",
+      "local": "qml/modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
+      "new": "modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
+      "old": "modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
       "status": "M"
     },
     {
@@ -868,9 +119,9 @@
         "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/SoundAlertsConfig.qml",
-      "new": "modules/settings/configs/SoundAlertsConfig.qml",
-      "old": "modules/settings/configs/SoundAlertsConfig.qml",
+      "local": "qml/modules/settings/configs/WorkspacesConfig.qml",
+      "new": "modules/settings/configs/WorkspacesConfig.qml",
+      "old": "modules/settings/configs/WorkspacesConfig.qml",
       "status": "M"
     },
     {
@@ -878,83 +129,9 @@
         "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/WidgetsConfig.qml",
-      "new": "modules/settings/configs/WidgetsConfig.qml",
-      "old": "modules/settings/configs/WidgetsConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/bar/BarPreviewStage.qml",
-      "new": "modules/settings/configs/bar/BarPreviewStage.qml",
-      "old": "modules/settings/configs/bar/BarPreviewStage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/devices/IiToolsConfig.qml",
-      "new": "modules/settings/configs/devices/IiToolsConfig.qml",
-      "old": "modules/settings/configs/devices/IiToolsConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/dock/DockItemView.qml",
-      "new": "modules/settings/configs/dock/DockItemView.qml",
-      "old": "modules/settings/configs/dock/DockItemView.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/dock/DockWidgetCard.qml",
-      "new": "modules/settings/configs/dock/DockWidgetCard.qml",
-      "old": "modules/settings/configs/dock/DockWidgetCard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/dockUtilities/DockUtilityCardGrid.qml",
-      "new": "modules/settings/configs/dockUtilities/DockUtilityCardGrid.qml",
-      "old": "modules/settings/configs/dockUtilities/DockUtilityCardGrid.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/hyprland/ShortcutsTab.qml",
-      "new": "modules/settings/configs/hyprland/ShortcutsTab.qml",
-      "old": "modules/settings/configs/hyprland/ShortcutsTab.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/lockscreen/LockWidgetLayer.qml",
-      "new": "modules/settings/configs/lockscreen/LockWidgetLayer.qml",
-      "old": "modules/settings/configs/lockscreen/LockWidgetLayer.qml",
+      "local": "qml/modules/settings/configs/hyprland/HyprAppPickerPage.qml",
+      "new": "modules/settings/configs/hyprland/HyprAppPickerPage.qml",
+      "old": "modules/settings/configs/hyprland/HyprAppPickerPage.qml",
       "status": "M"
     },
     {
@@ -962,9 +139,9 @@
         "settings"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundEventToggle.qml",
-      "new": "modules/settings/configs/sounds/SoundEventToggle.qml",
-      "old": "modules/settings/configs/sounds/SoundEventToggle.qml",
+      "local": "qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
+      "new": "modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
+      "old": "modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
       "status": "A"
     },
     {
@@ -972,59 +149,9 @@
         "settings"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundEventsPane.qml",
-      "new": "modules/settings/configs/sounds/SoundEventsPane.qml",
-      "old": "modules/settings/configs/sounds/SoundEventsPane.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundPaneAction.qml",
-      "new": "modules/settings/configs/sounds/SoundPaneAction.qml",
-      "old": "modules/settings/configs/sounds/SoundPaneAction.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundPaneHeader.qml",
-      "new": "modules/settings/configs/sounds/SoundPaneHeader.qml",
-      "old": "modules/settings/configs/sounds/SoundPaneHeader.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundThemePane.qml",
-      "new": "modules/settings/configs/sounds/SoundThemePane.qml",
-      "old": "modules/settings/configs/sounds/SoundThemePane.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundTile.qml",
-      "new": "modules/settings/configs/sounds/SoundTile.qml",
-      "old": "modules/settings/configs/sounds/SoundTile.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sounds/SoundsMainPane.qml",
-      "new": "modules/settings/configs/sounds/SoundsMainPane.qml",
-      "old": "modules/settings/configs/sounds/SoundsMainPane.qml",
+      "local": "qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
+      "new": "modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
+      "old": "modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
       "status": "A"
     },
     {
@@ -1033,111 +160,8 @@
       ],
       "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
       "local": null,
-      "new": "modules/settings/configs/sounds/qmldir",
-      "old": "modules/settings/configs/sounds/qmldir",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/AlarmAudioConfig.qml",
-      "new": "modules/settings/configs/widgets/AlarmAudioConfig.qml",
-      "old": "modules/settings/configs/widgets/AlarmAudioConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/widgets/AppSoundRulesConfig.qml",
-      "new": "modules/settings/configs/widgets/AppSoundRulesConfig.qml",
-      "old": "modules/settings/configs/widgets/AppSoundRulesConfig.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "bar",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/BarAppearanceConfig.qml",
-      "new": "modules/settings/configs/widgets/BarAppearanceConfig.qml",
-      "old": "modules/settings/configs/widgets/BarAppearanceConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/BluetoothConfig.qml",
-      "new": "modules/settings/configs/widgets/BluetoothConfig.qml",
-      "old": "modules/settings/configs/widgets/BluetoothConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/DashboardButtonConfig.qml",
-      "new": "modules/settings/configs/widgets/DashboardButtonConfig.qml",
-      "old": "modules/settings/configs/widgets/DashboardButtonConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/DockUtilitiesConfig.qml",
-      "new": "modules/settings/configs/widgets/DockUtilitiesConfig.qml",
-      "old": "modules/settings/configs/widgets/DockUtilitiesConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "launcher",
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/widgets/LauncherModulesConfig.qml",
-      "new": "modules/settings/configs/widgets/LauncherModulesConfig.qml",
-      "old": "modules/settings/configs/widgets/LauncherModulesConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/settings/configs/widgets/SoundEventsConfig.qml",
-      "new": "modules/settings/configs/widgets/SoundEventsConfig.qml",
-      "old": "modules/settings/configs/widgets/SoundEventsConfig.qml",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/settings/configs/widgets/SoundStatusHeader.qml",
-      "new": "modules/settings/configs/widgets/SoundStatusHeader.qml",
-      "old": "modules/settings/configs/widgets/SoundStatusHeader.qml",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
-      "local": null,
-      "new": "modules/settings/configs/widgets/qmldir",
-      "old": "modules/settings/configs/widgets/qmldir",
+      "new": "modules/settings/configs/workspaces/qmldir",
+      "old": "modules/settings/configs/workspaces/qmldir",
       "status": "M"
     },
     {
@@ -1145,39 +169,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "data/scripts/portal_pick.py",
-      "new": "scripts/portal_pick.py",
-      "old": "scripts/portal_pick.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream documentation, not part of the payload.",
-      "local": null,
-      "new": "scripts/quickshell-build/README.md",
-      "old": "scripts/quickshell-build/README.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Builds Quickshell from source and installs it system-wide with sudo (contract rule 3); Ryoku ships and updates Quickshell, so ii's rebuild control opens Ryoku's Updates.",
-      "local": null,
-      "new": "scripts/quickshell-build/patches/0019-dmabuf-texture-null-gl-context.patch",
-      "old": "scripts/quickshell-build/patches/0019-dmabuf-texture-null-gl-context.patch",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
-      "local": null,
-      "new": "scripts/tests/run_widget_placement_tests.py",
-      "old": "scripts/tests/run_widget_placement_tests.py",
+      "local": "data/scripts/presets_helper.py",
+      "new": "scripts/presets_helper.py",
+      "old": "scripts/presets_helper.py",
       "status": "M"
     },
     {
@@ -1186,39 +180,48 @@
       ],
       "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
       "local": null,
-      "new": "scripts/tests/test_local_qml_profile.py",
-      "old": "scripts/tests/test_local_qml_profile.py",
+      "new": "scripts/tests/test_devtools.js",
+      "old": "scripts/tests/test_devtools.js",
       "status": "M"
     },
     {
       "components": [
-        "launcher",
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/tests/test_presets_helper.py",
+      "old": "scripts/tests/test_presets_helper.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/HyprlandBinds.qml",
+      "new": "services/HyprlandBinds.qml",
+      "old": "services/HyprlandBinds.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/services/Notifications.qml",
+      "new": "services/Notifications.qml",
+      "old": "services/Notifications.qml",
+      "status": "M"
+    },
+    {
+      "components": [
         "services"
       ],
       "disposition": "shortcut review",
-      "local": "qml/services/LauncherSearch.qml",
-      "new": "services/LauncherSearch.qml",
-      "old": "services/LauncherSearch.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
-      "local": null,
-      "new": "tests/background/tst_WidgetStartup.qml",
-      "old": "tests/background/tst_WidgetStartup.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
-      "local": null,
-      "new": "tests/quickToggles/tst_QuickTogglePageLoader.qml",
-      "old": "tests/quickToggles/tst_QuickTogglePageLoader.qml",
+      "local": "qml/services/WorkspaceHomes.qml",
+      "new": "services/WorkspaceHomes.qml",
+      "old": "services/WorkspaceHomes.qml",
       "status": "A"
     },
     {
@@ -2182,6 +1185,11 @@
       "path": "modules/settings/configs/widgets/SoundStatusHeader.qml",
       "reason": "removed or moved upstream but still listed in the Ryoku adapter qml/modules/settings/configs/widgets/qmldir; update both by hand",
       "target": "qml/modules/settings/configs/widgets/SoundStatusHeader.qml"
+    },
+    {
+      "path": "services/WorkspaceHomes.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/services/WorkspaceHomes.qml"
     }
   ],
   "disabled": false,
@@ -2192,48 +1200,39 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/quickToggles/AndroidQuickPanel.qml",
-      "new": "modules/common/quickToggles/AndroidQuickPanel.qml",
-      "old": "modules/common/quickToggles/AndroidQuickPanel.qml",
+      "local": "qml/modules/common/functions/devtools.js",
+      "new": "modules/common/functions/devtools.js",
+      "old": "modules/common/functions/devtools.js",
       "removed": [],
       "status": "M"
     },
     {
-      "added": [],
-      "components": [
-        "shared"
+      "added": [
+        {
+          "chord": "",
+          "definition": "+ \"return {\\n\" + lines.map(l => l + \"\\n\").join(\"\") + \"}\\n\";",
+          "id": "92fa1b2934e6bf32",
+          "line": 74,
+          "source": "services/WorkspaceHomes.qml"
+        },
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "c99d9d53d6647401",
+          "line": 217,
+          "name": "workspaceHomeEdit",
+          "source": "services/WorkspaceHomes.qml"
+        }
       ],
-      "disposition": "shortcut review",
-      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "new": "modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "old": "modules/ii/dynamicIsland/styles/notch/NotchIsland.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
       "components": [
-        "shared"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/modules/ii/overview/Overview.qml",
-      "new": "modules/ii/overview/Overview.qml",
-      "old": "modules/ii/overview/Overview.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "launcher",
         "services"
       ],
       "disposition": "shortcut review",
-      "local": "qml/services/LauncherSearch.qml",
-      "new": "services/LauncherSearch.qml",
-      "old": "services/LauncherSearch.qml",
+      "local": "qml/services/WorkspaceHomes.qml",
+      "new": "services/WorkspaceHomes.qml",
+      "old": "services/WorkspaceHomes.qml",
       "removed": [],
-      "status": "M"
+      "status": "A"
     },
     {
       "added": [
@@ -2914,7 +1913,7 @@
     }
   ],
   "new": [],
-  "previous": "03ade66922f6a0144de472cf92e91a7e0951706d",
+  "previous": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
   "repository": "P3DROVFX/ii-p3drovfx",
   "schema": 2,
   "todo": [
@@ -2922,119 +1921,77 @@
   ],
   "upstreamCommits": [
     {
-      "author": "Tanishk",
-      "sha": "dc947023587fba08392690441dc70519d29d3b3d",
-      "subject": "fix(quickshell-build): fix ~WlDmaBufferQSGTexture segfault under basic loop",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/dc947023587fba08392690441dc70519d29d3b3d"
+      "author": "Scrimas",
+      "sha": "fbe655504dab132af1b233b08a32c6b2231eb588",
+      "subject": "feat(hyprland): home workspaces engine",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fbe655504dab132af1b233b08a32c6b2231eb588"
     },
     {
       "author": "Scrimas",
-      "sha": "23955e891d158e8a339b403a4321e0bd78d28a98",
-      "subject": "fix(file-manager): clear the type-ahead query on folder change",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/23955e891d158e8a339b403a4321e0bd78d28a98"
+      "sha": "b387b42f4322513224943a2054475e768117b3e9",
+      "subject": "feat(workspaces): home workspaces config and service",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b387b42f4322513224943a2054475e768117b3e9"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "6045fdef257b463d57632b5b2ae6df064ac32dd1",
-      "subject": "feat(file-manager): let users rename saved network servers",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6045fdef257b463d57632b5b2ae6df064ac32dd1"
+      "author": "Scrimas",
+      "sha": "0250612fbf1c135a3650e7dde4590f4d2a573eee",
+      "subject": "feat(workspaces): end the home workspaces' quiet login on shell launches",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0250612fbf1c135a3650e7dde4590f4d2a573eee"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "ab618a316e4262bd581f2c5b9586335228012fea",
-      "subject": "fix(island): skip hold to reveal on popups with buttons",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ab618a316e4262bd581f2c5b9586335228012fea"
+      "author": "Scrimas",
+      "sha": "85291270a02eaa92a6361caf09705a6259e7161e",
+      "subject": "feat(workspaces): home workspaces in Settings -> Workspaces",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/85291270a02eaa92a6361caf09705a6259e7161e"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8",
-      "subject": "fix(bar,desktop): align the default notification bell; keep desktop marquee when widgets are locked",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8"
+      "author": "Scrimas",
+      "sha": "45c9a747107ab57cb423df9c17168da8d67513f9",
+      "subject": "feat(workspaces): Ctrl+Shift+Super+P opens the focused app's home",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/45c9a747107ab57cb423df9c17168da8d67513f9"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "ce7ef19c7451529f6d7feff6804437dcf86b6519",
-      "subject": "feat(desktop): put the widget and icon locks side by side",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ce7ef19c7451529f6d7feff6804437dcf86b6519"
+      "author": "Scrimas",
+      "sha": "bcb48a8840cb94e8a51091c5fe1610f97eddc71d",
+      "subject": "feat(workspaces): a home app opened from an empty workspace stays there",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bcb48a8840cb94e8a51091c5fe1610f97eddc71d"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "bda5a6c5138925d7ebdbd6e126b0da6b30dc7208",
-      "subject": "refactor(desktop): move both locks into the Icons & widgets page",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bda5a6c5138925d7ebdbd6e126b0da6b30dc7208"
+      "author": "Scrimas",
+      "sha": "3d81ace6b8ba2410027c36106ab456ea52d42421",
+      "subject": "fix(hyprland): silent window moves use follow = false",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3d81ace6b8ba2410027c36106ab456ea52d42421"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "03bcebde0fada1f46b1032ef0a5e672b48946927",
-      "subject": "feat(bar): even, adjustable spacing for default-style widgets",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/03bcebde0fada1f46b1032ef0a5e672b48946927"
+      "author": "Scrimas",
+      "sha": "b9ef4e8600ca9c05913d5bcec99b29a12411ad0d",
+      "subject": "feat(workspaces): a notification click ends the home workspaces' quiet login",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b9ef4e8600ca9c05913d5bcec99b29a12411ad0d"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "c896b59578d8b4e37552c40730d4e6c73f34e472",
-      "subject": "feat(bar): ring design for the default Bluetooth devices widget",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/c896b59578d8b4e37552c40730d4e6c73f34e472"
+      "author": "Berupor",
+      "sha": "34fda08179a658819bf058ea1317918f828404fd",
+      "subject": "fix(phone): footer pills fall back to the icon when the label does not fit",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/34fda08179a658819bf058ea1317918f828404fd"
     },
     {
-      "author": "P3DROVFX",
-      "sha": "bccb16ab72300850e721cce9563609522d73bab5",
-      "subject": "perf(settings): defer heavy sections and async-load previews on slow subpages",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bccb16ab72300850e721cce9563609522d73bab5"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "48996590cdabd3b4b72ea3dc8eb7ff34f4f01414",
-      "subject": "fix(settings): use valid HyprToggle properties in Hyprland Shortcuts tab",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/48996590cdabd3b4b72ea3dc8eb7ff34f4f01414"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "ece37c800804a369828a0f98143b24df56a597ef",
-      "subject": "fix(quick-toggles): fix quick toggles page loading lag",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ece37c800804a369828a0f98143b24df56a597ef"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "a7d312ac39db93a089c2334ba880b956c40239b7",
-      "subject": "perf(search): prewarm the overview and flush pending results on Enter",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a7d312ac39db93a089c2334ba880b956c40239b7"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "cdc51ac006cffa3a0dc7c7ef4b648458994bc796",
-      "subject": "feat(settings): redesign Sound & Alerts in Material 3 Expressive",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cdc51ac006cffa3a0dc7c7ef4b648458994bc796"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "08fd0136a11373a5a00bc8d56d458f8eea632214",
-      "subject": "fix(widgets): keep desktop and lock widgets visible across local QML profiles and restored layouts",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/08fd0136a11373a5a00bc8d56d458f8eea632214"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "74837a7b7eedcf7faba71b28d0de05dc041a8c59",
-      "subject": "Merge remote-tracking branch 'origin/dev' into dev",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/74837a7b7eedcf7faba71b28d0de05dc041a8c59"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "cc05a56a41070f898370a14ab1c7549a6d88ed92",
-      "subject": "chore(ii-tools): set dnd sync with ii-tools false by default",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cc05a56a41070f898370a14ab1c7549a6d88ed92"
+      "author": "Berupor",
+      "sha": "1a2d869e008a69310a3bffcdfe8bb31f418adb2d",
+      "subject": "fix(phone): inset subpages like the main page, wrap scrcpy quick actions",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/1a2d869e008a69310a3bffcdfe8bb31f418adb2d"
     },
     {
       "author": "Pedro Lucas",
-      "sha": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "subject": "Merge pull request #211 from TanishkMalik01/fix/quickshell-dmabuf-null-gl-context",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fc176245bf67ef5cccdd0db9c01247c1c8f875a3"
+      "sha": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "subject": "Merge pull request #212 from Berupor/fix/phone-sidebar-layout",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18"
     }
   ],
   "upstreams": [
     {
-      "accepted": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "candidate": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "previous": "03ade66922f6a0144de472cf92e91a7e0951706d",
+      "accepted": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "candidate": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "previous": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
       "repo": "P3DROVFX/ii-p3drovfx"
     },
     {
@@ -3044,5 +2001,7 @@
       "repo": "end-4/rounded-polygon-qmljs"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Upstream changed the source of Ryoku adapter qml/services/Notifications.qml: services/Notifications.qml (Ryoku's shell keeps the one notification server; upstream's arrival handling runs on Ryoku's tracked notifications, and do-not-disturb is Ryoku's.)"
+  ]
 }

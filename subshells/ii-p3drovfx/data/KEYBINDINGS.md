@@ -1787,3 +1787,10 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L82 `Shortcut {`; keys: dynamic (f54d18ee8eebe541)
 - L83 `sequence: &quot;Escape&quot;`; keys: ESCAPE (e10e4d5af0b01c01)
+
+### modules/common/functions/devtools.js
+
+- L19946 `out.push(&#x27;${indent}hl.bind(&quot;${hkbEscapeLuaString(combo)}&quot;, function() end${optsStr})&#x27;);`; keys: ${HKBESCAPELUASTRING(COMBO)} (b86482631ced96a4)
+- L19951 `out.push(&#x27;${indent}hl.bind(&quot;${hkbEscapeLuaString(combo)}&quot;, ${actionRes.expr}${optsStr})&#x27;);`; keys: ${HKBESCAPELUASTRING(COMBO)} (bd5fbf1a7db4e3ea)
+- L19954 `out.push(&#x27;${indent}-- hl.bind(&quot;${hkbEscapeLuaString(combo)}&quot;, &quot;${hkbEscapeLuaString(e.dispatcher)}&quot;${dispArg}${optsStr})&#x27;);`; keys: ${HKBESCAPELUASTRING(COMBO)} (00a4041371a3fb07)
+- L20083 `error: &quot;No valid keybinds found. Use Lua hl.bind(...), hyprland.conf (bind = ...), or Super+Key: dispatcher [arg].&quot;`; keys: NO VALID KEYBINDS FOUND. USE LUA HL.BIND(...), HYPRLAND.CONF (BIND = ...), OR SUPER+KEY: DISPATCHER [ARG]. (1cd8f5a8848aee3c)

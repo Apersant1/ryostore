@@ -1612,6 +1612,72 @@
       "sha": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
       "subject": "Merge pull request #211 from TanishkMalik01/fix/quickshell-dmabuf-null-gl-context",
       "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fc176245bf67ef5cccdd0db9c01247c1c8f875a3"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "fbe655504dab132af1b233b08a32c6b2231eb588",
+      "subject": "feat(hyprland): home workspaces engine",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fbe655504dab132af1b233b08a32c6b2231eb588"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "b387b42f4322513224943a2054475e768117b3e9",
+      "subject": "feat(workspaces): home workspaces config and service",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b387b42f4322513224943a2054475e768117b3e9"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "0250612fbf1c135a3650e7dde4590f4d2a573eee",
+      "subject": "feat(workspaces): end the home workspaces' quiet login on shell launches",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0250612fbf1c135a3650e7dde4590f4d2a573eee"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "85291270a02eaa92a6361caf09705a6259e7161e",
+      "subject": "feat(workspaces): home workspaces in Settings -> Workspaces",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/85291270a02eaa92a6361caf09705a6259e7161e"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "45c9a747107ab57cb423df9c17168da8d67513f9",
+      "subject": "feat(workspaces): Ctrl+Shift+Super+P opens the focused app's home",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/45c9a747107ab57cb423df9c17168da8d67513f9"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "bcb48a8840cb94e8a51091c5fe1610f97eddc71d",
+      "subject": "feat(workspaces): a home app opened from an empty workspace stays there",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bcb48a8840cb94e8a51091c5fe1610f97eddc71d"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "3d81ace6b8ba2410027c36106ab456ea52d42421",
+      "subject": "fix(hyprland): silent window moves use follow = false",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3d81ace6b8ba2410027c36106ab456ea52d42421"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "b9ef4e8600ca9c05913d5bcec99b29a12411ad0d",
+      "subject": "feat(workspaces): a notification click ends the home workspaces' quiet login",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b9ef4e8600ca9c05913d5bcec99b29a12411ad0d"
+    },
+    {
+      "author": "Berupor",
+      "sha": "34fda08179a658819bf058ea1317918f828404fd",
+      "subject": "fix(phone): footer pills fall back to the icon when the label does not fit",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/34fda08179a658819bf058ea1317918f828404fd"
+    },
+    {
+      "author": "Berupor",
+      "sha": "1a2d869e008a69310a3bffcdfe8bb31f418adb2d",
+      "subject": "fix(phone): inset subpages like the main page, wrap scrcpy quick actions",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/1a2d869e008a69310a3bffcdfe8bb31f418adb2d"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "subject": "Merge pull request #212 from Berupor/fix/phone-sidebar-layout",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [03ade66922f6 → fc176245bf67](https://github.com/P3DROVFX/ii-p3drovfx/compare/03ade66922f6a0144de472cf92e91a7e0951706d...fc176245bf67ef5cccdd0db9c01247c1c8f875a3)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [fc176245bf67 → 0ec24cd08c8c](https://github.com/P3DROVFX/ii-p3drovfx/compare/fc176245bf67ef5cccdd0db9c01247c1c8f875a3...0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -69,7 +69,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 - [ ] qml/modules/common/Appearance.qml (modules/common/Appearance.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/DevToolsRegistry.qml (modules/common/DevToolsRegistry.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/PanelSchedule.qml (modules/common/PanelSchedule.qml): not allowed by the store&#x27;s checks: repeating 8 ms Timer whose running (!root.hold &amp;&amp; root.canGrant) is not bound to visibility or activity; gate it on visibility or activity, or list {&quot;item&quot;: &quot;subshells/ii-p3drovfx&quot;, &quot;check&quot;: &quot;timer&quot;, &quot;file&quot;: &quot;qml/modules/common/PanelSchedule.qml&quot;, &quot;key&quot;: &quot;Timer@​3&quot;} with a reason in tools/behaviour-allowlist.json (Timer Timer@​3)
-- All 154 conflicts are retained in `data/upstream/report.json`.
+- All 155 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -77,17 +77,14 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 
 - [ ] subshells/ii-p3drovfx/data/scripts/ai/settings_source_index.json: source files changed; regenerate with python3 data/scripts/ai/ai_settings_index.py compile
 
+### Warnings
+
+- Upstream changed the source of Ryoku adapter qml/services/Notifications.qml: services/Notifications.qml (Ryoku&#x27;s shell keeps the one notification server; upstream&#x27;s arrival handling runs on Ryoku&#x27;s tracked notifications, and do-not-disturb is Ryoku&#x27;s.)
+
 ### Adopted upstream files
 
-- qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml
-- qml/modules/settings/configs/sounds/SoundEventToggle.qml
-- qml/modules/settings/configs/sounds/SoundEventsPane.qml
-- qml/modules/settings/configs/sounds/SoundPaneAction.qml
-- qml/modules/settings/configs/sounds/SoundPaneHeader.qml
-- qml/modules/settings/configs/sounds/SoundThemePane.qml
-- qml/modules/settings/configs/sounds/SoundTile.qml
-- qml/modules/settings/configs/sounds/SoundsMainPane.qml
-- qml/modules/settings/configs/widgets/AppSoundRulesConfig.qml
+- qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml
+- qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml
 
 ### Review and acceptance
 
@@ -119,60 +116,51 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| apps/filemanager/FileManagerStore.qml | qml/apps/filemanager/FileManagerStore.qml | shared | merged; local changes preserved |
-| apps/filemanager/chrome/ConnectServerSheet.qml | qml/apps/filemanager/chrome/ConnectServerSheet.qml | shared | merged; local changes preserved |
-| apps/filemanager/chrome/FileManagerSidebar.qml | qml/apps/filemanager/chrome/FileManagerSidebar.qml | bar | merged; local changes preserved |
-| apps/filemanager/views/FolderView.qml | qml/apps/filemanager/views/FolderView.qml | shared | merged; local changes preserved |
 | modules/common/Config.qml | qml/modules/common/Config.qml | shared | merged; local changes preserved |
-| modules/common/SettingsPageRegistry.qml | qml/modules/common/SettingsPageRegistry.qml | settings | conflict |
-| modules/common/functions/WidgetPlacement.qml | qml/modules/common/functions/WidgetPlacement.qml | shared | merged; local changes preserved |
-| modules/common/quickToggles/AndroidQuickPanel.qml | qml/modules/common/quickToggles/AndroidQuickPanel.qml | shared | merged; local changes preserved |
-| modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml | qml/modules/common/quickToggles/androidStyle/QuickTogglePageLoader.qml | shared | adopted |
-| modules/common/widgets/widgetCanvas/WidgetCanvas.qml | qml/modules/common/widgets/widgetCanvas/WidgetCanvas.qml | shared | merged; local changes preserved |
-| modules/ii/background/BackgroundWidgetsWindow.qml | qml/modules/ii/background/BackgroundWidgetsWindow.qml | shared | merged; local changes preserved |
-| modules/ii/background/desktopMenu/DesktopMenuCard.qml | qml/modules/ii/background/desktopMenu/DesktopMenuCard.qml | desktop | merged; local changes preserved |
-| modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml | qml/modules/ii/background/desktopMenu/DesktopMenuIconsPage.qml | desktop | merged; local changes preserved |
-| modules/ii/background/shortcuts/DesktopFolderArt.qml | qml/modules/ii/background/shortcuts/DesktopFolderArt.qml | desktop | merged; local changes preserved |
-| modules/ii/background/shortcuts/qmldir | outside port | shared | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
-| modules/ii/background/widgets/WidgetStateManager.qml | qml/modules/ii/background/widgets/WidgetStateManager.qml | shared | merged; local changes preserved |
-| modules/ii/background/widgets/WidgetsRegistry.qml | qml/modules/ii/background/widgets/WidgetsRegistry.qml | shared | merged; local changes preserved |
-| modules/ii/bar/BarComponent.qml | qml/modules/ii/bar/BarComponent.qml | bar | merged; local changes preserved |
-| modules/ii/bar/registry/BarWidgetRegistry.qml | qml/modules/ii/bar/registry/BarWidgetRegistry.qml | bar | merged; local changes preserved |
-| modules/ii/bar/styles/FloatStyle.qml | qml/modules/ii/bar/styles/FloatStyle.qml | bar | merged; local changes preserved |
-| modules/ii/bar/styles/HugStyle.qml | qml/modules/ii/bar/styles/HugStyle.qml | bar | merged; local changes preserved |
-| modules/ii/bar/styles/RectStyle.qml | qml/modules/ii/bar/styles/RectStyle.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/activeWindow/ActiveWindow.qml | qml/modules/ii/bar/widgets/activeWindow/ActiveWindow.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml | qml/modules/ii/bar/widgets/aiPlanUsage/AiPlanUsageWidget.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/battery/BatteryIndicator.qml | qml/modules/ii/bar/widgets/battery/BatteryIndicator.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml | qml/modules/ii/bar/widgets/bluetooth/BluetoothDevicesWidget.qml | bar | conflict |
-| modules/ii/bar/widgets/clock/ClockWidget.qml | qml/modules/ii/bar/widgets/clock/ClockWidget.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml | qml/modules/ii/bar/widgets/dashboard/DashboardIconRevealer.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml | qml/modules/ii/bar/widgets/dashboard/NotificationUnreadCount.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/AnimatedIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/BellIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/BellIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml | qml/modules/ii/bar/widgets/dashboard/icons/BellWithBadge.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/BluetoothIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/CoffeeIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/EthernetIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/HotspotIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/HourglassIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/MicIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/MicIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/TailscaleIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/VolumeIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/VpnKeyIcon.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml | qml/modules/ii/bar/widgets/dashboard/icons/WifiIcon.qml | bar | merged; local changes preserved |
-
-All 138 file changes are retained in `data/upstream/report.json`.
+| modules/common/LocalPreferences.qml | qml/modules/common/LocalPreferences.qml | shared | merged; local changes preserved |
+| modules/common/functions/devtools.js | qml/modules/common/functions/devtools.js | shared | merged; local changes preserved |
+| modules/common/startup/DeferredServices.qml | qml/modules/common/startup/DeferredServices.qml | services | merged; local changes preserved |
+| modules/ii/bar/widgets/dockToPanel/DockToPanel.qml | qml/modules/ii/bar/widgets/dockToPanel/DockToPanel.qml | bar, dock | merged; local changes preserved |
+| modules/ii/bar/widgets/tray/SysTrayItem.qml | qml/modules/ii/bar/widgets/tray/SysTrayItem.qml | bar | merged; local changes preserved |
+| modules/ii/overview/AppGridWidget.qml | qml/modules/ii/overview/AppGridWidget.qml | shared | merged; local changes preserved |
+| modules/ii/sidebarPolicies/phone/Phone.qml | qml/modules/ii/sidebarPolicies/phone/Phone.qml | bar | merged; local changes preserved |
+| modules/ii/sidebarPolicies/phone/PhoneFooter.qml | qml/modules/ii/sidebarPolicies/phone/PhoneFooter.qml | bar | merged; local changes preserved |
+| modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml | qml/modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml | bar | merged; local changes preserved |
+| modules/settings/configs/WorkspacesConfig.qml | qml/modules/settings/configs/WorkspacesConfig.qml | settings | merged; local changes preserved |
+| modules/settings/configs/hyprland/HyprAppPickerPage.qml | qml/modules/settings/configs/hyprland/HyprAppPickerPage.qml | settings | merged; local changes preserved |
+| modules/settings/configs/widgets/WorkspaceHomeConfig.qml | qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml | settings | adopted |
+| modules/settings/configs/workspaces/WorkspacesHomesPane.qml | qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml | settings | adopted |
+| modules/settings/configs/workspaces/qmldir | outside port | settings | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| scripts/presets_helper.py | data/scripts/presets_helper.py | shared | merged; local changes preserved |
+| scripts/tests/test_devtools.js | outside port | shared | excluded: Upstream&#x27;s test suite for its own development; Ryoku&#x27;s lab proves the port. |
+| scripts/tests/test_presets_helper.py | outside port | shared | excluded: Upstream&#x27;s test suite for its own development; Ryoku&#x27;s lab proves the port. |
+| services/HyprlandBinds.qml | qml/services/HyprlandBinds.qml | services | merged; local changes preserved |
+| services/Notifications.qml | qml/services/Notifications.qml | services | Ryoku adapter |
+| services/WorkspaceHomes.qml | qml/services/WorkspaceHomes.qml | services | shortcut review |
+| translations/en_US.json | qml/translations/en_US.json | shared | merged; local changes preserved |
+| translations/pt_BR.json | qml/translations/pt_BR.json | shared | merged; local changes preserved |
+| apps/calculator.qml | qml/apps/calculator.qml | shared | conflict |
+| apps/calendar/TimetableGrid.qml | qml/apps/calendar/TimetableGrid.qml | shared | conflict |
+| apps/camera.qml | qml/apps/camera.qml | shared | conflict |
+| apps/camera/CameraStore.qml | qml/apps/camera/CameraStore.qml | shared | conflict |
+| apps/notes.qml | qml/apps/notes.qml | shared | conflict |
+| apps/services/CalculatorService.qml | qml/apps/services/CalculatorService.qml | services | conflict |
+| apps/services/SpacesService.qml | qml/apps/services/SpacesService.qml | services | conflict |
+| apps/settingsApp/SettingsSession.qml | qml/apps/settingsApp/SettingsSession.qml | settings | conflict |
+| apps/texteditor.qml | qml/apps/texteditor.qml | shared | conflict |
+| apps/texteditor/editor/TeHighlighterBridge.qml | qml/apps/texteditor/editor/TeHighlighterBridge.qml | shared | conflict |
+| apps/vitals.qml | qml/apps/vitals.qml | shared | conflict |
+| apps/weather.qml | qml/apps/weather.qml | shared | conflict |
+| modules/ii/cheatsheet/CheatsheetController.qml | qml/modules/ii/cheatsheet/CheatsheetController.qml | shared | conflict |
+| modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | qml/modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | shared | conflict |
+| services/IiLinkUsbService.qml | qml/services/IiLinkUsbService.qml | services | conflict |
+| services/SpaceSessions.qml | qml/services/SpaceSessions.qml | services | conflict |
+| services/maintenance/QuickshellRebuild.qml | qml/services/maintenance/QuickshellRebuild.qml | services | conflict |
 
 ### Changed shortcut definitions
 
-- modules/common/quickToggles/AndroidQuickPanel.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- modules/ii/dynamicIsland/styles/notch/NotchIsland.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- modules/ii/overview/Overview.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/LauncherSearch.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/common/functions/devtools.js: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/WorkspaceHomes.qml: 2 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
@@ -189,24 +177,17 @@ All 138 file changes are retained in `data/upstream/report.json`.
 
 Upstream commits (original authors and links):
 
-- [dc947023587f](https://github.com/P3DROVFX/ii-p3drovfx/commit/dc947023587fba08392690441dc70519d29d3b3d) — Tanishk: fix(quickshell-build): fix ~WlDmaBufferQSGTexture segfault under basic loop
-- [23955e891d15](https://github.com/P3DROVFX/ii-p3drovfx/commit/23955e891d158e8a339b403a4321e0bd78d28a98) — Scrimas: fix(file-manager): clear the type-ahead query on folder change
-- [6045fdef257b](https://github.com/P3DROVFX/ii-p3drovfx/commit/6045fdef257b463d57632b5b2ae6df064ac32dd1) — P3DROVFX: feat(file-manager): let users rename saved network servers
-- [ab618a316e42](https://github.com/P3DROVFX/ii-p3drovfx/commit/ab618a316e4262bd581f2c5b9586335228012fea) — P3DROVFX: fix(island): skip hold to reveal on popups with buttons
-- [704ba03bb05f](https://github.com/P3DROVFX/ii-p3drovfx/commit/704ba03bb05f7a7f9e93c014cc7ae3b98d162fe8) — P3DROVFX: fix(bar,desktop): align the default notification bell; keep desktop marquee when widgets are locked
-- [ce7ef19c7451](https://github.com/P3DROVFX/ii-p3drovfx/commit/ce7ef19c7451529f6d7feff6804437dcf86b6519) — P3DROVFX: feat(desktop): put the widget and icon locks side by side
-- [bda5a6c51389](https://github.com/P3DROVFX/ii-p3drovfx/commit/bda5a6c5138925d7ebdbd6e126b0da6b30dc7208) — P3DROVFX: refactor(desktop): move both locks into the Icons &amp; widgets page
-- [03bcebde0fad](https://github.com/P3DROVFX/ii-p3drovfx/commit/03bcebde0fada1f46b1032ef0a5e672b48946927) — P3DROVFX: feat(bar): even, adjustable spacing for default-style widgets
-- [c896b59578d8](https://github.com/P3DROVFX/ii-p3drovfx/commit/c896b59578d8b4e37552c40730d4e6c73f34e472) — P3DROVFX: feat(bar): ring design for the default Bluetooth devices widget
-- [bccb16ab7230](https://github.com/P3DROVFX/ii-p3drovfx/commit/bccb16ab72300850e721cce9563609522d73bab5) — P3DROVFX: perf(settings): defer heavy sections and async-load previews on slow subpages
-- [48996590cdab](https://github.com/P3DROVFX/ii-p3drovfx/commit/48996590cdabd3b4b72ea3dc8eb7ff34f4f01414) — P3DROVFX: fix(settings): use valid HyprToggle properties in Hyprland Shortcuts tab
-- [ece37c800804](https://github.com/P3DROVFX/ii-p3drovfx/commit/ece37c800804a369828a0f98143b24df56a597ef) — P3DROVFX: fix(quick-toggles): fix quick toggles page loading lag
-- [a7d312ac39db](https://github.com/P3DROVFX/ii-p3drovfx/commit/a7d312ac39db93a089c2334ba880b956c40239b7) — P3DROVFX: perf(search): prewarm the overview and flush pending results on Enter
-- [cdc51ac006cf](https://github.com/P3DROVFX/ii-p3drovfx/commit/cdc51ac006cffa3a0dc7c7ef4b648458994bc796) — P3DROVFX: feat(settings): redesign Sound &amp; Alerts in Material 3 Expressive
-- [08fd0136a113](https://github.com/P3DROVFX/ii-p3drovfx/commit/08fd0136a11373a5a00bc8d56d458f8eea632214) — P3DROVFX: fix(widgets): keep desktop and lock widgets visible across local QML profiles and restored layouts
-- [74837a7b7eed](https://github.com/P3DROVFX/ii-p3drovfx/commit/74837a7b7eedcf7faba71b28d0de05dc041a8c59) — P3DROVFX: Merge remote-tracking branch &#x27;origin/dev&#x27; into dev
-- [cc05a56a4107](https://github.com/P3DROVFX/ii-p3drovfx/commit/cc05a56a41070f898370a14ab1c7549a6d88ed92) — P3DROVFX: chore(ii-tools): set dnd sync with ii-tools false by default
-- [fc176245bf67](https://github.com/P3DROVFX/ii-p3drovfx/commit/fc176245bf67ef5cccdd0db9c01247c1c8f875a3) — Pedro Lucas: Merge pull request #211 from TanishkMalik01/fix/quickshell-dmabuf-null-gl-context
+- [fbe655504dab](https://github.com/P3DROVFX/ii-p3drovfx/commit/fbe655504dab132af1b233b08a32c6b2231eb588) — Scrimas: feat(hyprland): home workspaces engine
+- [b387b42f4322](https://github.com/P3DROVFX/ii-p3drovfx/commit/b387b42f4322513224943a2054475e768117b3e9) — Scrimas: feat(workspaces): home workspaces config and service
+- [0250612fbf1c](https://github.com/P3DROVFX/ii-p3drovfx/commit/0250612fbf1c135a3650e7dde4590f4d2a573eee) — Scrimas: feat(workspaces): end the home workspaces&#x27; quiet login on shell launches
+- [85291270a02e](https://github.com/P3DROVFX/ii-p3drovfx/commit/85291270a02eaa92a6361caf09705a6259e7161e) — Scrimas: feat(workspaces): home workspaces in Settings -&gt; Workspaces
+- [45c9a747107a](https://github.com/P3DROVFX/ii-p3drovfx/commit/45c9a747107ab57cb423df9c17168da8d67513f9) — Scrimas: feat(workspaces): Ctrl+Shift+Super+P opens the focused app&#x27;s home
+- [bcb48a8840cb](https://github.com/P3DROVFX/ii-p3drovfx/commit/bcb48a8840cb94e8a51091c5fe1610f97eddc71d) — Scrimas: feat(workspaces): a home app opened from an empty workspace stays there
+- [3d81ace6b8ba](https://github.com/P3DROVFX/ii-p3drovfx/commit/3d81ace6b8ba2410027c36106ab456ea52d42421) — Scrimas: fix(hyprland): silent window moves use follow = false
+- [b9ef4e8600ca](https://github.com/P3DROVFX/ii-p3drovfx/commit/b9ef4e8600ca9c05913d5bcec99b29a12411ad0d) — Scrimas: feat(workspaces): a notification click ends the home workspaces&#x27; quiet login
+- [34fda08179a6](https://github.com/P3DROVFX/ii-p3drovfx/commit/34fda08179a658819bf058ea1317918f828404fd) — Berupor: fix(phone): footer pills fall back to the icon when the label does not fit
+- [1a2d869e008a](https://github.com/P3DROVFX/ii-p3drovfx/commit/1a2d869e008a69310a3bffcdfe8bb31f418adb2d) — Berupor: fix(phone): inset subpages like the main page, wrap scrcpy quick actions
+- [0ec24cd08c8c](https://github.com/P3DROVFX/ii-p3drovfx/commit/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18) — Pedro Lucas: Merge pull request #212 from Berupor/fix/phone-sidebar-layout
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.
