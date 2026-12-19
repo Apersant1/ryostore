@@ -473,6 +473,78 @@
       "sha": "ac92aef823f1e54854f447a4b00846f973a2926d",
       "subject": "hikai(settings): update preference schema version in protocol test",
       "url": "https://github.com/hakuimaku/hakuspace/commit/ac92aef823f1e54854f447a4b00846f973a2926d"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "716dc4a503c95ceac2196400ac43b998e54d5c30",
+      "subject": "core(hyprland): keep titlebars on all floating windows and fix minimize button",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/716dc4a503c95ceac2196400ac43b998e54d5c30"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "967c9cb6059d44e9bf0dc9e8b6d210ae5ddfe4e6",
+      "subject": "classic(appbar): add window preview popover, hover-to-peek and nav",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/967c9cb6059d44e9bf0dc9e8b6d210ae5ddfe4e6"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "33d1342424e16b4cf39e07b7d32cb50b40651a23",
+      "subject": "hikai(appbar): add floating window previews, hover-to-peek and nav",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/33d1342424e16b4cf39e07b7d32cb50b40651a23"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "a96d68624cab66bfd68f81f28adb0e7e0012e08a",
+      "subject": "hikai(windownav): add thumbnails to alt-tab and flush textures",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/a96d68624cab66bfd68f81f28adb0e7e0012e08a"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "12c8a684966e6ece52ff0eb4715d5cdeb125a364",
+      "subject": "core(hyprland): add drag-to-edge snap and restore titlebar on refloat",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/12c8a684966e6ece52ff0eb4715d5cdeb125a364"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "be8402f764d6cf573ae1084c04665f636f4931fe",
+      "subject": "hikai(hakumenu): suppress top-edge trigger during window drags",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/be8402f764d6cf573ae1084c04665f636f4931fe"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "8ea0825688d91b82ee6ae4d225d34d3221290b3f",
+      "subject": "hikai(navigator): enlarge switcher grid and broaden alt release",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/8ea0825688d91b82ee6ae4d225d34d3221290b3f"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "3e7db6be282dbe98776b04d303614d189e985198",
+      "subject": "hyprland: add titlebar toggle keybind and alt-release watchdog",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/3e7db6be282dbe98776b04d303614d189e985198"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "d55abef8fb711b181e8e10d59b257b4b3fcb7056",
+      "subject": "README: document hyprland floating mode features and keybinds",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/d55abef8fb711b181e8e10d59b257b4b3fcb7056"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "84ee66c3c9f42e81cd652d909789a3b18d50dfc9",
+      "subject": "core(hyprland): suspend and restore sibling fullscreen on focus",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/84ee66c3c9f42e81cd652d909789a3b18d50dfc9"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "c0effb522e53dad4a8f63b098c108a34bcd74cd2",
+      "subject": "hikai(windownav): preserve client fullscreen state on switch",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/c0effb522e53dad4a8f63b098c108a34bcd74cd2"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "f8748eae41511ca8aea246ffdeb59996e14ebf1c",
+      "subject": "hikai(dock): keep autohide dock compact when maximized",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/f8748eae41511ca8aea246ffdeb59996e14ebf1c"
     }
   ]
 }
