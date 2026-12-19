@@ -11277,6 +11277,84 @@
       "sha": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
       "subject": "fix(ii): release blur regions on auto-hide",
       "url": "https://github.com/snowarch/inir-hub/commit/84b8bd9db5f587b19bc32896a53b29de2d7b28d4"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "1a14ebb4aa0bb8dd15653218ee2c08ff734e2b36",
+      "subject": "feat(rest-mode-plus): add Rest Mode+ 1.0.0",
+      "url": "https://github.com/snowarch/inir-hub/commit/1a14ebb4aa0bb8dd15653218ee2c08ff734e2b36"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "56fc4e8fc452cca57bf8d2ce5e82ced7b67143b2",
+      "subject": "feat(rest-mode-plus): scroll the volume card up to 150 %",
+      "url": "https://github.com/snowarch/inir-hub/commit/56fc4e8fc452cca57bf8d2ce5e82ced7b67143b2"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "7ef28ec8177abf91324b6b2547c975f332367252",
+      "subject": "feat(rest-mode-plus): lyrics swell word by word, centred, with dots in pauses",
+      "url": "https://github.com/snowarch/inir-hub/commit/7ef28ec8177abf91324b6b2547c975f332367252"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "08c4e79fe048d338e7ffed2e3302a42b5d029e18",
+      "subject": "docs(rest-mode-plus): list known issues",
+      "url": "https://github.com/snowarch/inir-hub/commit/08c4e79fe048d338e7ffed2e3302a42b5d029e18"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "390476498db58d28da75cdf066cdb211b98eb844",
+      "subject": "docs(rest-mode-plus): note that lyrics can be a word or two off",
+      "url": "https://github.com/snowarch/inir-hub/commit/390476498db58d28da75cdf066cdb211b98eb844"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "a17ba6fa0fd7edb48d40e3b28405fad2a7f8978b",
+      "subject": "fix(rest-mode-plus): stop words dragging into a pause",
+      "url": "https://github.com/snowarch/inir-hub/commit/a17ba6fa0fd7edb48d40e3b28405fad2a7f8978b"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "5dd18f2d4d247ddc1f2d8488e4716ad9f333fa7a",
+      "subject": "feat(rest-mode-plus): backing vocals sing along under the line",
+      "url": "https://github.com/snowarch/inir-hub/commit/5dd18f2d4d247ddc1f2d8488e4716ad9f333fa7a"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "4290ab0da38b087c3481140f6fe8622c9db7a382",
+      "subject": "fix(rest-mode-plus): backing vocals fill when they are sung",
+      "url": "https://github.com/snowarch/inir-hub/commit/4290ab0da38b087c3481140f6fe8622c9db7a382"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "bfbe42d95e7f45a0d100894af47b538e8f1ab452",
+      "subject": "feat(rest-mode-plus): click a lyric line to play from it",
+      "url": "https://github.com/snowarch/inir-hub/commit/bfbe42d95e7f45a0d100894af47b538e8f1ab452"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "38423723aa68ced692b96252ab5dd7caac2a133a",
+      "subject": "feat(rest-mode-plus): count YouTube, Spotify and Apple Music in a browser as music",
+      "url": "https://github.com/snowarch/inir-hub/commit/38423723aa68ced692b96252ab5dd7caac2a133a"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "fc44c11c45cfe4399f2c280602e3a282deec89ea",
+      "subject": "fix(rest-mode-plus): look for lyrics again when the shown song changes",
+      "url": "https://github.com/snowarch/inir-hub/commit/fc44c11c45cfe4399f2c280602e3a282deec89ea"
+    },
+    {
+      "author": "SnowF",
+      "sha": "c4535170559dac848da2e79db98007f75dfe5979",
+      "subject": "Merge pull request #81 from moon-cross/rest-mode-plus",
+      "url": "https://github.com/snowarch/inir-hub/commit/c4535170559dac848da2e79db98007f75dfe5979"
+    },
+    {
+      "author": "ruiya",
+      "sha": "d1b2cca48029dc01e3102fa19a3be82efd84f90d",
+      "subject": "video-editor: migrate desktop entry to fileOpen schema (#84)",
+      "url": "https://github.com/snowarch/inir-hub/commit/d1b2cca48029dc01e3102fa19a3be82efd84f90d"
     }
   ]
 }

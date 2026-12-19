@@ -1118,8 +1118,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "72fee3e001b853e944e204e266bd1d1aacae522721ea3bb15869cc2c7ca554a6",
-      "size": 33330,
+      "sha256": "519808680fd0876c49fb3d404420a73bd565badac7f959853d008243117cc3e9",
+      "size": 22592,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -1150,8 +1150,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "c7945feee9d272a264ace3e6730556e82e23219542854d13d1e7ca60e76263e2",
-      "size": 498012,
+      "sha256": "784e665e6a555e69777a827f6a595ee37d9100876159a7a6f5731dfd418cc915",
+      "size": 501647,
       "source": "data/upstream/credits.json"
     },
     {
@@ -1166,7 +1166,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "da4253087b0e3e7c09529cf49862d6e96365dcade98fbeea951f5dfece1b91a2",
+      "sha256": "1de5750a4d35f800b7dd860717bcd136c3190a395fa69a19e1e16e99f4e5107a",
       "size": 83608,
       "source": "data/upstream/integration.json"
     },
@@ -1182,8 +1182,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "70d9b5cf5adbcc437453ca68a061354fd178c06639ac1b65dd2e0f3ef0b2096c",
-      "size": 137467,
+      "sha256": "94db4c70b7047ee06dbc0560697717ce264d4c5a731c0faead2dca403ad15478",
+      "size": 75874,
       "source": "data/upstream/report.json"
     },
     {
@@ -20326,7 +20326,7 @@
       ]
     },
     "desktop": {
-      "bytes": 55144935,
+      "bytes": 55076239,
       "files": [
         "data/KEYBINDINGS.md",
         "data/colorschemes/iris-angel-light.json",

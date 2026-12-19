@@ -5,35 +5,7 @@
     "owner": "required"
   },
   "acceptedRevision": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
-  "adopted": [
-    "qml/inir/assets/sounds/licenses/chromium-BSD-3-Clause.txt",
-    "qml/inir/assets/sounds/licenses/material-ATTRIBUTION.md",
-    "qml/inir/assets/sounds/licenses/material-CC-BY-4.0.txt",
-    "qml/inir/assets/sounds/material/batteryCritical.oga",
-    "qml/inir/assets/sounds/material/batteryFull.oga",
-    "qml/inir/assets/sounds/material/batteryLow.oga",
-    "qml/inir/assets/sounds/material/boot.oga",
-    "qml/inir/assets/sounds/material/close.oga",
-    "qml/inir/assets/sounds/material/deviceAdded.oga",
-    "qml/inir/assets/sounds/material/deviceRemoved.oga",
-    "qml/inir/assets/sounds/material/error.oga",
-    "qml/inir/assets/sounds/material/lock.oga",
-    "qml/inir/assets/sounds/material/login.oga",
-    "qml/inir/assets/sounds/material/navigate.oga",
-    "qml/inir/assets/sounds/material/notification.oga",
-    "qml/inir/assets/sounds/material/notificationCritical.oga",
-    "qml/inir/assets/sounds/material/open.oga",
-    "qml/inir/assets/sounds/material/pomodoroDone.oga",
-    "qml/inir/assets/sounds/material/powerPlug.oga",
-    "qml/inir/assets/sounds/material/powerUnplug.oga",
-    "qml/inir/assets/sounds/material/screenshot.oga",
-    "qml/inir/assets/sounds/material/select.oga",
-    "qml/inir/assets/sounds/material/timerDone.oga",
-    "qml/inir/assets/sounds/material/toggleOff.oga",
-    "qml/inir/assets/sounds/material/toggleOn.oga",
-    "qml/inir/assets/sounds/material/volume.oga",
-    "qml/inir/modules/common/glyph/GlyphWord.qml"
-  ],
+  "adopted": [],
   "automaticMerge": false,
   "blockers": [],
   "candidate": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
@@ -42,301 +14,11 @@
       "components": [
         "shared"
       ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/GlobalStates.qml",
-      "new": "GlobalStates.qml",
-      "old": "GlobalStates.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/assets/sounds/README.md",
-      "new": "assets/sounds/README.md",
-      "old": "assets/sounds/README.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/assets/sounds/generate.py",
-      "new": "assets/sounds/generate.py",
-      "old": "assets/sounds/generate.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/licenses/chromium-BSD-3-Clause.txt",
-      "new": "assets/sounds/licenses/chromium-BSD-3-Clause.txt",
-      "old": "assets/sounds/licenses/chromium-BSD-3-Clause.txt",
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/Backing.js",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/Backing.js",
       "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/licenses/material-ATTRIBUTION.md",
-      "new": "assets/sounds/licenses/material-ATTRIBUTION.md",
-      "old": "assets/sounds/licenses/material-ATTRIBUTION.md",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/licenses/material-CC-BY-4.0.txt",
-      "new": "assets/sounds/licenses/material-CC-BY-4.0.txt",
-      "old": "assets/sounds/licenses/material-CC-BY-4.0.txt",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/batteryCritical.oga",
-      "new": "assets/sounds/material/batteryCritical.oga",
-      "old": "assets/sounds/material/batteryCritical.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/batteryFull.oga",
-      "new": "assets/sounds/material/batteryFull.oga",
-      "old": "assets/sounds/material/batteryFull.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/batteryLow.oga",
-      "new": "assets/sounds/material/batteryLow.oga",
-      "old": "assets/sounds/material/batteryLow.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/boot.oga",
-      "new": "assets/sounds/material/boot.oga",
-      "old": "assets/sounds/material/boot.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/close.oga",
-      "new": "assets/sounds/material/close.oga",
-      "old": "assets/sounds/material/close.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/deviceAdded.oga",
-      "new": "assets/sounds/material/deviceAdded.oga",
-      "old": "assets/sounds/material/deviceAdded.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/deviceRemoved.oga",
-      "new": "assets/sounds/material/deviceRemoved.oga",
-      "old": "assets/sounds/material/deviceRemoved.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/error.oga",
-      "new": "assets/sounds/material/error.oga",
-      "old": "assets/sounds/material/error.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/lock.oga",
-      "new": "assets/sounds/material/lock.oga",
-      "old": "assets/sounds/material/lock.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/login.oga",
-      "new": "assets/sounds/material/login.oga",
-      "old": "assets/sounds/material/login.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/navigate.oga",
-      "new": "assets/sounds/material/navigate.oga",
-      "old": "assets/sounds/material/navigate.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/notification.oga",
-      "new": "assets/sounds/material/notification.oga",
-      "old": "assets/sounds/material/notification.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/notificationCritical.oga",
-      "new": "assets/sounds/material/notificationCritical.oga",
-      "old": "assets/sounds/material/notificationCritical.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/open.oga",
-      "new": "assets/sounds/material/open.oga",
-      "old": "assets/sounds/material/open.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/pomodoroDone.oga",
-      "new": "assets/sounds/material/pomodoroDone.oga",
-      "old": "assets/sounds/material/pomodoroDone.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/powerPlug.oga",
-      "new": "assets/sounds/material/powerPlug.oga",
-      "old": "assets/sounds/material/powerPlug.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/powerUnplug.oga",
-      "new": "assets/sounds/material/powerUnplug.oga",
-      "old": "assets/sounds/material/powerUnplug.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/screenshot.oga",
-      "new": "assets/sounds/material/screenshot.oga",
-      "old": "assets/sounds/material/screenshot.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/select.oga",
-      "new": "assets/sounds/material/select.oga",
-      "old": "assets/sounds/material/select.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/timerDone.oga",
-      "new": "assets/sounds/material/timerDone.oga",
-      "old": "assets/sounds/material/timerDone.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/toggleOff.oga",
-      "new": "assets/sounds/material/toggleOff.oga",
-      "old": "assets/sounds/material/toggleOff.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/toggleOn.oga",
-      "new": "assets/sounds/material/toggleOn.oga",
-      "old": "assets/sounds/material/toggleOn.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/assets/sounds/material/volume.oga",
-      "new": "assets/sounds/material/volume.oga",
-      "old": "assets/sounds/material/volume.oga",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/assets/sounds/sources.json",
-      "new": "assets/sounds/sources.json",
-      "old": "assets/sounds/sources.json",
-      "status": "M"
     },
     {
       "components": [
@@ -344,9 +26,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "defaults/umbriel/config.d/70-binds.toml",
-      "old": "defaults/umbriel/config.d/70-binds.toml",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/CardSurface.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/CardSurface.qml",
+      "status": "A"
     },
     {
       "components": [
@@ -354,78 +36,198 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "docs/LIMITATIONS.md",
-      "old": "docs/LIMITATIONS.md",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/Choice.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/Choice.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "disposition": "outside port",
       "local": null,
-      "new": "modules/common/widgets/Favicon.qml",
-      "old": "modules/common/widgets/Favicon.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/IdleRules.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/IdleRules.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/common/widgets/FilePickerSheet.qml",
-      "new": "modules/common/widgets/FilePickerSheet.qml",
-      "old": "modules/common/widgets/FilePickerSheet.qml",
-      "status": "M"
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/IdleWindow.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/IdleWindow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/LevelCard.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/LevelCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/LyricWord.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/LyricWord.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/Panel.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/Panel.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/README.md",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/README.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/Scene.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/Scene.qml",
+      "status": "A"
     },
     {
       "components": [
         "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/common/widgets/SettingsSearchRegistry.qml",
-      "new": "modules/common/widgets/SettingsSearchRegistry.qml",
-      "old": "modules/common/widgets/SettingsSearchRegistry.qml",
-      "status": "M"
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/SettingsWindow.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/SettingsWindow.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
+      "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/background/widgets/WidgetPlacementControls.qml",
-      "old": "modules/shared/background/widgets/WidgetPlacementControls.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/SongCard.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/SongCard.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
+      "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/background/widgets/mascot/MascotWidget.qml",
-      "old": "modules/shared/background/widgets/mascot/MascotWidget.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/SongKey.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/SongKey.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
+      "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/background/widgets/uptime/UptimeWidget.qml",
-      "old": "modules/shared/background/widgets/uptime/UptimeWidget.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:components/rest-mode-plus/WordLine.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/WordLine.qml",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
+      "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/background/widgets/userCard/UserCardWidget.qml",
-      "old": "modules/shared/background/widgets/userCard/UserCardWidget.qml",
+      "new": "snowarch/inir-hub:components/rest-mode-plus/Words.qml",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/Words.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/hub.json",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/hub.json",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/icon.svg",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/icon.svg",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/plugin.json",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/plugin.json",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/preview.webp",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/preview.webp",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/qmldir",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/qmldir",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/rest-mode-plus/translations/en_US.json",
+      "old": "snowarch/inir-hub:components/rest-mode-plus/translations/en_US.json",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:components/video-editor/README.md",
+      "old": "snowarch/inir-hub:components/video-editor/README.md",
       "status": "M"
     },
     {
@@ -434,8 +236,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/lock/Lock.qml",
-      "old": "modules/shared/lock/Lock.qml",
+      "new": "snowarch/inir-hub:components/video-editor/hub.json",
+      "old": "snowarch/inir-hub:components/video-editor/hub.json",
       "status": "M"
     },
     {
@@ -444,8 +246,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/lock/LockContext.qml",
-      "old": "modules/shared/lock/LockContext.qml",
+      "new": "snowarch/inir-hub:components/video-editor/plugin.json",
+      "old": "snowarch/inir-hub:components/video-editor/plugin.json",
       "status": "M"
     },
     {
@@ -454,138 +256,18 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/lock/pam/fprintd.conf",
-      "old": "modules/shared/lock/pam/fprintd.conf",
+      "new": "snowarch/inir-hub:components/video-editor/scripts/open_with.py",
+      "old": "snowarch/inir-hub:components/video-editor/scripts/open_with.py",
       "status": "D"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: The Kira mascot is not licensed for redistribution (iNiR NOTICE section 7).",
-      "local": null,
-      "new": "modules/shared/mascot/MascotCompanion.qml",
-      "old": "modules/shared/mascot/MascotCompanion.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
-      "local": null,
-      "new": "modules/shared/overlay/network/Network.qml",
-      "old": "modules/shared/overlay/network/Network.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
-      "local": null,
-      "new": "modules/shared/overlay/recorder/Recorder.qml",
-      "old": "modules/shared/overlay/recorder/Recorder.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Held with Shima's iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family's look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima's look.",
-      "local": null,
-      "new": "modules/shared/overlay/volumeMixer/VolumeMixer.qml",
-      "old": "modules/shared/overlay/volumeMixer/VolumeMixer.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
       "disposition": "outside port",
       "local": null,
-      "new": "modules/shared/overview/OverviewDashboard.qml",
-      "old": "modules/shared/overview/OverviewDashboard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Ryoku delegates region capture to ryoshot; the port keeps only iNiR's `region` IPC router (RegionSelectorRouter), never this in-shell selector.",
-      "local": null,
-      "new": "modules/shared/regionSelector/RegionSelection.qml",
-      "old": "modules/shared/regionSelector/RegionSelection.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "nix/nixos-module.nix",
-      "old": "nix/nixos-module.nix",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/scripts/lib/ipc.json",
-      "new": "scripts/lib/ipc.json",
-      "old": "scripts/lib/ipc.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/deps.toml",
-      "old": "sdata/deps.toml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/dist-debian/install-deps.sh",
-      "old": "sdata/dist-debian/install-deps.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/dist-fedora/install-deps.sh",
-      "old": "sdata/dist-fedora/install-deps.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/lib/functions.sh",
-      "old": "sdata/lib/functions.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/pam/inir-fprintd",
-      "old": "sdata/pam/inir-fprintd",
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/REST-MODE-PLUS.md",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/REST-MODE-PLUS.md",
       "status": "A"
     },
     {
@@ -594,338 +276,18 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "sdata/prebuilt.json",
-      "old": "sdata/prebuilt.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "sdata/subcmd-install/2.setups.sh",
-      "old": "sdata/subcmd-install/2.setups.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/AppSearch.qml",
-      "new": "services/AppSearch.qml",
-      "old": "services/AppSearch.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/Audio.qml",
-      "new": "services/Audio.qml",
-      "old": "services/Audio.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/BluetoothStatus.qml",
-      "new": "services/BluetoothStatus.qml",
-      "old": "services/BluetoothStatus.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/DateTime.qml",
-      "new": "services/DateTime.qml",
-      "old": "services/DateTime.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/MaterialThemeLoader.qml",
-      "new": "services/MaterialThemeLoader.qml",
-      "old": "services/MaterialThemeLoader.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/MprisController.qml",
-      "new": "services/MprisController.qml",
-      "old": "services/MprisController.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/Translation.qml",
-      "new": "services/Translation.qml",
-      "old": "services/Translation.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/UmbrielModel.js",
-      "new": "services/UmbrielModel.js",
-      "old": "services/UmbrielModel.js",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "settings.qml",
-      "old": "settings.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "setup",
-      "old": "setup",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "shell.qml",
-      "old": "shell.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/ar_SA.json",
-      "old": "translations/ar_SA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/de_DE.json",
-      "old": "translations/de_DE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/en_US.json",
-      "old": "translations/en_US.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/es_419.json",
-      "old": "translations/es_419.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/fr_FR.json",
-      "old": "translations/fr_FR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/he_HE.json",
-      "old": "translations/he_HE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/hi_IN.json",
-      "old": "translations/hi_IN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/id_ID.json",
-      "old": "translations/id_ID.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/it_IT.json",
-      "old": "translations/it_IT.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/ja_JP.json",
-      "old": "translations/ja_JP.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/kl_GL.json",
-      "old": "translations/kl_GL.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/ko_KR.json",
-      "old": "translations/ko_KR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/pt_BR.json",
-      "old": "translations/pt_BR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/ru_RU.json",
-      "old": "translations/ru_RU.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/tr_TR.json",
-      "old": "translations/tr_TR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/uk_UA.json",
-      "old": "translations/uk_UA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/vi_VN.json",
-      "old": "translations/vi_VN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "translations/zh_CN.json",
-      "old": "translations/zh_CN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "welcome.qml",
-      "old": "welcome.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "adopted",
-      "local": "qml/inir/modules/common/glyph/GlyphWord.qml",
-      "new": "modules/common/glyph/GlyphWord.qml",
-      "old": "modules/common/glyph/GlyphWord.qml",
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/demo.webp",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/demo.webp",
       "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/common/widgets/WallpaperVideoTransition.qml",
-      "new": "modules/common/widgets/WallpaperVideoTransition.qml",
-      "old": "modules/common/widgets/WallpaperVideoTransition.qml",
+      "disposition": "outside port",
+      "local": null,
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/docs.json",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/docs.json",
       "status": "A"
     },
     {
@@ -934,39 +296,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "snowarch/inir-hub:families/ii/bar/Bar.qml",
-      "old": "snowarch/inir-hub:families/ii/bar/Bar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/bar/ClockWidgetTooltip.qml",
-      "old": "snowarch/inir-hub:families/ii/bar/ClockWidgetTooltip.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/barM3/ClockWidgetPopup.qml",
-      "old": "snowarch/inir-hub:families/ii/barM3/ClockWidgetPopup.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/barM3/M3Bar.qml",
-      "old": "snowarch/inir-hub:families/ii/barM3/M3Bar.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/shots/bars.webp",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/shots/bars.webp",
+      "status": "A"
     },
     {
       "components": [
@@ -974,9 +306,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "snowarch/inir-hub:families/ii/controlPanel/DateTimeHeader.qml",
-      "old": "snowarch/inir-hub:families/ii/controlPanel/DateTimeHeader.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/shots/clock.webp",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/shots/clock.webp",
+      "status": "A"
     },
     {
       "components": [
@@ -984,60 +316,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "snowarch/inir-hub:families/ii/dashboard/DashboardHeader.qml",
-      "old": "snowarch/inir-hub:families/ii/dashboard/DashboardHeader.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/dock/Dock.qml",
-      "old": "snowarch/inir-hub:families/ii/dock/Dock.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/hub.json",
-      "old": "snowarch/inir-hub:families/ii/hub.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/pill/PillBar.qml",
-      "old": "snowarch/inir-hub:families/ii/pill/PillBar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/plugin.json",
-      "old": "snowarch/inir-hub:families/ii/plugin.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "desktop",
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/settings/DesktopWidgetsConfig.qml",
-      "old": "snowarch/inir-hub:families/ii/settings/DesktopWidgetsConfig.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/shots/lyrics.webp",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/shots/lyrics.webp",
+      "status": "A"
     },
     {
       "components": [
@@ -1045,1002 +326,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "snowarch/inir-hub:families/ii/settings/SettingsChrome.qml",
-      "old": "snowarch/inir-hub:families/ii/settings/SettingsChrome.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/sidebarRight/SidebarProfileHeader.qml",
-      "old": "snowarch/inir-hub:families/ii/sidebarRight/SidebarProfileHeader.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/sidebarRight/SidebarRightContent.qml",
-      "old": "snowarch/inir-hub:families/ii/sidebarRight/SidebarRightContent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/ar_SA.json",
-      "old": "snowarch/inir-hub:families/ii/translations/ar_SA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/de_DE.json",
-      "old": "snowarch/inir-hub:families/ii/translations/de_DE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/en_US.json",
-      "old": "snowarch/inir-hub:families/ii/translations/en_US.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/es_419.json",
-      "old": "snowarch/inir-hub:families/ii/translations/es_419.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/fr_FR.json",
-      "old": "snowarch/inir-hub:families/ii/translations/fr_FR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/he_HE.json",
-      "old": "snowarch/inir-hub:families/ii/translations/he_HE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/hi_IN.json",
-      "old": "snowarch/inir-hub:families/ii/translations/hi_IN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/id_ID.json",
-      "old": "snowarch/inir-hub:families/ii/translations/id_ID.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/it_IT.json",
-      "old": "snowarch/inir-hub:families/ii/translations/it_IT.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/ja_JP.json",
-      "old": "snowarch/inir-hub:families/ii/translations/ja_JP.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/kl_GL.json",
-      "old": "snowarch/inir-hub:families/ii/translations/kl_GL.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/ko_KR.json",
-      "old": "snowarch/inir-hub:families/ii/translations/ko_KR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/pt_BR.json",
-      "old": "snowarch/inir-hub:families/ii/translations/pt_BR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/ru_RU.json",
-      "old": "snowarch/inir-hub:families/ii/translations/ru_RU.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/tr_TR.json",
-      "old": "snowarch/inir-hub:families/ii/translations/tr_TR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/uk_UA.json",
-      "old": "snowarch/inir-hub:families/ii/translations/uk_UA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/vi_VN.json",
-      "old": "snowarch/inir-hub:families/ii/translations/vi_VN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/translations/zh_CN.json",
-      "old": "snowarch/inir-hub:families/ii/translations/zh_CN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/ii/verticalBar/VerticalBar.qml",
-      "old": "snowarch/inir-hub:families/ii/verticalBar/VerticalBar.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/bar/island/IslandDashboard.qml",
-      "new": "snowarch/inir-hub:families/iris/bar/island/IslandDashboard.qml",
-      "old": "snowarch/inir-hub:families/iris/bar/island/IslandDashboard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "desktop"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/bar/island/IslandDesktopPage.qml",
-      "new": "snowarch/inir-hub:families/iris/bar/island/IslandDesktopPage.qml",
-      "old": "snowarch/inir-hub:families/iris/bar/island/IslandDesktopPage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "desktop"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/bar/island/designs/ledger/Desktop.qml",
-      "new": "snowarch/inir-hub:families/iris/bar/island/designs/ledger/Desktop.qml",
-      "old": "snowarch/inir-hub:families/iris/bar/island/designs/ledger/Desktop.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "desktop"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/bar/island/designs/tiles/Desktop.qml",
-      "new": "snowarch/inir-hub:families/iris/bar/island/designs/tiles/Desktop.qml",
-      "old": "snowarch/inir-hub:families/iris/bar/island/designs/tiles/Desktop.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/hub.json",
-      "new": "snowarch/inir-hub:families/iris/hub.json",
-      "old": "snowarch/inir-hub:families/iris/hub.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/pieces/IrisPieces.qml",
-      "new": "snowarch/inir-hub:families/iris/pieces/IrisPieces.qml",
-      "old": "snowarch/inir-hub:families/iris/pieces/IrisPieces.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/plugin.json",
-      "new": "snowarch/inir-hub:families/iris/plugin.json",
-      "old": "snowarch/inir-hub:families/iris/plugin.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/preview/scenes/IslandPageScene.qml",
-      "new": "snowarch/inir-hub:families/iris/preview/scenes/IslandPageScene.qml",
-      "old": "snowarch/inir-hub:families/iris/preview/scenes/IslandPageScene.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/session/IrisSessionScreen.qml",
-      "new": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
-      "old": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/settings/IrisBindInspector.qml",
-      "new": "snowarch/inir-hub:families/iris/settings/IrisBindInspector.qml",
-      "old": "snowarch/inir-hub:families/iris/settings/IrisBindInspector.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/settings/IrisSearch.qml",
-      "new": "snowarch/inir-hub:families/iris/settings/IrisSearch.qml",
-      "old": "snowarch/inir-hub:families/iris/settings/IrisSearch.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/settings/IrisSettings.qml",
-      "new": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
-      "old": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/settings/IrisWallpaperCard.qml",
-      "new": "snowarch/inir-hub:families/iris/settings/IrisWallpaperCard.qml",
-      "old": "snowarch/inir-hub:families/iris/settings/IrisWallpaperCard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/ar_SA.json",
-      "new": "snowarch/inir-hub:families/iris/translations/ar_SA.json",
-      "old": "snowarch/inir-hub:families/iris/translations/ar_SA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/de_DE.json",
-      "new": "snowarch/inir-hub:families/iris/translations/de_DE.json",
-      "old": "snowarch/inir-hub:families/iris/translations/de_DE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/en_US.json",
-      "new": "snowarch/inir-hub:families/iris/translations/en_US.json",
-      "old": "snowarch/inir-hub:families/iris/translations/en_US.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/es_419.json",
-      "new": "snowarch/inir-hub:families/iris/translations/es_419.json",
-      "old": "snowarch/inir-hub:families/iris/translations/es_419.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/fr_FR.json",
-      "new": "snowarch/inir-hub:families/iris/translations/fr_FR.json",
-      "old": "snowarch/inir-hub:families/iris/translations/fr_FR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/he_HE.json",
-      "new": "snowarch/inir-hub:families/iris/translations/he_HE.json",
-      "old": "snowarch/inir-hub:families/iris/translations/he_HE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/hi_IN.json",
-      "new": "snowarch/inir-hub:families/iris/translations/hi_IN.json",
-      "old": "snowarch/inir-hub:families/iris/translations/hi_IN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/id_ID.json",
-      "new": "snowarch/inir-hub:families/iris/translations/id_ID.json",
-      "old": "snowarch/inir-hub:families/iris/translations/id_ID.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/it_IT.json",
-      "new": "snowarch/inir-hub:families/iris/translations/it_IT.json",
-      "old": "snowarch/inir-hub:families/iris/translations/it_IT.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/ja_JP.json",
-      "new": "snowarch/inir-hub:families/iris/translations/ja_JP.json",
-      "old": "snowarch/inir-hub:families/iris/translations/ja_JP.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/kl_GL.json",
-      "new": "snowarch/inir-hub:families/iris/translations/kl_GL.json",
-      "old": "snowarch/inir-hub:families/iris/translations/kl_GL.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/ko_KR.json",
-      "new": "snowarch/inir-hub:families/iris/translations/ko_KR.json",
-      "old": "snowarch/inir-hub:families/iris/translations/ko_KR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/pt_BR.json",
-      "new": "snowarch/inir-hub:families/iris/translations/pt_BR.json",
-      "old": "snowarch/inir-hub:families/iris/translations/pt_BR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/ru_RU.json",
-      "new": "snowarch/inir-hub:families/iris/translations/ru_RU.json",
-      "old": "snowarch/inir-hub:families/iris/translations/ru_RU.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/tr_TR.json",
-      "new": "snowarch/inir-hub:families/iris/translations/tr_TR.json",
-      "old": "snowarch/inir-hub:families/iris/translations/tr_TR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/uk_UA.json",
-      "new": "snowarch/inir-hub:families/iris/translations/uk_UA.json",
-      "old": "snowarch/inir-hub:families/iris/translations/uk_UA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/vi_VN.json",
-      "new": "snowarch/inir-hub:families/iris/translations/vi_VN.json",
-      "old": "snowarch/inir-hub:families/iris/translations/vi_VN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/translations/zh_CN.json",
-      "new": "snowarch/inir-hub:families/iris/translations/zh_CN.json",
-      "old": "snowarch/inir-hub:families/iris/translations/zh_CN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/widgets/IrisProfileFace.qml",
-      "new": "snowarch/inir-hub:families/iris/widgets/IrisProfileFace.qml",
-      "old": "snowarch/inir-hub:families/iris/widgets/IrisProfileFace.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/widgets/prism/PrismProfile.qml",
-      "new": "snowarch/inir-hub:families/iris/widgets/prism/PrismProfile.qml",
-      "old": "snowarch/inir-hub:families/iris/widgets/prism/PrismProfile.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/dashboard/NihilDashboard.qml",
-      "old": "snowarch/inir-hub:families/nihil/dashboard/NihilDashboard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/hub.json",
-      "old": "snowarch/inir-hub:families/nihil/hub.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/plugin.json",
-      "old": "snowarch/inir-hub:families/nihil/plugin.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/power/NihilPower.qml",
-      "old": "snowarch/inir-hub:families/nihil/power/NihilPower.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/settings/NihilSettingsView.qml",
-      "old": "snowarch/inir-hub:families/nihil/settings/NihilSettingsView.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/ar_SA.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/ar_SA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/de_DE.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/de_DE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/fr_FR.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/fr_FR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/he_HE.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/he_HE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/hi_IN.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/hi_IN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/id_ID.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/id_ID.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/it_IT.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/it_IT.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/ja_JP.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/ja_JP.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/kl_GL.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/kl_GL.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/ko_KR.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/ko_KR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/pt_BR.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/pt_BR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/ru_RU.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/ru_RU.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/tr_TR.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/tr_TR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/uk_UA.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/uk_UA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/vi_VN.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/vi_VN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/translations/zh_CN.json",
-      "old": "snowarch/inir-hub:families/nihil/translations/zh_CN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/wallpapers/NihilWallpapers.qml",
-      "old": "snowarch/inir-hub:families/nihil/wallpapers/NihilWallpapers.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/nihil/widgets/NihilProfileFace.qml",
-      "old": "snowarch/inir-hub:families/nihil/widgets/NihilProfileFace.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/hub.json",
-      "old": "snowarch/inir-hub:families/waffle/hub.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/plugin.json",
-      "old": "snowarch/inir-hub:families/waffle/plugin.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/session/WaffleSessionScreen.qml",
-      "old": "snowarch/inir-hub:families/waffle/session/WaffleSessionScreen.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/settings/WSettingsContent.qml",
-      "old": "snowarch/inir-hub:families/waffle/settings/WSettingsContent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/ar_SA.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/ar_SA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/de_DE.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/de_DE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/fr_FR.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/fr_FR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/he_HE.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/he_HE.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/hi_IN.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/hi_IN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/id_ID.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/id_ID.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/it_IT.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/it_IT.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/ja_JP.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/ja_JP.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/kl_GL.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/kl_GL.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/ko_KR.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/ko_KR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/pt_BR.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/pt_BR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/ru_RU.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/ru_RU.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/tr_TR.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/tr_TR.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/uk_UA.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/uk_UA.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/vi_VN.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/vi_VN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/translations/zh_CN.json",
-      "old": "snowarch/inir-hub:families/waffle/translations/zh_CN.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/widgets/WidgetsContent.qml",
-      "old": "snowarch/inir-hub:families/waffle/widgets/WidgetsContent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "snowarch/inir-hub:families/waffle/widgets/fluent/WaffleProfileFace.qml",
-      "old": "snowarch/inir-hub:families/waffle/widgets/fluent/WaffleProfileFace.qml",
-      "status": "M"
+      "new": "snowarch/inir-hub:docs/rest-mode-plus/shots/settings.webp",
+      "old": "snowarch/inir-hub:docs/rest-mode-plus/shots/settings.webp",
+      "status": "A"
     },
     {
       "components": [
@@ -2576,128 +864,7 @@
     }
   ],
   "disabled": false,
-  "keybindingChanges": [
-    {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/GlobalStates.qml",
-      "new": "GlobalStates.qml",
-      "old": "GlobalStates.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/common/widgets/SettingsSearchRegistry.qml",
-      "new": "modules/common/widgets/SettingsSearchRegistry.qml",
-      "old": "modules/common/widgets/SettingsSearchRegistry.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/AppSearch.qml",
-      "new": "services/AppSearch.qml",
-      "old": "services/AppSearch.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/Audio.qml",
-      "new": "services/Audio.qml",
-      "old": "services/Audio.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/BluetoothStatus.qml",
-      "new": "services/BluetoothStatus.qml",
-      "old": "services/BluetoothStatus.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/DateTime.qml",
-      "new": "services/DateTime.qml",
-      "old": "services/DateTime.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/MaterialThemeLoader.qml",
-      "new": "services/MaterialThemeLoader.qml",
-      "old": "services/MaterialThemeLoader.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/inir/services/MprisController.qml",
-      "new": "services/MprisController.qml",
-      "old": "services/MprisController.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/inir/modules/iris/session/IrisSessionScreen.qml",
-      "new": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
-      "old": "snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/inir/modules/iris/settings/IrisSettings.qml",
-      "new": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
-      "old": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
-      "removed": [],
-      "status": "M"
-    }
-  ],
+  "keybindingChanges": [],
   "localCommits": [
     {
       "author": "carlos",
@@ -2786,7 +953,7 @@
     }
   ],
   "new": [],
-  "previous": "b0f97e4d744cab89ca1be4244d8e125082c2fca9",
+  "previous": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
   "repository": "snowarch/iNiR",
   "schema": 2,
   "todo": [
@@ -2798,241 +965,99 @@
   ],
   "upstreamCommits": [
     {
-      "author": "snowarch",
-      "sha": "4b07eb2369024d0967c783049c48dcc1fb5f476b",
-      "subject": "fix(lock): repair fingerprint PAM and localized settings",
-      "url": "https://github.com/snowarch/iNiR/commit/4b07eb2369024d0967c783049c48dcc1fb5f476b"
+      "author": "moon-cross",
+      "sha": "1a14ebb4aa0bb8dd15653218ee2c08ff734e2b36",
+      "subject": "feat(rest-mode-plus): add Rest Mode+ 1.0.0",
+      "url": "https://github.com/snowarch/inir-hub/commit/1a14ebb4aa0bb8dd15653218ee2c08ff734e2b36"
     },
     {
-      "author": "snowarch",
-      "sha": "0c258dca867e93a6459802b6625464ca841b75df",
-      "subject": "fix(l10n): complete every shell locale",
-      "url": "https://github.com/snowarch/iNiR/commit/0c258dca867e93a6459802b6625464ca841b75df"
+      "author": "moon-cross",
+      "sha": "56fc4e8fc452cca57bf8d2ce5e82ced7b67143b2",
+      "subject": "feat(rest-mode-plus): scroll the volume card up to 150 %",
+      "url": "https://github.com/snowarch/inir-hub/commit/56fc4e8fc452cca57bf8d2ce5e82ced7b67143b2"
     },
     {
-      "author": "yeggis",
-      "sha": "66f52b36595621b9f4e658e24fd4316b49cdca34",
-      "subject": "fix(i18n): load base translations before first paint",
-      "url": "https://github.com/snowarch/iNiR/commit/66f52b36595621b9f4e658e24fd4316b49cdca34"
+      "author": "moon-cross",
+      "sha": "7ef28ec8177abf91324b6b2547c975f332367252",
+      "subject": "feat(rest-mode-plus): lyrics swell word by word, centred, with dots in pauses",
+      "url": "https://github.com/snowarch/inir-hub/commit/7ef28ec8177abf91324b6b2547c975f332367252"
     },
     {
-      "author": "snowarch",
-      "sha": "3cd6e67514176103b7bf74af54a6ebbbcbd92633",
-      "subject": "build(prebuilt): pin CLI 0.2.27 and Files 0.2.6",
-      "url": "https://github.com/snowarch/iNiR/commit/3cd6e67514176103b7bf74af54a6ebbbcbd92633"
+      "author": "moon-cross",
+      "sha": "08c4e79fe048d338e7ffed2e3302a42b5d029e18",
+      "subject": "docs(rest-mode-plus): list known issues",
+      "url": "https://github.com/snowarch/inir-hub/commit/08c4e79fe048d338e7ffed2e3302a42b5d029e18"
     },
     {
-      "author": "Atrocity@Exhibition",
-      "sha": "b2406636707b3cf16952eee411d4c4c5ad30ed76",
-      "subject": "fix(audio): switch wireplumber's live default sink",
-      "url": "https://github.com/snowarch/iNiR/commit/b2406636707b3cf16952eee411d4c4c5ad30ed76"
+      "author": "moon-cross",
+      "sha": "390476498db58d28da75cdf066cdb211b98eb844",
+      "subject": "docs(rest-mode-plus): note that lyrics can be a word or two off",
+      "url": "https://github.com/snowarch/inir-hub/commit/390476498db58d28da75cdf066cdb211b98eb844"
     },
     {
-      "author": "Atrocity@Exhibition",
-      "sha": "ef86978c1a3b3106b1c6ddc0a54fbe0f0f41f0b9",
-      "subject": "fix(bluetooth): restore overview quick toggle width",
-      "url": "https://github.com/snowarch/iNiR/commit/ef86978c1a3b3106b1c6ddc0a54fbe0f0f41f0b9"
+      "author": "moon-cross",
+      "sha": "a17ba6fa0fd7edb48d40e3b28405fad2a7f8978b",
+      "subject": "fix(rest-mode-plus): stop words dragging into a pause",
+      "url": "https://github.com/snowarch/inir-hub/commit/a17ba6fa0fd7edb48d40e3b28405fad2a7f8978b"
     },
     {
-      "author": "Atrocity@Exhibition",
-      "sha": "eb6a80f188265c43ba3e86f76f08bf1a96e65e19",
-      "subject": "fix(bluetooth): add missing overview toggle action",
-      "url": "https://github.com/snowarch/iNiR/commit/eb6a80f188265c43ba3e86f76f08bf1a96e65e19"
+      "author": "moon-cross",
+      "sha": "5dd18f2d4d247ddc1f2d8488e4716ad9f333fa7a",
+      "subject": "feat(rest-mode-plus): backing vocals sing along under the line",
+      "url": "https://github.com/snowarch/inir-hub/commit/5dd18f2d4d247ddc1f2d8488e4716ad9f333fa7a"
     },
     {
-      "author": "cnvls",
-      "sha": "465075de490de633ec13c858591557468baf91c0",
-      "subject": "feat(sounds): add material sound pack",
-      "url": "https://github.com/snowarch/iNiR/commit/465075de490de633ec13c858591557468baf91c0"
+      "author": "moon-cross",
+      "sha": "4290ab0da38b087c3481140f6fe8622c9db7a382",
+      "subject": "fix(rest-mode-plus): backing vocals fill when they are sung",
+      "url": "https://github.com/snowarch/inir-hub/commit/4290ab0da38b087c3481140f6fe8622c9db7a382"
     },
     {
-      "author": "aneek0",
-      "sha": "e76c9177ec86e02a4dafbd439299b81b0b05afa7",
-      "subject": "fix(mixer): apply per-app volume to every stream of the app",
-      "url": "https://github.com/snowarch/iNiR/commit/e76c9177ec86e02a4dafbd439299b81b0b05afa7"
+      "author": "moon-cross",
+      "sha": "bfbe42d95e7f45a0d100894af47b538e8f1ab452",
+      "subject": "feat(rest-mode-plus): click a lyric line to play from it",
+      "url": "https://github.com/snowarch/inir-hub/commit/bfbe42d95e7f45a0d100894af47b538e8f1ab452"
     },
     {
-      "author": "aneek0",
-      "sha": "60c21b7b33087d50404a08cc087cdd456c983277",
-      "subject": "fix(mixer): keep app list stable across metadata refreshes",
-      "url": "https://github.com/snowarch/iNiR/commit/60c21b7b33087d50404a08cc087cdd456c983277"
+      "author": "moon-cross",
+      "sha": "38423723aa68ced692b96252ab5dd7caac2a133a",
+      "subject": "feat(rest-mode-plus): count YouTube, Spotify and Apple Music in a browser as music",
+      "url": "https://github.com/snowarch/inir-hub/commit/38423723aa68ced692b96252ab5dd7caac2a133a"
     },
     {
-      "author": "aneek0",
-      "sha": "0c4813c2c8f510a662dd66336fe5d7463ca4fe96",
-      "subject": "fix(search): skip extension tokens in fallback entry scoring",
-      "url": "https://github.com/snowarch/iNiR/commit/0c4813c2c8f510a662dd66336fe5d7463ca4fe96"
+      "author": "moon-cross",
+      "sha": "fc44c11c45cfe4399f2c280602e3a282deec89ea",
+      "subject": "fix(rest-mode-plus): look for lyrics again when the shown song changes",
+      "url": "https://github.com/snowarch/inir-hub/commit/fc44c11c45cfe4399f2c280602e3a282deec89ea"
     },
     {
-      "author": "Xar0P",
-      "sha": "c3e031ea3b814b8e962fdbc7f2341f6eade6d8d3",
-      "subject": "fix(region): take keyboard focus after the capture",
-      "url": "https://github.com/snowarch/iNiR/commit/c3e031ea3b814b8e962fdbc7f2341f6eade6d8d3"
+      "author": "SnowF",
+      "sha": "c4535170559dac848da2e79db98007f75dfe5979",
+      "subject": "Merge pull request #81 from moon-cross/rest-mode-plus",
+      "url": "https://github.com/snowarch/inir-hub/commit/c4535170559dac848da2e79db98007f75dfe5979"
     },
     {
-      "author": "Xar0P",
-      "sha": "cabc3c4390e43e785a56466eeff94b7fa58e00df",
-      "subject": "fix(region): wait for every screen before taking focus",
-      "url": "https://github.com/snowarch/iNiR/commit/cabc3c4390e43e785a56466eeff94b7fa58e00df"
-    },
-    {
-      "author": "snowarch",
-      "sha": "4ceb65fa875d8521b85c73066f8db4768970e58d",
-      "subject": "fix(icons): load only validated hosts without a shell",
-      "url": "https://github.com/snowarch/iNiR/commit/4ceb65fa875d8521b85c73066f8db4768970e58d"
-    },
-    {
-      "author": "snowarch",
-      "sha": "2a12e960e3c6cf016790de870a4b7dd04970f373",
-      "subject": "fix(i18n): load translations before opening windows",
-      "url": "https://github.com/snowarch/iNiR/commit/2a12e960e3c6cf016790de870a4b7dd04970f373"
-    },
-    {
-      "author": "snowarch",
-      "sha": "f7470097f7c3923e1d5d2d91d9448de24fc3f0be",
-      "subject": "fix(bluetooth): restore the overview toggle",
-      "url": "https://github.com/snowarch/iNiR/commit/f7470097f7c3923e1d5d2d91d9448de24fc3f0be"
-    },
-    {
-      "author": "snowarch",
-      "sha": "14f2b97a016bbc500743388242759dc161e762af",
-      "subject": "fix(audio): update the live default device",
-      "url": "https://github.com/snowarch/iNiR/commit/14f2b97a016bbc500743388242759dc161e762af"
-    },
-    {
-      "author": "snowarch",
-      "sha": "bfaf9498e544112d7938cd84d1106276b436d504",
-      "subject": "fix(mixer): group playback streams by application",
-      "url": "https://github.com/snowarch/iNiR/commit/bfaf9498e544112d7938cd84d1106276b436d504"
-    },
-    {
-      "author": "snowarch",
-      "sha": "135833378626ad047454fb7037dbbf7a2bbca7eb",
-      "subject": "fix(region): wait for capture before taking focus",
-      "url": "https://github.com/snowarch/iNiR/commit/135833378626ad047454fb7037dbbf7a2bbca7eb"
-    },
-    {
-      "author": "snowarch",
-      "sha": "a3ee45fff94862d5ac7773ece689718ae4e9f391",
-      "subject": "fix(region): release pending captures on screen removal",
-      "url": "https://github.com/snowarch/iNiR/commit/a3ee45fff94862d5ac7773ece689718ae4e9f391"
-    },
-    {
-      "author": "snowarch",
-      "sha": "15732203427888a2421f415052f3d3f3bf6effd9",
-      "subject": "fix(audio): keep capture and playback controls separate",
-      "url": "https://github.com/snowarch/iNiR/commit/15732203427888a2421f415052f3d3f3bf6effd9"
-    },
-    {
-      "author": "snowarch",
-      "sha": "e5ac21bb5e7c12be0fd9785e91b37305001f1056",
-      "subject": "fix(bluetooth): ignore toggles without an adapter",
-      "url": "https://github.com/snowarch/iNiR/commit/e5ac21bb5e7c12be0fd9785e91b37305001f1056"
-    },
-    {
-      "author": "snowarch",
-      "sha": "4052df4d6e33794099ba4db0078fe3686c390818",
-      "subject": "fix(umbriel): select numbered workspaces by index",
-      "url": "https://github.com/snowarch/iNiR/commit/4052df4d6e33794099ba4db0078fe3686c390818"
-    },
-    {
-      "author": "snowarch",
-      "sha": "e0ce6b50441eb8b2f22bea04ea2b568e673105f5",
-      "subject": "build(prebuilt): pin cli 0.2.28 for easyeffects",
-      "url": "https://github.com/snowarch/iNiR/commit/e0ce6b50441eb8b2f22bea04ea2b568e673105f5"
-    },
-    {
-      "author": "snowarch",
-      "sha": "d752d1873ac1193235aaefe9f1aa6156c9ec1d2c",
-      "subject": "feat(sounds): add the optional material pack",
-      "url": "https://github.com/snowarch/iNiR/commit/d752d1873ac1193235aaefe9f1aa6156c9ec1d2c"
-    },
-    {
-      "author": "snowarch",
-      "sha": "3c885c03920288c5c4c35c175b7e4c1d9e344753",
-      "subject": "fix(theme): apply late terminal palette changes",
-      "url": "https://github.com/snowarch/iNiR/commit/3c885c03920288c5c4c35c175b7e4c1d9e344753"
-    },
-    {
-      "author": "snowarch",
-      "sha": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
-      "subject": "build(prebuilt): pin files 0.2.7 for portal saves",
-      "url": "https://github.com/snowarch/iNiR/commit/f8484cada07aa27f04a52da40af4cf1e45dd923a"
-    },
-    {
-      "author": "snowarch",
-      "sha": "a759242c8afb04eeeedb62a91c4fec908bf4fc2a",
-      "subject": "fix(i18n): localize family uptime and search",
-      "url": "https://github.com/snowarch/inir-hub/commit/a759242c8afb04eeeedb62a91c4fec908bf4fc2a"
-    },
-    {
-      "author": "snowarch",
-      "sha": "a0a60a758ae6474abf61165c73d9592e62284076",
-      "subject": "fix(l10n): complete and version family catalogues",
-      "url": "https://github.com/snowarch/inir-hub/commit/a0a60a758ae6474abf61165c73d9592e62284076"
-    },
-    {
-      "author": "snowarch",
-      "sha": "d8e7740ae56f1931f057a2b9dbc3f7ef5154d18b",
-      "subject": "fix(search): keep Nihil compatible with QML JS",
-      "url": "https://github.com/snowarch/inir-hub/commit/d8e7740ae56f1931f057a2b9dbc3f7ef5154d18b"
-    },
-    {
-      "author": "yimis-source",
-      "sha": "88383794bcb51ac2328661e2b4665bfb655b7320",
-      "subject": "fix(ii): drop compositor blur regions while the bar or dock is hidden",
-      "url": "https://github.com/snowarch/inir-hub/commit/88383794bcb51ac2328661e2b4665bfb655b7320"
-    },
-    {
-      "author": "yimis-source",
-      "sha": "6628b2bc24efacda6f384a15da3f0f90e100bfb9",
-      "subject": "fix(ii): keep the pill's blur region inside its surface while hidden",
-      "url": "https://github.com/snowarch/inir-hub/commit/6628b2bc24efacda6f384a15da3f0f90e100bfb9"
-    },
-    {
-      "author": "yimis-source",
-      "sha": "ad3267632fee063803333126fd09e6eb79c19d75",
-      "subject": "fix(ii): drop the vertical bar's blur regions while it is hidden",
-      "url": "https://github.com/snowarch/inir-hub/commit/ad3267632fee063803333126fd09e6eb79c19d75"
-    },
-    {
-      "author": "yimis-source",
-      "sha": "9dd980166ff09c85360b3e5adf1e7c523436b629",
-      "subject": "chore(ii): raise version to 2.36.37",
-      "url": "https://github.com/snowarch/inir-hub/commit/9dd980166ff09c85360b3e5adf1e7c523436b629"
-    },
-    {
-      "author": "snowarch",
-      "sha": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
-      "subject": "fix(ii): release blur regions on auto-hide",
-      "url": "https://github.com/snowarch/inir-hub/commit/84b8bd9db5f587b19bc32896a53b29de2d7b28d4"
+      "author": "ruiya",
+      "sha": "d1b2cca48029dc01e3102fa19a3be82efd84f90d",
+      "subject": "video-editor: migrate desktop entry to fileOpen schema (#84)",
+      "url": "https://github.com/snowarch/inir-hub/commit/d1b2cca48029dc01e3102fa19a3be82efd84f90d"
     }
   ],
   "upstreams": [
     {
       "accepted": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
       "candidate": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
-      "previous": "b0f97e4d744cab89ca1be4244d8e125082c2fca9",
+      "previous": "f8484cada07aa27f04a52da40af4cf1e45dd923a",
       "repo": "snowarch/iNiR"
     },
     {
-      "accepted": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
-      "candidate": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
-      "previous": "1c38f0d803016833e197d0c8b1555ef2e7de7252",
+      "accepted": "d1b2cca48029dc01e3102fa19a3be82efd84f90d",
+      "candidate": "d1b2cca48029dc01e3102fa19a3be82efd84f90d",
+      "previous": "84b8bd9db5f587b19bc32896a53b29de2d7b28d4",
       "repo": "snowarch/inir-hub"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter qml/inir/GlobalStates.qml: GlobalStates.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/scripts/lib/ipc.json: scripts/lib/ipc.json (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/AppSearch.qml: services/AppSearch.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/Audio.qml: services/Audio.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/BluetoothStatus.qml: services/BluetoothStatus.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/DateTime.qml: services/DateTime.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/MaterialThemeLoader.qml: services/MaterialThemeLoader.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/MprisController.qml: services/MprisController.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/Translation.qml: services/Translation.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/inir/services/UmbrielModel.js: services/UmbrielModel.js (Ryoku adapter (protected in schema 1).)",
     "Derive on upstream head failed: snowarch/inir-hub:families/iris/settings/IrisThemes.qml: sources from a second upstream are read offline only"
   ]
 }

@@ -5162,7 +5162,7 @@
       "downloadPaused": true,
       "id": "iris",
       "manifest": "manifest.json",
-      "manifestSha256": "83cae40ffaaf80b0110f45c89753b08264f6ac2f8494bd3376fdacd4486dce39",
+      "manifestSha256": "275fde04744325d82b3a761dd153a24210f1f5ea4c5cf9d5220fd6f1764b9317",
       "metadata": {
         "standaloneBar": true
       },
@@ -5421,7 +5421,7 @@
           "name": "Zenburn"
         },
         "desktop": {
-          "bytes": 55144935,
+          "bytes": 55076239,
           "files": 2354,
           "name": "Shima"
         },
