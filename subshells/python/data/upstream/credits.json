@@ -1818,6 +1818,36 @@
       "sha": "1d66ea8a6c1ad083c06436241842225063590608",
       "subject": "chore: update flake.lock",
       "url": "https://github.com/ilyamiro/serpantinum/commit/1d66ea8a6c1ad083c06436241842225063590608"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "80d551ca4f07b76300d90be3730960fdf8502188",
+      "subject": "style(network): remove the floating background orbs from the network popup",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/80d551ca4f07b76300d90be3730960fdf8502188"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "b38aeb4f06a1dcebd2453ca324b607ba84cb47f9",
+      "subject": "style(calendar): remove the big background weather icon from the calendar popup",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/b38aeb4f06a1dcebd2453ca324b607ba84cb47f9"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "a28f958f50d1244a6b66b4b9d8c105a521a0bd46",
+      "subject": "style(calendar): remove the floating background blobs from the calendar popup",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/a28f958f50d1244a6b66b4b9d8c105a521a0bd46"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "5b3bbf202c471d2d0415461462e74dd9ae45b8cd",
+      "subject": "fix(presets): quote preset link handler Exec arguments only when needed so openers that keep the quotes can run it (#728)",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/5b3bbf202c471d2d0415461462e74dd9ae45b8cd"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "98d5178f0efb9a4007ee8ef970572de144919ce6",
+      "subject": "fix(network): keep the core shadow enabled while it fades so power-off doesn't crop it into a square",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/98d5178f0efb9a4007ee8ef970572de144919ce6"
     }
   ]
 }

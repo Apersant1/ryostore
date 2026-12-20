@@ -7288,7 +7288,7 @@
       "downloadPaused": true,
       "id": "python",
       "manifest": "manifest.json",
-      "manifestSha256": "77dae8c2e51a69da1890129cae9402a4b9d0595320f6f9d59bb853be2e0efebe",
+      "manifestSha256": "d0c790d74480f3ea3cfbed3b3dab0772c52d72e5a74b9335d8cb6bbae17d0794",
       "metadata": {
         "standaloneBar": true
       },
@@ -7777,7 +7777,7 @@
           "name": "Zircon"
         },
         "desktop": {
-          "bytes": 88665149,
+          "bytes": 88551912,
           "files": 1228,
           "name": "Python"
         },

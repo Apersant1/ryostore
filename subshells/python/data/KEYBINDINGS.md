@@ -1068,9 +1068,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/guide/bar/general/BarGeneralState.qml
 
 
-### src/quickshell/network/NetworkCoreLayer.qml
-
-
 ### src/quickshell/notifications/NotificationPopups.qml
 
 
@@ -1129,13 +1126,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/bar/faces/workspaces/WorkspacesFace.qml
 
 
-### src/quickshell/calendar/CalendarPopup.qml
-
-- L34 `Shortcut {`; keys: dynamic (d54d61684d71de36)
-- L35 `sequence: &quot;Left&quot;`; keys: LEFT (b18d1aab6fe35ae8)
-- L46 `Shortcut {`; keys: dynamic (23eee9c4174ecc9e)
-- L47 `sequence: &quot;Right&quot;`; keys: RIGHT (a4948891ed4759b3)
-
 ### src/quickshell/guide/DockTab.qml
 
 
@@ -1187,11 +1177,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### src/quickshell/network/NetworkCardLayer.qml
 
-
-### src/quickshell/network/NetworkPopup.qml
-
-- L519 `Shortcut {`; keys: dynamic (ce0144a27b3a94d7)
-- L520 `sequence: &quot;Tab&quot;`; keys: TAB (324df281eae1a771)
 
 ### src/quickshell/notifications/Notification.qml
 
@@ -1316,3 +1301,18 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 ### src/quickshell/widgets/faces/notes/NotesFace.qml
 
+
+### src/quickshell/calendar/CalendarPopup.qml
+
+- L34 `Shortcut {`; keys: dynamic (d54d61684d71de36)
+- L35 `sequence: &quot;Left&quot;`; keys: LEFT (b18d1aab6fe35ae8)
+- L46 `Shortcut {`; keys: dynamic (23eee9c4174ecc9e)
+- L47 `sequence: &quot;Right&quot;`; keys: RIGHT (a4948891ed4759b3)
+
+### src/quickshell/network/NetworkCoreLayer.qml
+
+
+### src/quickshell/network/NetworkPopup.qml
+
+- L519 `Shortcut {`; keys: dynamic (ce0144a27b3a94d7)
+- L520 `sequence: &quot;Tab&quot;`; keys: TAB (324df281eae1a771)

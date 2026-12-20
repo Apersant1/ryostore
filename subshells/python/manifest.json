@@ -30,7 +30,7 @@
       "destination": "data/KEYBINDINGS.md",
       "install": true,
       "mode": "0644",
-      "sha256": "07468be4b00fe785caf2fd2d695ecdc66b58fe58bedaaf632263a88f44664a1a",
+      "sha256": "df94a56c771659ca2224dc8525c1ae133eb4a606851f8638b73600f518261ef9",
       "size": 132588,
       "source": "data/KEYBINDINGS.md"
     },
@@ -790,7 +790,7 @@
       "destination": "data/keybindings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6d5655145c555194a711bef3537e31ebe5e4df07ddc3c78b365db725721eaf04",
+      "sha256": "75eefaf2dc7074693bc2be7a831e170d4a3f795ef0dd382950dcbaaf4c83d082",
       "size": 284512,
       "source": "data/keybindings.json"
     },
@@ -1558,8 +1558,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "1046dea80097e32a5a1f0caebf7698bcc5f12fc5398ca4208ecf9957e05e5f0f",
-      "size": 30257,
+      "sha256": "2d2f3799120345ba993f961bad504557fc35c212bd6a2b3e387cda1136c05bdf",
+      "size": 14753,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -1590,8 +1590,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "d6aca0687d0b878b3a27e07fcb711eb1aa9d48062d6ec6650f9faea5de408f74",
-      "size": 86737,
+      "sha256": "ddee5c4a13c96df0d42c7fdff97fc9ca8b4b8ec3e395e1861245f823edba388d",
+      "size": 88298,
       "source": "data/upstream/credits.json"
     },
     {
@@ -1606,7 +1606,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "36e4ca384d55f7964d4f8312f5d6ec61f5a428bf10b72015073e97c1e80bf2e4",
+      "sha256": "837cae93c02b153cd21c6c9b2fef33bdd0b360542742584494c1308aa286d76f",
       "size": 41796,
       "source": "data/upstream/integration.json"
     },
@@ -1622,8 +1622,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ec6794d63f10baa3fbc713b7e92b9fa9e088f109fe6b70ceac6dbc4de83202c8",
-      "size": 131358,
+      "sha256": "556b7998130361302f9fb79f3643006ff2a2543b319867597f182a5513f6678e",
+      "size": 32064,
       "source": "data/upstream/report.json"
     },
     {
@@ -11673,7 +11673,7 @@
       ]
     },
     "desktop": {
-      "bytes": 88665149,
+      "bytes": 88551912,
       "files": [
         "data/KEYBINDINGS.md",
         "data/colorschemes/python-alexandrite.json",

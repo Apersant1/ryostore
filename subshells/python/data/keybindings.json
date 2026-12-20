@@ -7259,11 +7259,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/network/NetworkCoreLayer.qml",
-      "sha256": "ab92c6181ca10ba3c3e7e99e154da9e06fddb3b2df5d93cadab3ab2bb193b86f"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/notifications/NotificationPopups.qml",
       "sha256": "aaebdf008f5735ce88ac8bbcdaa9ba032703dfe7cfb8baf8734916876491d377"
     },
@@ -7400,40 +7395,6 @@
       "inventory": [],
       "path": "src/quickshell/bar/faces/workspaces/WorkspacesFace.qml",
       "sha256": "9d7b43656febdeb0645c75f2ab58c9ae167cf2159ba8b1600d80e7ba7bdd643d"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "d54d61684d71de36",
-          "line": 34,
-          "source": "src/quickshell/calendar/CalendarPopup.qml"
-        },
-        {
-          "chord": "LEFT",
-          "definition": "sequence: \"Left\"",
-          "id": "b18d1aab6fe35ae8",
-          "line": 35,
-          "source": "src/quickshell/calendar/CalendarPopup.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "23eee9c4174ecc9e",
-          "line": 46,
-          "source": "src/quickshell/calendar/CalendarPopup.qml"
-        },
-        {
-          "chord": "RIGHT",
-          "definition": "sequence: \"Right\"",
-          "id": "a4948891ed4759b3",
-          "line": 47,
-          "source": "src/quickshell/calendar/CalendarPopup.qml"
-        }
-      ],
-      "path": "src/quickshell/calendar/CalendarPopup.qml",
-      "sha256": "5903055665aa1f4f5978a65aeca942b877fa08d87820770df6cf3455689de28a"
     },
     {
       "inventory": [],
@@ -7617,26 +7578,6 @@
       "inventory": [],
       "path": "src/quickshell/network/NetworkCardLayer.qml",
       "sha256": "7b33f008f76532586bc51532b470c0843e6e31b7b20c2715d86bb1e670d39fc2"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "ce0144a27b3a94d7",
-          "line": 519,
-          "source": "src/quickshell/network/NetworkPopup.qml"
-        },
-        {
-          "chord": "TAB",
-          "definition": "sequence: \"Tab\"",
-          "id": "324df281eae1a771",
-          "line": 520,
-          "source": "src/quickshell/network/NetworkPopup.qml"
-        }
-      ],
-      "path": "src/quickshell/network/NetworkPopup.qml",
-      "sha256": "e373eef680dfdbe9e7578b5dd1d2cdea6767133de28f51c823978c0d2b95ac14"
     },
     {
       "inventory": [],
@@ -8058,6 +7999,65 @@
       "inventory": [],
       "path": "src/quickshell/widgets/faces/notes/NotesFace.qml",
       "sha256": "7c6502d9e86370f3df57c914dd07ad06aaf9a2824fde7cd497f6494edb987978"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "d54d61684d71de36",
+          "line": 34,
+          "source": "src/quickshell/calendar/CalendarPopup.qml"
+        },
+        {
+          "chord": "LEFT",
+          "definition": "sequence: \"Left\"",
+          "id": "b18d1aab6fe35ae8",
+          "line": 35,
+          "source": "src/quickshell/calendar/CalendarPopup.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "23eee9c4174ecc9e",
+          "line": 46,
+          "source": "src/quickshell/calendar/CalendarPopup.qml"
+        },
+        {
+          "chord": "RIGHT",
+          "definition": "sequence: \"Right\"",
+          "id": "a4948891ed4759b3",
+          "line": 47,
+          "source": "src/quickshell/calendar/CalendarPopup.qml"
+        }
+      ],
+      "path": "src/quickshell/calendar/CalendarPopup.qml",
+      "sha256": "4dc905b9bdf23ed464c8bcdf37f8861c0b710f2888b96d7bebd3c3548e6daa14"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/network/NetworkCoreLayer.qml",
+      "sha256": "cf7e5690ff27c28f64e69fdedc348821b59da373ea9a375241955433844b4143"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "ce0144a27b3a94d7",
+          "line": 519,
+          "source": "src/quickshell/network/NetworkPopup.qml"
+        },
+        {
+          "chord": "TAB",
+          "definition": "sequence: \"Tab\"",
+          "id": "324df281eae1a771",
+          "line": 520,
+          "source": "src/quickshell/network/NetworkPopup.qml"
+        }
+      ],
+      "path": "src/quickshell/network/NetworkPopup.qml",
+      "sha256": "dbc082e89bd6526a2728a86a0028929bf7d70dc5b947837f4702cd3e95e1c353"
     }
   ]
 }
