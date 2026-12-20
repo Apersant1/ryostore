@@ -17,11 +17,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-agent-account-add": {
-      "blob": "f9c8a30990997c33a61f72c3ad5a253c12de0725",
+      "blob": "347ffcc674624c012128bf5b168a600e15b34e2b",
       "path": "bin/omarchy-agent-account-add",
-      "sha256": "23b9e4ccd91277bf5ee331c02322c8889f60e56653c74ff62e7c2fba0bfa65c4",
-      "since": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
-      "transformed": "23b9e4ccd91277bf5ee331c02322c8889f60e56653c74ff62e7c2fba0bfa65c4",
+      "sha256": "d607405ad19657e22c31af03dcc28838f6f38612b12b81b12ecce2d95a809968",
+      "since": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "transformed": "d607405ad19657e22c31af03dcc28838f6f38612b12b81b12ecce2d95a809968",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-agent-account-exec": {
@@ -65,11 +65,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-agent-account-state": {
-      "blob": "5f1ff8fa79d00e45155bb815c443101e1a683972",
+      "blob": "728e5775d576b55faeea2920963c63efb40fdd92",
       "path": "bin/omarchy-agent-account-state",
-      "sha256": "db51ad7cded769d77edfca1769787aa5fd667db70d3092224ad3ba668217a3dc",
-      "since": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
-      "transformed": "db51ad7cded769d77edfca1769787aa5fd667db70d3092224ad3ba668217a3dc",
+      "sha256": "ed044dbe3435223b225ce1c6128b7ecae312ffd879a8a7a95abb0f3527465e9e",
+      "since": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "transformed": "ed044dbe3435223b225ce1c6128b7ecae312ffd879a8a7a95abb0f3527465e9e",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-agent-account-use": {

@@ -819,9 +819,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/plugins/panels/audio/Panel.qml
 
 
-### shell/plugins/agents/Panel.qml
-
-
 ### shell/plugins/notifications/Service.qml
 
 
@@ -836,3 +833,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/shell.qml
 
 - L1923 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
+
+### shell/plugins/agents/Panel.qml
+

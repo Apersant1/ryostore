@@ -5185,11 +5185,6 @@
     },
     {
       "inventory": [],
-      "path": "shell/plugins/agents/Panel.qml",
-      "sha256": "52771076440f9e41f5e0caae34aa44be30acd93a57f78fbb0e33c619f4bb5076"
-    },
-    {
-      "inventory": [],
       "path": "shell/plugins/notifications/Service.qml",
       "sha256": "ad62ac4369cdbe5c404ab7d205bc789baf142c3d44da5c61675a0afcdc14d185"
     },
@@ -5231,6 +5226,11 @@
       ],
       "path": "shell/shell.qml",
       "sha256": "996c6e07047939edf752bb07e7c148a82dcca39a037350eccdfc76181ae248eb"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/agents/Panel.qml",
+      "sha256": "4f4e0e33f059a161bf1fc2b29be53194f455fd0fb37aade10c8acca2659af511"
     }
   ]
 }

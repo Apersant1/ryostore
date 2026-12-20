@@ -4,20 +4,20 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+  "acceptedRevision": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
   "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
+  "candidate": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
   "changes": [
     {
       "components": [
         "shared"
       ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-tailscale-bridge",
-      "old": "bin/omarchy-tailscale-bridge",
+      "disposition": "Ryoku adapter",
+      "local": "bin/omarchy-agent-account-add",
+      "new": "bin/omarchy-agent-account-add",
+      "old": "bin/omarchy-agent-account-add",
       "status": "M"
     },
     {
@@ -25,19 +25,9 @@
         "shared"
       ],
       "disposition": "Ryoku adapter",
-      "local": "bin/omarchy-theme-remove",
-      "new": "bin/omarchy-theme-remove",
-      "old": "bin/omarchy-theme-remove",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "data/default/omarchy/omarchy-menu.jsonc",
-      "new": "default/omarchy/omarchy-menu.jsonc",
-      "old": "default/omarchy/omarchy-menu.jsonc",
+      "local": "bin/omarchy-agent-account-state",
+      "new": "bin/omarchy-agent-account-state",
+      "old": "bin/omarchy-agent-account-state",
       "status": "M"
     },
     {
@@ -46,8 +36,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "install/hardware/all.sh",
-      "old": "install/hardware/all.sh",
+      "new": "default/i18n/ar/cli.json",
+      "old": "default/i18n/ar/cli.json",
       "status": "M"
     },
     {
@@ -56,9 +46,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "install/hardware/qualcomm/sleep-wakeups.sh",
-      "old": "install/hardware/qualcomm/sleep-wakeups.sh",
-      "status": "A"
+      "new": "default/i18n/bg/cli.json",
+      "old": "default/i18n/bg/cli.json",
+      "status": "M"
     },
     {
       "components": [
@@ -66,68 +56,528 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "migrations/1797591414.sh",
-      "old": "migrations/1797591414.sh",
-      "status": "A"
+      "new": "default/i18n/bn/cli.json",
+      "old": "default/i18n/bn/cli.json",
+      "status": "M"
     },
     {
       "components": [
-        "dock"
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ca/cli.json",
+      "old": "default/i18n/ca/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/cs/cli.json",
+      "old": "default/i18n/cs/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/da/cli.json",
+      "old": "default/i18n/da/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/de/cli.json",
+      "old": "default/i18n/de/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/el/cli.json",
+      "old": "default/i18n/el/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/en/cli.json",
+      "old": "default/i18n/en/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/es-MX/cli.json",
+      "old": "default/i18n/es-MX/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/et/cli.json",
+      "old": "default/i18n/et/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/fa/cli.json",
+      "old": "default/i18n/fa/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/fi/cli.json",
+      "old": "default/i18n/fi/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/fil/cli.json",
+      "old": "default/i18n/fil/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/fr/cli.json",
+      "old": "default/i18n/fr/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ga/cli.json",
+      "old": "default/i18n/ga/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/he/cli.json",
+      "old": "default/i18n/he/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/hi/cli.json",
+      "old": "default/i18n/hi/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/hr/cli.json",
+      "old": "default/i18n/hr/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/hu/cli.json",
+      "old": "default/i18n/hu/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/id/cli.json",
+      "old": "default/i18n/id/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/is/cli.json",
+      "old": "default/i18n/is/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/it/cli.json",
+      "old": "default/i18n/it/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ja/cli.json",
+      "old": "default/i18n/ja/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ko/cli.json",
+      "old": "default/i18n/ko/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/lt/cli.json",
+      "old": "default/i18n/lt/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/lv/cli.json",
+      "old": "default/i18n/lv/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ms/cli.json",
+      "old": "default/i18n/ms/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/nl/cli.json",
+      "old": "default/i18n/nl/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/no/cli.json",
+      "old": "default/i18n/no/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/pl/cli.json",
+      "old": "default/i18n/pl/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/pt-BR/cli.json",
+      "old": "default/i18n/pt-BR/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/pt/cli.json",
+      "old": "default/i18n/pt/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ro/cli.json",
+      "old": "default/i18n/ro/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ru/cli.json",
+      "old": "default/i18n/ru/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/si/cli.json",
+      "old": "default/i18n/si/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/sk/cli.json",
+      "old": "default/i18n/sk/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/sl/cli.json",
+      "old": "default/i18n/sl/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/sr/cli.json",
+      "old": "default/i18n/sr/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/sv/cli.json",
+      "old": "default/i18n/sv/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/sw/cli.json",
+      "old": "default/i18n/sw/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ta/cli.json",
+      "old": "default/i18n/ta/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/th/cli.json",
+      "old": "default/i18n/th/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/tr/cli.json",
+      "old": "default/i18n/tr/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/translation-manifest.json",
+      "old": "default/i18n/translation-manifest.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/uk/cli.json",
+      "old": "default/i18n/uk/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/ur/cli.json",
+      "old": "default/i18n/ur/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/uz/cli.json",
+      "old": "default/i18n/uz/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/vi/cli.json",
+      "old": "default/i18n/vi/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/zh-CN/cli.json",
+      "old": "default/i18n/zh-CN/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "default/i18n/zh-TW/cli.json",
+      "old": "default/i18n/zh-TW/cli.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
       ],
       "disposition": "conflict",
-      "local": "qml/plugins/dock/Dock.qml",
-      "new": "shell/plugins/dock/Dock.qml",
-      "old": "shell/plugins/dock/Dock.qml",
+      "local": "qml/plugins/agents/Panel.qml",
+      "new": "shell/plugins/agents/Panel.qml",
+      "old": "shell/plugins/agents/Panel.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/plugins/osd/Osd.qml",
-      "new": "shell/plugins/osd/Osd.qml",
-      "old": "shell/plugins/osd/Osd.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/plugins/panels/tailscale/Panel.qml",
-      "new": "shell/plugins/panels/tailscale/Panel.qml",
-      "old": "shell/plugins/panels/tailscale/Panel.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/plugins/panels/tailscale/Service.qml",
-      "new": "shell/plugins/panels/tailscale/Service.qml",
-      "old": "shell/plugins/panels/tailscale/Service.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/Host.qml",
-      "new": "shell/shell.qml",
-      "old": "shell/shell.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock"
-      ],
-      "disposition": "outside port",
+      "disposition": "excluded: Ryoku's lock screen owns locking.",
       "local": null,
-      "new": "test/shell.d/dock-test.sh",
-      "old": "test/shell.d/dock-test.sh",
+      "new": "shell/plugins/lock/FingerprintModel.js",
+      "old": "shell/plugins/lock/FingerprintModel.js",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking.",
+      "local": null,
+      "new": "shell/plugins/lock/LockView.qml",
+      "old": "shell/plugins/lock/LockView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking.",
+      "local": null,
+      "new": "shell/plugins/lock/Service.qml",
+      "old": "shell/plugins/lock/Service.qml",
       "status": "M"
     },
     {
@@ -136,8 +586,28 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/ollama-apple-install-test.sh",
-      "old": "test/shell.d/ollama-apple-install-test.sh",
+      "new": "test/shell.d/agent-account-test.sh",
+      "old": "test/shell.d/agent-account-test.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "test/shell.d/fixtures/lock-fingerprint-indicator/shell.qml",
+      "old": "test/shell.d/fixtures/lock-fingerprint-indicator/shell.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "test/shell.d/fixtures/lock-fingerprint-scan/shell.qml",
+      "old": "test/shell.d/fixtures/lock-fingerprint-scan/shell.qml",
       "status": "A"
     },
     {
@@ -146,18 +616,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/qualcomm-sleep-wakeups-test.sh",
-      "old": "test/shell.d/qualcomm-sleep-wakeups-test.sh",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/shell-ipc-test.sh",
-      "old": "test/shell.d/shell-ipc-test.sh",
+      "new": "test/shell.d/lock-fingerprint-retry-test.sh",
+      "old": "test/shell.d/lock-fingerprint-retry-test.sh",
       "status": "M"
     },
     {
@@ -166,18 +626,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/tailscale-test.sh",
-      "old": "test/shell.d/tailscale-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/theme-install-guards-test.sh",
-      "old": "test/shell.d/theme-install-guards-test.sh",
+      "new": "test/shell.d/lock-fingerprint-service-test.sh",
+      "old": "test/shell.d/lock-fingerprint-service-test.sh",
       "status": "M"
     },
     {
@@ -366,21 +816,9 @@
         "shared"
       ],
       "disposition": "conflict",
-      "local": "qml/plugins/panels/tailscale/Panel.qml",
-      "new": "shell/plugins/panels/tailscale/Panel.qml",
-      "old": "shell/plugins/panels/tailscale/Panel.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/Host.qml",
-      "new": "shell/shell.qml",
-      "old": "shell/shell.qml",
+      "local": "qml/plugins/agents/Panel.qml",
+      "new": "shell/plugins/agents/Panel.qml",
+      "old": "shell/plugins/agents/Panel.qml",
       "removed": [],
       "status": "M"
     }
@@ -458,78 +896,41 @@
     }
   ],
   "new": [],
-  "previous": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
+  "previous": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
   "repository": "basecamp/omarchy",
   "schema": 2,
   "todo": [],
   "upstreamCommits": [
     {
-      "author": "Naeem Malik",
-      "sha": "33c5f9487dcf7f8e795eea907718084c6e98230b",
-      "subject": "feat(ollama): pick ollama-vulkan on Apple Silicon Macs",
-      "url": "https://github.com/basecamp/omarchy/commit/33c5f9487dcf7f8e795eea907718084c6e98230b"
+      "author": "Allan Clempe",
+      "sha": "950c0ec740fa023cdb3b80f6a5c368bf39a17cb0",
+      "subject": "Show the lock screen reacting the moment the fingerprint reader is touched (#19537)",
+      "url": "https://github.com/basecamp/omarchy/commit/950c0ec740fa023cdb3b80f6a5c368bf39a17cb0"
     },
     {
-      "author": "Naeem Malik",
-      "sha": "676c76f060fb2af5d37555e1ffc7708cbbdab39c",
-      "subject": "test(ollama): isolate PATH in Apple install test",
-      "url": "https://github.com/basecamp/omarchy/commit/676c76f060fb2af5d37555e1ffc7708cbbdab39c"
+      "author": "David Heinemeier Hansson",
+      "sha": "e57e225d2179a23f1d6ca14abb424a4a3310e528",
+      "subject": "Use normal browser for Antigravity account sign-in (#23888)",
+      "url": "https://github.com/basecamp/omarchy/commit/e57e225d2179a23f1d6ca14abb424a4a3310e528"
     },
     {
       "author": "Omarchybot",
-      "sha": "3c1bf53482ae70a7faaac2846899f5e227a0c7c5",
-      "subject": "Drop unused stat setup from the Ollama install test",
-      "url": "https://github.com/basecamp/omarchy/commit/3c1bf53482ae70a7faaac2846899f5e227a0c7c5"
-    },
-    {
-      "author": "David Heinemeier Hansson",
-      "sha": "7412676c53b5336198e68dd789fb5d3ac1b7d36e",
-      "subject": "Disable spurious PCIe Wi-Fi and ADSP GLINK sleep wakeups across Qualcomm laptops (#23634)",
-      "url": "https://github.com/basecamp/omarchy/commit/7412676c53b5336198e68dd789fb5d3ac1b7d36e"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "8c31a0dee981bf08fc5e1be055cb5dded17bff59",
-      "subject": "Switch away from the current theme before removing it (#19493)",
-      "url": "https://github.com/basecamp/omarchy/commit/8c31a0dee981bf08fc5e1be055cb5dded17bff59"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "0f51a87d296cc63c7ff83ebe4f4bc6fe67dc559b",
-      "subject": "Make the root menu and dock app grid mutually exclusive (#20844)",
-      "url": "https://github.com/basecamp/omarchy/commit/0f51a87d296cc63c7ff83ebe4f4bc6fe67dc559b"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "be4bf5620ad69ca132a78f13349dca96d231567a",
-      "subject": "Report invalid OSD payloads instead of claiming success (#20846)",
-      "url": "https://github.com/basecamp/omarchy/commit/be4bf5620ad69ca132a78f13349dca96d231567a"
-    },
-    {
-      "author": "David Heinemeier Hansson",
-      "sha": "12aab4e9ccaf62b907d13be356c881f7afa251e9",
-      "subject": "Let a failed bridge sign-in be retried instead of locking the button (#23560)",
-      "url": "https://github.com/basecamp/omarchy/commit/12aab4e9ccaf62b907d13be356c881f7afa251e9"
-    },
-    {
-      "author": "Marcelo Alcantara",
-      "sha": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
-      "subject": "Merge pull request #22268 from malik-na/ollama-vulkan-apple",
-      "url": "https://github.com/basecamp/omarchy/commit/9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17"
+      "sha": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "subject": "Update translations (#23890)",
+      "url": "https://github.com/basecamp/omarchy/commit/60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d"
     }
   ],
   "upstreams": [
     {
-      "accepted": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
-      "candidate": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
-      "previous": "b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e",
+      "accepted": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "candidate": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "previous": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
       "repo": "basecamp/omarchy"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter bin/omarchy-theme-remove: bin/omarchy-theme-remove (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter data/default/omarchy/omarchy-menu.jsonc: default/omarchy/omarchy-menu.jsonc (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/Host.qml: shell/shell.qml (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-add: bin/omarchy-agent-account-add (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-state: bin/omarchy-agent-account-state (Ryoku adapter (protected in schema 1).)",
     "Derive on upstream head failed: default/hypr/looknfeel.lua: unrecognised Lua"
   ]
 }

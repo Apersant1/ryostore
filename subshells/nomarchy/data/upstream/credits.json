@@ -4578,6 +4578,24 @@
       "sha": "9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17",
       "subject": "Merge pull request #22268 from malik-na/ollama-vulkan-apple",
       "url": "https://github.com/basecamp/omarchy/commit/9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17"
+    },
+    {
+      "author": "Allan Clempe",
+      "sha": "950c0ec740fa023cdb3b80f6a5c368bf39a17cb0",
+      "subject": "Show the lock screen reacting the moment the fingerprint reader is touched (#19537)",
+      "url": "https://github.com/basecamp/omarchy/commit/950c0ec740fa023cdb3b80f6a5c368bf39a17cb0"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "e57e225d2179a23f1d6ca14abb424a4a3310e528",
+      "subject": "Use normal browser for Antigravity account sign-in (#23888)",
+      "url": "https://github.com/basecamp/omarchy/commit/e57e225d2179a23f1d6ca14abb424a4a3310e528"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "subject": "Update translations (#23890)",
+      "url": "https://github.com/basecamp/omarchy/commit/60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d"
     }
   ]
 }

@@ -1,6 +1,6 @@
 ## Upstream update: nomarchy
 
-- [basecamp/omarchy](https://github.com/basecamp/omarchy): [b7e2b6069b5c → 9623d416d69c](https://github.com/basecamp/omarchy/compare/b7e2b6069b5c3aba1d474ce1a6b86db57fb2612e...9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17)
+- [basecamp/omarchy](https://github.com/basecamp/omarchy): [9623d416d69c → 60e48dc4c39b](https://github.com/basecamp/omarchy/compare/9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17...60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -38,9 +38,8 @@ Resolve each file by hand, then run `tools/upstream.py resolve nomarchy <file>`.
 
 ### Warnings
 
-- Upstream changed the source of Ryoku adapter bin/omarchy-theme-remove: bin/omarchy-theme-remove (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter data/default/omarchy/omarchy-menu.jsonc: default/omarchy/omarchy-menu.jsonc (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter qml/Host.qml: shell/shell.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-add: bin/omarchy-agent-account-add (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-state: bin/omarchy-agent-account-state (Ryoku adapter (protected in schema 1).)
 - Derive on upstream head failed: default/hypr/looknfeel.lua: unrecognised Lua
 
 ### Review and acceptance
@@ -73,46 +72,65 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| bin/omarchy-tailscale-bridge | outside port | shared | outside port |
-| bin/omarchy-theme-remove | bin/omarchy-theme-remove | shared | Ryoku adapter |
-| default/omarchy/omarchy-menu.jsonc | data/default/omarchy/omarchy-menu.jsonc | shared | Ryoku adapter |
-| install/hardware/all.sh | outside port | shared | outside port |
-| install/hardware/qualcomm/sleep-wakeups.sh | outside port | shared | outside port |
-| migrations/1797591414.sh | outside port | shared | outside port |
-| shell/plugins/dock/Dock.qml | qml/plugins/dock/Dock.qml | dock | conflict |
-| shell/plugins/osd/Osd.qml | qml/plugins/osd/Osd.qml | shared | merged; local changes preserved |
-| shell/plugins/panels/tailscale/Panel.qml | qml/plugins/panels/tailscale/Panel.qml | shared | conflict |
-| shell/plugins/panels/tailscale/Service.qml | qml/plugins/panels/tailscale/Service.qml | shared | conflict |
-| shell/shell.qml | qml/Host.qml | shared | Ryoku adapter |
-| test/shell.d/dock-test.sh | outside port | dock | outside port |
-| test/shell.d/ollama-apple-install-test.sh | outside port | shared | outside port |
-| test/shell.d/qualcomm-sleep-wakeups-test.sh | outside port | shared | outside port |
-| test/shell.d/shell-ipc-test.sh | outside port | shared | outside port |
-| test/shell.d/tailscale-test.sh | outside port | shared | outside port |
-| test/shell.d/theme-install-guards-test.sh | outside port | shared | outside port |
-| shell/Commons/PulseAudio.qml | qml/nomarchy/Commons/PulseAudio.qml | shared | conflict |
-| shell/plugins/services/remote-session/Service.qml | qml/plugins/services/remote-session/Service.qml | services | conflict |
-| shell/plugins/voice/effects/HaloEffect.qml | qml/plugins/voice/effects/HaloEffect.qml | shared | conflict |
-| shell/plugins/voice/effects/RibbonsEffect.qml | qml/plugins/voice/effects/RibbonsEffect.qml | shared | conflict |
+| bin/omarchy-agent-account-add | bin/omarchy-agent-account-add | shared | Ryoku adapter |
+| bin/omarchy-agent-account-state | bin/omarchy-agent-account-state | shared | Ryoku adapter |
+| default/i18n/ar/cli.json | outside port | shared | outside port |
+| default/i18n/bg/cli.json | outside port | shared | outside port |
+| default/i18n/bn/cli.json | outside port | shared | outside port |
+| default/i18n/ca/cli.json | outside port | shared | outside port |
+| default/i18n/cs/cli.json | outside port | shared | outside port |
+| default/i18n/da/cli.json | outside port | shared | outside port |
+| default/i18n/de/cli.json | outside port | shared | outside port |
+| default/i18n/el/cli.json | outside port | shared | outside port |
+| default/i18n/en/cli.json | outside port | shared | outside port |
+| default/i18n/es-MX/cli.json | outside port | shared | outside port |
+| default/i18n/et/cli.json | outside port | shared | outside port |
+| default/i18n/fa/cli.json | outside port | shared | outside port |
+| default/i18n/fi/cli.json | outside port | shared | outside port |
+| default/i18n/fil/cli.json | outside port | shared | outside port |
+| default/i18n/fr/cli.json | outside port | shared | outside port |
+| default/i18n/ga/cli.json | outside port | shared | outside port |
+| default/i18n/he/cli.json | outside port | shared | outside port |
+| default/i18n/hi/cli.json | outside port | shared | outside port |
+| default/i18n/hr/cli.json | outside port | shared | outside port |
+| default/i18n/hu/cli.json | outside port | shared | outside port |
+| default/i18n/id/cli.json | outside port | shared | outside port |
+| default/i18n/is/cli.json | outside port | shared | outside port |
+| default/i18n/it/cli.json | outside port | shared | outside port |
+| default/i18n/ja/cli.json | outside port | shared | outside port |
+| default/i18n/ko/cli.json | outside port | shared | outside port |
+| default/i18n/lt/cli.json | outside port | shared | outside port |
+| default/i18n/lv/cli.json | outside port | shared | outside port |
+| default/i18n/ms/cli.json | outside port | shared | outside port |
+| default/i18n/nl/cli.json | outside port | shared | outside port |
+| default/i18n/no/cli.json | outside port | shared | outside port |
+| default/i18n/pl/cli.json | outside port | shared | outside port |
+| default/i18n/pt-BR/cli.json | outside port | shared | outside port |
+| default/i18n/pt/cli.json | outside port | shared | outside port |
+| default/i18n/ro/cli.json | outside port | shared | outside port |
+| default/i18n/ru/cli.json | outside port | shared | outside port |
+| default/i18n/si/cli.json | outside port | shared | outside port |
+| default/i18n/sk/cli.json | outside port | shared | outside port |
+| default/i18n/sl/cli.json | outside port | shared | outside port |
+| default/i18n/sr/cli.json | outside port | shared | outside port |
+| default/i18n/sv/cli.json | outside port | shared | outside port |
+| default/i18n/sw/cli.json | outside port | shared | outside port |
+| default/i18n/ta/cli.json | outside port | shared | outside port |
+| default/i18n/th/cli.json | outside port | shared | outside port |
+
+All 66 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
-- shell/plugins/panels/tailscale/Panel.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- shell/shell.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- shell/plugins/agents/Panel.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [33c5f9487dcf](https://github.com/basecamp/omarchy/commit/33c5f9487dcf7f8e795eea907718084c6e98230b) — Naeem Malik: feat(ollama): pick ollama-vulkan on Apple Silicon Macs
-- [676c76f060fb](https://github.com/basecamp/omarchy/commit/676c76f060fb2af5d37555e1ffc7708cbbdab39c) — Naeem Malik: test(ollama): isolate PATH in Apple install test
-- [3c1bf53482ae](https://github.com/basecamp/omarchy/commit/3c1bf53482ae70a7faaac2846899f5e227a0c7c5) — Omarchybot: Drop unused stat setup from the Ollama install test
-- [7412676c53b5](https://github.com/basecamp/omarchy/commit/7412676c53b5336198e68dd789fb5d3ac1b7d36e) — David Heinemeier Hansson: Disable spurious PCIe Wi-Fi and ADSP GLINK sleep wakeups across Qualcomm laptops (#23634)
-- [8c31a0dee981](https://github.com/basecamp/omarchy/commit/8c31a0dee981bf08fc5e1be055cb5dded17bff59) — ThePrimeagen: Switch away from the current theme before removing it (#19493)
-- [0f51a87d296c](https://github.com/basecamp/omarchy/commit/0f51a87d296cc63c7ff83ebe4f4bc6fe67dc559b) — ThePrimeagen: Make the root menu and dock app grid mutually exclusive (#20844)
-- [be4bf5620ad6](https://github.com/basecamp/omarchy/commit/be4bf5620ad69ca132a78f13349dca96d231567a) — ThePrimeagen: Report invalid OSD payloads instead of claiming success (#20846)
-- [12aab4e9ccaf](https://github.com/basecamp/omarchy/commit/12aab4e9ccaf62b907d13be356c881f7afa251e9) — David Heinemeier Hansson: Let a failed bridge sign-in be retried instead of locking the button (#23560)
-- [9623d416d69c](https://github.com/basecamp/omarchy/commit/9623d416d69cca1d4c3429ab9a5e3a58e4eb9f17) — Marcelo Alcantara: Merge pull request #22268 from malik-na/ollama-vulkan-apple
+- [950c0ec740fa](https://github.com/basecamp/omarchy/commit/950c0ec740fa023cdb3b80f6a5c368bf39a17cb0) — Allan Clempe: Show the lock screen reacting the moment the fingerprint reader is touched (#19537)
+- [e57e225d2179](https://github.com/basecamp/omarchy/commit/e57e225d2179a23f1d6ca14abb424a4a3310e528) — David Heinemeier Hansson: Use normal browser for Antigravity account sign-in (#23888)
+- [60e48dc4c39b](https://github.com/basecamp/omarchy/commit/60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d) — Omarchybot: Update translations (#23890)
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

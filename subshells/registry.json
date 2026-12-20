@@ -6544,7 +6544,7 @@
       "downloadPaused": true,
       "id": "nomarchy",
       "manifest": "manifest.json",
-      "manifestSha256": "b0b0c71a9fd85d871fa2515030da4b4853c40cec832e5b89ffe20d268ed7b6dc",
+      "manifestSha256": "4f82dbcf1ff86e1edb8f4df5bb17c3e8145be5d055576ffbf99994b97637324b",
       "metadata": {
         "standaloneBar": true
       },
@@ -6678,7 +6678,7 @@
           "name": "White"
         },
         "desktop": {
-          "bytes": 25608959,
+          "bytes": 25617673,
           "files": 726,
           "name": "Nomarchy"
         },
