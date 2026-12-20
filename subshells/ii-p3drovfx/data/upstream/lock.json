@@ -9183,11 +9183,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/media/AndroidMediaArtwork.qml": {
-      "blob": "5bd7f27d1661224fd2471f440df95e265f9db9e2",
+      "blob": "a827c7328bc8eb12cfe4c3462641ba1b806a2246",
       "path": "modules/common/media/AndroidMediaArtwork.qml",
-      "sha256": "1f239bed6e26172d0042f21c1410bf01c39aaf1563dfdfafe69548bc69cdd17e",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "6f04be4fa6963ed61501bf639d818e3d5ccf1ce9b783e87fb0e52ee17b840bea",
+      "sha256": "e1ee7be57e9e619263f0e7328a736f4d738aadf165e1b2777611ef37b2ba73e2",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "d0c82f52aa9999daedff600b28ef2b642c4536392ceb0397a285aa0a4094bb30",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/media/AndroidMediaBackdrop.qml": {
@@ -10559,11 +10559,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml": {
-      "blob": "98969e54a9b609f24c13b378040053b9431392bd",
+      "blob": "1048b63a4726696987878176a05df787d0ad3a4c",
       "path": "modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
-      "sha256": "a200dc167139ab6609c808ebc51abfaf2b5f29f060d033cf0cf7bf0582f774b1",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "55f8d2d4cb35d5b13335842e269fa222165211eb9942dc20cc66a15f7946448f",
+      "sha256": "888fd3cd645c194de26e1c575d466ec266f299051a4be8e0a4a5bffef2e5a837",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "996d7eca6358ae28300f8a8883d834ef241984cf6c2a0a8238b3d3573ded7c13",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/quickToggles/androidStyle/QuickToggleMorphContent.qml": {
@@ -12095,11 +12095,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/NotificationAppIcon.qml": {
-      "blob": "7a9b86becf5dbbe0a567aed9c0edc2475ef1b065",
+      "blob": "d5d310ddcb5d42c87f16b6ec515bb352a7bd96b6",
       "path": "modules/common/widgets/NotificationAppIcon.qml",
-      "sha256": "e06695f3e161e1f1fec6e6eb582fd3c941b1039d776f85be931d15b19d10d896",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "e7be5434d1917ec87e6d2d650bd67dcb2d3cb70c11fad93a7e580db4b3f929ce",
+      "sha256": "741968af8d6ed19f05000b6c78d2339a74807ef21e7fc41261bddf076e569c3d",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "98b167783c44f150571b0b7b361f3a8e47ec3a14e869a2a58fb507e6ca4759ff",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/NotificationGroup.qml": {
@@ -12199,11 +12199,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/PopupToolTip.qml": {
-      "blob": "0ae98b63083cd151eac853f73e0c3260c533a211",
+      "blob": "aff7aa2960d043d804d82bedbaf469a3c8120ff9",
       "path": "modules/common/widgets/PopupToolTip.qml",
-      "sha256": "3ede5eb87c16aec5f912ceda405ba9a62d09752ee663e651998c29bf15ecaec4",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "35d32bc459a995f649e39863dffa53b8c1d798032b6688c124a015163b34c9fd",
+      "sha256": "31ea81265de88b18309783ef461246dc30d1a2a0b9eb2ec1901ec51d06094c12",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "2f432294feb778d029994851fce11e1a3b7d5183524a7c3091488bd859638e07",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/ProgressiveSectionLoader.qml": {
@@ -12279,11 +12279,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/RippleButton.qml": {
-      "blob": "7c698c8549582dd250a694c109bd5f4b9c6ccae6",
+      "blob": "22a567cca3601a82195c90e843301b438d82a9c9",
       "path": "modules/common/widgets/RippleButton.qml",
-      "sha256": "9d7b41329388a3abd35470e6c35c8009b745ae32ea6ee0017ded9c633f5d765b",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "d5fd56e5f684b2f7621245877b03d33fc5b5a7f1472b7368df6a3b23c2166ecc",
+      "sha256": "1943894a7efde6e8a6b954e570945fa5de6d751fbd544307d52c076e731710a1",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "e8096fc0ef7a63136cd849c7dce858e86ea1bfcdfb33812aeacc02559f4bd098",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/RippleButtonWithIcon.qml": {
@@ -16286,11 +16286,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml": {
-      "blob": "856805678d0b9c30a93bfefab78cfef2e2c29338",
+      "blob": "d7e1e0bb6fb1239d2a838f9ba80c67ed59a5d9f6",
       "path": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "sha256": "8398c868468605db087cc3f945107227665fe564162d2be645a257395e5f04ce",
-      "since": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "transformed": "072d354447684fbe03cbe7ad58a8d91c92c13c17fe9994542524e207c44fc9cb",
+      "sha256": "de4e4429ee870251bc934c2bdf6d6a980914460e27514a29078039a629e9e4ec",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "a9125d6c0522d78b46723a2ec762b0be653b3e5fd5fb8e747fd94af2476739f9",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/dashboard/ExpressiveDashboardPanelButton.qml": {
@@ -16358,11 +16358,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml": {
-      "blob": "00390625aafdf2288dfe1830c316363129e5ef87",
+      "blob": "eead1e6ee1958461ea98fd1abb890fe33bb27e40",
       "path": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "sha256": "bf3e7c2cd850bd2cbb99ef2dff62d4b72b0f4a192feb81a2477f00337756d63d",
-      "since": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "transformed": "9cd5a3b67943f407cf60405dc429963d3783b079fb2ee6b73f1ba497595a4d7c",
+      "sha256": "47bc8b3a0d2ac166b527be092765d4016876c23a8dd1245b9079c7736b486b85",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "1db6acc7769a64d3f194ebe0ab5bdf5ae19b7bed7c23c1153b4b5a4d5d0a4576",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/dashboard/icons/AlarmIcon.qml": {
@@ -17014,11 +17014,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/resources/Resource.qml": {
-      "blob": "9f522c6cdcf18e370e50b7f9c47728d84d63d005",
+      "blob": "edd0afbd4ff6a8553d7fa56f12bf8962e1331021",
       "path": "modules/ii/bar/widgets/resources/Resource.qml",
-      "sha256": "dcb89d9fe3fad4098ffc1560489b2055d2d74b1942f31b47d9d36cd5ec6793f4",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "78941878f8bce5d484841f3ff9d309fd79587b79af3d41eef0cd661d55a5d85a",
+      "sha256": "33b0905762230c5f5e62a027cb0865bc501eb2d4bb3f5a777cb0e22904daf431",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "796297936d38ebd8affb5165401b1340f6acf7eb37a51dc1b065ec2b4130388b",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/resources/Resources.qml": {
@@ -30711,6 +30711,13 @@
       "transformed": "88a455ddc7909541f509dce44fc7b462cb859608b3e67d6dc3252e671dd6c733",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/services/IiLinkUsbService.qml": {
+      "blob": "cdf22429a5778a2641e21c6599d0ca68375b2562",
+      "path": "services/IiLinkUsbService.qml",
+      "sha256": "e98053c902820a3fe82dd1b3c25bb3df2338b72aa1110be790ff049fcc7af18e",
+      "since": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/services/IiMicService.qml": {
       "blob": "2617a109c97571c6518633d5941c4f2eb93634de",
       "path": "services/IiMicService.qml",
@@ -31584,11 +31591,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/Weather.qml": {
-      "blob": "6552fa38ad668743b1cbaf09739dbc93619a6dfa",
+      "blob": "3434f1344bd0fd9eea160ffba853b0ede056c6e9",
       "path": "services/Weather.qml",
-      "sha256": "2782828686c5ce9ab2a58a188db0682e8d815b006cd51465e845d1ff167b19fd",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "fca5143c5db4258d98ca7dc9fcd75820e8f5a7b00113309bbd854c4856e86f9c",
+      "sha256": "7192a5931fc86dca5a2dc8263e8800b60334a812b751449a64f0385d350686ee",
+      "since": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "transformed": "ffca38366443cc8764ddf7503d1730d86c7a2151f448455a084575f6a17e6b32",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/WebSuggest.qml": {

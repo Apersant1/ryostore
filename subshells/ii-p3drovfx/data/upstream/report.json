@@ -4,23 +4,20 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-  "adopted": [
-    "qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
-    "qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml"
-  ],
+  "acceptedRevision": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+  "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+  "candidate": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
   "changes": [
     {
       "components": [
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/Config.qml",
-      "new": "modules/common/Config.qml",
-      "old": "modules/common/Config.qml",
+      "local": "qml/modules/common/media/AndroidMediaArtwork.qml",
+      "new": "modules/common/media/AndroidMediaArtwork.qml",
+      "old": "modules/common/media/AndroidMediaArtwork.qml",
       "status": "M"
     },
     {
@@ -28,9 +25,9 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/LocalPreferences.qml",
-      "new": "modules/common/LocalPreferences.qml",
-      "old": "modules/common/LocalPreferences.qml",
+      "local": "qml/modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
+      "new": "modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
+      "old": "modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
       "status": "M"
     },
     {
@@ -38,30 +35,29 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/functions/devtools.js",
-      "new": "modules/common/functions/devtools.js",
-      "old": "modules/common/functions/devtools.js",
+      "local": "qml/modules/common/widgets/NotificationAppIcon.qml",
+      "new": "modules/common/widgets/NotificationAppIcon.qml",
+      "old": "modules/common/widgets/NotificationAppIcon.qml",
       "status": "M"
     },
     {
       "components": [
-        "services"
+        "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/startup/DeferredServices.qml",
-      "new": "modules/common/startup/DeferredServices.qml",
-      "old": "modules/common/startup/DeferredServices.qml",
+      "local": "qml/modules/common/widgets/PopupToolTip.qml",
+      "new": "modules/common/widgets/PopupToolTip.qml",
+      "old": "modules/common/widgets/PopupToolTip.qml",
       "status": "M"
     },
     {
       "components": [
-        "bar",
-        "dock"
+        "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
-      "new": "modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
-      "old": "modules/ii/bar/widgets/dockToPanel/DockToPanel.qml",
+      "local": "qml/modules/common/widgets/RippleButton.qml",
+      "new": "modules/common/widgets/RippleButton.qml",
+      "old": "modules/common/widgets/RippleButton.qml",
       "status": "M"
     },
     {
@@ -69,19 +65,9 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/tray/SysTrayItem.qml",
-      "new": "modules/ii/bar/widgets/tray/SysTrayItem.qml",
-      "old": "modules/ii/bar/widgets/tray/SysTrayItem.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/overview/AppGridWidget.qml",
-      "new": "modules/ii/overview/AppGridWidget.qml",
-      "old": "modules/ii/overview/AppGridWidget.qml",
+      "local": "qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
+      "new": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
+      "old": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
       "status": "M"
     },
     {
@@ -89,9 +75,9 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/sidebarPolicies/phone/Phone.qml",
-      "new": "modules/ii/sidebarPolicies/phone/Phone.qml",
-      "old": "modules/ii/sidebarPolicies/phone/Phone.qml",
+      "local": "qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
+      "new": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
+      "old": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
       "status": "M"
     },
     {
@@ -99,119 +85,19 @@
         "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
-      "new": "modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
-      "old": "modules/ii/sidebarPolicies/phone/PhoneFooter.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
-      "new": "modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
-      "old": "modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/WorkspacesConfig.qml",
-      "new": "modules/settings/configs/WorkspacesConfig.qml",
-      "old": "modules/settings/configs/WorkspacesConfig.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/hyprland/HyprAppPickerPage.qml",
-      "new": "modules/settings/configs/hyprland/HyprAppPickerPage.qml",
-      "old": "modules/settings/configs/hyprland/HyprAppPickerPage.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
-      "new": "modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
-      "old": "modules/settings/configs/widgets/WorkspaceHomeConfig.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "adopted",
-      "local": "qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
-      "new": "modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
-      "old": "modules/settings/configs/workspaces/WorkspacesHomesPane.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
-      "local": null,
-      "new": "modules/settings/configs/workspaces/qmldir",
-      "old": "modules/settings/configs/workspaces/qmldir",
+      "local": "qml/modules/ii/bar/widgets/resources/Resource.qml",
+      "new": "modules/ii/bar/widgets/resources/Resource.qml",
+      "old": "modules/ii/bar/widgets/resources/Resource.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/scripts/presets_helper.py",
-      "new": "scripts/presets_helper.py",
-      "old": "scripts/presets_helper.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
-      "local": null,
-      "new": "scripts/tests/test_devtools.js",
-      "old": "scripts/tests/test_devtools.js",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
-      "local": null,
-      "new": "scripts/tests/test_presets_helper.py",
-      "old": "scripts/tests/test_presets_helper.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/services/HyprlandBinds.qml",
-      "new": "services/HyprlandBinds.qml",
-      "old": "services/HyprlandBinds.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/services/Notifications.qml",
-      "new": "services/Notifications.qml",
-      "old": "services/Notifications.qml",
+      "disposition": "conflict",
+      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "new": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "old": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
       "status": "M"
     },
     {
@@ -219,29 +105,40 @@
         "services"
       ],
       "disposition": "shortcut review",
-      "local": "qml/services/WorkspaceHomes.qml",
-      "new": "services/WorkspaceHomes.qml",
-      "old": "services/WorkspaceHomes.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/translations/en_US.json",
-      "new": "translations/en_US.json",
-      "old": "translations/en_US.json",
+      "local": "qml/services/IiLinkUsbService.qml",
+      "new": "services/IiLinkUsbService.qml",
+      "old": "services/IiLinkUsbService.qml",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/KdeConnectService.qml",
+      "new": "services/KdeConnectService.qml",
+      "old": "services/KdeConnectService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "launcher",
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/LauncherSearch.qml",
+      "new": "services/LauncherSearch.qml",
+      "old": "services/LauncherSearch.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/translations/pt_BR.json",
-      "new": "translations/pt_BR.json",
-      "old": "translations/pt_BR.json",
+      "local": "qml/services/Weather.qml",
+      "new": "services/Weather.qml",
+      "old": "services/Weather.qml",
       "status": "M"
     },
     {
@@ -389,9 +286,9 @@
         "services"
       ],
       "disposition": "conflict",
-      "local": "qml/services/IiLinkUsbService.qml",
-      "new": "services/IiLinkUsbService.qml",
-      "old": "services/IiLinkUsbService.qml",
+      "local": "qml/services/SpaceSessions.qml",
+      "new": "services/SpaceSessions.qml",
+      "old": "services/SpaceSessions.qml",
       "status": "A"
     },
     {
@@ -399,9 +296,9 @@
         "services"
       ],
       "disposition": "conflict",
-      "local": "qml/services/SpaceSessions.qml",
-      "new": "services/SpaceSessions.qml",
-      "old": "services/SpaceSessions.qml",
+      "local": "qml/services/WorkspaceHomes.qml",
+      "new": "services/WorkspaceHomes.qml",
+      "old": "services/WorkspaceHomes.qml",
       "status": "A"
     },
     {
@@ -1190,6 +1087,11 @@
       "path": "services/WorkspaceHomes.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/WorkspaceHomes.qml"
+    },
+    {
+      "path": "services/KdeConnectService.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/services/KdeConnectService.qml"
     }
   ],
   "disabled": false,
@@ -1199,40 +1101,49 @@
       "components": [
         "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/functions/devtools.js",
-      "new": "modules/common/functions/devtools.js",
-      "old": "modules/common/functions/devtools.js",
+      "disposition": "conflict",
+      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "new": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "old": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
       "removed": [],
       "status": "M"
     },
     {
-      "added": [
-        {
-          "chord": "",
-          "definition": "+ \"return {\\n\" + lines.map(l => l + \"\\n\").join(\"\") + \"}\\n\";",
-          "id": "92fa1b2934e6bf32",
-          "line": 74,
-          "source": "services/WorkspaceHomes.qml"
-        },
-        {
-          "chord": "",
-          "definition": "GlobalShortcut {",
-          "id": "c99d9d53d6647401",
-          "line": 217,
-          "name": "workspaceHomeEdit",
-          "source": "services/WorkspaceHomes.qml"
-        }
-      ],
+      "added": [],
       "components": [
         "services"
       ],
       "disposition": "shortcut review",
-      "local": "qml/services/WorkspaceHomes.qml",
-      "new": "services/WorkspaceHomes.qml",
-      "old": "services/WorkspaceHomes.qml",
+      "local": "qml/services/IiLinkUsbService.qml",
+      "new": "services/IiLinkUsbService.qml",
+      "old": "services/IiLinkUsbService.qml",
       "removed": [],
-      "status": "A"
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/KdeConnectService.qml",
+      "new": "services/KdeConnectService.qml",
+      "old": "services/KdeConnectService.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "launcher",
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/LauncherSearch.qml",
+      "new": "services/LauncherSearch.qml",
+      "old": "services/LauncherSearch.qml",
+      "removed": [],
+      "status": "M"
     },
     {
       "added": [
@@ -1801,27 +1712,6 @@
         {
           "chord": "",
           "definition": "IpcHandler {",
-          "id": "ace028e359e45642",
-          "line": 138,
-          "source": "services/IiLinkUsbService.qml",
-          "target": "iiLinkUsb"
-        }
-      ],
-      "components": [
-        "services"
-      ],
-      "disposition": "conflict",
-      "local": "qml/services/IiLinkUsbService.qml",
-      "new": "services/IiLinkUsbService.qml",
-      "old": "services/IiLinkUsbService.qml",
-      "removed": [],
-      "status": "A"
-    },
-    {
-      "added": [
-        {
-          "chord": "",
-          "definition": "IpcHandler {",
           "id": "2247f8d5bf10ee0f",
           "line": 84,
           "source": "services/SpaceSessions.qml",
@@ -1835,6 +1725,34 @@
       "local": "qml/services/SpaceSessions.qml",
       "new": "services/SpaceSessions.qml",
       "old": "services/SpaceSessions.qml",
+      "removed": [],
+      "status": "A"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "+ \"return {\\n\" + lines.map(l => l + \"\\n\").join(\"\") + \"}\\n\";",
+          "id": "92fa1b2934e6bf32",
+          "line": 74,
+          "source": "services/WorkspaceHomes.qml"
+        },
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "c99d9d53d6647401",
+          "line": 217,
+          "name": "workspaceHomeEdit",
+          "source": "services/WorkspaceHomes.qml"
+        }
+      ],
+      "components": [
+        "services"
+      ],
+      "disposition": "conflict",
+      "local": "qml/services/WorkspaceHomes.qml",
+      "new": "services/WorkspaceHomes.qml",
+      "old": "services/WorkspaceHomes.qml",
       "removed": [],
       "status": "A"
     },
@@ -1913,7 +1831,7 @@
     }
   ],
   "new": [],
-  "previous": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
+  "previous": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
   "repository": "P3DROVFX/ii-p3drovfx",
   "schema": 2,
   "todo": [
@@ -1921,77 +1839,149 @@
   ],
   "upstreamCommits": [
     {
-      "author": "Scrimas",
-      "sha": "fbe655504dab132af1b233b08a32c6b2231eb588",
-      "subject": "feat(hyprland): home workspaces engine",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fbe655504dab132af1b233b08a32c6b2231eb588"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "b387b42f4322513224943a2054475e768117b3e9",
-      "subject": "feat(workspaces): home workspaces config and service",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b387b42f4322513224943a2054475e768117b3e9"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "0250612fbf1c135a3650e7dde4590f4d2a573eee",
-      "subject": "feat(workspaces): end the home workspaces' quiet login on shell launches",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0250612fbf1c135a3650e7dde4590f4d2a573eee"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "85291270a02eaa92a6361caf09705a6259e7161e",
-      "subject": "feat(workspaces): home workspaces in Settings -> Workspaces",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/85291270a02eaa92a6361caf09705a6259e7161e"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "45c9a747107ab57cb423df9c17168da8d67513f9",
-      "subject": "feat(workspaces): Ctrl+Shift+Super+P opens the focused app's home",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/45c9a747107ab57cb423df9c17168da8d67513f9"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "bcb48a8840cb94e8a51091c5fe1610f97eddc71d",
-      "subject": "feat(workspaces): a home app opened from an empty workspace stays there",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/bcb48a8840cb94e8a51091c5fe1610f97eddc71d"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "3d81ace6b8ba2410027c36106ab456ea52d42421",
-      "subject": "fix(hyprland): silent window moves use follow = false",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3d81ace6b8ba2410027c36106ab456ea52d42421"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "b9ef4e8600ca9c05913d5bcec99b29a12411ad0d",
-      "subject": "feat(workspaces): a notification click ends the home workspaces' quiet login",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b9ef4e8600ca9c05913d5bcec99b29a12411ad0d"
+      "author": "Berupor",
+      "sha": "2b973ee678914448880b6d50314127a58bf1c647",
+      "subject": "fix(ripple-button): fade before the click, which may destroy the button",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2b973ee678914448880b6d50314127a58bf1c647"
     },
     {
       "author": "Berupor",
-      "sha": "34fda08179a658819bf058ea1317918f828404fd",
-      "subject": "fix(phone): footer pills fall back to the icon when the label does not fit",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/34fda08179a658819bf058ea1317918f828404fd"
+      "sha": "15537157acd08287630c419e6139cf3953d75ac4",
+      "subject": "fix(phone): follow the active device for the adb target and name",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/15537157acd08287630c419e6139cf3953d75ac4"
     },
     {
       "author": "Berupor",
-      "sha": "1a2d869e008a69310a3bffcdfe8bb31f418adb2d",
-      "subject": "fix(phone): inset subpages like the main page, wrap scrcpy quick actions",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/1a2d869e008a69310a3bffcdfe8bb31f418adb2d"
+      "sha": "d9c99732d4eed5a1c0cde6fad525710c7d42e6ae",
+      "subject": "fix(phone): drop the adb probe run that was killed",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d9c99732d4eed5a1c0cde6fad525710c7d42e6ae"
+    },
+    {
+      "author": "Berupor",
+      "sha": "dfd9d747cbab4553d64a994a71e119ba3be80686",
+      "subject": "fix(search): accept every currency answer",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/dfd9d747cbab4553d64a994a71e119ba3be80686"
+    },
+    {
+      "author": "Berupor",
+      "sha": "cd560a21db3312ff66f93ef97a117d49fa697b82",
+      "subject": "fix(bar): room for 100% in the resources percentage",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cd560a21db3312ff66f93ef97a117d49fa697b82"
+    },
+    {
+      "author": "Berupor",
+      "sha": "ff1789df244d37b6b40ef14b3187c086c54bc2ed",
+      "subject": "fix(phone): drop superseded adb probe runs by generation, USB first",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ff1789df244d37b6b40ef14b3187c086c54bc2ed"
+    },
+    {
+      "author": "Berupor",
+      "sha": "6b64bda9db27b25cc028f1199d58260f0c6b3217",
+      "subject": "fix(search): keep negative currency answers",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6b64bda9db27b25cc028f1199d58260f0c6b3217"
+    },
+    {
+      "author": "Berupor",
+      "sha": "6223f6f4a4522982765ce9761da700874166e82e",
+      "subject": "fix(notifications): load phone app icons once the file arrives",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6223f6f4a4522982765ce9761da700874166e82e"
+    },
+    {
+      "author": "Berupor",
+      "sha": "4296a62ebc0bdfb4d7f1a88e4f633485971ebbef",
+      "subject": "fix(ripple-button): fade before the long-press action too",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4296a62ebc0bdfb4d7f1a88e4f633485971ebbef"
+    },
+    {
+      "author": "Berupor",
+      "sha": "92899069ca11f5f30061980a9c1125ba3963dc32",
+      "subject": "fix(ii-link): restore the usb reverse after the adb server restarts",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/92899069ca11f5f30061980a9c1125ba3963dc32"
+    },
+    {
+      "author": "Berupor",
+      "sha": "d374e88f7039cf3b096bf7dfc423a70dce0d604d",
+      "subject": "fix(quick-toggles): readable media tile text on light covers",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d374e88f7039cf3b096bf7dfc423a70dce0d604d"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "5904a43f087093c67e7a69fcbb29a11405bdbb6d",
+      "subject": "fix(dynamic-island): use literal paths for resting slot files on stock Quickshell",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5904a43f087093c67e7a69fcbb29a11405bdbb6d"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd",
+      "subject": "fix(weather): lazily instantiate PositionSource only when GPS is enabled",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8",
+      "subject": "fix(kdeconnect): ignore ADB settings provider errors when reading device name",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "f57451da706238e64dff3d26b7854f88f9f64602",
+      "subject": "fix(tooltip): own PopupToolTip content inside PopupWindow to prevent cross-window crash",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f57451da706238e64dff3d26b7854f88f9f64602"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "428cc90f21630500a02758b06efcb36f77b52d80",
+      "subject": "fix(bar): respect dashboardButton icon visibility toggles in default horizontal/vertical buttons",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/428cc90f21630500a02758b06efcb36f77b52d80"
     },
     {
       "author": "Pedro Lucas",
-      "sha": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "subject": "Merge pull request #212 from Berupor/fix/phone-sidebar-layout",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18"
+      "sha": "4c4ac103e52ec7f97e8df6f8207b525907768047",
+      "subject": "Merge pull request #213 from Berupor/fix/phone-adb-active-device",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4c4ac103e52ec7f97e8df6f8207b525907768047"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "9f9a1421c955fca280b2a51b3916e6a8ba4faadc",
+      "subject": "Merge pull request #215 from Berupor/fix/ripple-destroyed-button",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9f9a1421c955fca280b2a51b3916e6a8ba4faadc"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd",
+      "subject": "Merge pull request #217 from Berupor/fix/search-currency-answers",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "2d0cdb32a139ea3f6d94110793e5e877315dfce3",
+      "subject": "Merge pull request #218 from Berupor/fix/bar-resources-100",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2d0cdb32a139ea3f6d94110793e5e877315dfce3"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "e1ba4dd0e43bc38357643aed90a8430de6ef6a14",
+      "subject": "Merge pull request #220 from Berupor/fix/phone-notif-app-icon",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/e1ba4dd0e43bc38357643aed90a8430de6ef6a14"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "9225cbe876a0b8e2432ca9d1e2ae654c3a36631a",
+      "subject": "Merge pull request #221 from Berupor/fix/ii-link-usb-adb-restart",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9225cbe876a0b8e2432ca9d1e2ae654c3a36631a"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "subject": "Merge pull request #222 from Berupor/fix/media-tile-text",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/117c2cca1db143bfbccdaf6ec2e98c3ffb316761"
     }
   ],
   "upstreams": [
     {
-      "accepted": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "candidate": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "previous": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
+      "accepted": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "candidate": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "previous": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
       "repo": "P3DROVFX/ii-p3drovfx"
     },
     {
@@ -2001,7 +1991,5 @@
       "repo": "end-4/rounded-polygon-qmljs"
     }
   ],
-  "warnings": [
-    "Upstream changed the source of Ryoku adapter qml/services/Notifications.qml: services/Notifications.qml (Ryoku's shell keeps the one notification server; upstream's arrival handling runs on Ryoku's tracked notifications, and do-not-disturb is Ryoku's.)"
-  ]
+  "warnings": []
 }

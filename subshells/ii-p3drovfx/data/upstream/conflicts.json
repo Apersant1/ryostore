@@ -774,6 +774,11 @@
       "path": "services/WorkspaceHomes.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/WorkspaceHomes.qml"
+    },
+    {
+      "path": "services/KdeConnectService.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/services/KdeConnectService.qml"
     }
   ],
   "schema": 1

@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [fc176245bf67 → 0ec24cd08c8c](https://github.com/P3DROVFX/ii-p3drovfx/compare/fc176245bf67ef5cccdd0db9c01247c1c8f875a3...0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [0ec24cd08c8c → 117c2cca1db1](https://github.com/P3DROVFX/ii-p3drovfx/compare/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18...117c2cca1db143bfbccdaf6ec2e98c3ffb316761)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -69,22 +69,13 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 - [ ] qml/modules/common/Appearance.qml (modules/common/Appearance.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/DevToolsRegistry.qml (modules/common/DevToolsRegistry.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/PanelSchedule.qml (modules/common/PanelSchedule.qml): not allowed by the store&#x27;s checks: repeating 8 ms Timer whose running (!root.hold &amp;&amp; root.canGrant) is not bound to visibility or activity; gate it on visibility or activity, or list {&quot;item&quot;: &quot;subshells/ii-p3drovfx&quot;, &quot;check&quot;: &quot;timer&quot;, &quot;file&quot;: &quot;qml/modules/common/PanelSchedule.qml&quot;, &quot;key&quot;: &quot;Timer@​3&quot;} with a reason in tools/behaviour-allowlist.json (Timer Timer@​3)
-- All 155 conflicts are retained in `data/upstream/report.json`.
+- All 156 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
 `build.py --check` fails until these are gone.
 
 - [ ] subshells/ii-p3drovfx/data/scripts/ai/settings_source_index.json: source files changed; regenerate with python3 data/scripts/ai/ai_settings_index.py compile
-
-### Warnings
-
-- Upstream changed the source of Ryoku adapter qml/services/Notifications.qml: services/Notifications.qml (Ryoku&#x27;s shell keeps the one notification server; upstream&#x27;s arrival handling runs on Ryoku&#x27;s tracked notifications, and do-not-disturb is Ryoku&#x27;s.)
-
-### Adopted upstream files
-
-- qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml
-- qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml
 
 ### Review and acceptance
 
@@ -116,29 +107,19 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| modules/common/Config.qml | qml/modules/common/Config.qml | shared | merged; local changes preserved |
-| modules/common/LocalPreferences.qml | qml/modules/common/LocalPreferences.qml | shared | merged; local changes preserved |
-| modules/common/functions/devtools.js | qml/modules/common/functions/devtools.js | shared | merged; local changes preserved |
-| modules/common/startup/DeferredServices.qml | qml/modules/common/startup/DeferredServices.qml | services | merged; local changes preserved |
-| modules/ii/bar/widgets/dockToPanel/DockToPanel.qml | qml/modules/ii/bar/widgets/dockToPanel/DockToPanel.qml | bar, dock | merged; local changes preserved |
-| modules/ii/bar/widgets/tray/SysTrayItem.qml | qml/modules/ii/bar/widgets/tray/SysTrayItem.qml | bar | merged; local changes preserved |
-| modules/ii/overview/AppGridWidget.qml | qml/modules/ii/overview/AppGridWidget.qml | shared | merged; local changes preserved |
-| modules/ii/sidebarPolicies/phone/Phone.qml | qml/modules/ii/sidebarPolicies/phone/Phone.qml | bar | merged; local changes preserved |
-| modules/ii/sidebarPolicies/phone/PhoneFooter.qml | qml/modules/ii/sidebarPolicies/phone/PhoneFooter.qml | bar | merged; local changes preserved |
-| modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml | qml/modules/ii/sidebarPolicies/phone/PhoneScrcpyPage.qml | bar | merged; local changes preserved |
-| modules/settings/configs/WorkspacesConfig.qml | qml/modules/settings/configs/WorkspacesConfig.qml | settings | merged; local changes preserved |
-| modules/settings/configs/hyprland/HyprAppPickerPage.qml | qml/modules/settings/configs/hyprland/HyprAppPickerPage.qml | settings | merged; local changes preserved |
-| modules/settings/configs/widgets/WorkspaceHomeConfig.qml | qml/modules/settings/configs/widgets/WorkspaceHomeConfig.qml | settings | adopted |
-| modules/settings/configs/workspaces/WorkspacesHomesPane.qml | qml/modules/settings/configs/workspaces/WorkspacesHomesPane.qml | settings | adopted |
-| modules/settings/configs/workspaces/qmldir | outside port | settings | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
-| scripts/presets_helper.py | data/scripts/presets_helper.py | shared | merged; local changes preserved |
-| scripts/tests/test_devtools.js | outside port | shared | excluded: Upstream&#x27;s test suite for its own development; Ryoku&#x27;s lab proves the port. |
-| scripts/tests/test_presets_helper.py | outside port | shared | excluded: Upstream&#x27;s test suite for its own development; Ryoku&#x27;s lab proves the port. |
-| services/HyprlandBinds.qml | qml/services/HyprlandBinds.qml | services | merged; local changes preserved |
-| services/Notifications.qml | qml/services/Notifications.qml | services | Ryoku adapter |
-| services/WorkspaceHomes.qml | qml/services/WorkspaceHomes.qml | services | shortcut review |
-| translations/en_US.json | qml/translations/en_US.json | shared | merged; local changes preserved |
-| translations/pt_BR.json | qml/translations/pt_BR.json | shared | merged; local changes preserved |
+| modules/common/media/AndroidMediaArtwork.qml | qml/modules/common/media/AndroidMediaArtwork.qml | shared | merged; local changes preserved |
+| modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml | qml/modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml | shared | merged; local changes preserved |
+| modules/common/widgets/NotificationAppIcon.qml | qml/modules/common/widgets/NotificationAppIcon.qml | shared | merged; local changes preserved |
+| modules/common/widgets/PopupToolTip.qml | qml/modules/common/widgets/PopupToolTip.qml | shared | merged; local changes preserved |
+| modules/common/widgets/RippleButton.qml | qml/modules/common/widgets/RippleButton.qml | shared | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | bar | merged; local changes preserved |
+| modules/ii/bar/widgets/resources/Resource.qml | qml/modules/ii/bar/widgets/resources/Resource.qml | bar | merged; local changes preserved |
+| modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml | qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml | shared | conflict |
+| services/IiLinkUsbService.qml | qml/services/IiLinkUsbService.qml | services | shortcut review |
+| services/KdeConnectService.qml | qml/services/KdeConnectService.qml | services | shortcut review |
+| services/LauncherSearch.qml | qml/services/LauncherSearch.qml | launcher, services | shortcut review |
+| services/Weather.qml | qml/services/Weather.qml | services | merged; local changes preserved |
 | apps/calculator.qml | qml/apps/calculator.qml | shared | conflict |
 | apps/calendar/TimetableGrid.qml | qml/apps/calendar/TimetableGrid.qml | shared | conflict |
 | apps/camera.qml | qml/apps/camera.qml | shared | conflict |
@@ -153,14 +134,16 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 | apps/weather.qml | qml/apps/weather.qml | shared | conflict |
 | modules/ii/cheatsheet/CheatsheetController.qml | qml/modules/ii/cheatsheet/CheatsheetController.qml | shared | conflict |
 | modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | qml/modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | shared | conflict |
-| services/IiLinkUsbService.qml | qml/services/IiLinkUsbService.qml | services | conflict |
 | services/SpaceSessions.qml | qml/services/SpaceSessions.qml | services | conflict |
+| services/WorkspaceHomes.qml | qml/services/WorkspaceHomes.qml | services | conflict |
 | services/maintenance/QuickshellRebuild.qml | qml/services/maintenance/QuickshellRebuild.qml | services | conflict |
 
 ### Changed shortcut definitions
 
-- modules/common/functions/devtools.js: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/WorkspaceHomes.qml: 2 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/IiLinkUsbService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/KdeConnectService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/LauncherSearch.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
@@ -169,25 +152,37 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 - apps/vitals.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/weather.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - modules/ii/cheatsheet/CheatsheetController.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
-- services/IiLinkUsbService.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - services/SpaceSessions.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
+- services/WorkspaceHomes.qml: 2 added/changed, 0 removed/changed definitions, listed in the report.
 - services/maintenance/QuickshellRebuild.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [fbe655504dab](https://github.com/P3DROVFX/ii-p3drovfx/commit/fbe655504dab132af1b233b08a32c6b2231eb588) — Scrimas: feat(hyprland): home workspaces engine
-- [b387b42f4322](https://github.com/P3DROVFX/ii-p3drovfx/commit/b387b42f4322513224943a2054475e768117b3e9) — Scrimas: feat(workspaces): home workspaces config and service
-- [0250612fbf1c](https://github.com/P3DROVFX/ii-p3drovfx/commit/0250612fbf1c135a3650e7dde4590f4d2a573eee) — Scrimas: feat(workspaces): end the home workspaces&#x27; quiet login on shell launches
-- [85291270a02e](https://github.com/P3DROVFX/ii-p3drovfx/commit/85291270a02eaa92a6361caf09705a6259e7161e) — Scrimas: feat(workspaces): home workspaces in Settings -&gt; Workspaces
-- [45c9a747107a](https://github.com/P3DROVFX/ii-p3drovfx/commit/45c9a747107ab57cb423df9c17168da8d67513f9) — Scrimas: feat(workspaces): Ctrl+Shift+Super+P opens the focused app&#x27;s home
-- [bcb48a8840cb](https://github.com/P3DROVFX/ii-p3drovfx/commit/bcb48a8840cb94e8a51091c5fe1610f97eddc71d) — Scrimas: feat(workspaces): a home app opened from an empty workspace stays there
-- [3d81ace6b8ba](https://github.com/P3DROVFX/ii-p3drovfx/commit/3d81ace6b8ba2410027c36106ab456ea52d42421) — Scrimas: fix(hyprland): silent window moves use follow = false
-- [b9ef4e8600ca](https://github.com/P3DROVFX/ii-p3drovfx/commit/b9ef4e8600ca9c05913d5bcec99b29a12411ad0d) — Scrimas: feat(workspaces): a notification click ends the home workspaces&#x27; quiet login
-- [34fda08179a6](https://github.com/P3DROVFX/ii-p3drovfx/commit/34fda08179a658819bf058ea1317918f828404fd) — Berupor: fix(phone): footer pills fall back to the icon when the label does not fit
-- [1a2d869e008a](https://github.com/P3DROVFX/ii-p3drovfx/commit/1a2d869e008a69310a3bffcdfe8bb31f418adb2d) — Berupor: fix(phone): inset subpages like the main page, wrap scrcpy quick actions
-- [0ec24cd08c8c](https://github.com/P3DROVFX/ii-p3drovfx/commit/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18) — Pedro Lucas: Merge pull request #212 from Berupor/fix/phone-sidebar-layout
+- [2b973ee67891](https://github.com/P3DROVFX/ii-p3drovfx/commit/2b973ee678914448880b6d50314127a58bf1c647) — Berupor: fix(ripple-button): fade before the click, which may destroy the button
+- [15537157acd0](https://github.com/P3DROVFX/ii-p3drovfx/commit/15537157acd08287630c419e6139cf3953d75ac4) — Berupor: fix(phone): follow the active device for the adb target and name
+- [d9c99732d4ee](https://github.com/P3DROVFX/ii-p3drovfx/commit/d9c99732d4eed5a1c0cde6fad525710c7d42e6ae) — Berupor: fix(phone): drop the adb probe run that was killed
+- [dfd9d747cbab](https://github.com/P3DROVFX/ii-p3drovfx/commit/dfd9d747cbab4553d64a994a71e119ba3be80686) — Berupor: fix(search): accept every currency answer
+- [cd560a21db33](https://github.com/P3DROVFX/ii-p3drovfx/commit/cd560a21db3312ff66f93ef97a117d49fa697b82) — Berupor: fix(bar): room for 100% in the resources percentage
+- [ff1789df244d](https://github.com/P3DROVFX/ii-p3drovfx/commit/ff1789df244d37b6b40ef14b3187c086c54bc2ed) — Berupor: fix(phone): drop superseded adb probe runs by generation, USB first
+- [6b64bda9db27](https://github.com/P3DROVFX/ii-p3drovfx/commit/6b64bda9db27b25cc028f1199d58260f0c6b3217) — Berupor: fix(search): keep negative currency answers
+- [6223f6f4a452](https://github.com/P3DROVFX/ii-p3drovfx/commit/6223f6f4a4522982765ce9761da700874166e82e) — Berupor: fix(notifications): load phone app icons once the file arrives
+- [4296a62ebc0b](https://github.com/P3DROVFX/ii-p3drovfx/commit/4296a62ebc0bdfb4d7f1a88e4f633485971ebbef) — Berupor: fix(ripple-button): fade before the long-press action too
+- [92899069ca11](https://github.com/P3DROVFX/ii-p3drovfx/commit/92899069ca11f5f30061980a9c1125ba3963dc32) — Berupor: fix(ii-link): restore the usb reverse after the adb server restarts
+- [d374e88f7039](https://github.com/P3DROVFX/ii-p3drovfx/commit/d374e88f7039cf3b096bf7dfc423a70dce0d604d) — Berupor: fix(quick-toggles): readable media tile text on light covers
+- [5904a43f0870](https://github.com/P3DROVFX/ii-p3drovfx/commit/5904a43f087093c67e7a69fcbb29a11405bdbb6d) — P3DROVFX: fix(dynamic-island): use literal paths for resting slot files on stock Quickshell
+- [3a7a5d8eb117](https://github.com/P3DROVFX/ii-p3drovfx/commit/3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd) — P3DROVFX: fix(weather): lazily instantiate PositionSource only when GPS is enabled
+- [b8b70ae2c980](https://github.com/P3DROVFX/ii-p3drovfx/commit/b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8) — P3DROVFX: fix(kdeconnect): ignore ADB settings provider errors when reading device name
+- [f57451da7062](https://github.com/P3DROVFX/ii-p3drovfx/commit/f57451da706238e64dff3d26b7854f88f9f64602) — P3DROVFX: fix(tooltip): own PopupToolTip content inside PopupWindow to prevent cross-window crash
+- [428cc90f2163](https://github.com/P3DROVFX/ii-p3drovfx/commit/428cc90f21630500a02758b06efcb36f77b52d80) — P3DROVFX: fix(bar): respect dashboardButton icon visibility toggles in default horizontal/vertical buttons
+- [4c4ac103e52e](https://github.com/P3DROVFX/ii-p3drovfx/commit/4c4ac103e52ec7f97e8df6f8207b525907768047) — Pedro Lucas: Merge pull request #213 from Berupor/fix/phone-adb-active-device
+- [9f9a1421c955](https://github.com/P3DROVFX/ii-p3drovfx/commit/9f9a1421c955fca280b2a51b3916e6a8ba4faadc) — Pedro Lucas: Merge pull request #215 from Berupor/fix/ripple-destroyed-button
+- [5d1f0ba03bc4](https://github.com/P3DROVFX/ii-p3drovfx/commit/5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd) — Pedro Lucas: Merge pull request #217 from Berupor/fix/search-currency-answers
+- [2d0cdb32a139](https://github.com/P3DROVFX/ii-p3drovfx/commit/2d0cdb32a139ea3f6d94110793e5e877315dfce3) — Pedro Lucas: Merge pull request #218 from Berupor/fix/bar-resources-100
+- [e1ba4dd0e43b](https://github.com/P3DROVFX/ii-p3drovfx/commit/e1ba4dd0e43bc38357643aed90a8430de6ef6a14) — Pedro Lucas: Merge pull request #220 from Berupor/fix/phone-notif-app-icon
+- [9225cbe876a0](https://github.com/P3DROVFX/ii-p3drovfx/commit/9225cbe876a0b8e2432ca9d1e2ae654c3a36631a) — Pedro Lucas: Merge pull request #221 from Berupor/fix/ii-link-usb-adb-restart
+- [117c2cca1db1](https://github.com/P3DROVFX/ii-p3drovfx/commit/117c2cca1db143bfbccdaf6ec2e98c3ffb316761) — Pedro Lucas: Merge pull request #222 from Berupor/fix/media-tile-text
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

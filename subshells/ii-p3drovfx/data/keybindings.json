@@ -12137,19 +12137,6 @@
       "inventory": [
         {
           "chord": "",
-          "definition": "+ slotKey.charAt(0).toUpperCase() + slotKey.slice(1) + \"Slot.qml\"), {face: face})",
-          "id": "a4d5de489f607f92",
-          "line": 255,
-          "source": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml"
-        }
-      ],
-      "path": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "sha256": "fdb42af9f4f736f86b0bd04015d784e122962eebaf38cbde5b1b8342d689c5c8"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
           "definition": "+ ` && notify-send -a Overview -i '${q(path)}' '${q(Translation.tr(\"Screenshot saved\"))}' '${q(root.appName)}'`]);",
           "id": "e8ffb46a2fcd7fd1",
           "line": 272,
@@ -12437,6 +12424,11 @@
       ],
       "path": "modules/common/functions/devtools.js",
       "sha256": "cd3abbc8e71b056d3614f370e2b6a2ff6dd8ef9efc7bd4941522adce7e522e92"
+    },
+    {
+      "inventory": [],
+      "path": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "sha256": "de37be322581be6e89efa6d8220dc33a5848ed44a57ba2aafd603b4932b253d2"
     }
   ]
 }

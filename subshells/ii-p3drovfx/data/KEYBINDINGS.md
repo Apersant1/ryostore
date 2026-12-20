@@ -1730,10 +1730,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L126 `Shortcut {`; keys: dynamic (afebbb2f69bccb59)
 - L128 `sequence: &quot;Escape&quot;`; keys: ESCAPE (8f01ca43536a4a13)
 
-### modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml
-
-- L255 `+ slotKey.charAt(0).toUpperCase() + slotKey.slice(1) + &quot;Slot.qml&quot;), {face: face})`; keys: dynamic (a4d5de489f607f92)
-
 ### modules/ii/overview/OverviewWindow.qml
 
 - L272 `+ &#x27; &amp;&amp; notify-send -a Overview -i &#x27;${q(path)}&#x27; &#x27;${q(Translation.tr(&quot;Screenshot saved&quot;))}&#x27; &#x27;${q(root.appName)}&#x27;&#x27;]);`; keys: dynamic (e8ffb46a2fcd7fd1)
@@ -1794,3 +1790,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L19951 `out.push(&#x27;${indent}hl.bind(&quot;${hkbEscapeLuaString(combo)}&quot;, ${actionRes.expr}${optsStr})&#x27;);`; keys: ${HKBESCAPELUASTRING(COMBO)} (bd5fbf1a7db4e3ea)
 - L19954 `out.push(&#x27;${indent}-- hl.bind(&quot;${hkbEscapeLuaString(combo)}&quot;, &quot;${hkbEscapeLuaString(e.dispatcher)}&quot;${dispArg}${optsStr})&#x27;);`; keys: ${HKBESCAPELUASTRING(COMBO)} (00a4041371a3fb07)
 - L20083 `error: &quot;No valid keybinds found. Use Lua hl.bind(...), hyprland.conf (bind = ...), or Super+Key: dispatcher [arg].&quot;`; keys: NO VALID KEYBINDS FOUND. USE LUA HL.BIND(...), HYPRLAND.CONF (BIND = ...), OR SUPER+KEY: DISPATCHER [ARG]. (1cd8f5a8848aee3c)
+
+### modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml
+
