@@ -19,8 +19,8 @@ QtObject {
 
     // Workarea edge emphasis (border and shadow where shell chrome meets workarea).
     readonly property int workareaBorderWidth: 1
-    readonly property real workareaBorderDarkOpacity: 0.14
-    readonly property real workareaBorderLightOpacity: 0.14
+    readonly property color workareaBorderColorDark: "#333333"
+    readonly property color workareaBorderColorLight: "#dddddd"
     readonly property color workareaShadowColorDark: "#000000"
     readonly property color workareaShadowColorLight: "#000000"
     readonly property real workareaShadowDarkOpacity: 0.42
@@ -46,6 +46,10 @@ QtObject {
     readonly property int floatingTooltipBorderWidth: 1
     readonly property real floatingTooltipBorderDarkOpacity: 0.14
     readonly property real floatingTooltipBorderLightOpacity: 0.12
+
+    // Shared dropdown indicator policy tokens.
+    readonly property string dropdownArrowIcon: "\uf47e"
+    readonly property int dropdownArrowSizeDelta: 4
 
     // Fallback gap before generated theme overrides.
     readonly property int defaultGap: 4
@@ -323,7 +327,10 @@ QtObject {
     readonly property real agentPanelMinWidth: 540
     readonly property real agentPanelMinHeight: 380
     // Window titlebar traffic-light button colors (Kitty Gruvbox palette).
-    readonly property color windowCloseColor: "#fb4934"
-    readonly property color windowMinimizeColor: "#fabd2f"
-    readonly property color windowMaximizeColor: "#b8bb26"
+    readonly property color windowCloseColorDark: "#fb4934"
+    readonly property color windowMinimizeColorDark: "#fabd2f"
+    readonly property color windowMaximizeColorDark: "#b8bb26"
+    readonly property color windowCloseColorLight: "#9d0006"
+    readonly property color windowMinimizeColorLight: "#b57614"
+    readonly property color windowMaximizeColorLight: "#79740e"
 }

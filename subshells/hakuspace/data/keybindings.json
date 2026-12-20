@@ -3830,48 +3830,6 @@
         {
           "chord": "",
           "definition": "Shortcut {",
-          "id": "dd261e852571a6f0",
-          "line": 113,
-          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
-        },
-        {
-          "chord": "CTRL+LEFT",
-          "chords": [
-            "CTRL+LEFT",
-            "ALT+LEFT"
-          ],
-          "definition": "sequences: [\"Ctrl+Left\", \"Alt+Left\"]",
-          "id": "fb3323a339c72c42",
-          "line": 114,
-          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
-        },
-        {
-          "chord": "",
-          "definition": "Shortcut {",
-          "id": "f4f4dad475fc2c92",
-          "line": 122,
-          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
-        },
-        {
-          "chord": "CTRL+RIGHT",
-          "chords": [
-            "CTRL+RIGHT",
-            "ALT+RIGHT"
-          ],
-          "definition": "sequences: [\"Ctrl+Right\", \"Alt+Right\"]",
-          "id": "d1696a37adecd892",
-          "line": 123,
-          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
-        }
-      ],
-      "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "sha256": "1ef6312958b59a8d8dc7ebf49506975cb5c8b8907fac95b0a88d2eda2989d9bb"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
           "id": "f09d6ff1e7fc748c",
           "line": 1348,
           "source": "src/home/.config/quickshell/hakuspace/components/NavigationPanel.qml"
@@ -3906,6 +3864,36 @@
       ],
       "path": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
       "sha256": "d35096ac8731197c046a86feb8ad85587341a61c8917a2dda49b2da90d3d568c"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "3b433c6a2fe80108",
+          "line": 49,
+          "name": "window-navigator-next",
+          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+        },
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "1661cd54a14c5aa2",
+          "line": 54,
+          "name": "window-navigator-previous",
+          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+        },
+        {
+          "chord": "",
+          "definition": "GlobalShortcut {",
+          "id": "2880a19f75170803",
+          "line": 59,
+          "name": "window-navigator-commit",
+          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+        }
+      ],
+      "path": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
+      "sha256": "e7e8a98eec2647309ca9acd3b51ea8ae10f8631810620bbaa1ce092c266998f7"
     },
     {
       "inventory": [
@@ -4151,315 +4139,327 @@
           "chord": "SUPER+F",
           "definition": "hl.bind(mainMod .. \" + F\", hl.dsp.window.fullscreen({ mode = \"maximized\", action = \"toggle\" }))",
           "id": "f543095ada9f61e8",
-          "line": 100,
+          "line": 102,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+F",
           "definition": "hl.bind(mainMod .. \" + SHIFT + F\", hl.dsp.window.fullscreen({ mode = \"fullscreen\", action = \"toggle\" }))",
           "id": "3d1b27541626b5e1",
-          "line": 101,
+          "line": 103,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+D",
           "definition": "hl.bind(mainMod .. \" + D\", hl.dsp.layout(\"colresize +0.1\"))",
           "id": "40eef5e85669a79d",
-          "line": 104,
+          "line": 106,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+D",
           "definition": "hl.bind(mainMod .. \" + SHIFT + D\", hl.dsp.layout(\"colresize -0.1\"))",
           "id": "c5f9797d6214cec9",
-          "line": 105,
+          "line": 107,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+A",
           "definition": "hl.bind(mainMod .. \" + SHIFT + A\", hl.dsp.layout(\"swapcol l\"))",
           "id": "8ae5765ace5bf696",
-          "line": 107,
+          "line": 109,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+LEFT",
           "definition": "hl.bind(mainMod .. \" + SHIFT + left\", hl.dsp.layout(\"swapcol l\"))",
           "id": "9a06fa4c20b39777",
-          "line": 108,
+          "line": 110,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+S",
           "definition": "hl.bind(mainMod .. \" + SHIFT + S\", hl.dsp.layout(\"swapcol r\"))",
           "id": "f23b64ed7bbc7991",
-          "line": 109,
+          "line": 111,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+RIGHT",
           "definition": "hl.bind(mainMod .. \" + SHIFT + right\", hl.dsp.layout(\"swapcol r\"))",
           "id": "c2eb99a66b7c0c97",
-          "line": 110,
+          "line": 112,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+Z",
           "definition": "hl.bind(mainMod .. \" + SHIFT + Z\", hl.dsp.layout(\"consume\"))",
           "id": "4c8246dd434a4fc2",
-          "line": 111,
+          "line": 113,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+LEFT",
           "definition": "hl.bind(mainMod .. \" + left\",  hl.dsp.focus({ direction = \"left\" }))",
           "id": "26ab518f1e145681",
-          "line": 114,
+          "line": 116,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+RIGHT",
           "definition": "hl.bind(mainMod .. \" + right\", hl.dsp.focus({ direction = \"right\" }))",
           "id": "4b1a7c68764469a7",
-          "line": 115,
+          "line": 117,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+UP",
           "definition": "hl.bind(mainMod .. \" + up\",    hl.dsp.focus({ direction = \"up\" }))",
           "id": "2fc618942c25901c",
-          "line": 116,
+          "line": 118,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+DOWN",
           "definition": "hl.bind(mainMod .. \" + down\",  hl.dsp.focus({ direction = \"down\" }))",
           "id": "66b119004d0128f6",
-          "line": 117,
+          "line": 119,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+A",
           "definition": "hl.bind(mainMod .. \" + A\",     hl.dsp.focus({ direction = \"left\" }))",
           "id": "ac5c47b5d78f5f33",
-          "line": 119,
+          "line": 121,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+S",
           "definition": "hl.bind(mainMod .. \" + S\",     hl.dsp.focus({ direction = \"right\" }))",
           "id": "07d63466bba551cc",
-          "line": 120,
+          "line": 122,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER",
           "definition": "hl.bind(mainMod .. \" + \" .. key,             hl.dsp.focus({ workspace = i}))",
           "id": "bad0ea48464dbc19",
-          "line": 126,
+          "line": 128,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT",
           "definition": "hl.bind(mainMod .. \" + SHIFT + \" .. key,     hl.dsp.window.move({ workspace = i }))",
           "id": "f9699102e8e3ea47",
-          "line": 127,
+          "line": 129,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+X",
           "definition": "hl.bind(mainMod .. \" + X\",             hl.dsp.workspace.toggle_special(\"magic\"))",
           "id": "a05d389e73f10397",
-          "line": 131,
+          "line": 133,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+GRAVE",
           "definition": "hl.bind(mainMod .. \" + SHIFT + GRAVE\", hl.dsp.window.move({ workspace = \"special:magic\" }))",
           "id": "822f346971faaebb",
-          "line": 132,
+          "line": 134,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MOUSE_DOWN",
           "definition": "hl.bind(mainMod .. \" + mouse_down\", hl.dsp.focus({ workspace = \"r+1\" }))",
           "id": "343228906246eae1",
-          "line": 135,
+          "line": 137,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MOUSE_UP",
           "definition": "hl.bind(mainMod .. \" + mouse_up\",   hl.dsp.focus({ workspace = \"r-1\" }))",
           "id": "b91456c2a5b0f024",
-          "line": 136,
+          "line": 138,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MOUSE:272",
           "definition": "hl.bind(mainMod .. \" + mouse:272\", hl.dsp.window.drag(),   { mouse = true })",
           "id": "a74d4875f5cf1498",
-          "line": 139,
+          "line": 141,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MOUSE:273",
           "definition": "hl.bind(mainMod .. \" + mouse:273\", hl.dsp.window.resize(), { mouse = true })",
           "id": "a03ac5abb02a984c",
-          "line": 140,
+          "line": 142,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIORAISEVOLUME",
           "definition": "hl.bind(\"XF86AudioRaiseVolume\", hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-up\"),       { locked = true, repeating = true })",
           "id": "384302ef11bb5f2f",
-          "line": 143,
+          "line": 145,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOLOWERVOLUME",
           "definition": "hl.bind(\"XF86AudioLowerVolume\", hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-down\"),     { locked = true, repeating = true })",
           "id": "0e3b8928bdcaa38e",
-          "line": 144,
+          "line": 146,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOMUTE",
           "definition": "hl.bind(\"XF86AudioMute\",        hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh volume-mute\"),     { locked = true, repeating = true })",
           "id": "49bbcb0db420debb",
-          "line": 145,
+          "line": 147,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOMICMUTE",
           "definition": "hl.bind(\"XF86AudioMicMute\",     hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh mic-mute\"),        { locked = true, repeating = true })",
           "id": "a6a34945161e2694",
-          "line": 146,
+          "line": 148,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86MONBRIGHTNESSUP",
           "definition": "hl.bind(\"XF86MonBrightnessUp\",  hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh brightness-up\"),   { locked = true, repeating = true })",
           "id": "4d9cdff7201c885c",
-          "line": 147,
+          "line": 149,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86MONBRIGHTNESSDOWN",
           "definition": "hl.bind(\"XF86MonBrightnessDown\",hl.dsp.exec_cmd(\"$HOME/.local/bin/level_control.sh brightness-down\"), { locked = true, repeating = true })",
           "id": "f268118a9aa1bde9",
-          "line": 148,
+          "line": 150,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIONEXT",
           "definition": "hl.bind(\"XF86AudioNext\",  hl.dsp.exec_cmd(\"playerctl next\"),       { locked = true })",
           "id": "9a3e1741cf68bf27",
-          "line": 151,
+          "line": 153,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOPAUSE",
           "definition": "hl.bind(\"XF86AudioPause\", hl.dsp.exec_cmd(\"playerctl play-pause\"), { locked = true })",
           "id": "dad782a29e3951bf",
-          "line": 152,
+          "line": 154,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOPLAY",
           "definition": "hl.bind(\"XF86AudioPlay\",  hl.dsp.exec_cmd(\"playerctl play-pause\"), { locked = true })",
           "id": "114b970ed5fc2ba3",
-          "line": 153,
+          "line": 155,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "XF86AUDIOPREV",
           "definition": "hl.bind(\"XF86AudioPrev\",  hl.dsp.exec_cmd(\"playerctl previous\"),   { locked = true })",
           "id": "8e8b810e90e87758",
-          "line": 154,
+          "line": 156,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+F1",
           "definition": "hl.bind(mainMod .. \" + F1\", function ()",
           "id": "345e80706a2131b8",
-          "line": 158,
+          "line": 160,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+L",
           "definition": "hl.bind(mainMod .. \" + L\", function ()",
           "id": "9ec65258814c06fc",
-          "line": 177,
+          "line": 179,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+U",
           "definition": "hl.bind(mainMod .. \" + U\", zoom)",
           "id": "1698785701072407",
-          "line": 228,
+          "line": 230,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+EQUAL",
           "definition": "hl.bind(mainMod .. \" + equal\", function() zoom(0.5) end)",
           "id": "8ae706bf9f8421e6",
-          "line": 229,
+          "line": 231,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MINUS",
           "definition": "hl.bind(mainMod .. \" + minus\", function() zoom(-0.5) end)",
           "id": "61031d96f728f776",
-          "line": 230,
+          "line": 232,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+MOUSE:274",
           "definition": "hl.bind(mainMod .. \" + mouse:274\", function() zoom(-0.5) end)",
           "id": "998d2ef17a8e73bc",
-          "line": 231,
+          "line": 233,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         },
         {
           "chord": "SUPER+SHIFT+MOUSE:274",
           "definition": "hl.bind(mainMod .. \" + SHIFT + mouse:274\", function() zoom(0.5) end)",
           "id": "96fe9144e9db5ca4",
-          "line": 232,
+          "line": 234,
           "source": "src/home/.config/hypr/config/keybinding.lua"
         }
       ],
       "path": "src/home/.config/hypr/config/keybinding.lua",
-      "sha256": "5a0c7bb356662afd58bc7f55ca2189f5f8a52732e6d7b1a407a72dbc814d6cff"
+      "sha256": "f88eae823115986f9aabaa12051a950c1f6b2df080fe06505af9a46d3274b052"
     },
     {
       "inventory": [
         {
           "chord": "",
-          "definition": "GlobalShortcut {",
-          "id": "3b433c6a2fe80108",
-          "line": 49,
-          "name": "window-navigator-next",
-          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+          "definition": "Shortcut {",
+          "id": "dd261e852571a6f0",
+          "line": 113,
+          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
+        },
+        {
+          "chord": "CTRL+LEFT",
+          "chords": [
+            "CTRL+LEFT",
+            "ALT+LEFT"
+          ],
+          "definition": "sequences: [\"Ctrl+Left\", \"Alt+Left\"]",
+          "id": "fb3323a339c72c42",
+          "line": 114,
+          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         },
         {
           "chord": "",
-          "definition": "GlobalShortcut {",
-          "id": "1661cd54a14c5aa2",
-          "line": 54,
-          "name": "window-navigator-previous",
-          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+          "definition": "Shortcut {",
+          "id": "f4f4dad475fc2c92",
+          "line": 122,
+          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         },
         {
-          "chord": "",
-          "definition": "GlobalShortcut {",
-          "id": "2880a19f75170803",
-          "line": 59,
-          "name": "window-navigator-commit",
-          "source": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml"
+          "chord": "CTRL+RIGHT",
+          "chords": [
+            "CTRL+RIGHT",
+            "ALT+RIGHT"
+          ],
+          "definition": "sequences: [\"Ctrl+Right\", \"Alt+Right\"]",
+          "id": "d1696a37adecd892",
+          "line": 123,
+          "source": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml"
         }
       ],
-      "path": "src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml",
-      "sha256": "e7e8a98eec2647309ca9acd3b51ea8ae10f8631810620bbaa1ce092c266998f7"
+      "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "sha256": "cf208ed1212b34f793bfa010af854e4061af875706675287d8f83d856aff1557"
     }
   ]
 }

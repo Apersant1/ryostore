@@ -1,6 +1,6 @@
 ## Upstream update: hakuspace
 
-- [hakuimaku/hakuspace](https://github.com/hakuimaku/hakuspace): [ac92aef823f1 → f8748eae4151](https://github.com/hakuimaku/hakuspace/compare/ac92aef823f1e54854f447a4b00846f973a2926d...f8748eae41511ca8aea246ffdeb59996e14ebf1c)
+- [hakuimaku/hakuspace](https://github.com/hakuimaku/hakuspace): [f8748eae4151 → ed1f5271d214](https://github.com/hakuimaku/hakuspace/compare/f8748eae41511ca8aea246ffdeb59996e14ebf1c...ed1f5271d21405351087d6c6fa3538f814a2daa7)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -21,16 +21,22 @@ Resolve each file by hand, then run `tools/upstream.py resolve hakuspace <file>`
 
 ### Warnings
 
-- Upstream changed the source of Ryoku adapter qml/hakuspace/services/DockApps.qml: src/home/.config/quickshell/hakuspace/services/DockApps.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
-- Upstream changed the source of Ryoku adapter qml/hakuspace/services/WindowNavigator.qml: src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
+- Upstream changed the source of Ryoku adapter qml/hakuspace/services/PowerProfile.qml: src/home/.config/quickshell/hakuspace/services/PowerProfile.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
+- Upstream changed the source of Ryoku adapter qml/hakuspace/services/ShellSettingsStore.qml: src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
+- Upstream changed the source of Ryoku adapter qml/hakuspace/services/Theme.qml: src/home/.config/quickshell/hakuspace/services/Theme.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
 - Upstream changed the source of Ryoku adapter qml/hakuspace/services/qmldir: src/home/.config/quickshell/hakuspace/services/qmldir (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)
 
 ### Adopted upstream files
 
-- qml/hakuspace/components/AppBarPreviewPanel.qml
-- qml/hakuspace/components/appbar/AppBarPreviewStrip.qml
-- qml/hakuspace/components/appbar/AppBarWindowCard.qml
-- qml/hakuspace/services/AppBarPreviewService.qml
+- qml/hakuspace/components/settings/BluetoothSettingsPage.qml
+- qml/hakuspace/components/settings/DisplaySettingsPage.qml
+- qml/hakuspace/components/settings/SettingsAccentControl.qml
+- qml/hakuspace/components/settings/SoundSettingsPage.qml
+- qml/hakuspace/components/settings/WifiSettingsPage.qml
+- qml/hakuspace/components/settings/WmSettingsPage.qml
+- qml/hakuspace/services/BluetoothService.qml
+- qml/hakuspace/services/NetworkService.qml
+- qml/hakuspace/services/SystemAppearanceStore.qml
 
 ### Review and acceptance
 
@@ -64,60 +70,82 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 | --- | --- | --- | --- |
 | README.md | outside port | shared | excluded: Upstream documentation and screenshots; README.md credits the project and links them. |
 | src/core/.hakuspace-core.json | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
-| src/core/classic/appbar_layer.py | outside port | bar | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/.hakuspace-settings-owner.json | outside port | settings | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/.hakuspace-settings.json | outside port | settings | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
 | src/core/classic/appbar_preview.py | outside port | bar | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
-| src/core/classic/wlr_toplevel.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/classic/theme_rofi.sh | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/hikai/bluetooth_ctl.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/hikai/hikai_settings_ctl.py | outside port | settings | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/hikai/network_ctl.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/lib/haku_state_migrate.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/shared/accent_palette.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/shared/appearance_ctl.sh | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/shared/appearance_settings.py | outside port | settings | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/shared/gen_style.sh | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
 | src/core/shared/hyprland_minimize.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/core/shared/hyprland_titlebar_style.py | outside port | bar | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
 | src/core/shared/hyprland_window_policy.py | outside port | shared | excluded: Headless backend scripts behind upstream&#x27;s QML. Ryoku&#x27;s daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts. |
+| src/home/.config/hypr/config/config.lua | outside port | shared | excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config. |
 | src/home/.config/hypr/config/keybinding.lua | outside port | shared | excluded: Compositor configuration and keymaps; Ryoku never installs an upstream keymap or compositor config. |
-| src/home/.config/quickshell/hakuspace/components/AppBarPreviewPanel.qml | qml/hakuspace/components/AppBarPreviewPanel.qml | bar | adopted |
+| src/home/.config/quickshell/hakuspace/components/AgentPanel.qml | qml/hakuspace/components/AgentPanel.qml | shared | merged; local changes preserved |
 | src/home/.config/quickshell/hakuspace/components/DockBar.qml | qml/hakuspace/components/DockBar.qml | bar, dock | merged; local changes preserved |
 | src/home/.config/quickshell/hakuspace/components/EphemeralSurfaces.qml | outside port | shared | excluded: Ryoku hosts each part from its own entry (qml/components/bar/hakuspace and qml/components/&lt;kind&gt;/&lt;id&gt;, with the floating utilities in qml/components/shared/Utilities.qml), so the upstream ShellRoot and its per-screen surface list are not loaded. |
+| src/home/.config/quickshell/hakuspace/components/SettingsPanel.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
 | src/home/.config/quickshell/hakuspace/components/Taskbar.qml | qml/hakuspace/components/Taskbar.qml | bar | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/WindowNavigatorOverlay.qml | qml/hakuspace/components/WindowNavigatorOverlay.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/agent/AgentSurface.qml | qml/hakuspace/components/agent/AgentSurface.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/agent/AgentTrigger.qml | qml/hakuspace/components/agent/AgentTrigger.qml | shared | merged; local changes preserved |
 | src/home/.config/quickshell/hakuspace/components/appbar/AppBarContent.qml | qml/hakuspace/components/appbar/AppBarContent.qml | bar | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/appbar/AppBarMenuContent.qml | qml/hakuspace/components/appbar/AppBarMenuContent.qml | bar | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/appbar/AppBarPreviewStrip.qml | qml/hakuspace/components/appbar/AppBarPreviewStrip.qml | bar | adopted |
-| src/home/.config/quickshell/hakuspace/components/appbar/AppBarWindowCard.qml | qml/hakuspace/components/appbar/AppBarWindowCard.qml | bar | adopted |
-| src/home/.config/quickshell/hakuspace/components/base/FlarePanelWindow.qml | qml/hakuspace/components/base/FlarePanelWindow.qml | shared | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/dock/DockItem.qml | qml/hakuspace/components/dock/DockItem.qml | dock | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuTrigger.qml | qml/hakuspace/components/hakumenu/HakuMenuTrigger.qml | shared | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/windownav/QuickSwitcher.qml | qml/hakuspace/components/windownav/QuickSwitcher.qml | shared | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/windownav/WindowNavigatorGeometry.js | qml/hakuspace/components/windownav/WindowNavigatorGeometry.js | shared | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/components/windownav/WindowPreview.qml | qml/hakuspace/components/windownav/WindowPreview.qml | shared | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/services/AppBarPreviewService.qml | qml/hakuspace/services/AppBarPreviewService.qml | bar, services | adopted |
-| src/home/.config/quickshell/hakuspace/services/DockAppModel.js | qml/hakuspace/services/DockAppModel.js | dock, services | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/services/DockApps.qml | qml/hakuspace/services/DockApps.qml | dock, services | Ryoku adapter |
-| src/home/.config/quickshell/hakuspace/services/UiState.qml | qml/hakuspace/services/UiState.qml | services | conflict |
-| src/home/.config/quickshell/hakuspace/services/WM/HyprlandBackend.qml | outside port | services | excluded: Compositor backends that talk to Hyprland, niri, Mango and ext-workspace directly. Ryoku&#x27;s Wm facade feeds the WM adapter on every compositor. |
-| src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml | qml/hakuspace/services/WindowNavigator.qml | services | Ryoku adapter |
-| src/home/.config/quickshell/hakuspace/services/WindowNavigatorModel.js | qml/hakuspace/services/WindowNavigatorModel.js | services | merged; local changes preserved |
-| src/home/.config/quickshell/hakuspace/services/qmldir | qml/hakuspace/services/qmldir | services | Ryoku adapter |
-| tests/test_hyprland_mode.py | outside port | shared | outside port |
-| src/home/.config/quickshell/hakuspace/services/HyprlandWindowActions.qml | qml/hakuspace/services/HyprlandWindowActions.qml | services | conflict |
-| src/home/.config/quickshell/hakuspace/services/WindowModeSettings.qml | qml/hakuspace/services/WindowModeSettings.qml | settings, services | conflict |
+| src/home/.config/quickshell/hakuspace/components/base/SafeZoneController.qml | qml/hakuspace/components/base/SafeZoneController.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/dashboard/DashboardFlareSurface.qml | qml/hakuspace/components/dashboard/DashboardFlareSurface.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/dock/DockFlareSurface.qml | qml/hakuspace/components/dock/DockFlareSurface.qml | dock | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/flare/FlareGeometry.js | qml/hakuspace/components/flare/FlareGeometry.js | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/flare/FlareSurface.qml | qml/hakuspace/components/flare/FlareSurface.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuAttachedFlare.qml | qml/hakuspace/components/hakumenu/HakuMenuAttachedFlare.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml | qml/hakuspace/components/hakumenu/HakuMenuRoot.qml | shared | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/settings/BluetoothSettingsPage.qml | qml/hakuspace/components/settings/BluetoothSettingsPage.qml | settings | adopted |
+| src/home/.config/quickshell/hakuspace/components/settings/DisplaySettingsPage.qml | qml/hakuspace/components/settings/DisplaySettingsPage.qml | settings | adopted |
+| src/home/.config/quickshell/hakuspace/components/settings/GeneralSettingsForm.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/IdleTimeline.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/PowerSessionSettingsPage.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsAccentControl.qml | qml/hakuspace/components/settings/SettingsAccentControl.qml | settings | adopted |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsActionButton.qml | qml/hakuspace/components/settings/SettingsActionButton.qml | settings | merged; local changes preserved |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsChoiceOptionContent.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsChoiceRow.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsDurationField.qml | outside port | settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+| src/home/.config/quickshell/hakuspace/components/settings/SettingsSidebar.qml | outside port | bar, settings | excluded: Upstream&#x27;s Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js&#x27;s shell preferences. |
+
+All 73 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
 - src/home/.config/hypr/config/keybinding.lua: 74 added/changed, 0 removed/changed definitions, listed in the report.
-- src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/home/.config/quickshell/hakuspace/ipc/UtilityIpc.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [716dc4a503c9](https://github.com/hakuimaku/hakuspace/commit/716dc4a503c95ceac2196400ac43b998e54d5c30) — hakuimaku: core(hyprland): keep titlebars on all floating windows and fix minimize button
-- [967c9cb6059d](https://github.com/hakuimaku/hakuspace/commit/967c9cb6059d44e9bf0dc9e8b6d210ae5ddfe4e6) — hakuimaku: classic(appbar): add window preview popover, hover-to-peek and nav
-- [33d1342424e1](https://github.com/hakuimaku/hakuspace/commit/33d1342424e16b4cf39e07b7d32cb50b40651a23) — hakuimaku: hikai(appbar): add floating window previews, hover-to-peek and nav
-- [a96d68624cab](https://github.com/hakuimaku/hakuspace/commit/a96d68624cab66bfd68f81f28adb0e7e0012e08a) — hakuimaku: hikai(windownav): add thumbnails to alt-tab and flush textures
-- [12c8a684966e](https://github.com/hakuimaku/hakuspace/commit/12c8a684966e6ece52ff0eb4715d5cdeb125a364) — hakuimaku: core(hyprland): add drag-to-edge snap and restore titlebar on refloat
-- [be8402f764d6](https://github.com/hakuimaku/hakuspace/commit/be8402f764d6cf573ae1084c04665f636f4931fe) — hakuimaku: hikai(hakumenu): suppress top-edge trigger during window drags
-- [8ea0825688d9](https://github.com/hakuimaku/hakuspace/commit/8ea0825688d91b82ee6ae4d225d34d3221290b3f) — hakuimaku: hikai(navigator): enlarge switcher grid and broaden alt release
-- [3e7db6be282d](https://github.com/hakuimaku/hakuspace/commit/3e7db6be282dbe98776b04d303614d189e985198) — hakuimaku: hyprland: add titlebar toggle keybind and alt-release watchdog
-- [d55abef8fb71](https://github.com/hakuimaku/hakuspace/commit/d55abef8fb711b181e8e10d59b257b4b3fcb7056) — hakuimaku: README: document hyprland floating mode features and keybinds
-- [84ee66c3c9f4](https://github.com/hakuimaku/hakuspace/commit/84ee66c3c9f42e81cd652d909789a3b18d50dfc9) — hakuimaku: core(hyprland): suspend and restore sibling fullscreen on focus
-- [c0effb522e53](https://github.com/hakuimaku/hakuspace/commit/c0effb522e53dad4a8f63b098c108a34bcd74cd2) — hakuimaku: hikai(windownav): preserve client fullscreen state on switch
-- [f8748eae4151](https://github.com/hakuimaku/hakuspace/commit/f8748eae41511ca8aea246ffdeb59996e14ebf1c) — hakuimaku: hikai(dock): keep autohide dock compact when maximized
+- [dd972a78f96d](https://github.com/hakuimaku/hakuspace/commit/dd972a78f96d07aaabb1ed7cd8d97e688d0aa968) — hakuimaku: core(hyprland): expand floating windows when Hyprbar is hidden
+- [64a6f71495d7](https://github.com/hakuimaku/hakuspace/commit/64a6f71495d7c52bd008a073d793f86454885a1a) — hakuimaku: core(appearance): add per-mode visual ecosystem toggle
+- [aa83b73347c1](https://github.com/hakuimaku/hakuspace/commit/aa83b73347c1868655903a1bffd3ff0adb75d821) — hakuimaku: hikai: make settings and agent layers persistent across overlays
+- [2ce018d63a8f](https://github.com/hakuimaku/hakuspace/commit/2ce018d63a8fdd135aa8a8b1c7945ee4459b5a20) — hakuimaku: hikai(settings): add wifi, bluetooth, sound, display and accent controls
+- [f2ed2ab6c465](https://github.com/hakuimaku/hakuspace/commit/f2ed2ab6c465f09a6ed478e8f738f19b3e66eba0) — hakuimaku: test(settings): update expected preference schema value in schema backend test
+- [cffa9441f5e6](https://github.com/hakuimaku/hakuspace/commit/cffa9441f5e67d6cd031a5c8911e50356d6ff9d9) — hakuimaku: core(appearance): add per-component visual ecosystem and manual theme setters
+- [d0eb76cd7586](https://github.com/hakuimaku/hakuspace/commit/d0eb76cd7586ad6cd15d71fab6efd5f917189e25) — hakuimaku: classic(theme): add visual ecosystem component toggles to rofi menu
+- [554133826523](https://github.com/hakuimaku/hakuspace/commit/554133826523a60e9a65d898a0717d594abe5b19) — hakuimaku: hikai(settings): add ecosystem and wm tabs, polish controls and dropdown token
+- [dd2450dd0da4](https://github.com/hakuimaku/hakuspace/commit/dd2450dd0da4581953e5abd95abfaa05f42aabc3) — hakuimaku: hikai(hakumenu): add performance tab pin button to keep menu open on exit
+- [c1249e63110f](https://github.com/hakuimaku/hakuspace/commit/c1249e63110f307162fcacc33e80c6298a4353a9) — hakuimaku: hyprland: enable blur xray and reduce haze passes and size
+- [0c8feb3a73ab](https://github.com/hakuimaku/hakuspace/commit/0c8feb3a73ab63f2deec3e766dfde5e64c103e64) — hakuimaku: fix(tests): update expected preference schema value in SettingsProtocolTests
+- [40e6473e97c6](https://github.com/hakuimaku/hakuspace/commit/40e6473e97c6bbd9863805e61b1d1d523347121c) — hakuimaku: hikai: scope workarea edge border and shadow to RoundedScreen
+- [a98bf09fb4bd](https://github.com/hakuimaku/hakuspace/commit/a98bf09fb4bd549434b3e65d560e40bba764ae7f) — hakuimaku: hikai(notifications): show red notification dot on all status bars
+- [e1a818314ea0](https://github.com/hakuimaku/hakuspace/commit/e1a818314ea02bc75058dd7ddace91498b05df7d) — hakuimaku: hikai(settings): add hyprbar color mode option in wm tab
+- [703db9c0bbf3](https://github.com/hakuimaku/hakuspace/commit/703db9c0bbf364e38be4510d008b1ead62be2c2d) — hakuimaku: core(theme): cap HLS saturation by seed chroma
+- [cf1ecc0b8299](https://github.com/hakuimaku/hakuspace/commit/cf1ecc0b8299271bbe594de0136aefc7ae2a0c44) — hakuimaku: core(hyprland): use neutral ink tokens for hikai titlebar text
+- [db9f3cc244ec](https://github.com/hakuimaku/hakuspace/commit/db9f3cc244ec56dcd8be2e94c86dfa33646dd888) — hakuimaku: hikai(theme): update workarea border properties to use color values instead of opacity
+- [c910553f32da](https://github.com/hakuimaku/hakuspace/commit/c910553f32dac8e134cf618294c75d1f8c917d7d) — hakuimaku: core(appearance): unify visual ecosystem settings across hikai and classic
+- [d92bbcafa275](https://github.com/hakuimaku/hakuspace/commit/d92bbcafa275f37fb81106434069e1e1ddf7cff1) — hakuimaku: hyprland: darken hyprbar control buttons in light mode
+- [ed1f5271d214](https://github.com/hakuimaku/hakuspace/commit/ed1f5271d21405351087d6c6fa3538f814a2daa7) — hakuimaku: README: add troubleshooting note for dark band issue with Hyprland windows
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.
