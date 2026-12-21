@@ -134,6 +134,11 @@
       "path": "shell/plugins/agents/README.md",
       "reason": "overlapping upstream and local edits",
       "target": "qml/plugins/agents/README.md"
+    },
+    {
+      "path": "shell/plugins/image-picker/ImagePicker.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/plugins/image-picker/ImagePicker.qml"
     }
   ],
   "schema": 1

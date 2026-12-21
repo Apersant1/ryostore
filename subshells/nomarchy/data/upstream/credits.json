@@ -4596,6 +4596,102 @@
       "sha": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
       "subject": "Update translations (#23890)",
       "url": "https://github.com/basecamp/omarchy/commit/60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "bc71329e0b3206868eb04493504afdd78ba36868",
+      "subject": "Apply the theme picked in the terminal theme switcher (#23875)",
+      "url": "https://github.com/basecamp/omarchy/commit/bc71329e0b3206868eb04493504afdd78ba36868"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "0e68d4fc9ed82fa72a229e6df9521f23cb70f506",
+      "subject": "Enable battery-only Wi-Fi power save on Intel Panther Lake BE211 (8086:e440) (#23894)",
+      "url": "https://github.com/basecamp/omarchy/commit/0e68d4fc9ed82fa72a229e6df9521f23cb70f506"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "a0b18be7c722188643b9c94ca4a76bc546a87855",
+      "subject": "Wrap xdg-open so Antigravity sign-in uses the normal browser (#23892)",
+      "url": "https://github.com/basecamp/omarchy/commit/a0b18be7c722188643b9c94ca4a76bc546a87855"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "1bc13eab92e3adeff5169de9f6781a31ce6b36f8",
+      "subject": "Print usage for -h and --help across webapp and TUI install/remove commands (#20950)",
+      "url": "https://github.com/basecamp/omarchy/commit/1bc13eab92e3adeff5169de9f6781a31ce6b36f8"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "6662cd42be095abad9d0a96fbb0a8bcd51a444cc",
+      "subject": "Allow theme deletion from the generic theme picker (#21143)",
+      "url": "https://github.com/basecamp/omarchy/commit/6662cd42be095abad9d0a96fbb0a8bcd51a444cc"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "5827a9bc59d372a9bb65ac1628d1f2127f98231a",
+      "subject": "Set up Omavoice the first time it starts (#23699)",
+      "url": "https://github.com/basecamp/omarchy/commit/5827a9bc59d372a9bb65ac1628d1f2127f98231a"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "d133b31ac0af80b0672c2fad82529ccf513383c0",
+      "subject": "Update translations (#23929)",
+      "url": "https://github.com/basecamp/omarchy/commit/d133b31ac0af80b0672c2fad82529ccf513383c0"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "a47227bf1ca1e5b7724b42fe71faa54303d86451",
+      "subject": "Open Tailscale bridge and account sign-in in the normal browser (#23925)",
+      "url": "https://github.com/basecamp/omarchy/commit/a47227bf1ca1e5b7724b42fe71faa54303d86451"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "d1bc7be7e34836e49d8fa85e0527cd64446aa2af",
+      "subject": "Combine Tailscale bridge notifications into one (#23930)",
+      "url": "https://github.com/basecamp/omarchy/commit/d1bc7be7e34836e49d8fa85e0527cd64446aa2af"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "2aee2f513598f8e509d107839e3b510441b7bbb9",
+      "subject": "Update translations (#23940)",
+      "url": "https://github.com/basecamp/omarchy/commit/2aee2f513598f8e509d107839e3b510441b7bbb9"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "cc30f345e253afb3f5abdf30844d22ab5813c5fd",
+      "subject": "Reject empty app names in require_plain_name (#23941)",
+      "url": "https://github.com/basecamp/omarchy/commit/cc30f345e253afb3f5abdf30844d22ab5813c5fd"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "cfaa38a7169e68739651ddcfe1d422e81177254d",
+      "subject": "Let Escape and Q leave a game whose WebGL failed to start (#23942)",
+      "url": "https://github.com/basecamp/omarchy/commit/cfaa38a7169e68739651ddcfe1d422e81177254d"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "622bf390a77c3b3e999712b6629b9f3c0965ca2f",
+      "subject": "Close shell overlays when closing all windows (#23943)",
+      "url": "https://github.com/basecamp/omarchy/commit/622bf390a77c3b3e999712b6629b9f3c0965ca2f"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "88171d0507e8d63e6f3069ac84e434e41f6bf23d",
+      "subject": "Enable Panel Self Refresh on the ASUS Zenbook A14 (UX3407NA) (#23954)",
+      "url": "https://github.com/basecamp/omarchy/commit/88171d0507e8d63e6f3069ac84e434e41f6bf23d"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "5e6f0e2deac6e0895a6f81d323c027e65a872025",
+      "subject": "Prevent async hyprctl probe from clobbering Style.reduceMotion in tests (#23966)",
+      "url": "https://github.com/basecamp/omarchy/commit/5e6f0e2deac6e0895a6f81d323c027e65a872025"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "b138f8af841b95330e81515f4c502400e6f8df40",
+      "subject": "Fix sudo-keepalive and ssh-reconnect shell test races (#23967)",
+      "url": "https://github.com/basecamp/omarchy/commit/b138f8af841b95330e81515f4c502400e6f8df40"
     }
   ]
 }

@@ -1310,8 +1310,8 @@
       "destination": "data/KEYBINDINGS.md",
       "install": true,
       "mode": "0644",
-      "sha256": "5dd25c41e8b364bac1adbcf41737eeebb77a2ef80624d5e8ca65bfda6a6c8435",
-      "size": 106316,
+      "sha256": "2ddf845b286d1f0f11fd35ba030a6a516bbf2f4058853538d62533bd74089212",
+      "size": 106310,
       "source": "data/KEYBINDINGS.md"
     },
     {
@@ -1526,8 +1526,8 @@
       "destination": "data/default/i18n/ar/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "33457e81dba17a64f8ff7127b9925d1f60dcb61bc824af20439ca67e2d58a19c",
-      "size": 36565,
+      "sha256": "c07053c2db230588ae0513b392fd8f638c631176fa105f5262a3d31e95f7d7c5",
+      "size": 36547,
       "source": "data/default/i18n/ar/menu.json"
     },
     {
@@ -1542,8 +1542,8 @@
       "destination": "data/default/i18n/bg/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "490a997879dfd8b9769f7fa16afc4872c5c110c9739cf57afdc0d6312b62449c",
-      "size": 37338,
+      "sha256": "a8ce78be9e395e4c3770d25b24dfe50f1a002ff14d22d629c889eb0118ed1672",
+      "size": 37347,
       "source": "data/default/i18n/bg/menu.json"
     },
     {
@@ -1558,8 +1558,8 @@
       "destination": "data/default/i18n/bn/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "547cd3963c0194d6b00c89898bbb8af46266b99d3e39a3bd02e385b52449b29e",
-      "size": 39501,
+      "sha256": "bf82a14603803d9c3a1343e62198458da688407187dcc12393dcd66ea58d5c1e",
+      "size": 39509,
       "source": "data/default/i18n/bn/menu.json"
     },
     {
@@ -1574,8 +1574,8 @@
       "destination": "data/default/i18n/ca/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "4505ada622330a62b66d091d44632dbf4285dd6cab5cbf92f5b64ead81d48829",
-      "size": 34474,
+      "sha256": "d1db109fc91038e35310726966643f86e965309411be49e802339303ed914037",
+      "size": 34487,
       "source": "data/default/i18n/ca/menu.json"
     },
     {
@@ -1590,8 +1590,8 @@
       "destination": "data/default/i18n/cs/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "d482c9f60f9c1feed82639b60beeb3c391f83a56a3b788a2c64d3bfbed6af7b4",
-      "size": 34084,
+      "sha256": "b54445022df1feaaf99918e07aba0113a298302b6553b0a11f2c1e0f18a863f9",
+      "size": 34095,
       "source": "data/default/i18n/cs/menu.json"
     },
     {
@@ -1606,8 +1606,8 @@
       "destination": "data/default/i18n/da/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "f9adfd4832b4e061ca49b787ad66109390ce04ba2b280c2afdde8d1f6995daad",
-      "size": 33608,
+      "sha256": "11c30586f128dda6766a7cec9acb677694bfff3aa92264e9b1b4b59f17996b98",
+      "size": 33618,
       "source": "data/default/i18n/da/menu.json"
     },
     {
@@ -1622,8 +1622,8 @@
       "destination": "data/default/i18n/de/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "c25c2db2e4b6a4d6eb4543758980411ff1c744fcbc5ea35c041f13ac014075f7",
-      "size": 34036,
+      "sha256": "37339f1c53cf401ea9c5592e0bdc57c17f6f55dbbcea6afee6328e8c23781f4e",
+      "size": 34054,
       "source": "data/default/i18n/de/menu.json"
     },
     {
@@ -1638,8 +1638,8 @@
       "destination": "data/default/i18n/el/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "db0342afb049e3f0cb1567b3ffa8db52cb47c0d0ce7f42e60bf93a153af11df3",
-      "size": 38479,
+      "sha256": "a220b1ad7474c2d7524b6bedd73e4256a14fdcb5d251d0f019bb52d7814cbc6f",
+      "size": 38491,
       "source": "data/default/i18n/el/menu.json"
     },
     {
@@ -1654,8 +1654,8 @@
       "destination": "data/default/i18n/en/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "5f8012cb36b9090ca56e83af2c2be2e75e711c5fca8829e2a5daddb43d8b70f9",
-      "size": 33309,
+      "sha256": "423560a67ec878cd45e3cec899ad9728e7636904b1e4af4cd2d76b3826feaad5",
+      "size": 33321,
       "source": "data/default/i18n/en/menu.json"
     },
     {
@@ -1670,8 +1670,8 @@
       "destination": "data/default/i18n/es-MX/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ac3c7acc436068de524e7e3e663f2814bd7b476f756e9fc1f0036d0d76e1e9f3",
-      "size": 34322,
+      "sha256": "06cb9ccdc9157fee5c3ad164339fe11ae8bcae6227a9d4536a2ec7d4c0c1085b",
+      "size": 34342,
       "source": "data/default/i18n/es-MX/menu.json"
     },
     {
@@ -1686,8 +1686,8 @@
       "destination": "data/default/i18n/et/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "54f9ce227fc475ea7f0f31ec5d2564ab5672abf89a6969534cf44d91b4703863",
-      "size": 33800,
+      "sha256": "de68e9836419aaf7253a4b2dbd42a6076874b2f20a4e5a3eb8803167b97d8f9b",
+      "size": 33811,
       "source": "data/default/i18n/et/menu.json"
     },
     {
@@ -1702,8 +1702,8 @@
       "destination": "data/default/i18n/fa/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "327bedb7b66c590cfce515f80add201acee59ea05ed5d8e09767c1b628e5302a",
-      "size": 36245,
+      "sha256": "e76e40b1f24ee6510fcf39cdf18cae006d36819a6f82ded0fe7d2aa794fe9b7c",
+      "size": 36249,
       "source": "data/default/i18n/fa/menu.json"
     },
     {
@@ -1718,8 +1718,8 @@
       "destination": "data/default/i18n/fi/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "afc6995c1ee448ba4b33c3038df2c83a7844d383c36b852d40ce5504349fa165",
-      "size": 34244,
+      "sha256": "95c5fe11c148748379917a278cb73f2df2f3e716b25e2b1926762dc931806862",
+      "size": 34259,
       "source": "data/default/i18n/fi/menu.json"
     },
     {
@@ -1734,8 +1734,8 @@
       "destination": "data/default/i18n/fil/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6e638996637acdbbb37a839b6c8e9d9c574fc3ff3788ebcc65d20128ce2b4650",
-      "size": 34219,
+      "sha256": "a783ef72389bda52bb39343708ca0a7b7b667369968c6ef8bb03581426b3b5e1",
+      "size": 34229,
       "source": "data/default/i18n/fil/menu.json"
     },
     {
@@ -1750,8 +1750,8 @@
       "destination": "data/default/i18n/fr/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "5d9e04b32606ed4216caa9c3886dae75a008776b540452bcb90b80dfedcf52bc",
-      "size": 34469,
+      "sha256": "e887ace5d27d1066f3004ef43a25e4e346d77ac7a929ccd0c169a2d72a87eef9",
+      "size": 34480,
       "source": "data/default/i18n/fr/menu.json"
     },
     {
@@ -1766,8 +1766,8 @@
       "destination": "data/default/i18n/ga/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "7a20b943948465e8a9b3515eb67363378c6b66be5bffe71fa2ed0ebde4a6c4e3",
-      "size": 34460,
+      "sha256": "4b68e569bd829bb5f229af8fb2849cb4341bdf371bf6c5962ac23a48aba0c742",
+      "size": 34473,
       "source": "data/default/i18n/ga/menu.json"
     },
     {
@@ -1782,8 +1782,8 @@
       "destination": "data/default/i18n/he/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "835dd45eefe39135d79750ede2f9b0b2b208a2130056f664ff0bc50c27b4327d",
-      "size": 35608,
+      "sha256": "44bb23b2fa0765959aa4e7a85e1138b9e88962bde2b1c2ad213a9b239d389fc8",
+      "size": 35615,
       "source": "data/default/i18n/he/menu.json"
     },
     {
@@ -1798,8 +1798,8 @@
       "destination": "data/default/i18n/hi/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "1936ce06a5213022689dbb86965f9ede3af3946fa8491b6612c7eff3024ca535",
-      "size": 39687,
+      "sha256": "e3548211a38cd02776278f144f4f55458b5b386f11e6874670fb817bc3788f24",
+      "size": 39682,
       "source": "data/default/i18n/hi/menu.json"
     },
     {
@@ -1814,8 +1814,8 @@
       "destination": "data/default/i18n/hr/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6b9911af1fb02ca13ad0e86b61d689af4fb5cbf3c2a8176ea265ba5e57e095ca",
-      "size": 34065,
+      "sha256": "1c71dee5978de42c36b986823bd88739f8ca87071144600674ffc537705473dc",
+      "size": 34073,
       "source": "data/default/i18n/hr/menu.json"
     },
     {
@@ -1830,8 +1830,8 @@
       "destination": "data/default/i18n/hu/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "2ef8d16e9533bade260aede0cd8b56e7aaa9506bc9481ee86d21d70308fa0ac6",
-      "size": 34679,
+      "sha256": "b31dd039f8f90750e4690417b4803a07341d148a6c7fc56a403cd7cdefe29d67",
+      "size": 34701,
       "source": "data/default/i18n/hu/menu.json"
     },
     {
@@ -1846,8 +1846,8 @@
       "destination": "data/default/i18n/id/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "185615ee04f2a9dfb97c0183df1736e56afaaaf1b82d6ea510c7cb3325db0b47",
-      "size": 33717,
+      "sha256": "d8186bd4e8b92123c46a528659d998cb130604f4d1bd5e894d0184376e68e6b0",
+      "size": 33728,
       "source": "data/default/i18n/id/menu.json"
     },
     {
@@ -1862,8 +1862,8 @@
       "destination": "data/default/i18n/is/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "29635cab39606396e3f32d2ab81a2ace0d43ffff7e9ea2ccb4470fb64cbb303d",
-      "size": 33958,
+      "sha256": "46b76c7c4475f3a2408a8cfea575fd6e824c0b38b728d4004de4fb3cc715dea2",
+      "size": 33975,
       "source": "data/default/i18n/is/menu.json"
     },
     {
@@ -1878,8 +1878,8 @@
       "destination": "data/default/i18n/it/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "3143def983043cef09a940376b35641fedfd1b0251369af222331982deb3d66e",
-      "size": 33935,
+      "sha256": "6f155ed76b4aea8613e05e1623ef48be28edbd2ccf588bebfc70fa771932c6d8",
+      "size": 33947,
       "source": "data/default/i18n/it/menu.json"
     },
     {
@@ -1894,8 +1894,8 @@
       "destination": "data/default/i18n/ja/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b4d34bcb4ca5c988845cb6bb29ed0a39c3156dba908c29eb08ee39dc8df0ce34",
-      "size": 35440,
+      "sha256": "e8e7088b6cc631af8a4ad4df2b8be13c08d0d2cb148d5ff2682674a66a29874f",
+      "size": 35458,
       "source": "data/default/i18n/ja/menu.json"
     },
     {
@@ -1910,8 +1910,8 @@
       "destination": "data/default/i18n/ko/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6f3f1eaf9f6ef8bcccf4adbcbd68fa2fac98856ca3421e67b7dcd81b76667482",
-      "size": 34139,
+      "sha256": "81a86bcc5f90ec73fb1520bf50c84d8c5f5f54c2f4e8bfee43543426b41da637",
+      "size": 34152,
       "source": "data/default/i18n/ko/menu.json"
     },
     {
@@ -1934,8 +1934,8 @@
       "destination": "data/default/i18n/lt/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "9d0124f99380b2fd55f6748b2c2398b7705afa1dbcd1540ad89b589b504afed8",
-      "size": 34668,
+      "sha256": "fb64205d33b295f80e0ed1dfa88c8148e7d254f31678aee041d3884694e7347b",
+      "size": 34678,
       "source": "data/default/i18n/lt/menu.json"
     },
     {
@@ -1950,8 +1950,8 @@
       "destination": "data/default/i18n/lv/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "7540197c6bc84f88d605704863a7fdd03892b7361da94723807459a01358250f",
-      "size": 34464,
+      "sha256": "5082b978c4f7cdbbbde6cf205a2156f70c73f7c783105ff7a06b230c18342ec5",
+      "size": 34480,
       "source": "data/default/i18n/lv/menu.json"
     },
     {
@@ -1966,8 +1966,8 @@
       "destination": "data/default/i18n/ms/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b5da4f70d607e69d34dad8b65ec4d5ea9eeff6486f8890cb70de0eed10ad4ef9",
-      "size": 33734,
+      "sha256": "d724cdbb2960f00b6ea76357604348ae626f32e66729e6d3e896555761cb04fc",
+      "size": 33745,
       "source": "data/default/i18n/ms/menu.json"
     },
     {
@@ -1982,8 +1982,8 @@
       "destination": "data/default/i18n/nl/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "7fa17a22834608500743c689f5d16a84acd51b9c16fad3c69a6ff01688cc9c50",
-      "size": 34060,
+      "sha256": "95291ad21a9d6e5a8f441e65f8ef711848b977072564344862dcf4943d44507e",
+      "size": 34076,
       "source": "data/default/i18n/nl/menu.json"
     },
     {
@@ -1998,8 +1998,8 @@
       "destination": "data/default/i18n/no/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "7ff43483fbbc5df14c745913199a24faefbb71a45f100b3bc08b1b494c9d8803",
-      "size": 33781,
+      "sha256": "0d049ccd19d75994b9d04445c4c8bbecb00de668fc60bb05adb0e52aa7c3489a",
+      "size": 33791,
       "source": "data/default/i18n/no/menu.json"
     },
     {
@@ -2014,8 +2014,8 @@
       "destination": "data/default/i18n/pl/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "8cacd6e560a721ec4fdf6d4390d473c57d546fe1765ef2b76a15835427efbd6c",
-      "size": 34140,
+      "sha256": "2fff6b4cd1052648d435263dcbfc4eac9f7347650e8c50a36ffa30038bb24a76",
+      "size": 34146,
       "source": "data/default/i18n/pl/menu.json"
     },
     {
@@ -2030,8 +2030,8 @@
       "destination": "data/default/i18n/pt-BR/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "4c239d3c38f3dd370351fc042d608e4ad77ab2eadd33d62ddf5066e40dccd789",
-      "size": 34209,
+      "sha256": "8ab1829d5f456206b9404bce67688949bff81b0aa0725c265105e0ff6678226b",
+      "size": 34226,
       "source": "data/default/i18n/pt-BR/menu.json"
     },
     {
@@ -2046,8 +2046,8 @@
       "destination": "data/default/i18n/pt/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "f2ff57dcd31a30241ffdaf8a250d8e8b5bbfbbdf537aae4d17291ff81c70c3aa",
-      "size": 34331,
+      "sha256": "199c4d5adb8c92e0e548117ca5171066ab20a4cf194d20a2ce5a1c52d8a49e66",
+      "size": 34345,
       "source": "data/default/i18n/pt/menu.json"
     },
     {
@@ -2062,8 +2062,8 @@
       "destination": "data/default/i18n/ro/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "67deb604440f216c07b8a47c422a67494184fa937dcf8b7845e961f82fe529b0",
-      "size": 34244,
+      "sha256": "138d2683b9cbc44e5d165ec28d1330247c5f68093ae2a6422e6da777528f787e",
+      "size": 34257,
       "source": "data/default/i18n/ro/menu.json"
     },
     {
@@ -2078,8 +2078,8 @@
       "destination": "data/default/i18n/ru/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "4931a992a818fb141edca390b6b30e1339f824ba82a363898069711d0c6f7e72",
-      "size": 37808,
+      "sha256": "023dafb49f9a5c7c7c1762aa90bf36f3579192876a52177ecf89424c3120fbd7",
+      "size": 37803,
       "source": "data/default/i18n/ru/menu.json"
     },
     {
@@ -2094,8 +2094,8 @@
       "destination": "data/default/i18n/si/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "262f11d99f994bc23762104b3b213f164e69eae8775202e6e1f80f6f10ec97a9",
-      "size": 40604,
+      "sha256": "7d933555cce3a5db654ab2af36272ff3de428678f507e4d892ee93e8222385b8",
+      "size": 40620,
       "source": "data/default/i18n/si/menu.json"
     },
     {
@@ -2110,8 +2110,8 @@
       "destination": "data/default/i18n/sk/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "39793bf05b6ac922ada3aa0b817720e9c51a31b64f274d75539905c9bf2a3e9c",
-      "size": 34325,
+      "sha256": "1e62a020949a7e9aaadfdb8360960d4161c9bfd7898e04d5bbcc7b6170806d67",
+      "size": 34333,
       "source": "data/default/i18n/sk/menu.json"
     },
     {
@@ -2126,8 +2126,8 @@
       "destination": "data/default/i18n/sl/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "8ff2699c5b2cca6f81cbe871fbc97dbe7ad2340fd8e2668939a3368b8b4ab1cb",
-      "size": 34106,
+      "sha256": "00b048a445a22be74a04cacf7a15a5252f001c258d7313bd1f995927460a6ff6",
+      "size": 34114,
       "source": "data/default/i18n/sl/menu.json"
     },
     {
@@ -2142,8 +2142,8 @@
       "destination": "data/default/i18n/sr/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "c8752a9c45f0c40a09958ef22f6a36dd1104c73df90c94ce387337cc6c3442e3",
-      "size": 37310,
+      "sha256": "add53a1246d0b1be57e737dc6d5461c7ac1a392af0a85cf85af2777c895ad565",
+      "size": 37294,
       "source": "data/default/i18n/sr/menu.json"
     },
     {
@@ -2158,8 +2158,8 @@
       "destination": "data/default/i18n/sv/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "f9d8d0bab9e1e971dce5a46c0b869eaa983bc0e1e67877e55df1d519dc8dac37",
-      "size": 33807,
+      "sha256": "90f2b7be25d402577055681d6d4b7e646aac260537644c80164cb26fcb9e68cf",
+      "size": 33822,
       "source": "data/default/i18n/sv/menu.json"
     },
     {
@@ -2174,8 +2174,8 @@
       "destination": "data/default/i18n/sw/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "32d263f477f88f9a7299f5f8cd4878ad8f53fa016415646c900f86aa7aa07317",
-      "size": 34181,
+      "sha256": "4b7d00b5247f16467b68203b1edc13cee2b97fc3c1a172811b5be0a9498b307f",
+      "size": 34193,
       "source": "data/default/i18n/sw/menu.json"
     },
     {
@@ -2190,8 +2190,8 @@
       "destination": "data/default/i18n/ta/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b5eb4614e17c46b40861fadde1d11f8d97f6ca0caa5805f251d99266496e07a6",
-      "size": 41631,
+      "sha256": "a94aacc9918a4dda3d6f83aca6d20f06dfca5efafbdbf6877bd00adfe02a6183",
+      "size": 41603,
       "source": "data/default/i18n/ta/menu.json"
     },
     {
@@ -2206,8 +2206,8 @@
       "destination": "data/default/i18n/th/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "d19cb7d8774d23b6aedd6cb5e0c7a25d41bf3f137a988b72ef00c70bb6990346",
-      "size": 39579,
+      "sha256": "9f46a4286c725fdcc928f8a5eeb26b74906d03d057a26b1b5e2cf2b2667ec9a0",
+      "size": 39585,
       "source": "data/default/i18n/th/menu.json"
     },
     {
@@ -2222,8 +2222,8 @@
       "destination": "data/default/i18n/tr/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "f6b3e7c3a5581c72f6a86f99da2f734fe0b8eefbd91830fcc1f9fa422d76a6f3",
-      "size": 34297,
+      "sha256": "90e14bb005a9a8495d3235df544eab09026a00bdcb894ac3802f71ac4654a3ec",
+      "size": 34317,
       "source": "data/default/i18n/tr/menu.json"
     },
     {
@@ -2238,8 +2238,8 @@
       "destination": "data/default/i18n/uk/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "24b2c1a1a41d5b71015a592fb39e73c646d03cf0cc7613694146a3d4c71fc490",
-      "size": 37465,
+      "sha256": "9fb940b976dd7be21ced8b75aec5c9ccb7ed2637b941696d251f78dc5a45de3c",
+      "size": 37441,
       "source": "data/default/i18n/uk/menu.json"
     },
     {
@@ -2254,8 +2254,8 @@
       "destination": "data/default/i18n/ur/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "a14f32d9f7b78ff8affde12621a42edf877ee20a2518737f26ca37381bac01f1",
-      "size": 36223,
+      "sha256": "10308343c4c8ee126fcd0fc1ede873568d58388a5662f06e5632632d65fed0d9",
+      "size": 36224,
       "source": "data/default/i18n/ur/menu.json"
     },
     {
@@ -2270,8 +2270,8 @@
       "destination": "data/default/i18n/uz/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "5242a27707188c180718108c5cb028881440112dda9e7f78bbcb5016837446f3",
-      "size": 34368,
+      "sha256": "62d332113eb2ac594ebb4443a1881f0d888b66bf7ab341876aade0326873f6b8",
+      "size": 34382,
       "source": "data/default/i18n/uz/menu.json"
     },
     {
@@ -2286,8 +2286,8 @@
       "destination": "data/default/i18n/vi/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ecbe53947973da7aa21e4803de621d0aea6c8a5f3b2dacc0a934eeaf084d6b6c",
-      "size": 34928,
+      "sha256": "84d5a76d7deba24b5d33d65ebad81b3ca407a6e8dc5237e4416fd9ee8445f901",
+      "size": 34923,
       "source": "data/default/i18n/vi/menu.json"
     },
     {
@@ -2302,8 +2302,8 @@
       "destination": "data/default/i18n/zh-CN/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "4a39ca770283c1fc8ec8e613a926f954e1f63b02f457af6162bd36b691500ace",
-      "size": 33271,
+      "sha256": "5c1a36ed8e9f3d3f41b49408ee2147c602c378da305b73719232c5bfcedbed32",
+      "size": 33282,
       "source": "data/default/i18n/zh-CN/menu.json"
     },
     {
@@ -2318,8 +2318,8 @@
       "destination": "data/default/i18n/zh-TW/menu.json",
       "install": true,
       "mode": "0644",
-      "sha256": "ec36b18bdca3548063ae60673aca4b31d3ef3775e2e05e5a1bb0d9c34beb02f1",
-      "size": 33407,
+      "sha256": "3c50b4cb1788e3d2d640767b9a4af6611802bd94efefc709a4f0abbd1c0d67be",
+      "size": 33418,
       "source": "data/default/i18n/zh-TW/menu.json"
     },
     {
@@ -2374,8 +2374,8 @@
       "destination": "data/keybindings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "8fbe0ede300743fbb59039f42e47c4269e8cd184a3b65299de3a9fc2399d22a8",
-      "size": 200073,
+      "sha256": "ea8b5cabad0a820d9294903e9fb64678b07ca1b2b108b888eb3b0c08dbd49b40",
+      "size": 200067,
       "source": "data/keybindings.json"
     },
     {
@@ -2990,16 +2990,16 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "399f5cb8dd31fd24be2ec36f6cfab878d403df1ba06faee0009add21166a0f69",
-      "size": 10754,
+      "sha256": "2dc2b6b92f22b372537c53211daecbed0b3a7d21cb5d6af09b25c7cbbf2f75d5",
+      "size": 14764,
       "source": "data/upstream/UPDATE.md"
     },
     {
       "destination": "data/upstream/conflicts.json",
       "install": true,
       "mode": "0644",
-      "sha256": "41531ec8bba3f4524a8cf7ca8eee4f43621b6eb280a50036d93770fb4081cfab",
-      "size": 5912,
+      "sha256": "8b4d0c5e894cc011fc98e7b581d26f21a5e3586c3e701e7f79a8ec5522b25cc1",
+      "size": 6100,
       "source": "data/upstream/conflicts.json"
     },
     {
@@ -3014,8 +3014,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b2c435e75400b6c4480fda443a73e2f5184edeb139016a29555b2c95c22b09a2",
-      "size": 212063,
+      "sha256": "be64fa82b4e866cdfa67a825a86e4050ac1f9e8cf401dbb203092ef0e5ed4f74",
+      "size": 216645,
       "source": "data/upstream/credits.json"
     },
     {
@@ -3030,7 +3030,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "83b6d1b2bcec68b4b41ce58373745e011e7b31713aabb74c9bdedbb947c3e27d",
+      "sha256": "9fc0fcb927f5f8faa8f27bdfb0cf9436334fffaa8b1ff8bfeaf5ce00f6ffd779",
       "size": 18616,
       "source": "data/upstream/integration.json"
     },
@@ -3038,7 +3038,7 @@
       "destination": "data/upstream/lock.json",
       "install": true,
       "mode": "0644",
-      "sha256": "496d7f2411251a06c0479126dbce76b4a3ca34f573afeda033ee5eb04b13a75f",
+      "sha256": "951b01cc34c3065d6f0ed6e6f1bbc0ca6e6ffccb4244e212c6d49cddc1a15721",
       "size": 226917,
       "source": "data/upstream/lock.json"
     },
@@ -3046,8 +3046,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "adb25eefe1da88db51a884661b1180a5584bea998b637945f0dcc253755af4c3",
-      "size": 26091,
+      "sha256": "8a799e08f82ee6dc973375a23a2650c9bc96e4cf9e39f836e3defd75a54fd75a",
+      "size": 108621,
       "source": "data/upstream/report.json"
     },
     {
@@ -4182,8 +4182,8 @@
       "destination": "qml/plugins/bar/Bar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "22e24356a0d8bde5e49bda0ad1345b95526b0b8c07e6cfa19747a2fe64afac51",
-      "size": 141361,
+      "sha256": "32fb9b0ffd946b8f8c9cdd8ec5cacd258b87fbd977562f52e28955d474bd919d",
+      "size": 141935,
       "source": "qml/plugins/bar/Bar.qml"
     },
     {
@@ -5510,8 +5510,8 @@
       "destination": "qml/plugins/voice/manifest.json",
       "install": true,
       "mode": "0644",
-      "sha256": "1dffbec8ded6835be625f805b438f6d928a1c2476d3898806613601ef20c88d1",
-      "size": 248,
+      "sha256": "96719ca3ca58d6a2fd3a56287ffec868d2496de815d73b052220f6049a11448a",
+      "size": 251,
       "source": "qml/plugins/voice/manifest.json"
     },
     {
@@ -5814,7 +5814,7 @@
   "id": "nomarchy",
   "parts": {
     "bar": {
-      "bytes": 8422012,
+      "bytes": 8423008,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",
@@ -6276,7 +6276,7 @@
       ]
     },
     "clipboard/nomarchy-clipboard": {
-      "bytes": 4058542,
+      "bytes": 4058961,
       "files": [
         "bin/omarchy-launch-versions",
         "bin/omarchy-remove-launcher-entry",
@@ -6317,145 +6317,145 @@
       ]
     },
     "colorscheme/nomarchy-catppuccin": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-catppuccin.json"
       ]
     },
     "colorscheme/nomarchy-catppuccin-latte": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/colorschemes/nomarchy-catppuccin-latte.json"
       ]
     },
     "colorscheme/nomarchy-ethereal": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-ethereal.json"
       ]
     },
     "colorscheme/nomarchy-everforest": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-everforest.json"
       ]
     },
     "colorscheme/nomarchy-flexoki-light": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/colorschemes/nomarchy-flexoki-light.json"
       ]
     },
     "colorscheme/nomarchy-gruvbox": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-gruvbox.json"
       ]
     },
     "colorscheme/nomarchy-hackerman": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-hackerman.json"
       ]
     },
     "colorscheme/nomarchy-jade-horse": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-jade-horse.json"
       ]
     },
     "colorscheme/nomarchy-kanagawa": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-kanagawa.json"
       ]
     },
     "colorscheme/nomarchy-last-horizon": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-last-horizon.json"
       ]
     },
     "colorscheme/nomarchy-lumon": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-lumon.json"
       ]
     },
     "colorscheme/nomarchy-lupine": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/colorschemes/nomarchy-lupine.json"
       ]
     },
     "colorscheme/nomarchy-matte-black": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-matte-black.json"
       ]
     },
     "colorscheme/nomarchy-miasma": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-miasma.json"
       ]
     },
     "colorscheme/nomarchy-nord": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-nord.json"
       ]
     },
     "colorscheme/nomarchy-retro-82": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-retro-82.json"
       ]
     },
     "colorscheme/nomarchy-ristretto": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-ristretto.json"
       ]
     },
     "colorscheme/nomarchy-rose-pine": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/colorschemes/nomarchy-rose-pine.json"
       ]
     },
     "colorscheme/nomarchy-solitude": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-solitude.json"
       ]
     },
     "colorscheme/nomarchy-starship": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-starship.json"
       ]
     },
     "colorscheme/nomarchy-tokyo-night": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-tokyo-night.json"
       ]
     },
     "colorscheme/nomarchy-vantablack": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/colorschemes/nomarchy-vantablack.json"
       ]
     },
     "colorscheme/nomarchy-white": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/colorschemes/nomarchy-white.json"
       ]
     },
     "core": {
-      "bytes": 3854022,
+      "bytes": 3854441,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -6597,7 +6597,7 @@
       ]
     },
     "desktop": {
-      "bytes": 25617673,
+      "bytes": 25709967,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",
@@ -7191,7 +7191,7 @@
       ]
     },
     "dock/nomarchy-dock": {
-      "bytes": 5795044,
+      "bytes": 5795463,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",
@@ -7388,7 +7388,7 @@
       ]
     },
     "launcher/nomarchy": {
-      "bytes": 5823061,
+      "bytes": 5823480,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",
@@ -7583,7 +7583,7 @@
       ]
     },
     "notification/nomarchy-notifications": {
-      "bytes": 4086537,
+      "bytes": 4086956,
       "files": [
         "bin/omarchy-launch-versions",
         "bin/omarchy-notification-send",
@@ -7625,7 +7625,7 @@
       ]
     },
     "osd/nomarchy-osd": {
-      "bytes": 4031793,
+      "bytes": 4032212,
       "files": [
         "bin/omarchy-launch-versions",
         "bin/omarchy-notification-send",
@@ -7663,7 +7663,7 @@
       ]
     },
     "powerMenu/nomarchy-system": {
-      "bytes": 5822441,
+      "bytes": 5822860,
       "files": [
         "bin/omarchy",
         "bin/omarchy-agent",
@@ -7857,145 +7857,145 @@
       ]
     },
     "preset/nomarchy-catppuccin": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/presets/nomarchy-catppuccin.json"
       ]
     },
     "preset/nomarchy-catppuccin-latte": {
-      "bytes": 3854453,
+      "bytes": 3854872,
       "files": [
         "data/presets/nomarchy-catppuccin-latte.json"
       ]
     },
     "preset/nomarchy-default": {
-      "bytes": 3854270,
+      "bytes": 3854689,
       "files": [
         "data/presets/nomarchy-default.json"
       ]
     },
     "preset/nomarchy-ethereal": {
-      "bytes": 3854444,
+      "bytes": 3854863,
       "files": [
         "data/presets/nomarchy-ethereal.json"
       ]
     },
     "preset/nomarchy-everforest": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/presets/nomarchy-everforest.json"
       ]
     },
     "preset/nomarchy-flexoki-light": {
-      "bytes": 3854450,
+      "bytes": 3854869,
       "files": [
         "data/presets/nomarchy-flexoki-light.json"
       ]
     },
     "preset/nomarchy-gruvbox": {
-      "bytes": 3854443,
+      "bytes": 3854862,
       "files": [
         "data/presets/nomarchy-gruvbox.json"
       ]
     },
     "preset/nomarchy-hackerman": {
-      "bytes": 3854445,
+      "bytes": 3854864,
       "files": [
         "data/presets/nomarchy-hackerman.json"
       ]
     },
     "preset/nomarchy-jade-horse": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/presets/nomarchy-jade-horse.json"
       ]
     },
     "preset/nomarchy-kanagawa": {
-      "bytes": 3854444,
+      "bytes": 3854863,
       "files": [
         "data/presets/nomarchy-kanagawa.json"
       ]
     },
     "preset/nomarchy-last-horizon": {
-      "bytes": 3854448,
+      "bytes": 3854867,
       "files": [
         "data/presets/nomarchy-last-horizon.json"
       ]
     },
     "preset/nomarchy-lumon": {
-      "bytes": 3854512,
+      "bytes": 3854931,
       "files": [
         "data/presets/nomarchy-lumon.json"
       ]
     },
     "preset/nomarchy-lupine": {
-      "bytes": 3854443,
+      "bytes": 3854862,
       "files": [
         "data/presets/nomarchy-lupine.json"
       ]
     },
     "preset/nomarchy-matte-black": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/presets/nomarchy-matte-black.json"
       ]
     },
     "preset/nomarchy-miasma": {
-      "bytes": 3854442,
+      "bytes": 3854861,
       "files": [
         "data/presets/nomarchy-miasma.json"
       ]
     },
     "preset/nomarchy-nord": {
-      "bytes": 3854440,
+      "bytes": 3854859,
       "files": [
         "data/presets/nomarchy-nord.json"
       ]
     },
     "preset/nomarchy-retro-82": {
-      "bytes": 3854444,
+      "bytes": 3854863,
       "files": [
         "data/presets/nomarchy-retro-82.json"
       ]
     },
     "preset/nomarchy-ristretto": {
-      "bytes": 3854445,
+      "bytes": 3854864,
       "files": [
         "data/presets/nomarchy-ristretto.json"
       ]
     },
     "preset/nomarchy-rose-pine": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/presets/nomarchy-rose-pine.json"
       ]
     },
     "preset/nomarchy-solitude": {
-      "bytes": 3854444,
+      "bytes": 3854863,
       "files": [
         "data/presets/nomarchy-solitude.json"
       ]
     },
     "preset/nomarchy-starship": {
-      "bytes": 3854444,
+      "bytes": 3854863,
       "files": [
         "data/presets/nomarchy-starship.json"
       ]
     },
     "preset/nomarchy-tokyo-night": {
-      "bytes": 3854447,
+      "bytes": 3854866,
       "files": [
         "data/presets/nomarchy-tokyo-night.json"
       ]
     },
     "preset/nomarchy-vantablack": {
-      "bytes": 3854446,
+      "bytes": 3854865,
       "files": [
         "data/presets/nomarchy-vantablack.json"
       ]
     },
     "preset/nomarchy-white": {
-      "bytes": 3854442,
+      "bytes": 3854861,
       "files": [
         "data/presets/nomarchy-white.json"
       ]

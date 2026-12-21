@@ -4523,18 +4523,8 @@
     },
     {
       "inventory": [],
-      "path": "shell/plugins/bar/Bar.qml",
-      "sha256": "dadbd0c47eee29057df841a28fc12046b734d1cfe9bf7031c9e38ca88e7437b9"
-    },
-    {
-      "inventory": [],
       "path": "shell/plugins/bar/widgets/Indicators.qml",
       "sha256": "3d649a141611ace867fe161213f26cc8bc6ee86c73945c29ccc3b0056d2db6ed"
-    },
-    {
-      "inventory": [],
-      "path": "shell/plugins/image-picker/ImagePicker.qml",
-      "sha256": "7ce433c11250724d5aa9d465d7f230d12d118b87b38cc0d656d8bd160c373f72"
     },
     {
       "inventory": [],
@@ -4704,6 +4694,46 @@
       "sha256": "cd6449f4bd5410ad4d786a5462f2c9c9dac5d0160e40b59c3d4954387262988e"
     },
     {
+      "inventory": [],
+      "path": "shell/plugins/panels/audio/Panel.qml",
+      "sha256": "f3d92e579842961be381d3467df20c9281fb691aec9df4a1c99e8d8f132b3a05"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/notifications/Service.qml",
+      "sha256": "ad62ac4369cdbe5c404ab7d205bc789baf142c3d44da5c61675a0afcdc14d185"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "+ \"&latitude=\" + points.map(function(p) { return p.lat }).join(\",\")",
+          "id": "6cf39c8047e3314e",
+          "line": 970,
+          "source": "shell/plugins/panels/elsewhen/Model.js"
+        },
+        {
+          "chord": "",
+          "definition": "+ \"&longitude=\" + points.map(function(p) { return p.lon }).join(\",\")",
+          "id": "06065b26163a82b4",
+          "line": 971,
+          "source": "shell/plugins/panels/elsewhen/Model.js"
+        }
+      ],
+      "path": "shell/plugins/panels/elsewhen/Model.js",
+      "sha256": "58daf3700f388c9fe9c7c6c3c22769ff00d40a6ebe12615e85de601dc80c4467"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/panels/tailscale/Panel.qml",
+      "sha256": "80dac178dd170aa83cbdfda967b5d8a92fab3c7060672f7ed0916ac29bc29789"
+    },
+    {
+      "inventory": [],
+      "path": "shell/plugins/agents/Panel.qml",
+      "sha256": "4f4e0e33f059a161bf1fc2b29be53194f455fd0fb37aade10c8acca2659af511"
+    },
+    {
       "inventory": [
         {
           "chord": "SUPER+SPACE",
@@ -4721,8 +4751,8 @@
         },
         {
           "chord": "SUPER+D",
-          "definition": "o.bind(\"SUPER + D\", \"Agent dialogue\", \"omarchy-voice toggle\")",
-          "id": "e89d857cc1599b5d",
+          "definition": "o.bind(\"SUPER + D\", \"Omavoice\", \"omarchy-voice toggle\")",
+          "id": "6cf1e11d9c09c07a",
           "line": 5,
           "source": "default/hypr/bindings/utilities.lua"
         },
@@ -5176,42 +5206,17 @@
         }
       ],
       "path": "default/hypr/bindings/utilities.lua",
-      "sha256": "f1339b061f8dbbb3a95f80bf986583188307b7024d16db5e22c1addab8749f6b"
+      "sha256": "1afdf3c7340236d70a7323f524a5bd62b3e6e26405154e0fd58304c17b7e0c12"
     },
     {
       "inventory": [],
-      "path": "shell/plugins/panels/audio/Panel.qml",
-      "sha256": "f3d92e579842961be381d3467df20c9281fb691aec9df4a1c99e8d8f132b3a05"
+      "path": "shell/plugins/bar/Bar.qml",
+      "sha256": "2f119462e7a906ea894d9b7390a6eeafb01207012459a05929a1e6f839653112"
     },
     {
       "inventory": [],
-      "path": "shell/plugins/notifications/Service.qml",
-      "sha256": "ad62ac4369cdbe5c404ab7d205bc789baf142c3d44da5c61675a0afcdc14d185"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "+ \"&latitude=\" + points.map(function(p) { return p.lat }).join(\",\")",
-          "id": "6cf39c8047e3314e",
-          "line": 970,
-          "source": "shell/plugins/panels/elsewhen/Model.js"
-        },
-        {
-          "chord": "",
-          "definition": "+ \"&longitude=\" + points.map(function(p) { return p.lon }).join(\",\")",
-          "id": "06065b26163a82b4",
-          "line": 971,
-          "source": "shell/plugins/panels/elsewhen/Model.js"
-        }
-      ],
-      "path": "shell/plugins/panels/elsewhen/Model.js",
-      "sha256": "58daf3700f388c9fe9c7c6c3c22769ff00d40a6ebe12615e85de601dc80c4467"
-    },
-    {
-      "inventory": [],
-      "path": "shell/plugins/panels/tailscale/Panel.qml",
-      "sha256": "80dac178dd170aa83cbdfda967b5d8a92fab3c7060672f7ed0916ac29bc29789"
+      "path": "shell/plugins/image-picker/ImagePicker.qml",
+      "sha256": "c3fbcccadd12b24a59740b0bfd938a2bc66cc9baf315e9fdeb42b5b76001ad93"
     },
     {
       "inventory": [
@@ -5219,18 +5224,13 @@
           "chord": "",
           "definition": "GlobalShortcut {",
           "id": "794b25910b67a28a",
-          "line": 1923,
+          "line": 1958,
           "name": "modelData.name",
           "source": "shell/shell.qml"
         }
       ],
       "path": "shell/shell.qml",
-      "sha256": "996c6e07047939edf752bb07e7c148a82dcca39a037350eccdfc76181ae248eb"
-    },
-    {
-      "inventory": [],
-      "path": "shell/plugins/agents/Panel.qml",
-      "sha256": "4f4e0e33f059a161bf1fc2b29be53194f455fd0fb37aade10c8acca2659af511"
+      "sha256": "948638f502714f213702508a9dd4a4020d3a9762d336c5871e13d8df661f2c33"
     }
   ]
 }

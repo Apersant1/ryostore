@@ -695,13 +695,7 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/Commons/Util.qml
 
 
-### shell/plugins/bar/Bar.qml
-
-
 ### shell/plugins/bar/widgets/Indicators.qml
-
-
-### shell/plugins/image-picker/ImagePicker.qml
 
 
 ### shell/plugins/menu/Menu.qml
@@ -746,11 +740,28 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/services/PluginRegistry.qml
 
 
+### shell/plugins/panels/audio/Panel.qml
+
+
+### shell/plugins/notifications/Service.qml
+
+
+### shell/plugins/panels/elsewhen/Model.js
+
+- L970 `+ &quot;&amp;latitude=&quot; + points.map(function(p) { return p.lat }).join(&quot;,&quot;)`; keys: dynamic (6cf39c8047e3314e)
+- L971 `+ &quot;&amp;longitude=&quot; + points.map(function(p) { return p.lon }).join(&quot;,&quot;)`; keys: dynamic (06065b26163a82b4)
+
+### shell/plugins/panels/tailscale/Panel.qml
+
+
+### shell/plugins/agents/Panel.qml
+
+
 ### default/hypr/bindings/utilities.lua
 
 - L3 `o.bind(&quot;SUPER + SPACE&quot;, &quot;Omarchy menu&quot;, { menu = &quot;root&quot; })`; keys: SUPER+SPACE (1286dda7dd0eb0c4)
 - L4 `o.bind(&quot;SUPER + ALT + SPACE&quot;, &quot;Apps&quot;, { ipc = &quot;omarchy.dock.apps&quot; })`; keys: SUPER+ALT+SPACE (e04903e7502d9f92)
-- L5 `o.bind(&quot;SUPER + D&quot;, &quot;Agent dialogue&quot;, &quot;omarchy-voice toggle&quot;)`; keys: SUPER+D (e89d857cc1599b5d)
+- L5 `o.bind(&quot;SUPER + D&quot;, &quot;Omavoice&quot;, &quot;omarchy-voice toggle&quot;)`; keys: SUPER+D (6cf1e11d9c09c07a)
 - L6 `o.bind(&quot;SUPER + CTRL + E&quot;, &quot;Emojis&quot;, { panel = &quot;omarchy.emojis&quot; })`; keys: SUPER+CTRL+E (ebc999ae46ebd8cd)
 - L7 `o.bind(&quot;SUPER + CTRL + C&quot;, &quot;Capture menu&quot;, { menu = &quot;capture&quot; })`; keys: SUPER+CTRL+C (9c7f6d00039ea7d1)
 - L8 `o.bind(&quot;SUPER + CTRL + O&quot;, &quot;Toggle menu&quot;, { menu = &quot;toggle&quot; })`; keys: SUPER+CTRL+O (4cde61563bbec61c)
@@ -816,23 +827,12 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L153 `o.bind(&quot;SUPER + CTRL + ALT + Z&quot;, &quot;Reset zoom&quot;, function()`; keys: SUPER+CTRL+ALT+Z (2a1c201a241b093b)
 - L157 `o.bind(&quot;SUPER + CTRL + L&quot;, &quot;Lock system&quot;, &quot;omarchy-system-lock&quot;)`; keys: SUPER+CTRL+L (a8061b2ee9ae664a)
 
-### shell/plugins/panels/audio/Panel.qml
+### shell/plugins/bar/Bar.qml
 
 
-### shell/plugins/notifications/Service.qml
-
-
-### shell/plugins/panels/elsewhen/Model.js
-
-- L970 `+ &quot;&amp;latitude=&quot; + points.map(function(p) { return p.lat }).join(&quot;,&quot;)`; keys: dynamic (6cf39c8047e3314e)
-- L971 `+ &quot;&amp;longitude=&quot; + points.map(function(p) { return p.lon }).join(&quot;,&quot;)`; keys: dynamic (06065b26163a82b4)
-
-### shell/plugins/panels/tailscale/Panel.qml
+### shell/plugins/image-picker/ImagePicker.qml
 
 
 ### shell/shell.qml
 
-- L1923 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
-
-### shell/plugins/agents/Panel.qml
-
+- L1958 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
