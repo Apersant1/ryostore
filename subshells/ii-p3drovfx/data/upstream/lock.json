@@ -24545,11 +24545,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/NetworkConfig.qml": {
-      "blob": "016b0b45013de0e78e4167593ca5bdb60602fcda",
+      "blob": "ecd1adfd8f62b1912e0d0c6f7dd09824a486015a",
       "path": "modules/settings/configs/NetworkConfig.qml",
-      "sha256": "79ded6b8110ce2417932e8c4d6c539622aafbe86d24473a60c15fc147ab2f0d2",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "63700a8c6277645dedbeb3bba01a24a2837a6e0a820f215cc3f380e8f3ffed1e",
+      "sha256": "fce48af4b9f721004cfe459eca0fa7cb7d6b05c85b8cbaa407c5e6fc30e521b8",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "3b29acb7a57ef48e6be55828f79f7e6b69a33d8e0395d5e3ea333077cf37eb93",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/NotificationsConfig.qml": {
@@ -26216,12 +26216,20 @@
       "transformed": "c882ee0376d919b6b6fe2324ea3fd03fc96c2b5e9f89e68c794c1c61039f1a25",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/settings/configs/network/BluetoothDeviceActions.qml": {
+      "blob": "3ff26b87174879c5945326158b705c86df005f2d",
+      "path": "modules/settings/configs/network/BluetoothDeviceActions.qml",
+      "sha256": "2aae6f34b502bfa9c6d2c376797a59cf9a209a2b34bb3b6a65f66d9591b42f83",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "a6c29302b08f6a491e2a07ff3af162e00ef90a8bd1f6257b5585b03b9ef7586d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/settings/configs/network/BluetoothTab.qml": {
-      "blob": "db4d4324cd128dde729c02cdd6028cdae0302a17",
+      "blob": "055883be2f5c14fd497e5500d02be41814baf40a",
       "path": "modules/settings/configs/network/BluetoothTab.qml",
-      "sha256": "25b035e51cba53a382df5d05545bdf67565e8d087897f40333c169d7a84157a6",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "e896523be8a2afee080f69174046d1b3c6011a50b9e03d0d319a562390457ec4",
+      "sha256": "4c6836d9f593abfd19cc20481ca2d3f857ccc9d3455344f9a7cb9e52de8bf56f",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "04e3b5f02652e2bc421cff97c85cdcd08f0cc8e6e0df66577806e3f3144d7e71",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/network/BudsLinkBluetoothDeviceCard.qml": {
@@ -26241,11 +26249,83 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/network/HotspotTab.qml": {
-      "blob": "f0db378d3788768530463adceee5db82597159dd",
+      "blob": "9a3f84844d874d420003b43dc9e3aa4763823baf",
       "path": "modules/settings/configs/network/HotspotTab.qml",
-      "sha256": "0a85d45767232aca186cbc19a8520702ebdd166733a7e948150cf17eed628f0a",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "9b8f2423fbc8862bd31f03314b622bfcc45bc68946f5a126e1613becfe0e2b48",
+      "sha256": "b3b6d237afe93408404d3931f31173a415e0c4848fc10cd252528d3b7d974ae3",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "5f4d92684d2ca2629476d41345c6ca253383d56c803e53300af067b450c1727d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/NetworkInfoGrid.qml": {
+      "blob": "e70176be757d9db81fec5592f95345fdb5c7dd65",
+      "path": "modules/settings/configs/network/NetworkInfoGrid.qml",
+      "sha256": "ea9f9eb9f20b3efb751a244c685ec66998a6fcc3f748ca0734e7b0edf5d106ba",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "18a2662b767b9d244d446531dbc720d78dd6298fdf2b63ad1a9bbdbdbb45158f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/NetworkListPane.qml": {
+      "blob": "75f5f4ec13708b587a88bf44903b93fbe3cf2849",
+      "path": "modules/settings/configs/network/NetworkListPane.qml",
+      "sha256": "08b6a362e152d41007bc774a5cdf57ea11a1110870746a9d98e539e9efd257fa",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "c8de51b53210d7ccb310160431f1aef76f6a40bb68703d26dcb61df317749aff",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/NetworkMainPane.qml": {
+      "blob": "14a4757582196b10326f724776f4697450193823",
+      "path": "modules/settings/configs/network/NetworkMainPane.qml",
+      "sha256": "6129c15cedd30f6518120a3b1f8350b2dad4281636db37b04669fa7b8266a183",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "dd98f3db4d448e16f1a91ae053bbfd92eca112d678bd20e42b6f948f23b49962",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/SavedNetworkRow.qml": {
+      "blob": "2e32b9235cb6fb18ecee13f71147fcc8a0cc21c6",
+      "path": "modules/settings/configs/network/SavedNetworkRow.qml",
+      "sha256": "13106869370eca132f476ed0208b458dc3b00ad50d364eb2cfe5ff43c291d84e",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "8f9b1aa02c3864d5660ae5468e5b31061d80a092cf4858aa105107ce1e8efea2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/WifiNetworkRow.qml": {
+      "blob": "aa567982c8cb7bbf283f063781dad007acde933f",
+      "path": "modules/settings/configs/network/WifiNetworkRow.qml",
+      "sha256": "119b58457b2a7ad0945056a4324eea0469f476e50b57f3842a6c34a5c9c63024",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "5612359990e3d565196d8d8db67bd14c94130fb7c23a099d483b79674e76433b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/WifiProfileEditor.qml": {
+      "blob": "bf5b7bb5c23fdd5ed9a718331e59d247c4a6ae6d",
+      "path": "modules/settings/configs/network/WifiProfileEditor.qml",
+      "sha256": "9bf1ee8a9b0b6048d605174ee8e12ec6fdd6a0cbd5a8adfdd16e30eacf11dbc8",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "ce898d153e446c894e9f232bd57082d9c8a77252ee0237b5fcce98722f667b75",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/WifiTab.qml": {
+      "blob": "4b69b82a98c123471195ecbfe30f23bd4122e494",
+      "path": "modules/settings/configs/network/WifiTab.qml",
+      "sha256": "bf05d46e6547922e4577bfb42dc4b82e9ae0f31b27ba43f87bed637f4504ae25",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "5e0ecf809b952f64d3015a49a9c4655f3ef76904fc567633934bd493b0bed6f2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/WiredProfileEditor.qml": {
+      "blob": "57c65cd1b9405a02ea368ba382691f2157a58795",
+      "path": "modules/settings/configs/network/WiredProfileEditor.qml",
+      "sha256": "5d78f1a5afb13e4837de59392f0362ca2172a6ca589ecccaf62eae22dae05daf",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "e99079cfd4fa120951ed9fcd12133a7780008159ad8fa81366c0c9c7cac399ae",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/settings/configs/network/WiredTab.qml": {
+      "blob": "b632735b87abe5b50943d10ffda305a206cae387",
+      "path": "modules/settings/configs/network/WiredTab.qml",
+      "sha256": "a096eb9757ebfb88faffb8f9e29484186d26aa236b49e6b255b68655950eabd1",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "bbc98e7a63db1b27c36043e6984bd88c022bf211e2b69cc75b8dcf48ccb32293",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/overlays/AppCard.qml": {
@@ -26680,6 +26760,14 @@
       "transformed": "0edda4c0b40ef76e9982d769bb2cac3fab362c9dbf6249c4389285718b3016f4",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/settings/configs/sections/NetworkTogglesSection.qml": {
+      "blob": "f009330e790e140cc4ff8da4c61378a228f8ad0c",
+      "path": "modules/settings/configs/sections/NetworkTogglesSection.qml",
+      "sha256": "5712efee9bdad581cc6a3a504701ffd6f0e8e6188f6e42f6c60f3adef781c56c",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "5737a39dd67cbcf787354567c2d07a271aa4a0688764c0ba47ab1d59f3858e99",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/settings/configs/sections/PhoneBluetoothImagesSection.qml": {
       "blob": "6c026cdb6224a75489a36f6861a95b05cddbcf61",
       "path": "modules/settings/configs/sections/PhoneBluetoothImagesSection.qml",
@@ -26761,11 +26849,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/sounds/SoundPaneAction.qml": {
-      "blob": "61ea138a13d6a2d669ebeb56f8e9839dedf20b5e",
+      "blob": "f84d404ee4963f6134f7ee476e305aa9c741d49d",
       "path": "modules/settings/configs/sounds/SoundPaneAction.qml",
-      "sha256": "8f1eb3635fcf95c0d5210f69ba1ac4050eaa2e94fccc68ce4782660b898d8eb2",
-      "since": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "transformed": "1a2d74dbb22f0fa2c755f2d5a03c348498929787c8fb2747947a5e1dc41f1735",
+      "sha256": "4c0e6640f06e17a6d847f709d4d691b9421dd24754c97b4547ec1a983f6e4b44",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "ed8ce94c9ad5b6877af588e4b2d34563e757c447f70cfd03cfd92cd94a9b5cf5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/sounds/SoundPaneHeader.qml": {
@@ -30927,11 +31015,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/NetworkProfiles.qml": {
-      "blob": "8193fd7a34ffa8622173aa24bc9c8241d10e40e8",
+      "blob": "31774fd089013159c6809806affac1036d5557c4",
       "path": "services/NetworkProfiles.qml",
-      "sha256": "4245618dbebdaca3ba421e92783fbf4940b4620aba22c455fe3aab55c4aafbed",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "af3227d8b8fac106ad36fa4dfdae4d6f35184123fc06da8b97c5de9710e4507d",
+      "sha256": "b3cde158c2dbdf7cc6fb4093b78560a87e65cca759edc760a249dc08131d556f",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "60436364b1d7e82ff7989b57f5319dbbb79d7ca367f215b4782b71bc1bc980ee",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/NetworkSpeed.qml": {
@@ -33047,19 +33135,19 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/en_US.json": {
-      "blob": "035ed1d8f73804909a81f370915b089fb9a10815",
+      "blob": "1f35f0f9158f006054ff3a8b9bfe5be08c73d989",
       "path": "translations/en_US.json",
-      "sha256": "c98b03601fc4d75b267b900f0b27e4985e7a47030e52fec9971c19e3185bd05b",
-      "since": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "transformed": "c98b03601fc4d75b267b900f0b27e4985e7a47030e52fec9971c19e3185bd05b",
+      "sha256": "52006c0c95c3c61c56e017faf9712829b9eb3d49274c9ebf61abaf840598e97f",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "52006c0c95c3c61c56e017faf9712829b9eb3d49274c9ebf61abaf840598e97f",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/pt_BR.json": {
-      "blob": "d6f33cb193ba2b4de5f3283035c34313e439e658",
+      "blob": "a95539746f32b520fa5af16e933173cb4c50be13",
       "path": "translations/pt_BR.json",
-      "sha256": "3cc6321ae5bd5bcb4cf706b41f2283e133ea6227f6cfd65812701d7089809e73",
-      "since": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "transformed": "3cc6321ae5bd5bcb4cf706b41f2283e133ea6227f6cfd65812701d7089809e73",
+      "sha256": "8c782a4ebbad867fd90ba8300216c80d06d6d8bc1494cb82235ee78cfac5288e",
+      "since": "5272b25eab915afa00b784141c96f902244b195f",
+      "transformed": "8c782a4ebbad867fd90ba8300216c80d06d6d8bc1494cb82235ee78cfac5288e",
       "upstream": "P3DROVFX/ii-p3drovfx"
     }
   },

@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [0ec24cd08c8c → 117c2cca1db1](https://github.com/P3DROVFX/ii-p3drovfx/compare/0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18...117c2cca1db143bfbccdaf6ec2e98c3ffb316761)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [117c2cca1db1 → 5272b25eab91](https://github.com/P3DROVFX/ii-p3drovfx/compare/117c2cca1db143bfbccdaf6ec2e98c3ffb316761...5272b25eab915afa00b784141c96f902244b195f)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -77,6 +77,13 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 
 - [ ] subshells/ii-p3drovfx/data/scripts/ai/settings_source_index.json: source files changed; regenerate with python3 data/scripts/ai/ai_settings_index.py compile
 
+### Adopted upstream files
+
+- qml/modules/settings/configs/network/NetworkInfoGrid.qml
+- qml/modules/settings/configs/network/NetworkListPane.qml
+- qml/modules/settings/configs/network/NetworkMainPane.qml
+- qml/modules/settings/configs/sections/NetworkTogglesSection.qml
+
 ### Review and acceptance
 
 - [ ] Verify independent/full/mixed entry loading and complete unload.
@@ -107,19 +114,27 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| modules/common/media/AndroidMediaArtwork.qml | qml/modules/common/media/AndroidMediaArtwork.qml | shared | merged; local changes preserved |
-| modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml | qml/modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml | shared | merged; local changes preserved |
-| modules/common/widgets/NotificationAppIcon.qml | qml/modules/common/widgets/NotificationAppIcon.qml | shared | merged; local changes preserved |
-| modules/common/widgets/PopupToolTip.qml | qml/modules/common/widgets/PopupToolTip.qml | shared | merged; local changes preserved |
-| modules/common/widgets/RippleButton.qml | qml/modules/common/widgets/RippleButton.qml | shared | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml | bar | merged; local changes preserved |
-| modules/ii/bar/widgets/resources/Resource.qml | qml/modules/ii/bar/widgets/resources/Resource.qml | bar | merged; local changes preserved |
-| modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml | qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml | shared | conflict |
-| services/IiLinkUsbService.qml | qml/services/IiLinkUsbService.qml | services | shortcut review |
-| services/KdeConnectService.qml | qml/services/KdeConnectService.qml | services | shortcut review |
-| services/LauncherSearch.qml | qml/services/LauncherSearch.qml | launcher, services | shortcut review |
-| services/Weather.qml | qml/services/Weather.qml | services | merged; local changes preserved |
+| SettingsWindow.qml | qml/SettingsWindow.qml | settings | conflict |
+| modules/common/SettingsPageRegistry.qml | qml/modules/common/SettingsPageRegistry.qml | settings | conflict |
+| modules/settings/configs/NetworkConfig.qml | qml/modules/settings/configs/NetworkConfig.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/BluetoothDeviceActions.qml | qml/modules/settings/configs/network/BluetoothDeviceActions.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/BluetoothTab.qml | qml/modules/settings/configs/network/BluetoothTab.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/HotspotTab.qml | qml/modules/settings/configs/network/HotspotTab.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/NetworkInfoGrid.qml | qml/modules/settings/configs/network/NetworkInfoGrid.qml | settings | adopted |
+| modules/settings/configs/network/NetworkListPane.qml | qml/modules/settings/configs/network/NetworkListPane.qml | settings | adopted |
+| modules/settings/configs/network/NetworkMainPane.qml | qml/modules/settings/configs/network/NetworkMainPane.qml | settings | adopted |
+| modules/settings/configs/network/SavedNetworkRow.qml | qml/modules/settings/configs/network/SavedNetworkRow.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/WifiNetworkRow.qml | qml/modules/settings/configs/network/WifiNetworkRow.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/WifiProfileEditor.qml | qml/modules/settings/configs/network/WifiProfileEditor.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/WifiTab.qml | qml/modules/settings/configs/network/WifiTab.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/WiredProfileEditor.qml | qml/modules/settings/configs/network/WiredProfileEditor.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/WiredTab.qml | qml/modules/settings/configs/network/WiredTab.qml | settings | merged; local changes preserved |
+| modules/settings/configs/network/qmldir | outside port | settings | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
+| modules/settings/configs/sections/NetworkTogglesSection.qml | qml/modules/settings/configs/sections/NetworkTogglesSection.qml | settings | adopted |
+| modules/settings/configs/sounds/SoundPaneAction.qml | qml/modules/settings/configs/sounds/SoundPaneAction.qml | settings | merged; local changes preserved |
+| services/NetworkProfiles.qml | qml/services/NetworkProfiles.qml | services | merged; local changes preserved |
+| translations/en_US.json | qml/translations/en_US.json | shared | merged; local changes preserved |
+| translations/pt_BR.json | qml/translations/pt_BR.json | shared | merged; local changes preserved |
 | apps/calculator.qml | qml/apps/calculator.qml | shared | conflict |
 | apps/calendar/TimetableGrid.qml | qml/apps/calendar/TimetableGrid.qml | shared | conflict |
 | apps/camera.qml | qml/apps/camera.qml | shared | conflict |
@@ -140,10 +155,6 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 ### Changed shortcut definitions
 
-- modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/IiLinkUsbService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/KdeConnectService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- services/LauncherSearch.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
@@ -160,29 +171,14 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 Upstream commits (original authors and links):
 
-- [2b973ee67891](https://github.com/P3DROVFX/ii-p3drovfx/commit/2b973ee678914448880b6d50314127a58bf1c647) — Berupor: fix(ripple-button): fade before the click, which may destroy the button
-- [15537157acd0](https://github.com/P3DROVFX/ii-p3drovfx/commit/15537157acd08287630c419e6139cf3953d75ac4) — Berupor: fix(phone): follow the active device for the adb target and name
-- [d9c99732d4ee](https://github.com/P3DROVFX/ii-p3drovfx/commit/d9c99732d4eed5a1c0cde6fad525710c7d42e6ae) — Berupor: fix(phone): drop the adb probe run that was killed
-- [dfd9d747cbab](https://github.com/P3DROVFX/ii-p3drovfx/commit/dfd9d747cbab4553d64a994a71e119ba3be80686) — Berupor: fix(search): accept every currency answer
-- [cd560a21db33](https://github.com/P3DROVFX/ii-p3drovfx/commit/cd560a21db3312ff66f93ef97a117d49fa697b82) — Berupor: fix(bar): room for 100% in the resources percentage
-- [ff1789df244d](https://github.com/P3DROVFX/ii-p3drovfx/commit/ff1789df244d37b6b40ef14b3187c086c54bc2ed) — Berupor: fix(phone): drop superseded adb probe runs by generation, USB first
-- [6b64bda9db27](https://github.com/P3DROVFX/ii-p3drovfx/commit/6b64bda9db27b25cc028f1199d58260f0c6b3217) — Berupor: fix(search): keep negative currency answers
-- [6223f6f4a452](https://github.com/P3DROVFX/ii-p3drovfx/commit/6223f6f4a4522982765ce9761da700874166e82e) — Berupor: fix(notifications): load phone app icons once the file arrives
-- [4296a62ebc0b](https://github.com/P3DROVFX/ii-p3drovfx/commit/4296a62ebc0bdfb4d7f1a88e4f633485971ebbef) — Berupor: fix(ripple-button): fade before the long-press action too
-- [92899069ca11](https://github.com/P3DROVFX/ii-p3drovfx/commit/92899069ca11f5f30061980a9c1125ba3963dc32) — Berupor: fix(ii-link): restore the usb reverse after the adb server restarts
-- [d374e88f7039](https://github.com/P3DROVFX/ii-p3drovfx/commit/d374e88f7039cf3b096bf7dfc423a70dce0d604d) — Berupor: fix(quick-toggles): readable media tile text on light covers
-- [5904a43f0870](https://github.com/P3DROVFX/ii-p3drovfx/commit/5904a43f087093c67e7a69fcbb29a11405bdbb6d) — P3DROVFX: fix(dynamic-island): use literal paths for resting slot files on stock Quickshell
-- [3a7a5d8eb117](https://github.com/P3DROVFX/ii-p3drovfx/commit/3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd) — P3DROVFX: fix(weather): lazily instantiate PositionSource only when GPS is enabled
-- [b8b70ae2c980](https://github.com/P3DROVFX/ii-p3drovfx/commit/b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8) — P3DROVFX: fix(kdeconnect): ignore ADB settings provider errors when reading device name
-- [f57451da7062](https://github.com/P3DROVFX/ii-p3drovfx/commit/f57451da706238e64dff3d26b7854f88f9f64602) — P3DROVFX: fix(tooltip): own PopupToolTip content inside PopupWindow to prevent cross-window crash
-- [428cc90f2163](https://github.com/P3DROVFX/ii-p3drovfx/commit/428cc90f21630500a02758b06efcb36f77b52d80) — P3DROVFX: fix(bar): respect dashboardButton icon visibility toggles in default horizontal/vertical buttons
-- [4c4ac103e52e](https://github.com/P3DROVFX/ii-p3drovfx/commit/4c4ac103e52ec7f97e8df6f8207b525907768047) — Pedro Lucas: Merge pull request #213 from Berupor/fix/phone-adb-active-device
-- [9f9a1421c955](https://github.com/P3DROVFX/ii-p3drovfx/commit/9f9a1421c955fca280b2a51b3916e6a8ba4faadc) — Pedro Lucas: Merge pull request #215 from Berupor/fix/ripple-destroyed-button
-- [5d1f0ba03bc4](https://github.com/P3DROVFX/ii-p3drovfx/commit/5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd) — Pedro Lucas: Merge pull request #217 from Berupor/fix/search-currency-answers
-- [2d0cdb32a139](https://github.com/P3DROVFX/ii-p3drovfx/commit/2d0cdb32a139ea3f6d94110793e5e877315dfce3) — Pedro Lucas: Merge pull request #218 from Berupor/fix/bar-resources-100
-- [e1ba4dd0e43b](https://github.com/P3DROVFX/ii-p3drovfx/commit/e1ba4dd0e43bc38357643aed90a8430de6ef6a14) — Pedro Lucas: Merge pull request #220 from Berupor/fix/phone-notif-app-icon
-- [9225cbe876a0](https://github.com/P3DROVFX/ii-p3drovfx/commit/9225cbe876a0b8e2432ca9d1e2ae654c3a36631a) — Pedro Lucas: Merge pull request #221 from Berupor/fix/ii-link-usb-adb-restart
-- [117c2cca1db1](https://github.com/P3DROVFX/ii-p3drovfx/commit/117c2cca1db143bfbccdaf6ec2e98c3ffb316761) — Pedro Lucas: Merge pull request #222 from Berupor/fix/media-tile-text
+- [a11ca4a9273e](https://github.com/P3DROVFX/ii-p3drovfx/commit/a11ca4a9273e62d13908ba24d241bd1d5d7a1696) — Scrimas: feat(settings): redesign Network in Material 3 Expressive
+- [d75df6e24a6d](https://github.com/P3DROVFX/ii-p3drovfx/commit/d75df6e24a6d3ce70bf6acd89e12b6c02ada7467) — Scrimas: feat(settings): M3E profile editors and searchable network toggles
+- [b4edd33e8c9e](https://github.com/P3DROVFX/ii-p3drovfx/commit/b4edd33e8c9ef74cb88fc14b5681f5aa02b48857) — Scrimas: feat(network): Save only when a profile changed; Forget in the editors
+- [9342f022441e](https://github.com/P3DROVFX/ii-p3drovfx/commit/9342f022441e29e51cf57d55cfe3a61af2f24e93) — Scrimas: fix(settings): keep deep-linked items in view while the page fills in
+- [f964b5d222da](https://github.com/P3DROVFX/ii-p3drovfx/commit/f964b5d222da72a6f4013c1a02c046357feaa82e) — Scrimas: fix(bluetooth): stop the Settings scan after 30 seconds
+- [a514dde5850e](https://github.com/P3DROVFX/ii-p3drovfx/commit/a514dde5850e07855dbaba982d7dd297b1bd0b80) — Scrimas: i18n(network): add missing Hotspot and Wi-Fi row strings
+- [879d4125a622](https://github.com/P3DROVFX/ii-p3drovfx/commit/879d4125a6224c434472c92e6dc8c841ed3ef4c1) — Scrimas: fix(network): hero lost its details for good after a brief gap
+- [5272b25eab91](https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f) — Scrimas: fix(network): singular for one network or device in range
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

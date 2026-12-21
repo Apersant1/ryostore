@@ -4,131 +4,195 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
-  "adopted": [],
+  "acceptedRevision": "5272b25eab915afa00b784141c96f902244b195f",
+  "adopted": [
+    "qml/modules/settings/configs/network/NetworkInfoGrid.qml",
+    "qml/modules/settings/configs/network/NetworkListPane.qml",
+    "qml/modules/settings/configs/network/NetworkMainPane.qml",
+    "qml/modules/settings/configs/sections/NetworkTogglesSection.qml"
+  ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+  "candidate": "5272b25eab915afa00b784141c96f902244b195f",
   "changes": [
     {
       "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/media/AndroidMediaArtwork.qml",
-      "new": "modules/common/media/AndroidMediaArtwork.qml",
-      "old": "modules/common/media/AndroidMediaArtwork.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
-      "new": "modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
-      "old": "modules/common/quickToggles/androidStyle/QuickToggleMediaContent.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/NotificationAppIcon.qml",
-      "new": "modules/common/widgets/NotificationAppIcon.qml",
-      "old": "modules/common/widgets/NotificationAppIcon.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/PopupToolTip.qml",
-      "new": "modules/common/widgets/PopupToolTip.qml",
-      "old": "modules/common/widgets/PopupToolTip.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/common/widgets/RippleButton.qml",
-      "new": "modules/common/widgets/RippleButton.qml",
-      "old": "modules/common/widgets/RippleButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "new": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "old": "modules/ii/bar/widgets/dashboard/DashboardPanelButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "new": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "old": "modules/ii/bar/widgets/dashboard/VerticalDashboardPanelButton.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/ii/bar/widgets/resources/Resource.qml",
-      "new": "modules/ii/bar/widgets/resources/Resource.qml",
-      "old": "modules/ii/bar/widgets/resources/Resource.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
+        "settings"
       ],
       "disposition": "conflict",
-      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "new": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "old": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
+      "local": "qml/SettingsWindow.qml",
+      "new": "SettingsWindow.qml",
+      "old": "SettingsWindow.qml",
       "status": "M"
     },
     {
       "components": [
-        "services"
+        "settings"
       ],
-      "disposition": "shortcut review",
-      "local": "qml/services/IiLinkUsbService.qml",
-      "new": "services/IiLinkUsbService.qml",
-      "old": "services/IiLinkUsbService.qml",
+      "disposition": "conflict",
+      "local": "qml/modules/common/SettingsPageRegistry.qml",
+      "new": "modules/common/SettingsPageRegistry.qml",
+      "old": "modules/common/SettingsPageRegistry.qml",
       "status": "M"
     },
     {
       "components": [
-        "services"
+        "settings"
       ],
-      "disposition": "shortcut review",
-      "local": "qml/services/KdeConnectService.qml",
-      "new": "services/KdeConnectService.qml",
-      "old": "services/KdeConnectService.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/NetworkConfig.qml",
+      "new": "modules/settings/configs/NetworkConfig.qml",
+      "old": "modules/settings/configs/NetworkConfig.qml",
       "status": "M"
     },
     {
       "components": [
-        "launcher",
-        "services"
+        "settings"
       ],
-      "disposition": "shortcut review",
-      "local": "qml/services/LauncherSearch.qml",
-      "new": "services/LauncherSearch.qml",
-      "old": "services/LauncherSearch.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/BluetoothDeviceActions.qml",
+      "new": "modules/settings/configs/network/BluetoothDeviceActions.qml",
+      "old": "modules/settings/configs/network/BluetoothDeviceActions.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/BluetoothTab.qml",
+      "new": "modules/settings/configs/network/BluetoothTab.qml",
+      "old": "modules/settings/configs/network/BluetoothTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/HotspotTab.qml",
+      "new": "modules/settings/configs/network/HotspotTab.qml",
+      "old": "modules/settings/configs/network/HotspotTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "qml/modules/settings/configs/network/NetworkInfoGrid.qml",
+      "new": "modules/settings/configs/network/NetworkInfoGrid.qml",
+      "old": "modules/settings/configs/network/NetworkInfoGrid.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "qml/modules/settings/configs/network/NetworkListPane.qml",
+      "new": "modules/settings/configs/network/NetworkListPane.qml",
+      "old": "modules/settings/configs/network/NetworkListPane.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "qml/modules/settings/configs/network/NetworkMainPane.qml",
+      "new": "modules/settings/configs/network/NetworkMainPane.qml",
+      "old": "modules/settings/configs/network/NetworkMainPane.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/SavedNetworkRow.qml",
+      "new": "modules/settings/configs/network/SavedNetworkRow.qml",
+      "old": "modules/settings/configs/network/SavedNetworkRow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/WifiNetworkRow.qml",
+      "new": "modules/settings/configs/network/WifiNetworkRow.qml",
+      "old": "modules/settings/configs/network/WifiNetworkRow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/WifiProfileEditor.qml",
+      "new": "modules/settings/configs/network/WifiProfileEditor.qml",
+      "old": "modules/settings/configs/network/WifiProfileEditor.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/WifiTab.qml",
+      "new": "modules/settings/configs/network/WifiTab.qml",
+      "old": "modules/settings/configs/network/WifiTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/WiredProfileEditor.qml",
+      "new": "modules/settings/configs/network/WiredProfileEditor.qml",
+      "old": "modules/settings/configs/network/WiredProfileEditor.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/network/WiredTab.qml",
+      "new": "modules/settings/configs/network/WiredTab.qml",
+      "old": "modules/settings/configs/network/WiredTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
+      "local": null,
+      "new": "modules/settings/configs/network/qmldir",
+      "old": "modules/settings/configs/network/qmldir",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "qml/modules/settings/configs/sections/NetworkTogglesSection.qml",
+      "new": "modules/settings/configs/sections/NetworkTogglesSection.qml",
+      "old": "modules/settings/configs/sections/NetworkTogglesSection.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/sounds/SoundPaneAction.qml",
+      "new": "modules/settings/configs/sounds/SoundPaneAction.qml",
+      "old": "modules/settings/configs/sounds/SoundPaneAction.qml",
       "status": "M"
     },
     {
@@ -136,9 +200,29 @@
         "services"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/services/Weather.qml",
-      "new": "services/Weather.qml",
-      "old": "services/Weather.qml",
+      "local": "qml/services/NetworkProfiles.qml",
+      "new": "services/NetworkProfiles.qml",
+      "old": "services/NetworkProfiles.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/translations/en_US.json",
+      "new": "translations/en_US.json",
+      "old": "translations/en_US.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/translations/pt_BR.json",
+      "new": "translations/pt_BR.json",
+      "old": "translations/pt_BR.json",
       "status": "M"
     },
     {
@@ -1097,55 +1181,6 @@
   "disabled": false,
   "keybindingChanges": [
     {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "new": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "old": "modules/ii/dynamicIsland/styles/notch/NotchRestingFace.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/services/IiLinkUsbService.qml",
-      "new": "services/IiLinkUsbService.qml",
-      "old": "services/IiLinkUsbService.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "services"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/services/KdeConnectService.qml",
-      "new": "services/KdeConnectService.qml",
-      "old": "services/KdeConnectService.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "launcher",
-        "services"
-      ],
-      "disposition": "shortcut review",
-      "local": "qml/services/LauncherSearch.qml",
-      "new": "services/LauncherSearch.qml",
-      "old": "services/LauncherSearch.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
       "added": [
         {
           "chord": "",
@@ -1831,7 +1866,7 @@
     }
   ],
   "new": [],
-  "previous": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+  "previous": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
   "repository": "P3DROVFX/ii-p3drovfx",
   "schema": 2,
   "todo": [
@@ -1839,149 +1874,59 @@
   ],
   "upstreamCommits": [
     {
-      "author": "Berupor",
-      "sha": "2b973ee678914448880b6d50314127a58bf1c647",
-      "subject": "fix(ripple-button): fade before the click, which may destroy the button",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2b973ee678914448880b6d50314127a58bf1c647"
+      "author": "Scrimas",
+      "sha": "a11ca4a9273e62d13908ba24d241bd1d5d7a1696",
+      "subject": "feat(settings): redesign Network in Material 3 Expressive",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a11ca4a9273e62d13908ba24d241bd1d5d7a1696"
     },
     {
-      "author": "Berupor",
-      "sha": "15537157acd08287630c419e6139cf3953d75ac4",
-      "subject": "fix(phone): follow the active device for the adb target and name",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/15537157acd08287630c419e6139cf3953d75ac4"
+      "author": "Scrimas",
+      "sha": "d75df6e24a6d3ce70bf6acd89e12b6c02ada7467",
+      "subject": "feat(settings): M3E profile editors and searchable network toggles",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d75df6e24a6d3ce70bf6acd89e12b6c02ada7467"
     },
     {
-      "author": "Berupor",
-      "sha": "d9c99732d4eed5a1c0cde6fad525710c7d42e6ae",
-      "subject": "fix(phone): drop the adb probe run that was killed",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d9c99732d4eed5a1c0cde6fad525710c7d42e6ae"
+      "author": "Scrimas",
+      "sha": "b4edd33e8c9ef74cb88fc14b5681f5aa02b48857",
+      "subject": "feat(network): Save only when a profile changed; Forget in the editors",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b4edd33e8c9ef74cb88fc14b5681f5aa02b48857"
     },
     {
-      "author": "Berupor",
-      "sha": "dfd9d747cbab4553d64a994a71e119ba3be80686",
-      "subject": "fix(search): accept every currency answer",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/dfd9d747cbab4553d64a994a71e119ba3be80686"
+      "author": "Scrimas",
+      "sha": "9342f022441e29e51cf57d55cfe3a61af2f24e93",
+      "subject": "fix(settings): keep deep-linked items in view while the page fills in",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9342f022441e29e51cf57d55cfe3a61af2f24e93"
     },
     {
-      "author": "Berupor",
-      "sha": "cd560a21db3312ff66f93ef97a117d49fa697b82",
-      "subject": "fix(bar): room for 100% in the resources percentage",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cd560a21db3312ff66f93ef97a117d49fa697b82"
+      "author": "Scrimas",
+      "sha": "f964b5d222da72a6f4013c1a02c046357feaa82e",
+      "subject": "fix(bluetooth): stop the Settings scan after 30 seconds",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f964b5d222da72a6f4013c1a02c046357feaa82e"
     },
     {
-      "author": "Berupor",
-      "sha": "ff1789df244d37b6b40ef14b3187c086c54bc2ed",
-      "subject": "fix(phone): drop superseded adb probe runs by generation, USB first",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/ff1789df244d37b6b40ef14b3187c086c54bc2ed"
+      "author": "Scrimas",
+      "sha": "a514dde5850e07855dbaba982d7dd297b1bd0b80",
+      "subject": "i18n(network): add missing Hotspot and Wi-Fi row strings",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a514dde5850e07855dbaba982d7dd297b1bd0b80"
     },
     {
-      "author": "Berupor",
-      "sha": "6b64bda9db27b25cc028f1199d58260f0c6b3217",
-      "subject": "fix(search): keep negative currency answers",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6b64bda9db27b25cc028f1199d58260f0c6b3217"
+      "author": "Scrimas",
+      "sha": "879d4125a6224c434472c92e6dc8c841ed3ef4c1",
+      "subject": "fix(network): hero lost its details for good after a brief gap",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/879d4125a6224c434472c92e6dc8c841ed3ef4c1"
     },
     {
-      "author": "Berupor",
-      "sha": "6223f6f4a4522982765ce9761da700874166e82e",
-      "subject": "fix(notifications): load phone app icons once the file arrives",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/6223f6f4a4522982765ce9761da700874166e82e"
-    },
-    {
-      "author": "Berupor",
-      "sha": "4296a62ebc0bdfb4d7f1a88e4f633485971ebbef",
-      "subject": "fix(ripple-button): fade before the long-press action too",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4296a62ebc0bdfb4d7f1a88e4f633485971ebbef"
-    },
-    {
-      "author": "Berupor",
-      "sha": "92899069ca11f5f30061980a9c1125ba3963dc32",
-      "subject": "fix(ii-link): restore the usb reverse after the adb server restarts",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/92899069ca11f5f30061980a9c1125ba3963dc32"
-    },
-    {
-      "author": "Berupor",
-      "sha": "d374e88f7039cf3b096bf7dfc423a70dce0d604d",
-      "subject": "fix(quick-toggles): readable media tile text on light covers",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d374e88f7039cf3b096bf7dfc423a70dce0d604d"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "5904a43f087093c67e7a69fcbb29a11405bdbb6d",
-      "subject": "fix(dynamic-island): use literal paths for resting slot files on stock Quickshell",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5904a43f087093c67e7a69fcbb29a11405bdbb6d"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd",
-      "subject": "fix(weather): lazily instantiate PositionSource only when GPS is enabled",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/3a7a5d8eb11796f1fcc7c3d4dfbd50af3420d8bd"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8",
-      "subject": "fix(kdeconnect): ignore ADB settings provider errors when reading device name",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b8b70ae2c98048e1b2d58e730d5a1d61d5d89ff8"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "f57451da706238e64dff3d26b7854f88f9f64602",
-      "subject": "fix(tooltip): own PopupToolTip content inside PopupWindow to prevent cross-window crash",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f57451da706238e64dff3d26b7854f88f9f64602"
-    },
-    {
-      "author": "P3DROVFX",
-      "sha": "428cc90f21630500a02758b06efcb36f77b52d80",
-      "subject": "fix(bar): respect dashboardButton icon visibility toggles in default horizontal/vertical buttons",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/428cc90f21630500a02758b06efcb36f77b52d80"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "4c4ac103e52ec7f97e8df6f8207b525907768047",
-      "subject": "Merge pull request #213 from Berupor/fix/phone-adb-active-device",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/4c4ac103e52ec7f97e8df6f8207b525907768047"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "9f9a1421c955fca280b2a51b3916e6a8ba4faadc",
-      "subject": "Merge pull request #215 from Berupor/fix/ripple-destroyed-button",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9f9a1421c955fca280b2a51b3916e6a8ba4faadc"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd",
-      "subject": "Merge pull request #217 from Berupor/fix/search-currency-answers",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5d1f0ba03bc42e9e87e2fb5d549301d76c0b9afd"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "2d0cdb32a139ea3f6d94110793e5e877315dfce3",
-      "subject": "Merge pull request #218 from Berupor/fix/bar-resources-100",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2d0cdb32a139ea3f6d94110793e5e877315dfce3"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "e1ba4dd0e43bc38357643aed90a8430de6ef6a14",
-      "subject": "Merge pull request #220 from Berupor/fix/phone-notif-app-icon",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/e1ba4dd0e43bc38357643aed90a8430de6ef6a14"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "9225cbe876a0b8e2432ca9d1e2ae654c3a36631a",
-      "subject": "Merge pull request #221 from Berupor/fix/ii-link-usb-adb-restart",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9225cbe876a0b8e2432ca9d1e2ae654c3a36631a"
-    },
-    {
-      "author": "Pedro Lucas",
-      "sha": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
-      "subject": "Merge pull request #222 from Berupor/fix/media-tile-text",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/117c2cca1db143bfbccdaf6ec2e98c3ffb316761"
+      "author": "Scrimas",
+      "sha": "5272b25eab915afa00b784141c96f902244b195f",
+      "subject": "fix(network): singular for one network or device in range",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f"
     }
   ],
   "upstreams": [
     {
-      "accepted": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
-      "candidate": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
-      "previous": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
+      "accepted": "5272b25eab915afa00b784141c96f902244b195f",
+      "candidate": "5272b25eab915afa00b784141c96f902244b195f",
+      "previous": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
       "repo": "P3DROVFX/ii-p3drovfx"
     },
     {

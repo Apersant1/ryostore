@@ -1816,6 +1816,54 @@
       "sha": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
       "subject": "Merge pull request #222 from Berupor/fix/media-tile-text",
       "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/117c2cca1db143bfbccdaf6ec2e98c3ffb316761"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "a11ca4a9273e62d13908ba24d241bd1d5d7a1696",
+      "subject": "feat(settings): redesign Network in Material 3 Expressive",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a11ca4a9273e62d13908ba24d241bd1d5d7a1696"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "d75df6e24a6d3ce70bf6acd89e12b6c02ada7467",
+      "subject": "feat(settings): M3E profile editors and searchable network toggles",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d75df6e24a6d3ce70bf6acd89e12b6c02ada7467"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "b4edd33e8c9ef74cb88fc14b5681f5aa02b48857",
+      "subject": "feat(network): Save only when a profile changed; Forget in the editors",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b4edd33e8c9ef74cb88fc14b5681f5aa02b48857"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "9342f022441e29e51cf57d55cfe3a61af2f24e93",
+      "subject": "fix(settings): keep deep-linked items in view while the page fills in",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9342f022441e29e51cf57d55cfe3a61af2f24e93"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "f964b5d222da72a6f4013c1a02c046357feaa82e",
+      "subject": "fix(bluetooth): stop the Settings scan after 30 seconds",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f964b5d222da72a6f4013c1a02c046357feaa82e"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "a514dde5850e07855dbaba982d7dd297b1bd0b80",
+      "subject": "i18n(network): add missing Hotspot and Wi-Fi row strings",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a514dde5850e07855dbaba982d7dd297b1bd0b80"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "879d4125a6224c434472c92e6dc8c841ed3ef4c1",
+      "subject": "fix(network): hero lost its details for good after a brief gap",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/879d4125a6224c434472c92e6dc8c841ed3ef4c1"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "5272b25eab915afa00b784141c96f902244b195f",
+      "subject": "fix(network): singular for one network or device in range",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f"
     }
   ]
 }
