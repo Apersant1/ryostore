@@ -1,9 +1,8 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Controls as Controls
-import QtQuick.Dialogs
-import QtQuick.Shapes
 import QtQuick.Window
+import Quickshell.Io
 import "../../services"
 import "ChatText.js" as ChatText
 import "../motion" as Motion
@@ -17,19 +16,15 @@ FocusScope {
     focus: panelActive
     readonly property bool windowActive: Window.active
     property bool promptFocusPending: false
-    property string openingConversationId: ""
-
-    readonly property color primaryText: Theme.overlayInk
-    readonly property color secondaryText: Qt.alpha(Theme.overlayInk, 0.72)
-    readonly property color mutedText: Qt.alpha(Theme.overlayInk, 0.48)
+    readonly property bool setup: AgentService.unavailable
+    readonly property bool greeting: setup || (!drawer && !AgentService.messages.count && !AgentService.asking)
+    readonly property bool compact: body.width < Theme.controlHeight * 14
+    readonly property int chatFontSize: Theme.fontSize + 2
+    readonly property color primaryText: Theme.fg
+    readonly property color secondaryText: Theme.fgDescription
+    readonly property color mutedText: Theme.fgMuted
     readonly property color subtleFill: Qt.tint(Theme.surface, Qt.alpha(Theme.overlayInk, 0.06))
     readonly property color composerFill: Qt.tint(Theme.surface, Qt.alpha(Theme.overlayInk, 0.08))
-    readonly property color errorFill: Qt.tint(Theme.surface, Qt.alpha(Theme.danger, 0.16))
-
-    readonly property bool chatMode: AgentService.mode === "chat"
-    readonly property bool showConversation: AgentService.ready
-        || (AgentService.phase === "checking" && AgentService.doctorData?.ready === true)
-    property bool conversationDrawerOpen: false
 
     function focusInput() {
         if (!panelActive) return
@@ -44,25 +39,53 @@ FocusScope {
         promptInput.forceActiveFocus()
     }
 
-    function selectConversation(conversationId) {
-        if (AgentService.conversationId === conversationId) {
-            conversationDrawerOpen = false
-            focusInput()
-        } else if (AgentService.openConversation(conversationId)) {
-            openingConversationId = conversationId
+    property string drawer: ""
+    readonly property bool records: drawer === "conversation" || drawer === "memory"
+
+    function openDrawer(name) {
+        drawer = drawer === name ? "" : name
+        if (records) AgentService.records(drawer, "list")
+        if (drawer === "runtime") AgentService.manage("status")
+        if (!drawer) focusInput()
+    }
+
+    onDrawerChanged: {
+        recordForm.dismiss(true)
+        screenSlide.stop()
+        screenOffset.x = 0
+        if (panelActive && !background.reducedMotion) {
+            screenSlide.from = drawer ? Theme.spaceMd : -Theme.spaceMd
+            screenSlide.start()
+        }
+    }
+
+    NumberAnimation {
+        id: screenSlide
+        target: screenOffset
+        property: "x"
+        to: 0
+        duration: HAnimation.dashboardWidgetSwitchDuration
+        easing.type: Easing.BezierSpline
+        easing.bezierCurve: HAnimation.dashboardWidgetSwitchCurve
+    }
+
+    function submit() {
+        if (AgentService.sendPrompt(promptInput.text)) {
+            promptInput.clear()
+            transcript.scrollToLatest()
         }
     }
 
     onPanelActiveChanged: {
         if (panelActive) focusInput()
-        else {
-            promptFocusPending = false
-            levelPopup.close()
-            AgentService.cancelSettings()
-            settingsConfirmation.close()
-        }
+        else quickSettings.close()
     }
     onWindowActiveChanged: if (windowActive) applyPromptFocus()
+    Keys.onEscapePressed: {
+        if (drawer) openDrawer("")
+        else if (AgentService.asking) AgentService.cancel()
+        else requestClose()
+    }
 
     HoverHandler {
         enabled: background.canRest
@@ -80,95 +103,26 @@ FocusScope {
         event.accepted = false
     }
 
-    Connections {
-        target: AgentService
-        function onModeChanged() { background.noteActivity() }
-        function onConversationIdChanged() {
-            background.noteActivity()
-            AgentService.cancelSettings()
-            chatTranscriptView.scrollToLatest()
-            if (!root.openingConversationId || AgentService.conversationId !== root.openingConversationId) return
-            root.openingConversationId = ""
-            root.conversationDrawerOpen = false
-            root.focusInput()
-        }
-        function onChatHistoryErrorChanged() {
-            if (AgentService.chatHistoryError) root.openingConversationId = ""
-        }
-        function onSettingsPreviewChanged() {
-            if (AgentService.settingsPreview && root.panelActive && !root.chatMode) settingsConfirmation.open()
-            else settingsConfirmation.close()
-        }
-    }
-
-    function _submitPrompt() {
-        if (!actionBtn.canSend) return
-        if (AgentService.sendPrompt(promptInput.text.trim())) {
-            promptInput.clear()
-            if (chatMode) chatTranscriptView.scrollToLatest()
-            else agentTranscriptView.scrollToLatest()
-        }
-    }
-
-    function openPathDialog(dialog) {
-        dialog.lease = UiState.beginNativeDialog("agent")
-        if (dialog.lease) dialog.open()
-    }
-
-    function finishPathDialog(lease, urls) {
-        if (!lease || UiState.nativeDialogOwner !== "agent" || UiState.nativeDialogSerial !== lease) return
-        if (UiState.agentOpen && !UiState.agentCloseRequested) {
-            const paths = Array.from(urls, ChatText.pathReference).filter(path => path.length > 0)
-            if (paths.length) {
-                const draft = promptInput.text
-                promptInput.text = draft + (draft && !/\s$/.test(draft) ? " " : "") + paths.join(" ")
-                promptInput.cursorPosition = promptInput.length
-            }
-            Qt.callLater(root.focusInput)
-        }
-        UiState.endNativeDialog(lease)
-    }
-
-    Keys.onEscapePressed: event => {
-        root.requestClose()
-        event.accepted = true
-    }
-    onVisibleChanged: if (!visible) pathMenu.close()
-
     TextEdit {
         id: clipboard
         visible: false
         textFormat: TextEdit.PlainText
     }
 
-    FileDialog {
-        id: fileDialog
-        property int lease: 0
-        title: "Select files to reference"
-        fileMode: FileDialog.OpenFiles
-        onAccepted: root.finishPathDialog(lease, selectedFiles)
-        onRejected: root.finishPathDialog(lease, [])
-        Component.onDestruction: UiState.endNativeDialog(lease)
-    }
-
-    FolderDialog {
-        id: folderDialog
-        property int lease: 0
-        title: "Select a folder to reference"
-        onAccepted: root.finishPathDialog(lease, [selectedFolder])
-        onRejected: root.finishPathDialog(lease, [])
-        Component.onDestruction: UiState.endNativeDialog(lease)
-    }
-
     component ChatAction: Motion.MorphButton {
-        hoverScaleOnly: true
+        hoverScaleDelta: 0.05
+        selectedOverridesHover: true
+        disabledOpacity: 1
+        disabledForegroundColor: root.drawer ? foregroundColor : Theme.fgMuted
         height: Theme.controlHeight
         radius: Theme.radius
         idleColor: root.subtleFill
-        hoverColor: Theme.hoverMuted
-        pressedColor: Theme.hoverMuted
+        hoverColor: Theme.accent
+        pressedColor: Theme.accent
         foregroundColor: root.primaryText
-        hoverForegroundColor: foregroundColor
+        hoverForegroundColor: Theme.onAccentColor
+        focusColor: Theme.accent
+        focusForegroundColor: Theme.onAccentColor
         activeFocusOnTab: true
         focused: activeFocus
         Accessible.role: Accessible.Button
@@ -177,103 +131,6 @@ FocusScope {
         Keys.onReturnPressed: clicked()
         Keys.onEnterPressed: clicked()
         Keys.onSpacePressed: clicked()
-    }
-
-    Controls.Popup {
-        id: settingsConfirmation
-        objectName: "agent-settings-confirmation"
-        parent: root
-        anchors.centerIn: parent
-        width: Math.min(root.width - Theme.panelPadding * 2, Theme.controlHeight * 12)
-        padding: Theme.panelPadding
-        modal: true
-        focus: true
-        closePolicy: Controls.Popup.CloseOnEscape
-        readonly property var preview: AgentService.settingsPreview
-        onOpened: cancelSettingsButton.forceActiveFocus()
-        onClosed: {
-            if (preview) AgentService.respondToSettings(preview.operation, false)
-            root.focusInput()
-        }
-        background: Rectangle {
-            radius: Theme.largeRadius
-            color: Theme.surface
-            border.color: Theme.hoverMuted
-        }
-        contentItem: Column {
-            spacing: Theme.spaceMd
-            Text {
-                width: parent.width
-                text: settingsConfirmation.preview?.label || ""
-                textFormat: Text.PlainText
-                wrapMode: Text.Wrap
-                font.family: Theme.fontFamily
-                font.pixelSize: Theme.fontSize
-                font.weight: Font.DemiBold
-                color: root.primaryText
-            }
-            Text {
-                width: parent.width
-                text: settingsConfirmation.preview?.setting || ""
-                textFormat: Text.PlainText
-                wrapMode: Text.WrapAnywhere
-                font.family: Theme.fontFamily
-                font.pixelSize: Theme.fontSize
-                color: root.secondaryText
-            }
-            Text {
-                width: parent.width
-                text: {
-                    const preview = settingsConfirmation.preview
-                    if (!preview) return ""
-                    const value = data => preview.unit ? data + preview.unit : typeof data === "string" ? data : data ? "On" : "Off"
-                    return "Current " + value(preview.current) + " → Target " + value(preview.target)
-                }
-                textFormat: Text.PlainText
-                wrapMode: Text.Wrap
-                font.family: Theme.fontFamily
-                font.pixelSize: Theme.fontSize
-                color: root.primaryText
-            }
-            Text {
-                width: parent.width
-                text: {
-                    const preview = settingsConfirmation.preview
-                    if (!preview) return ""
-                    const choices = preview.constraints?.values
-                    return preview.dependency + (choices ? "\nAllowed values: " + choices.join(", ") : "")
-                        + "\nEligible · No conflict · " + AgentService.settingsSeconds + "s left"
-                        + (preview.unrelated_draft ? "\nOther Settings drafts will be kept." : "")
-                }
-                textFormat: Text.PlainText
-                wrapMode: Text.Wrap
-                font.family: Theme.fontFamily
-                font.pixelSize: Theme.fontSize
-                color: root.secondaryText
-            }
-            Row {
-                spacing: Theme.spaceSm
-                ChatAction {
-                    id: cancelSettingsButton
-                    objectName: "agent-settings-cancel"
-                    width: Theme.controlHeight * 3
-                    text: "Cancel"
-                    KeyNavigation.right: applySettingsButton
-                    onClicked: if (settingsConfirmation.preview)
-                        AgentService.respondToSettings(settingsConfirmation.preview.operation, false)
-                }
-                ChatAction {
-                    id: applySettingsButton
-                    objectName: "agent-settings-apply"
-                    width: Theme.controlHeight * 3
-                    text: "Apply"
-                    KeyNavigation.left: cancelSettingsButton
-                    enabled: !!settingsConfirmation.preview && AgentService.settingsSeconds > 0
-                    onClicked: if (settingsConfirmation.preview)
-                        AgentService.respondToSettings(settingsConfirmation.preview.operation, true)
-                }
-            }
-        }
     }
 
     component CopyAction: ChatAction {
@@ -312,29 +169,47 @@ FocusScope {
     component MessageContent: Column {
         id: messageContent
         required property string message
-        readonly property var parts: ChatText.splitFences(message)
+        property bool markdown: false
+        property bool streaming: false
+        property string preview: ""
+        readonly property var parts: ChatText.splitFences(streaming ? preview : message, markdown)
         readonly property bool hasCode: parts.some(part => part.code)
         spacing: Theme.spaceSm
 
+        Component.onCompleted: if (streaming) preview = message
+        onMessageChanged: if (streaming && !refresh.running) refresh.start()
+        Timer {
+            id: refresh
+            interval: 60
+            onTriggered: messageContent.preview = messageContent.message
+        }
+
+        // Keep existing blocks and their selection alive as the last block grows.
         Repeater {
-            model: messageContent.parts
+            model: messageContent.parts.length
             delegate: Loader {
                 id: part
-                required property var modelData
+                required property int index
+                readonly property var segment: messageContent.parts[index]
                 width: messageContent.width
-                sourceComponent: modelData.code ? codeBlock : prose
+                sourceComponent: segment?.code ? codeBlock : prose
 
                 Component {
                     id: prose
                     TextEdit {
-                        text: part.modelData.text
-                        textFormat: TextEdit.PlainText
+                        objectName: messageContent.markdown ? "agentMarkdownAnswer" : ""
+                        text: part.segment?.text ?? ""
+                        textFormat: messageContent.markdown ? TextEdit.MarkdownText : TextEdit.PlainText
+                        clip: true
+                        onLinkActivated: link => {
+                            if (/^https?:\/\//i.test(link)) Qt.openUrlExternally(link)
+                        }
                         wrapMode: TextEdit.Wrap
                         readOnly: true
                         selectByMouse: true
                         activeFocusOnTab: true
                         font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize
+                        font.pixelSize: root.chatFontSize
                         color: root.primaryText
                         selectionColor: Theme.accent
                         selectedTextColor: Theme.onAccentColor
@@ -344,16 +219,16 @@ FocusScope {
                 Component {
                     id: codeBlock
                     Rectangle {
-                        implicitHeight: codeColumn.implicitHeight + Theme.spaceSm * 2
+                        implicitHeight: codeColumn.implicitHeight + Theme.cardPadding * 2
                         color: root.composerFill
                         radius: Theme.radius
 
                         Column {
                             id: codeColumn
-                            width: parent.width - Theme.spaceSm * 2
-                            x: Theme.spaceSm
-                            y: Theme.spaceSm
-                            spacing: Theme.spaceXs
+                            width: parent.width - Theme.cardPadding * 2
+                            x: Theme.cardPadding
+                            y: Theme.cardPadding
+                            spacing: Theme.spaceSm
 
                             Item {
                                 width: parent.width
@@ -364,32 +239,33 @@ FocusScope {
                                     anchors.right: copyCode.left
                                     anchors.rightMargin: Theme.spaceSm
                                     anchors.verticalCenter: parent.verticalCenter
-                                    text: part.modelData.label || "Code"
+                                    text: part.segment?.label || "Code"
                                     textFormat: Text.PlainText
                                     elide: Text.ElideRight
                                     color: root.secondaryText
                                     font.family: Theme.fontFamily
-                                    font.pixelSize: Theme.fontSize - 2
+                                    font.pixelSize: Theme.fontSize - 1
                                 }
 
                                 CopyAction {
                                     id: copyCode
                                     anchors.right: parent.right
-                                    payload: part.modelData.text
+                                    objectName: "agentCopyCode"
+                                    payload: part.segment?.text ?? ""
                                     description: "Copy code block"
                                 }
                             }
 
                             TextEdit {
                                 width: parent.width
-                                text: part.modelData.text.replace(/\r?\n$/, "")
+                                text: (part.segment?.text ?? "").replace(/\r?\n$/, "")
                                 textFormat: TextEdit.PlainText
                                 wrapMode: TextEdit.Wrap
                                 readOnly: true
                                 selectByMouse: true
                                 activeFocusOnTab: true
                                 font.family: Theme.fontFamily
-                                font.pixelSize: Theme.fontSize
+                                font.pixelSize: root.chatFontSize
                                 color: root.primaryText
                                 selectionColor: Theme.accent
                                 selectedTextColor: Theme.onAccentColor
@@ -401,1897 +277,1254 @@ FocusScope {
         }
     }
 
-    readonly property var modelOptions: AgentService.models.map(model => {
-        const names = String(model.checkpoint || "").split("/")
-        const tip = {
-            fast: "Quick lookups",
-            balanced: "Everyday tasks",
-            power: "More involved tasks"
-        }[model.id]
-        return { value: model.id, label: model.id, icon: "󰍛", subtitle: [
-            names[names.length - 1], model.installed ? tip : "Download required"
-        ].filter(Boolean).join(" · ") }
-    })
-    readonly property var levelOptions: AgentService.levels.map(level => ({
-        value: level, subtitle: {
-            low: "Use when RAM is tight",
-            medium: "Start here for everyday tasks",
-            high: "Larger tasks with RAM to spare"
-        }[level] || ""
-    }))
+    component Caption: Text {
+        color: root.drawer ? root.primaryText : root.secondaryText
+        font.family: Theme.fontFamily
+        font.pixelSize: Theme.fontSize - 1
+        textFormat: Text.PlainText
+        wrapMode: Text.Wrap
+    }
 
-    readonly property string hwSummary: {
-        var metrics = AgentService.liveMetrics
-        const cpu = SysStats.hasCpu ? SysStats.cpu + "%" : "—"
-        var temp = metrics && Number.isFinite(metrics.cpu_temp_c)
-            ? metrics.cpu_temp_c.toFixed(0) + "°C" : "—"
-        var memory = "—"
-        if (metrics && metrics.llm_running === false) memory = "off"
-        else if (metrics && Number.isFinite(metrics.llm_pss_kib)) {
-            const mib = metrics.llm_pss_kib / 1024
-            memory = mib < 1024 ? mib.toFixed(0) + " MiB" : (mib / 1024).toFixed(1) + " GiB"
+    component IconAction: ChatAction {
+        id: button
+        idleColor: "transparent"
+        objectName: label
+        required property string glyph
+        required property string label
+        width: height
+        Accessible.name: label
+        Text {
+            anchors.centerIn: parent
+            font.family: Theme.iconFontFamily
+            font.pixelSize: button.fontSize || Theme.fontSize + 3
+            color: button.foreground
+            text: button.glyph
         }
-        return "CPU " + cpu + " · " + temp + " · LLM " + memory
+        Settings.SettingsTooltip { target: button; active: button.hovered; text: button.label }
+    }
+
+    component Editor: Controls.TextArea {
+        color: root.primaryText
+        font.family: Theme.fontFamily
+        font.pixelSize: Theme.fontSize
+        placeholderTextColor: root.mutedText
+        textFormat: TextEdit.PlainText
+        selectByMouse: true
+        wrapMode: TextEdit.Wrap
+        padding: Theme.spaceSm
+        selectionColor: Theme.accent
+        selectedTextColor: Theme.onAccentColor
+        background: Rectangle { color: root.composerFill; radius: Theme.radius }
     }
 
     AgentBackground {
         id: background
-        // Keep the artwork in panel coordinates even when the history drawer moves the text.
-        x: mainLayout.x + bodyArea.x
-        y: mainLayout.y + bodyArea.y
-        width: bodyArea.width
-        height: bodyArea.height + mainLayout.spacing
-        greetingWidth: Math.max(welcomeTitle.implicitWidth, Math.min(greeting.maxWidth, detailMetrics.advanceWidth))
-        greetingOffset: conversationArea.x / 2
-        visible: root.showConversation
-        readonly property string requestScene: {
-            const count = AgentService.messageCount
-            const messages = root.chatMode ? AgentService.chatMessages : AgentService.agentMessages
-            const tail = count === 0 ? null : messages.get(count - 1)?.modelData
-            if (AgentService.phase === "running")
-                return root.chatMode && tail?.streaming ? "responding" : "thinking"
-            if (!tail) return "welcome"
-            if (tail.outcome === "failed" || tail.outcome === "interrupted"
-                    || (tail.outcome === "partial" && !tail.text.trim()))
-                return "confused"
-            return "listening"
-        }
-        readonly property bool waiting: root.panelActive && active && AgentService.phase === "ready"
-        readonly property bool canRest: waiting && requestScene === "listening"
-        property bool resting: false
-        scene: canRest && resting ? "resting" : requestScene
-        idle: waiting && (scene === "welcome" || scene === "listening")
-        onCanRestChanged: noteActivity()
-
+        anchors.fill: body
+        anchors.bottomMargin: root.greeting && !root.setup ? -Theme.spaceLg : 0
+        compact: greeting.stacked
+        anchors.topMargin: root.greeting && greeting.stacked ? greeting.y + greeting.height + Theme.spaceMd : 0
+        visible: root.setup || !root.drawer
+        readonly property bool canRest: root.panelActive && active && !AgentService.busy && AgentService.messages.count > 0
+        scene: root.greeting ? "welcome" : AgentService.asking ? (AgentService.content ? "responding" : "thinking")
+            : AgentService.error ? "confused"
+            : canRest && !restDelay.running ? "resting" : "listening"
+        idle: root.panelActive && !AgentService.busy
         function noteActivity() {
-            resting = false
             if (canRest) restDelay.restart()
             else restDelay.stop()
         }
+        onCanRestChanged: noteActivity()
+        Timer { id: restDelay; interval: 60000 }
+    }
 
-        Timer {
-            id: restDelay
-            interval: 60000
-            onTriggered: background.resting = true
+    Item {
+        id: header
+        anchors { left: parent.left; right: parent.right; top: parent.top; margins: Theme.panelPadding }
+        height: Theme.controlHeight
+
+        Row {
+            id: title
+            anchors.verticalCenter: parent.verticalCenter
+            spacing: Theme.spaceSm
+            readonly property real available: tools.x - Theme.controlHeight * 2 - Theme.spaceLg
+            visible: root.setup || available >= titleIcon.width
+
+            Text {
+                id: titleIcon
+                anchors.verticalCenter: parent.verticalCenter
+                font.family: Theme.iconFontFamily
+                font.pixelSize: Theme.fontSize + Theme.spaceMd
+                color: Theme.accent
+                text: "󱁷"
+            }
+            Caption {
+                anchors.verticalCenter: parent.verticalCenter
+                visible: root.setup || title.available >= titleIcon.width + title.spacing + implicitWidth
+                text: "Tensey"
+                color: root.primaryText
+                font.pixelSize: Theme.fontSize + 3
+                font.weight: Font.DemiBold
+            }
+        }
+
+        ChatAction {
+            anchors.left: parent.left
+            anchors.leftMargin: title.visible ? title.width + Theme.spaceMd : 0
+            width: Math.max(0, Math.min(stateLabel.implicitWidth + Theme.cardPadding * 2, tools.x - x - Theme.spaceXs))
+            visible: !root.setup
+            enabled: !AgentService.busy
+            selected: root.drawer === "runtime"
+            objectName: "agentRuntime"
+            Accessible.name: "Runtime status"
+            onClicked: root.openDrawer("runtime")
+            Caption {
+                id: stateLabel
+                anchors.centerIn: parent
+                width: Math.max(0, parent.width - Theme.cardPadding)
+                horizontalAlignment: Text.AlignHCenter
+                elide: Text.ElideRight
+                wrapMode: Text.NoWrap
+                color: parent.foreground
+                text: root.drawer === "runtime" ? "Runtime" : AgentService.runtime.state || "Runtime"
+            }
+        }
+
+        Row {
+            id: tools
+            readonly property int iconSize: Theme.fontSize + Theme.spaceSm
+            anchors.right: parent.right
+            spacing: root.compact ? Theme.spaceXs : Theme.spaceSm
+            IconAction {
+                fontSize: tools.iconSize
+                glyph: "󰐕"
+                label: "New conversation"
+                visible: !root.setup
+                enabled: !AgentService.busy
+                onClicked: { AgentService.newConversation(); root.openDrawer("") }
+            }
+            IconAction {
+                fontSize: tools.iconSize
+                glyph: "󰋚"
+                label: "Conversations"
+                visible: !root.setup
+                enabled: !AgentService.busy
+                selected: root.drawer === "conversation"
+                onClicked: root.openDrawer("conversation")
+            }
+            IconAction {
+                fontSize: tools.iconSize
+                glyph: "󰠮"
+                label: "Shared memory"
+                visible: !root.setup
+                enabled: !AgentService.busy
+                selected: root.drawer === "memory"
+                onClicked: root.openDrawer("memory")
+            }
+            Item {
+                id: quickAnchor
+                width: Theme.controlHeight
+                height: width
+                visible: !root.setup
+                IconAction {
+                    id: quickButton
+                    fontSize: tools.iconSize
+                    glyph: "󰒓"
+                    label: "Quick settings"
+                    selected: quickSettings.visible
+                    onClicked: quickSettings.visible ? quickSettings.close() : quickSettings.open()
+                }
+            }
+            IconAction { fontSize: tools.iconSize; glyph: "󰅖"; label: "Close"; onClicked: root.requestClose() }
         }
     }
 
-    Column {
-        id: mainLayout
-        anchors.fill: parent
-        anchors.margins: Theme.panelPadding
-        spacing: Theme.spaceLg
-
-        // 1. Minimal header bar (brand + clickable status pill on left, compact actions on right)
-        Item {
-            id: headerBar
-            width: parent.width
-            height: Theme.controlHeight
-
-            Row {
-                id: headerIdentity
-                anchors.left: parent.left
-                anchors.verticalCenter: parent.verticalCenter
-                width: Math.max(0, headerActions.x - Theme.spaceSm)
-                spacing: Theme.spaceMd
-
-                Item {
-                    id: modeSlot
-                    width: Math.min(headerIdentity.width, Math.ceil(modeTitleMetrics.advanceWidth) + Theme.controlHeight * 3)
-                    height: Theme.controlHeight
-                    anchors.verticalCenter: parent.verticalCenter
-
-                    Settings.SettingsChoiceRow {
-                        hoverScaleOnly: true
-                        id: modeChoice
-                        objectName: "agent-mode-choice"
-                        anchors.fill: parent
-                        popupParent: modeSlot
-                        idleColor: Theme.surface
-                        hoverScaleDelta: 0.05
-                        foregroundColor: root.primaryText
-                        hoverForegroundColor: foregroundColor
-                        disabledForegroundColor: foregroundColor
-                        showFocusUnderline: false
-                        focusColor: idleColor
-                        triggerIconColor: Theme.accent
-                        triggerIconPixelSize: Theme.fontSize + Theme.spaceMd
-                        triggerTitlePixelSize: Theme.fontSize + 2
-                        triggerArrowColor: activeFocus ? Theme.accent : root.secondaryText
-                        popupBackgroundColor: root.composerFill
-                        enabled: AgentService.canSwitchMode && !UiState.nativeDialogOpen
-                        value: AgentService.mode
-                        options: [
-                            { value: "chat", label: "Tensey - Chatbot", icon: "󱁷" },
-                            { value: "agent", label: "Tensey - Agent", icon: "󰙃" }
-                        ]
-                        onChosen: value => AgentService.selectMode(value)
-                    }
-                }
-
-                TextMetrics {
-                    id: modeTitleMetrics
-                    font.family: Theme.fontFamily
-                    font.pixelSize: modeChoice.triggerTitlePixelSize
-                    text: "Tensey - Chatbot"
-                }
-
-                // Clickable hardware/health status pill (triggers verify)
-                Motion.MorphButton {
-                    hoverScaleOnly: true
-                    id: statusButton
-                    height: Theme.controlHeight - Theme.spaceSm
-                    width: Math.min(statusText.implicitWidth + statusIndicator.width + statusRow.spacing + Theme.spaceLg,
-                        Math.max(0, headerIdentity.width - modeChoice.width - headerIdentity.spacing))
-                    visible: width >= Theme.controlHeight * 2
-                    radius: Theme.radius
-                    border.width: 0
-                    enabled: !AgentService.busy
-                    idleColor: root.subtleFill
-                    hoverColor: root.subtleFill
-                    pressedColor: root.subtleFill
-                    disabledColor: root.subtleFill
-                    disabledOpacity: 0.7
-                    hoverScaleDelta: 0.05
-                    hoverXScaleDelta: 0
-                    anchors.verticalCenter: parent.verticalCenter
-                    onClicked: AgentService.verify()
-
-                    Row {
-                        id: statusRow
-                        anchors.centerIn: parent
-                        spacing: Theme.spaceSm
-
-                        Rectangle {
-                            id: statusIndicator
-                            width: 7
-                            height: 7
-                            radius: 4
-                            anchors.verticalCenter: parent.verticalCenter
-                            color: AgentService.phase === "error" || AgentService.phase === "missing_cli"
-                                ? Theme.danger
-                                : AgentService.phase === "needs_setup" ? Theme.warning
-                                : AgentService.busy ? Theme.accent
-                                : Theme.success
-                        }
-
-                        Text {
-                            id: statusText
-                            width: Math.max(0, statusButton.width - statusIndicator.width - statusRow.spacing - Theme.spaceLg)
-                            text: AgentService.cliInstalled ? root.hwSummary : "Verify"
-                            elide: Text.ElideRight
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Math.max(10, Theme.fontSize - 2)
-                            color: (AgentService.liveMetrics || AgentService.hardwareInfo)?.can_run_local === false
-                                ? Theme.danger : root.secondaryText
-                            anchors.verticalCenter: parent.verticalCenter
-                        }
-                    }
-                }
-            }
-
-            Row {
-                id: headerActions
-                anchors.right: parent.right
-                anchors.verticalCenter: parent.verticalCenter
-                spacing: Theme.spaceSm
-
-                Motion.MorphButton {
-                    id: headerNewChat
-                    objectName: "agent-new-chat"
-                    hoverScaleOnly: true
-                    visible: root.chatMode
-                    enabled: AgentService.canSwitchMode && (AgentService.messageCount > 0
-                        || (AgentService.chatHistoryAvailable && (!AgentService.conversationId
-                            || AgentService.chatHistory.some(row => row.conversation_id === AgentService.conversationId && row.title))))
-                    height: Theme.controlHeight
-                    width: newChatLabel.implicitWidth + Theme.spaceLg * 1.5
-                    radius: Theme.radius
-                    border.width: 0
-                    idleColor: root.subtleFill
-                    hoverColor: root.subtleFill
-                    pressedColor: root.subtleFill
-                    hoverScaleDelta: 0.05
-                    hoverXScaleDelta: 0
-                    Accessible.name: "New chat"
-                    onClicked: {
-                        AgentService.clearMessages()
-                        root.focusInput()
-                    }
-
-                    Text {
-                        id: newChatLabel
-                        anchors.centerIn: parent
-                        text: "New chat"
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                        color: root.secondaryText
-                    }
-                }
-
-                Motion.MorphButton {
-                    hoverScaleOnly: true
-                    visible: AgentService.serverHealthy
-                    height: Theme.controlHeight
-                    width: stopLlmLabel.implicitWidth + Theme.spaceLg * 1.5
-                    radius: Theme.radius
-                    border.width: 0
-                    idleColor: root.subtleFill
-                    hoverColor: root.subtleFill
-                    pressedColor: root.subtleFill
-                    hoverScaleDelta: 0.05
-                    hoverXScaleDelta: 0
-                    onClicked: AgentService.stopServer()
-
-                    Text {
-                        id: stopLlmLabel
-                        anchors.centerIn: parent
-                        text: "Stop LLM"
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                        color: root.secondaryText
-                    }
-                }
-
-                ChatAction {
-                    id: clearAgentChat
-                    objectName: "agent-clear-transcript"
-                    visible: !root.chatMode
-                    enabled: AgentService.canSwitchMode && AgentService.agentMessages.count > 0
-                    width: height
-                    hoverScaleDelta: 0.05
-                    Accessible.name: "Clear agent chat"
-                    onClicked: {
-                        AgentService.clearMessages()
-                        root.focusInput()
-                    }
-
-                    Text {
-                        anchors.centerIn: parent
-                        text: "󰃢"
-                        font.family: Theme.iconFontFamily
-                        font.pixelSize: Theme.fontSize + Theme.spaceXs
-                        color: clearAgentChat.foreground
-                    }
-
-                    Settings.SettingsTooltip {
-                        target: clearAgentChat
-                        active: clearAgentChat.hovered || clearAgentChat.activeFocus
-                        text: clearAgentChat.Accessible.name
-                    }
-                }
-
-                ChatAction {
-                    id: headerSettings
-                    objectName: "agent-settings"
-                    width: height
-                    enabled: root.panelActive && !UiState.nativeDialogOpen
-                    Accessible.name: "Agent settings"
-                    onClicked: root.requestSettings()
-
-                    Text {
-                        anchors.centerIn: parent
-                        text: "󰒓"
-                        font.family: Theme.iconFontFamily
-                        font.pixelSize: Theme.fontSize + Theme.spaceXs
-                        color: headerSettings.foreground
-                    }
-
-                    Settings.SettingsTooltip {
-                        target: headerSettings
-                        active: headerSettings.hovered || headerSettings.activeFocus
-                        text: headerSettings.Accessible.name
-                    }
-                }
-
-                Motion.MorphButton {
-                    hoverScaleOnly: true
-                    height: Theme.controlHeight
-                    width: Theme.controlHeight
-                    radius: Theme.radius
-                    border.width: 0
-                    idleColor: root.subtleFill
-                    hoverColor: root.subtleFill
-                    pressedColor: root.subtleFill
-                    hoverScaleDelta: 0.05
-                    hoverXScaleDelta: 0
-                    onClicked: root.requestClose()
-
-                    Text {
-                        anchors.centerIn: parent
-                        text: "×"
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize + 3
-                        color: root.secondaryText
-                    }
-                }
-            }
-
+    Controls.Popup {
+        id: quickSettings
+        objectName: "agentQuickSettings"
+        parent: quickAnchor
+        popupType: Controls.Popup.Item
+        // The anchor stays fixed when the button scales on hover.
+        closePolicy: Controls.Popup.CloseOnEscape | Controls.Popup.CloseOnPressOutsideParent
+        enter: Transition {
+            NumberAnimation { property: "opacity"; from: 0; to: 1; duration: HAnimation.fast; easing.type: Easing.OutCubic }
         }
-
-        // 2. Main conversation / setup area
-        Item {
-            id: bodyArea
-            width: parent.width
-            clip: true
-            height: Math.max(Theme.comfortableControlHeight * 2, mainLayout.height
-                - headerBar.height
-                - (composerBox.visible ? composerBox.height + Theme.spaceLg : 0)
-                - Theme.spaceLg)
-
-            // 2a. Missing CLI / Setup / Verify card
-            Rectangle {
-                id: setupCard
-                anchors.fill: parent
-                radius: Theme.largeRadius
-                color: root.subtleFill
-                border.width: 0
-                visible: AgentService.phase === "missing_cli"
-                    || AgentService.phase === "installing_cli"
-                    || AgentService.phase === "needs_setup"
-                    || AgentService.phase === "setting_up"
-                    || (AgentService.phase === "checking" && !root.showConversation)
-                    || (AgentService.phase === "error" && !AgentService.ready)
-
-                Flickable {
-                    id: setupScroll
-                    width: Math.min(Math.max(0, setupCard.width - Theme.cardPadding * 2), 540 + Theme.spaceSm * 2)
-                    anchors.horizontalCenter: parent.horizontalCenter
-                    anchors.top: parent.top
-                    anchors.topMargin: Theme.spaceSm
-                    anchors.bottom: setupActions.visible ? setupActions.top : parent.bottom
-                    anchors.bottomMargin: Theme.spaceSm
-                    contentWidth: width
-                    contentHeight: setupDetails.implicitHeight
-                    flickableDirection: Flickable.VerticalFlick
-                    boundsBehavior: Flickable.StopAtBounds
-                    clip: true
-
-                    readonly property bool receivingLogs: AgentService.phase === "installing_cli"
-                        || AgentService.phase === "setting_up"
-                    property bool followLog: true
-                    onMovementEnded: followLog = atYEnd
-                    onContentHeightChanged: {
-                        if (receivingLogs && followLog) Qt.callLater(followLatestLog)
-                    }
-
-                    function followLatestLog() {
-                        if (receivingLogs && followLog && !moving && !setupScrollbar.pressed)
-                            contentY = Math.max(0, contentHeight - height)
-                    }
-
-                    Connections {
-                        target: AgentService
-                        function onPhaseChanged() {
-                            setupScroll.contentY = 0
-                            setupScroll.followLog = true
-                        }
-                    }
-
-                    Controls.ScrollBar.vertical: Motion.HScrollBar {
-                        id: setupScrollbar
-                        onPressedChanged: if (!pressed) setupScroll.followLog = setupScroll.atYEnd
-                    }
-
-                    Column {
-                        id: setupDetails
-                        width: Math.max(0, setupScroll.width - Theme.spaceSm * 2)
-                        x: Theme.spaceSm
-                        y: Math.max(0, (setupScroll.height - implicitHeight) / 2)
-                        spacing: Theme.spaceSm
-
-                        Text {
-                            width: parent.width
-                            wrapMode: Text.Wrap
-                            horizontalAlignment: Text.AlignHCenter
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize + 3
-                            font.weight: Font.DemiBold
-                            color: root.primaryText
-                            text: AgentService.phase === "missing_cli" ? "Tensey not installed"
-                                : AgentService.phase === "installing_cli" ? "Cloning Tensey repository…"
-                                : AgentService.phase === "needs_setup" ? "Tensey Setup Required"
-                                : AgentService.phase === "setting_up" ? "Setting up Tensey…"
-                                : AgentService.phase === "checking" ? "Verifying Tensey…"
-                                : "Tensey Error"
-                        }
-
-                        Text {
-                            width: parent.width
-                            wrapMode: Text.Wrap
-                            horizontalAlignment: Text.AlignHCenter
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize - 1
-                            color: AgentService.errorMessage ? Theme.danger : root.secondaryText
-                            text: AgentService.errorMessage || AgentService.statusMessage || "Checking environment…"
-                        }
-
-                        Column {
-                            width: parent.width
-                            spacing: Theme.spaceSm
-                            visible: AgentService.issues.length > 0
-
-                            Repeater {
-                                model: AgentService.issues
-                                delegate: Text {
-                                    required property var modelData
-                                    width: parent.width
-                                    wrapMode: Text.Wrap
-                                    font.family: Theme.fontFamily
-                                    font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                                    color: modelData.severity === "error" ? Theme.danger : Theme.warning
-                                    text: "• [" + modelData.code + "] " + modelData.message
-                                }
-                            }
-                        }
-
-                        // Show determinate progress bar only when real percentage telemetry is reported.
-                        Column {
-                            width: parent.width
-                            spacing: Theme.spaceXs
-                            visible: (AgentService.phase === "setting_up" || AgentService.phase === "installing_cli")
-                                && AgentService.setupProgress >= 0
-
-                            Text {
-                                width: parent.width
-                                horizontalAlignment: Text.AlignHCenter
-                                elide: Text.ElideMiddle
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                                color: root.secondaryText
-                                text: AgentService.setupProgressLabel || (Math.round(AgentService.setupProgress * 100) + "%")
-                            }
-
-                            Rectangle {
-                                width: parent.width
-                                height: Theme.spaceXs + 2
-                                radius: height / 2
-                                color: root.composerFill
-                                clip: true
-
-                                Rectangle {
-                                    height: parent.height
-                                    radius: parent.radius
-                                    color: Theme.accent
-                                    width: parent.width * Math.max(0, Math.min(1, AgentService.setupProgress))
-                                    Behavior on width {
-                                        NumberAnimation { duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                                    }
-                                }
-                            }
-                        }
-
-                        Rectangle {
-                            width: parent.width
-                            height: setupLogLines.implicitHeight + Theme.spaceSm * 2
-                            radius: Theme.radius
-                            color: root.composerFill
-                            border.width: 1
-                            border.color: Theme.hoverMuted
-                            visible: AgentService.setupLogs.length > 0
-
-                            Column {
-                                id: setupLogLines
-                                width: Math.max(0, parent.width - Theme.spaceSm * 2)
-                                x: Theme.spaceSm
-                                y: Theme.spaceSm
-                                spacing: 2
-
-                                Repeater {
-                                    model: AgentService.setupLogs
-                                    delegate: Text {
-                                        required property string modelData
-                                        width: setupLogLines.width
-                                        wrapMode: Text.WrapAnywhere
-                                        textFormat: Text.PlainText
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Math.max(10, Theme.fontSize - 3)
-                                        color: modelData.indexOf("[error]") === 0 || modelData.indexOf("[stderr]") === 0
-                                            ? Theme.danger
-                                            : modelData.indexOf("[done]") === 0
-                                                ? Theme.accent
-                                                : root.secondaryText
-                                        text: modelData
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-
-                Row {
-                    id: setupActions
-                    anchors.horizontalCenter: parent.horizontalCenter
-                    anchors.bottom: parent.bottom
-                    anchors.bottomMargin: Theme.spaceSm
-                    visible: AgentService.phase !== "checking"
-
-                    Motion.MorphButton {
-                        hoverScaleOnly: true
-                        visible: AgentService.phase === "missing_cli"
-                        height: Theme.comfortableControlHeight
-                        width: installBtnText.implicitWidth + Theme.panelPadding * 1.5
-                        radius: Theme.radius
-                        border.width: 0
-                        idleColor: Theme.accent
-                        hoverColor: Theme.accent
-                        pressedColor: Theme.accent
-                        hoverScaleDelta: 0.05
-                        hoverXScaleDelta: 0
-                        onClicked: AgentService.installCli()
-
-                        Text {
-                            id: installBtnText
-                            anchors.centerIn: parent
-                            text: "Clone Tensey Repository"
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize
-                            font.weight: Font.DemiBold
-                            color: Theme.onAccentColor
-                        }
-                    }
-
-                    Motion.MorphButton {
-                        hoverScaleOnly: true
-                        visible: (AgentService.phase === "needs_setup" || AgentService.phase === "error") && AgentService.cliInstalled
-                        height: Theme.comfortableControlHeight
-                        width: setupBtnText.implicitWidth + Theme.panelPadding * 1.5
-                        radius: Theme.radius
-                        border.width: 0
-                        idleColor: Theme.accent
-                        hoverColor: Theme.accent
-                        pressedColor: Theme.accent
-                        hoverScaleDelta: 0.05
-                        hoverXScaleDelta: 0
-                        onClicked: AgentService.runSetup([AgentService.selectedModel])
-
-                        Text {
-                            id: setupBtnText
-                            anchors.centerIn: parent
-                            text: "Run Setup (download " + AgentService.selectedModel + ")"
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize
-                            font.weight: Font.DemiBold
-                            color: Theme.onAccentColor
-                        }
-                    }
-
-                    Motion.MorphButton {
-                        hoverScaleOnly: true
-                        visible: AgentService.phase === "error" && !AgentService.cliInstalled
-                        height: Theme.comfortableControlHeight
-                        width: retryBtnText.implicitWidth + Theme.panelPadding * 1.5
-                        radius: Theme.radius
-                        border.width: 0
-                        idleColor: Theme.accent
-                        hoverColor: Theme.accent
-                        pressedColor: Theme.accent
-                        hoverScaleDelta: 0.05
-                        hoverXScaleDelta: 0
-                        onClicked: AgentService.verify()
-
-                        Text {
-                            id: retryBtnText
-                            anchors.centerIn: parent
-                            text: "Retry Verify"
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize
-                            font.weight: Font.DemiBold
-                            color: Theme.onAccentColor
-                        }
-                    }
-
-                    Motion.MorphButton {
-                        hoverScaleOnly: true
-                        visible: AgentService.phase === "setting_up" || AgentService.phase === "installing_cli"
-                        height: Theme.comfortableControlHeight
-                        width: cancelSetupText.implicitWidth + Theme.panelPadding * 1.5
-                        radius: Theme.radius
-                        border.width: 0
-                        idleColor: root.composerFill
-                        hoverColor: root.composerFill
-                        pressedColor: root.composerFill
-                        hoverScaleDelta: 0.05
-                        hoverXScaleDelta: 0
-                        onClicked: AgentService.cancel()
-
-                        Text {
-                            id: cancelSetupText
-                            anchors.centerIn: parent
-                            text: "Cancel"
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize
-                            color: Theme.danger
-                        }
-                    }
-                }
-            }
-
-            ChatAction {
-                id: drawerToggle
-                objectName: "agent-conversation-drawer-toggle"
-                z: 3
-                visible: root.chatMode && AgentService.chatHistoryAvailable && root.showConversation
-                enabled: AgentService.ready
-                width: height
-                radius: width / 2
-                idleColor: Theme.surface
-                selectedColor: Theme.surface
-                selectedForegroundColor: Theme.accent
-                selected: root.conversationDrawerOpen
-                hoverScaleDelta: 0.05
-                Accessible.name: selected ? "Hide conversations" : "Show conversations"
-                onClicked: {
-                    root.conversationDrawerOpen = !root.conversationDrawerOpen
-                    if (root.conversationDrawerOpen && AgentService.chatHistoryError) {
-                        AgentService.chatHistoryNeedsRefresh = true
-                    }
-                }
-
-                Text {
-                    anchors.centerIn: parent
-                    text: "󰍜"
-                    font.family: Theme.iconFontFamily
-                    font.pixelSize: Theme.fontSize + Theme.spaceXs
-                    color: drawerToggle.foreground
-                }
-
-                Settings.SettingsTooltip {
-                    target: drawerToggle
-                    active: drawerToggle.hovered || drawerToggle.activeFocus
-                    text: drawerToggle.Accessible.name
-                }
-            }
-
-            Loader {
-                id: conversationSidebar
-                z: 2
-                readonly property bool requested: root.conversationDrawerOpen && drawerToggle.visible
-                property real reveal: requested ? 1 : 0
-                active: false
-                visible: drawerToggle.visible && (requested || reveal > 0.001)
-                enabled: requested
-                opacity: reveal
-                onRequestedChanged: if (requested) active = true
-                Component.onCompleted: if (requested) active = true
-                width: Math.min(bodyArea.width / 3, Theme.controlHeight * 6)
-                anchors.top: drawerToggle.bottom
-                anchors.topMargin: Theme.spaceSm
-                anchors.bottom: parent.bottom
-                anchors.left: parent.left
-                transform: Translate { x: -conversationSidebar.width * (1 - conversationSidebar.reveal) }
-
-                Behavior on reveal {
-                    NumberAnimation {
-                        duration: conversationSidebar.requested ? HAnimation.sidebarToolOpenDuration : HAnimation.sidebarToolCloseDuration
-                        easing.type: Easing.BezierSpline
-                        easing.bezierCurve: conversationSidebar.requested ? HAnimation.sidebarToolOpenCurve : HAnimation.sidebarToolCloseCurve
-                    }
-                }
-
-                sourceComponent: Rectangle {
-                    id: historySidebar
-                    objectName: "agent-conversation-sidebar"
-                    radius: Theme.largeRadius
-                    color: root.composerFill
-                    border.width: 0
-                    readonly property int innerPadding: Theme.spaceMd
-                    property Item actionRow: null
-                    property string actionChatId: ""
-                    property string actionCaption: ""
-                    property Item actionAnchor: null
-
-                    function showRowActions(row, anchor, chatId, caption) {
-                        actionDismiss.stop()
-                        actionRow = row
-                        actionAnchor = anchor
-                        actionChatId = chatId
-                        actionCaption = caption
-                    }
-
-                    MouseArea { anchors.fill: parent }
-
-                    Item {
-                        parent: root
-                        anchors.fill: parent
-                        z: 1
-                        visible: conversationSidebar.requested && !chatActionPopup.visible
-                        containmentMask: QtObject {
-                            function contains(position: point): bool {
-                                if (drawerToggle.contains(drawerToggle.mapFromItem(root, position))) return false
-                                if (historySidebar.contains(historySidebar.mapFromItem(root, position))) return false
-                                return !(actionFlare.enabled && actionFlare.visible
-                                    && actionFlare.contains(actionFlare.mapFromItem(root, position)))
-                            }
-                        }
-
-                        TapHandler {
-                            gesturePolicy: TapHandler.DragThreshold
-                            onTapped: root.conversationDrawerOpen = false
-                        }
-                    }
-
-                    function refresh() {
-                        if (conversationSidebar.requested && AgentService.canSwitchMode) AgentService.loadChatHistory()
-                    }
-
-                    Component.onCompleted: Qt.callLater(refresh)
-                    onVisibleChanged: {
-                        if (visible) Qt.callLater(refresh)
-                        else {
-                            actionRow = null
-                            chatActionPopup.close()
-                        }
-                    }
-
-                    Connections {
-                        target: AgentService
-                        function onCanSwitchModeChanged() {
-                            if (AgentService.canSwitchMode) Qt.callLater(historySidebar.refresh)
-                        }
-                        function onChatHistoryNeedsRefreshChanged() {
-                            if (AgentService.chatHistoryNeedsRefresh) Qt.callLater(historySidebar.refresh)
-                        }
-                        function onChatHistoryLoadingChanged() {
-                            if (!AgentService.chatHistoryLoading) Qt.callLater(historySidebar.refresh)
-                        }
-                    }
-
-                    ChatAction {
-                        id: sidebarNewChat
-                        objectName: "agent-conversation-new"
-                        anchors.top: parent.top
-                        anchors.left: parent.left
-                        anchors.right: parent.right
-                        anchors.margins: historySidebar.innerPadding
-                        text: "+"
-                        fontSize: Theme.fontSize + Theme.spaceSm
-                        idleColor: "transparent"
-                        hoverColor: idleColor
-                        pressedColor: idleColor
-                        foregroundColor: Theme.accent
-                        Accessible.name: "New chat"
-                        enabled: AgentService.canSwitchMode && (!AgentService.conversationId || AgentService.messageCount > 0
-                            || AgentService.chatHistory.some(row => row.conversation_id === AgentService.conversationId && row.title))
-                        onClicked: AgentService.clearMessages()
-
-                        Settings.SettingsTooltip {
-                            target: sidebarNewChat
-                            active: sidebarNewChat.hovered || sidebarNewChat.activeFocus
-                            text: sidebarNewChat.Accessible.name
-                        }
-                    }
-
-                    Text {
-                        id: historyStatus
-                        anchors.top: sidebarNewChat.bottom
-                        anchors.left: parent.left
-                        anchors.right: parent.right
-                        anchors.margins: historySidebar.innerPadding
-                        visible: text.length > 0
-                        wrapMode: Text.Wrap
-                        maximumLineCount: 3
-                        elide: Text.ElideRight
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize
-                        color: AgentService.chatHistoryError ? Theme.danger : root.mutedText
-                        text: AgentService.chatHistoryError || (AgentService.chatHistoryLoading && !AgentService.chatHistory.length
-                            ? "Loading chats…" : "")
-                    }
-
-                    ListView {
-                        id: historyList
-                        anchors.top: historyStatus.visible ? historyStatus.bottom : sidebarNewChat.bottom
-                        anchors.left: parent.left
-                        anchors.right: parent.right
-                        anchors.bottom: parent.bottom
-                        anchors.margins: historySidebar.innerPadding
-                        model: AgentService.chatHistory
-                        currentIndex: AgentService.chatHistory.findIndex(row => row.conversation_id === AgentService.conversationId)
-                        onCurrentIndexChanged: if (currentIndex < 0) historyPill.targetItem = null
-                        spacing: Theme.spaceXs
-                        clip: true
-                        Controls.ScrollBar.vertical: Motion.HScrollBar { id: historyScrollbar }
-
-                        Motion.SelectionPill {
-                            id: historyPill
-                            objectName: "agent-conversation-selection-pill"
-                            parent: historyList.contentItem
-                            coordinateSpace: historyList.contentItem
-                        }
-
-                        delegate: FocusScope {
-                            id: historyRow
-                            required property var modelData
-                            readonly property string chatId: modelData.conversation_id
-                            readonly property string preview: String(modelData.first_prompt || "").replace(/\s+/g, " ").trim()
-                            readonly property string caption: modelData.title || preview || (modelData.turn_count === 0 ? "Untitled"
-                                : Qt.formatDateTime(new Date(modelData.updated_at * 1000), "yyyy-MM-dd HH:mm")
-                                  + " · " + chatId.slice(0, 4))
-                            readonly property bool selected: chatId === AgentService.conversationId
-                            width: historyList.width
-                            height: Theme.controlHeight
-                            enabled: AgentService.canSwitchMode
-                            z: 1
-                            clip: true
-
-                            function showActions() {
-                                historySidebar.showRowActions(historyRow, historyEntry, chatId, caption)
-                            }
-
-                            onActiveFocusChanged: {
-                                if (activeFocus) showActions()
-                                else if (historySidebar.actionRow === historyRow) actionDismiss.restart()
-                            }
-
-                            HoverHandler {
-                                id: historyHover
-                                onHoveredChanged: {
-                                    if (hovered) historyRow.showActions()
-                                    else if (historySidebar.actionRow === historyRow) actionDismiss.restart()
-                                }
-                            }
-
-                            ChatAction {
-                                id: historyEntry
-                                readonly property string caption: historyRow.caption
-                                objectName: "agent-conversation-" + historyRow.chatId
-                                width: parent.width
-                                idleColor: "transparent"
-                                hoverColor: root.subtleFill
-                                selectedColor: "transparent"
-                                selected: historyRow.selected
-                                selectedOverridesHover: true
-                                Component.onCompleted: if (selected) historyPill.targetItem = historyEntry
-                                onSelectedChanged: if (selected) historyPill.targetItem = historyEntry
-                                Accessible.name: caption
-                                Accessible.selected: selected
-                                KeyNavigation.right: renameChatButton.visible ? renameChatButton : deleteChatButton
-                                onClicked: root.selectConversation(historyRow.chatId)
-
-                                Text {
-                                    anchors.fill: parent
-                                    anchors.leftMargin: Theme.spaceSm
-                                    anchors.rightMargin: Theme.spaceSm + historyScrollbar.width
-                                    verticalAlignment: Text.AlignVCenter
-                                    text: historyEntry.caption
-                                    textFormat: Text.PlainText
-                                    elide: Text.ElideRight
-                                    font.family: Theme.fontFamily
-                                    font.pixelSize: Theme.fontSize
-                                    color: historyEntry.foreground
-                                }
-                            }
-
-                        }
-                    }
-
-                    Timer {
-                        id: actionDismiss
-                        interval: HAnimation.buttonHoverDuration
-                        onTriggered: {
-                            if (!flareHover.hovered && !actionFlare.activeFocus && !historySidebar.actionRow?.activeFocus)
-                                historySidebar.actionRow = null
-                        }
-                    }
-
-                    FocusScope {
-                        id: actionFlare
-                        objectName: "agent-conversation-action-flare"
-                        z: 2
-                        readonly property real rowTop: historySidebar.actionRow
-                            ? historyList.y + historySidebar.actionRow.y - historyList.contentY : historyList.y
-                        readonly property bool rowInView: !!historySidebar.actionRow && rowTop < historyList.y + historyList.height
-                            && rowTop + Theme.controlHeight > historyList.y
-                        readonly property real rowInset: (height - Theme.controlHeight) / 2
-                        readonly property real flareY: Math.max(historyList.y - rowInset,
-                            Math.min(rowTop - rowInset, historyList.y + historyList.height - height + rowInset))
-                        property real reveal: rowInView && conversationSidebar.requested ? 1 : 0
-                        property real lastY: historyList.y
-                        onFlareYChanged: if (rowInView) lastY = flareY
-                        onRowInViewChanged: if (rowInView) lastY = flareY
-                        x: historySidebar.width - historySidebar.innerPadding
-                        y: lastY
-                        width: historySidebar.innerPadding + shapeWidth
-                        height: Theme.controlHeight + Theme.spaceSm * 4
-                        visible: reveal > 0.001 || rowInView
-                        enabled: rowInView && AgentService.canSwitchMode
-                        readonly property real shapeWidth: (actionButtons.implicitWidth + Theme.spaceMd * 2) * reveal
-
-                        Behavior on reveal {
-                            NumberAnimation {
-                                duration: HAnimation.spatial
-                                easing.type: Easing.BezierSpline
-                                easing.bezierCurve: HAnimation.spatialCurve
-                            }
-                        }
-
-                        HoverHandler {
-                            id: flareHover
-                            onHoveredChanged: {
-                                if (hovered) actionDismiss.stop()
-                                else actionDismiss.restart()
-                            }
-                        }
-
-                        onActiveFocusChanged: if (!activeFocus) actionDismiss.restart()
-
-                        Shape {
-                            id: flareShape
-                            x: historySidebar.innerPadding
-                            width: actionFlare.shapeWidth
-                            height: parent.height
-                            visible: width > 0
-                            preferredRendererType: Shape.CurveRenderer
-
-                            ShapePath {
-                                fillColor: historySidebar.color
-                                strokeColor: "transparent"
-                                PathSvg {
-                                    path: {
-                                        const w = flareShape.width
-                                        const h = flareShape.height
-                                        const shoulder = Math.min(Theme.spaceMd, w / 3)
-                                        const inset = Theme.spaceSm
-                                        const r = Math.min(Theme.radius, w / 3)
-                                        return "M 0 0 Q 0 " + inset + " " + shoulder + " " + inset
-                                            + " H " + (w - r) + " Q " + w + " " + inset + " " + w + " " + (inset + r)
-                                            + " V " + (h - inset - r) + " Q " + w + " " + (h - inset) + " " + (w - r) + " " + (h - inset)
-                                            + " H " + shoulder + " Q 0 " + (h - inset) + " 0 " + h
-                                    }
-                                }
-                            }
-                        }
-
-                        Row {
-                            id: actionButtons
-                            x: historySidebar.innerPadding + Theme.spaceMd
-                            anchors.verticalCenter: parent.verticalCenter
-                            spacing: Theme.spaceXs
-                            opacity: Math.max(0, (actionFlare.reveal - 0.7) / 0.3)
-                            enabled: actionFlare.reveal > 0.7
-
-                            ChatAction {
-                                id: renameChatButton
-                                objectName: "agent-conversation-rename-" + historySidebar.actionChatId
-                                visible: AgentService.chatTitlesAvailable
-                                width: height
-                                idleColor: "transparent"
-                                hoverColor: idleColor
-                                pressedColor: idleColor
-                                hoverForegroundColor: Theme.accent
-                                focusForegroundColor: Theme.accent
-                                Accessible.name: "Rename conversation"
-                                KeyNavigation.left: historySidebar.actionAnchor
-                                KeyNavigation.right: deleteChatButton
-                                onClicked: chatActionPopup.edit(historySidebar.actionChatId, historySidebar.actionCaption, false)
-                                Text {
-                                    anchors.centerIn: parent
-                                    text: "󰏫"
-                                    font.family: Theme.iconFontFamily
-                                    font.pixelSize: Theme.fontSize
-                                    color: renameChatButton.foreground
-                                }
-                            }
-
-                            ChatAction {
-                                id: deleteChatButton
-                                objectName: "agent-conversation-delete-" + historySidebar.actionChatId
-                                width: height
-                                idleColor: "transparent"
-                                hoverColor: idleColor
-                                pressedColor: idleColor
-                                hoverForegroundColor: Theme.danger
-                                focusForegroundColor: Theme.danger
-                                Accessible.name: "Delete conversation"
-                                KeyNavigation.left: renameChatButton.visible ? renameChatButton : historySidebar.actionAnchor
-                                onClicked: chatActionPopup.edit(historySidebar.actionChatId, historySidebar.actionCaption, true)
-                                Text {
-                                    anchors.centerIn: parent
-                                    text: "󰆴"
-                                    font.family: Theme.iconFontFamily
-                                    font.pixelSize: Theme.fontSize
-                                    color: deleteChatButton.foreground
-                                }
-                            }
-                        }
-                    }
-
-                    Controls.Popup {
-                        id: chatActionPopup
-                        objectName: "agent-conversation-action-popup"
-                        parent: root
-                        x: (root.width - width) / 2
-                        y: mainLayout.y + bodyArea.y + conversationSidebar.y
-                        width: Math.min(root.width - Theme.panelPadding * 2, Theme.controlHeight * 10)
-                        padding: Theme.panelPadding
-                        modal: true
-                        focus: true
-                        transformOrigin: Item.Top
-                        property string chatId: ""
-                        property string caption: ""
-                        property bool deleting: false
-
-                        enter: Transition {
-                            ParallelAnimation {
-                                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                                NumberAnimation { property: "scale"; from: 0.98; to: 1; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                            }
-                        }
-                        exit: Transition {
-                            ParallelAnimation {
-                                NumberAnimation { property: "opacity"; to: 0; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                                NumberAnimation { property: "scale"; to: 0.98; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                            }
-                        }
-
-                        function edit(id, title, removing) {
-                            chatId = id
-                            caption = title
-                            deleting = removing
-                            if (!removing) chatTitleInput.text = title.slice(0, chatTitleInput.maximumLength)
-                            open()
-                        }
-
-                        function submit() {
-                            if (deleting ? AgentService.deleteConversation(chatId)
-                                         : AgentService.renameConversation(chatId, chatTitleInput.text)) close()
-                        }
-
-                        onOpened: {
-                            if (deleting) cancelChatAction.forceActiveFocus()
-                            else {
-                                chatTitleInput.forceActiveFocus()
-                                chatTitleInput.selectAll()
-                            }
-                        }
-                        background: Rectangle {
-                            radius: Theme.largeRadius
-                            color: Theme.surface
-                            border.color: Theme.hoverMuted
-                        }
-                        contentItem: Column {
-                            spacing: Theme.spaceMd
-                            Text {
-                                width: parent.width
-                                text: chatActionPopup.deleting ? "Delete conversation?" : "Rename conversation"
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Theme.fontSize
-                                font.weight: Font.DemiBold
-                                color: root.primaryText
-                            }
-                            Text {
-                                width: parent.width
-                                visible: chatActionPopup.deleting
-                                text: chatActionPopup.caption
-                                textFormat: Text.PlainText
-                                elide: Text.ElideRight
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Theme.fontSize
-                                color: root.secondaryText
-                            }
-                            Controls.TextField {
-                                id: chatTitleInput
-                                objectName: "agent-conversation-title-input"
-                                width: parent.width
-                                visible: !chatActionPopup.deleting
-                                maximumLength: 80
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Theme.fontSize
-                                color: root.primaryText
-                                selectionColor: Theme.accent
-                                selectedTextColor: Theme.onAccentColor
-                                Accessible.name: "Conversation title"
-                                onAccepted: chatActionPopup.submit()
-                                background: Rectangle {
-                                    radius: Theme.radius
-                                    color: root.composerFill
-                                }
-                            }
-                            Row {
-                                spacing: Theme.spaceSm
-                                ChatAction {
-                                    id: cancelChatAction
-                                    width: Theme.controlHeight * 3
-                                    text: "Cancel"
-                                    onClicked: chatActionPopup.close()
-                                }
-                                ChatAction {
-                                    objectName: "agent-conversation-confirm-action"
-                                    width: Theme.controlHeight * 3
-                                    text: chatActionPopup.deleting ? "Delete" : "Save"
-                                    foregroundColor: chatActionPopup.deleting ? Theme.danger : root.primaryText
-                                    enabled: AgentService.canSwitchMode && (chatActionPopup.deleting || !!chatTitleInput.text.trim())
-                                    onClicked: chatActionPopup.submit()
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-
-            // 2b. Ready / Running chat area (familiar Gemini / Claude / ChatGPT UX)
-            Item {
-                id: conversationArea
-                anchors.top: parent.top
-                anchors.bottom: parent.bottom
-                anchors.left: parent.left
-                anchors.right: parent.right
-                anchors.leftMargin: (conversationSidebar.width + Theme.spaceMd) * conversationSidebar.reveal
-                visible: root.showConversation
-
-                Column {
-                    id: greeting
-                    readonly property real maxWidth: 540
-                    z: 1
-                    anchors.centerIn: parent
-                    width: Math.min(parent.width, maxWidth)
-                    spacing: Theme.spaceXs
-                    visible: AgentService.messageCount === 0
-
-                    Text {
-                        id: welcomeTitle
-                        width: parent.width
-                        horizontalAlignment: Text.AlignHCenter
-                        text: "How can I help?"
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize + 5
-                        font.weight: Font.DemiBold
-                        color: root.primaryText
-                    }
-
-                    TextMetrics {
-                        id: detailMetrics
-                        font: welcomeDetail.font
-                        text: AgentService.selectedModelInstalled ? welcomeDetail.agentDetail : welcomeDetail.text
-                    }
-
-                    Text {
-                        id: welcomeDetail
-                        readonly property string modelSuffix: " · " + AgentService.selectedModel + " / " + AgentService.selectedLevel
-                        readonly property string agentDetail: "Local read-only Linux advisor" + modelSuffix
-                        width: parent.width
-                        horizontalAlignment: Text.AlignHCenter
-                        wrapMode: Text.WordWrap
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 1
-                        color: root.mutedText
-                        text: AgentService.selectedModelInstalled
-                            ? (root.chatMode ? "Local chatbot" + modelSuffix : agentDetail)
-                            : "Model " + AgentService.selectedModel + " is not downloaded yet. Click Download below or pick another model."
-                    }
-                }
-
-                // Conversation ListView (User bubbles right-aligned, Assistant clean left-aligned)
-                component TranscriptView: ListView {
-                    id: messageList
-                    reuseItems: true
-                    property bool showMemoryNotice: false
-                    anchors.fill: parent
-                    anchors.bottomMargin: statusLine.visible ? (statusLine.height + Theme.spaceSm) : 0
-                    clip: true
-                    spacing: Theme.spaceLg
-                    Controls.ScrollBar.vertical: Motion.HScrollBar { id: transcriptScrollbar }
-                    property bool followLatest: true
-                    onCountChanged: scheduleScroll()
-                    onVisibleChanged: if (visible) scheduleScroll()
-                    onMovementStarted: background.noteActivity()
-                    onMovementEnded: followLatest = atYEnd
-
-                    function scrollToLatest() {
-                        followLatest = true
-                        scheduleScroll()
-                    }
-
-                    function scheduleScroll() {
-                        if (visible && followLatest && !moving && !scrollUpdate.running)
-                            scrollUpdate.start()
-                    }
-
-                    Timer {
-                        id: scrollUpdate
-                        interval: 32
-                        onTriggered: if (messageList.visible && messageList.followLatest && !messageList.moving)
-                            messageList.positionViewAtEnd()
-                    }
-
-                    delegate: Item {
-                        id: messageDelegate
-                        required property var modelData
-                        width: Math.max(0, messageList.width - transcriptScrollbar.width - Theme.spaceXs)
-                        readonly property real bodyHeight: modelData.role === "user" ? userBubble.height
-                            : modelData.role === "error" ? errorBubble.height
-                            : assistantRow.implicitHeight
-                        readonly property real contentHeight: bodyHeight
-                            + (copyMessage.visible ? Theme.spaceXs + copyMessage.height : 0)
-                        height: contentHeight + (memoryNotice.visible ? Theme.spaceSm + memoryNotice.height : 0)
-                        property real promptReveal: 1
-                        opacity: promptReveal
-                        transform: Translate { y: Theme.spaceSm * (1 - messageDelegate.promptReveal) }
-
-                        function animateNewPrompt() {
-                            promptReveal = 1
-                            if (modelData.role === "user" && AgentService.takePromptAnimation(modelData.id)) {
-                                promptReveal = 0
-                                promptEntrance.start()
-                            }
-                        }
-
-                        Component.onCompleted: animateNewPrompt()
-                        ListView.onPooled: promptEntrance.stop()
-                        ListView.onReused: animateNewPrompt()
-
-                        NumberAnimation {
-                            id: promptEntrance
-                            target: messageDelegate
-                            property: "promptReveal"
-                            to: 1
-                            duration: HAnimation.dashboardWidgetSwitchDuration
-                            easing.type: Easing.BezierSpline
-                            easing.bezierCurve: HAnimation.dashboardWidgetSwitchCurve
-                        }
-
-                        // User prompt bubble (right-aligned, familiar chat style)
-                        Rectangle {
-                            id: userBubble
-                            visible: messageDelegate.modelData.role === "user"
-                            anchors.right: parent.right
-                            width: Math.min(parent.width * 0.80,
-                                userContent.hasCode ? Math.max(Theme.controlHeight * 3,
-                                    userTextMeasure.implicitWidth + Theme.cardPadding * 2)
-                                    : userTextMeasure.implicitWidth + Theme.cardPadding * 2)
-                            height: userContent.implicitHeight + Theme.spaceMd * 2
-                            radius: Theme.largeRadius
-                            color: root.composerFill
-                            border.width: 0
-
-                            Text {
-                                id: userTextMeasure
-                                visible: false
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Theme.fontSize
-                                text: messageDelegate.modelData.text
-                                textFormat: Text.PlainText
-                            }
-
-                            MessageContent {
-                                id: userContent
-                                x: Theme.cardPadding
-                                y: Theme.spaceMd
-                                width: userBubble.width - Theme.cardPadding * 2
-                                message: messageDelegate.modelData.role === "user" ? messageDelegate.modelData.text : ""
-                            }
-                        }
-
-                        // Assistant response (clean left-aligned with avatar icon + tool metadata)
-                        Row {
-                            id: assistantRow
-                            visible: messageDelegate.modelData.role === "assistant"
-                            anchors.left: parent.left
-                            anchors.right: parent.right
-                            spacing: Theme.spaceMd
-
-                            Rectangle {
-                                width: 28
-                                height: 28
-                                radius: 14
-                                color: root.subtleFill
-
-                                Text {
-                                    anchors.centerIn: parent
-                                    text: "󱁷"
-                                    font.family: Theme.iconFontFamily
-                                    font.pixelSize: Theme.fontSize
-                                    color: Theme.accent
-                                }
-                            }
-
-                            Column {
-                                id: assistantBody
-                                width: Math.max(40, assistantRow.width - 28 - Theme.spaceMd)
-                                spacing: Theme.spaceSm
-
-                                Loader {
-                                    width: parent.width
-                                    sourceComponent: messageDelegate.modelData.streaming ? streamingAnswer : completedAnswer
-                                }
-
-                                Component {
-                                    id: streamingAnswer
-                                    Text {
-                                        text: AgentService.streamText
-                                        textFormat: Text.PlainText
-                                        wrapMode: Text.Wrap
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Theme.fontSize
-                                        color: root.primaryText
-                                        onHeightChanged: messageList.scheduleScroll()
-                                    }
-                                }
-
-                                Component {
-                                    id: completedAnswer
-                                    MessageContent {
-                                        message: messageDelegate.modelData.role === "assistant" ? messageDelegate.modelData.text : ""
-                                    }
-                                }
-
-                                AgentOutcomeDetails {
-                                    width: parent.width
-                                    message: messageDelegate.modelData
-                                    ink: root.secondaryText
-                                }
-
-                                Flow {
-                                    width: parent.width
-                                    spacing: Theme.spaceSm
-
-                                    Text {
-                                        readonly property var meta: messageDelegate.modelData.meta
-                                        readonly property var decode: meta?.decode
-                                        width: Math.min(implicitWidth, parent.width)
-                                        height: Math.max(22, implicitHeight)
-                                        wrapMode: Text.Wrap
-                                        verticalAlignment: Text.AlignVCenter
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Math.max(10, Theme.fontSize - 3)
-                                        color: root.mutedText
-                                        text: messageDelegate.modelData.model + " · " + messageDelegate.modelData.level
-                                            + (meta?.total_time_s !== undefined ? " · Total " + meta.total_time_s + " s" : "")
-                                            + (decode ? " · Decode " + decode.tokens + " tokens · " + decode.time_s.toFixed(2) + " s"
-                                                + (Number.isFinite(decode.tokens_per_s) ? " · " + decode.tokens_per_s.toFixed(1) + " tok/s" : "") : "")
-                                    }
-
-                                    Repeater {
-                                        model: messageDelegate.modelData.toolCalls || []
-                                        delegate: Rectangle {
-                                            required property var modelData
-                                            height: 22
-                                            width: toolTag.implicitWidth + Theme.spaceMd
-                                            radius: Theme.radius
-                                            color: root.subtleFill
-
-                                            Text {
-                                                id: toolTag
-                                                anchors.centerIn: parent
-                                                font.family: Theme.fontFamily
-                                                font.pixelSize: Math.max(10, Theme.fontSize - 3)
-                                                color: modelData.error ? Theme.danger : root.secondaryText
-                                                text: modelData.tool + (modelData.error ? " !" : "")
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-
-                        // Error banner
-                        Rectangle {
-                            id: errorBubble
-                            visible: messageDelegate.modelData.role === "error"
-                            anchors.left: parent.left
-                            anchors.right: parent.right
-                            height: errCol.implicitHeight + Theme.spaceMd * 2
-                            radius: Theme.radius
-                            color: root.errorFill
-
-                            Column {
-                                id: errCol
-                                anchors.left: parent.left
-                                anchors.right: parent.right
-                                anchors.verticalCenter: parent.verticalCenter
-                                anchors.leftMargin: Theme.cardPadding
-                                anchors.rightMargin: Theme.cardPadding
-                                spacing: Theme.spaceXs
-
-                                Text {
-                                    font.family: Theme.fontFamily
-                                    font.pixelSize: Math.max(10, Theme.fontSize - 2)
-                                    font.weight: Font.DemiBold
-                                    color: Theme.danger
-                                    text: {
-                                        if (messageDelegate.modelData.role !== "error") return ""
-                                        const code = messageDelegate.modelData.errorCode
-                                        const label = messageDelegate.modelData.outcomeLabel || "Error"
-                                        return code ? label + " [" + code + "]" : label
-                                    }
-                                }
-
-                                TextEdit {
-                                    width: parent.width
-                                    wrapMode: TextEdit.WordWrap
-                                    textFormat: TextEdit.PlainText
-                                    readOnly: true
-                                    selectByMouse: true
-                                    activeFocusOnTab: true
-                                    font.family: Theme.fontFamily
-                                    font.pixelSize: Theme.fontSize - 1
-                                    color: root.primaryText
-                                    selectionColor: Theme.accent
-                                    selectedTextColor: Theme.onAccentColor
-                                    text: messageDelegate.modelData.text
-                                }
-
-                                AgentOutcomeDetails {
-                                    width: parent.width
-                                    message: messageDelegate.modelData
-                                    ink: root.primaryText
-                                }
-                            }
-                        }
-
-                        CopyAction {
-                            id: copyMessage
-                            visible: payload.length > 0
-                            x: messageDelegate.modelData.role === "user" ? messageDelegate.width - width
-                                : messageDelegate.modelData.role === "assistant" ? assistantBody.x : 0
-                            y: messageDelegate.bodyHeight + Theme.spaceXs
-                            payload: messageDelegate.modelData.text
-                            description: "Copy message"
-                        }
-
-                        Text {
-                            id: memoryNotice
-                            objectName: "agent-memory-notice"
-                            visible: messageList.showMemoryNotice && messageDelegate.modelData.role !== "user"
-                            y: messageDelegate.contentHeight + Theme.spaceSm
-                            width: parent.width
-                            wrapMode: Text.Wrap
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize - 2
-                            color: root.secondaryText
-                            text: "I have no brain to remember this for next time."
-                        }
-                    }
-                }
-
-                TranscriptView {
-                    id: chatTranscriptView
-                    objectName: "chat-transcript"
-                    anchors.topMargin: drawerToggle.visible ? drawerToggle.height + Theme.spaceSm : 0
-                    model: AgentService.chatMessages
-                    visible: root.chatMode && count > 0
-                }
-
-                TranscriptView {
-                    id: agentTranscriptView
-                    objectName: "agent-transcript"
-                    showMemoryNotice: true
-                    model: AgentService.agentMessages
-                    visible: !root.chatMode && count > 0
-                }
-
-                // Live streaming progress line while Agent is running
-                Row {
-                    id: statusLine
-                    anchors.left: parent.left
-                    anchors.right: parent.right
-                    anchors.bottom: parent.bottom
-                    height: visible ? 26 : 0
-                    visible: AgentService.phase === "running"
-                    spacing: Theme.spaceSm
-
-                    Rectangle {
-                        width: 7
-                        height: 7
-                        radius: 4
-                        color: Theme.accent
-                        anchors.verticalCenter: parent.verticalCenter
-                    }
-
-                    Text {
-                        width: Math.max(40, statusLine.width - 7 - Theme.spaceSm)
-                        elide: Text.ElideRight
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                        color: root.secondaryText
-                        anchors.verticalCenter: parent.verticalCenter
-                        text: AgentService.statusMessage || "Thinking…"
-                    }
-                }
-            }
+        exit: Transition {
+            NumberAnimation { property: "opacity"; to: 0; duration: 120; easing.type: Easing.OutCubic }
         }
-
-        // 3. Unified bottom Composer (Claude / Gemini / ChatGPT style: input top, model/level + send bottom)
-        Rectangle {
-            id: composerBox
-            width: parent.width
-            height: composerCol.implicitHeight + Theme.spaceMd * 2
+        readonly property real anchorLeft: header.x + tools.x + quickAnchor.x
+        x: Math.min(root.width - Theme.spaceSm - anchorLeft - width,
+            Math.max(Theme.panelPadding - anchorLeft, quickAnchor.width - width + Theme.spaceMd) + Theme.spaceMd)
+        y: quickAnchor.height + Theme.spaceSm
+        width: Math.min(Theme.controlHeight * 20, root.width - Theme.panelPadding * 2)
+        height: implicitHeight
+        padding: root.compact ? Theme.cardPadding + Theme.spaceXs : Theme.panelPadding
+        topPadding: shortPanel ? Theme.cardPadding : padding
+        bottomPadding: topPadding
+        focus: true
+        readonly property bool shortPanel: root.height < Theme.controlHeight * 12
+        readonly property real labelWidth: Math.ceil(longestLabel.advanceWidth)
+        TextMetrics { id: longestLabel; text: "Thinking budget"; font.family: Theme.fontFamily; font.pixelSize: Theme.fontSize - 1 }
+        onAboutToShow: AgentSettingsStore.reload()
+        onClosed: if (root.panelActive) quickButton.forceActiveFocus()
+        background: Rectangle {
+            color: Theme.surfaceSubtle(1.25)
             radius: Theme.largeRadius
-            border.width: 0
-            color: root.composerFill
+            border.width: 1
+            border.color: Theme.hoverMuted
+        }
+        contentItem: Column {
+            spacing: quickSettings.shortPanel ? Theme.spaceXs : Theme.spaceSm
+            readonly property bool editable: AgentSettingsStore.valid && !AgentSettingsStore.anyBusy && !AgentService.busy
+            // Apply writes the shared draft. Keep changes outside this menu reviewable in Settings.
+            readonly property bool hasOtherChanges: {
+                const draft = AgentSettingsStore.changes
+                for (const section in draft) {
+                    for (const key in draft[section]) {
+                        if (section === "runtime" && key === "reasoning") continue
+                        if (!quickSliders.model.some(field => field.section === section && field.key === key)) return true
+                    }
+                }
+                return false
+            }
+
+            Caption {
+                visible: !quickSettings.shortPanel
+                text: "Quick settings"
+                font.pixelSize: Theme.fontSize
+                font.weight: Font.DemiBold
+                color: Theme.fg
+            }
+
+            Grid {
+                id: quickContent
+                width: parent.width
+                columns: width >= Theme.controlHeight * 13 ? 2 : 1
+                readonly property bool stackedLabels: columns === 2 && width < Theme.controlHeight * 16
+                columnSpacing: Theme.spaceLg
+                rowSpacing: stackedLabels ? Theme.spaceSm : Theme.spaceXs
+
+                Repeater {
+                    id: quickSliders
+                    model: [
+                        {section: "runtime", key: "threads", label: "Threads"},
+                        {section: "runtime", key: "gpu_layers", label: "GPU layers"},
+                        {section: "runtime", key: "ctx_size", label: "Context size", unit: "tokens"},
+                        {section: "runtime", key: "batch_size", label: "Batch size", unit: "tokens"},
+                        {section: "inference", key: "max_tokens", label: "Output limit", unit: "tokens"},
+                        {section: "runtime", key: "reasoning_budget", label: "Thinking budget", unit: "tokens"}
+                    ]
+                    delegate: quickSlider
+                }
+            }
+
+            Row {
+                width: parent.width
+                spacing: Theme.spaceMd
+                Caption {
+                    width: quickSettings.labelWidth
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: "Thinking"
+                    color: Theme.fg
+                }
+                Settings.SettingsSegmentedControl {
+                    objectName: "quick-reasoning"
+                    width: Math.max(0, parent.width - quickSettings.labelWidth - parent.spacing)
+                    implicitHeight: Theme.controlHeight
+                    enabled: quickSettings.contentItem.editable
+                    options: (AgentSettingsStore.fields.runtime?.reasoning?.enum || []).map(
+                        value => ({label: value[0].toUpperCase() + value.slice(1), value}))
+                    value: AgentSettingsStore.read("runtime", "reasoning")
+                    onChosen: value => AgentSettingsStore.edit("runtime", "reasoning", value)
+                }
+            }
 
             Column {
-                id: composerCol
-                anchors.left: parent.left
-                anchors.right: parent.right
-                anchors.top: parent.top
-                anchors.margins: Theme.spaceMd
-                spacing: Theme.spaceMd
-
-                // Input row
+                id: quickFooter
+                width: parent.width
+                spacing: Theme.spaceXs
+                Rectangle {
+                    width: parent.width
+                    height: 1
+                    color: Theme.hoverMuted
+                }
                 Item {
                     width: parent.width
-                    height: Theme.controlHeight
-
-                    ChatAction {
-                        id: addPathButton
-                        width: height
+                    height: quickSettings.shortPanel ? Theme.controlHeight - Theme.spaceSm : Theme.controlHeight
+                    Caption {
+                        id: quickStatus
                         anchors.left: parent.left
-                        visible: !root.chatMode
-                        enabled: promptInput.enabled && !UiState.nativeDialogOpen
-                        Accessible.name: "Add file or folder path"
-                        onClicked: pathMenu.open()
-
-                        Text {
-                            anchors.centerIn: parent
-                            text: "󰐕"
-                            font.family: Theme.iconFontFamily
-                            font.pixelSize: Theme.fontSize
-                            color: addPathButton.foreground
-                        }
-
+                        anchors.right: applyQuick.left
+                        anchors.rightMargin: Theme.spaceSm
+                        anchors.verticalCenter: parent.verticalCenter
+                        maximumLineCount: 1
+                        elide: Text.ElideRight
+                        color: AgentSettingsStore.error ? Theme.danger : Theme.fgDescription
+                        text: quickSettings.contentItem.hasOtherChanges ? "Review all changes in Agent Settings."
+                            : AgentSettingsStore.loading ? "Loading…"
+                            : AgentSettingsStore.error || AgentSettingsStore.notice
+                        HoverHandler { id: quickStatusHover }
                         Settings.SettingsTooltip {
-                            target: addPathButton
-                            active: addPathButton.hovered && !pathMenu.visible
-                            text: addPathButton.Accessible.name
+                            target: quickStatus
+                            active: quickStatus.truncated && quickStatusHover.hovered
+                            text: quickStatus.text
                         }
                     }
-
-                    Controls.Popup {
-                        id: pathMenu
-                        parent: addPathButton
-                        y: -height - Theme.spaceXs
-                        width: Theme.controlHeight * 5
-                        padding: Theme.spaceXs
-                        focus: true
-                        onOpened: selectFiles.forceActiveFocus()
-                        onClosed: if (!UiState.nativeDialogOpen && !UiState.agentCloseRequested) root.focusInput()
-                        background: Rectangle {
-                            radius: Theme.radius
-                            color: Theme.surface
-                            border.color: Theme.hoverMuted
-                            border.width: 1
-                        }
-
-                        contentItem: Column {
-                            spacing: Theme.spaceXs
-
-                            ChatAction {
-                                id: selectFiles
-                                width: parent.width
-                                text: "Choose files…"
-                                KeyNavigation.down: selectFolder
-                                onClicked: {
-                                    root.openPathDialog(fileDialog)
-                                    pathMenu.close()
-                                }
-                            }
-
-                            ChatAction {
-                                id: selectFolder
-                                width: parent.width
-                                text: "Choose folder…"
-                                onClicked: {
-                                    root.openPathDialog(folderDialog)
-                                    pathMenu.close()
-                                }
-                            }
+                    Settings.SettingsActionButton {
+                        id: applyQuick
+                        objectName: "quickApply"
+                        anchors.right: moreQuick.left
+                        anchors.rightMargin: Theme.spaceSm
+                        height: parent.height
+                        width: reload ? Theme.controlHeight * 5 : Theme.controlHeight * 3
+                        readonly property bool reload: AgentSettingsStore.conflict && !quickSettings.contentItem.hasOtherChanges
+                        text: reload ? "Discard and reload" : AgentSettingsStore.saving ? "Saving…" : "Apply"
+                        enabled: reload ? !AgentSettingsStore.anyBusy : quickSettings.contentItem.editable
+                            && AgentSettingsStore.dirty && !quickSettings.contentItem.hasOtherChanges
+                        selected: enabled
+                        hoverScaleOnly: true
+                        activeFocusOnTab: true
+                        focused: activeFocus
+                        Keys.onReturnPressed: clicked()
+                        Keys.onEnterPressed: clicked()
+                        Keys.onSpacePressed: clicked()
+                        onClicked: {
+                            if (!enabled) return
+                            if (reload) AgentSettingsStore.reload(true)
+                            else AgentSettingsStore.apply()
                         }
                     }
+                    ChatAction {
+                        id: moreQuick
+                        anchors.right: parent.right
+                        text: "More ›"
+                        height: parent.height
+                        Accessible.name: "Open Agent Settings"
+                        width: root.compact ? Theme.controlHeight * 2 : Theme.controlHeight * 3
+                        idleColor: "transparent"
+                        onClicked: { quickSettings.close(); root.requestSettings() }
+                    }
+                }
+            }
+        }
+    }
+
+    Component {
+        id: quickSlider
+        Column {
+            id: control
+            required property var modelData
+            objectName: "quick-card-" + modelData.key
+            readonly property var field: AgentSettingsStore.fields[modelData.section]?.[modelData.key]
+            readonly property var draftValue: AgentSettingsStore.read(modelData.section, modelData.key)
+            readonly property bool editable: !!field && quickSettings.contentItem.editable
+            readonly property string title: modelData.label + (modelData.unit ? " (" + modelData.unit + ")" : "")
+            width: (quickContent.width - (quickContent.columns - 1) * quickContent.columnSpacing) / quickContent.columns
+            readonly property bool stacked: quickContent.stackedLabels
+            readonly property real controlHeight: quickSettings.shortPanel && !stacked ? Theme.controlHeight - Theme.spaceSm
+                : Theme.controlHeight - Theme.spaceXs
+            spacing: Theme.spaceXs
+
+            Caption {
+                width: parent.width
+                text: control.title
+                visible: control.stacked
+                color: Theme.fg
+            }
+
+            Row {
+                width: parent.width
+                height: control.controlHeight
+                spacing: Theme.spaceSm
+
+                Column {
+                    width: quickSettings.labelWidth
+                    visible: !control.stacked
+                    anchors.verticalCenter: parent.verticalCenter
+                    Caption {
+                        width: parent.width
+                        wrapMode: Text.NoWrap
+                        text: control.modelData.label
+                        color: Theme.fg
+                    }
+                    Caption {
+                        visible: !!text
+                        text: control.modelData.unit || ""
+                        font.pixelSize: Theme.fontSize - 3
+                    }
+                }
+
+                Settings.SettingsSlider {
+                    id: slider
+                    objectName: "controlSlider"
+                    audioStyle: true
+                    anchors.verticalCenter: parent.verticalCenter
+                    width: Math.max(0, parent.width - number.width - parent.spacing - (control.stacked ? 0 : quickSettings.labelWidth + parent.spacing))
+                    height: parent.height
+                    padding: 0
+                    enabled: control.editable
+                    Accessible.name: control.title
+                    wheelEnabled: false
+                    from: control.field?.minimum ?? 0
+                    to: AgentSettingsStore.quickSliderLimit(control.modelData.section, control.modelData.key)
+                    markerValue: control.field?.default ?? NaN
+                    value: {
+                        const n = Number(control.draftValue)
+                        return Number.isFinite(n) ? Math.max(from, Math.min(to, n)) : from
+                    }
+                    onMoved: AgentSettingsStore.edit(control.modelData.section, control.modelData.key, value)
+                }
+
+                Controls.TextField {
+                    id: number
+                    objectName: "quick-" + control.modelData.key
+                    anchors.verticalCenter: parent.verticalCenter
+                    width: Theme.fontSize * 5
+                    height: Theme.controlHeight - Theme.spaceSm
+                    enabled: control.editable
+                    text: String(control.draftValue ?? "")
+                    Accessible.name: control.title
+                    color: Theme.fg
+                    font.family: Theme.fontFamily
+                    font.pixelSize: Theme.fontSize - 1
+                    selectByMouse: true
+                    horizontalAlignment: TextInput.AlignHCenter
+                    background: Rectangle {
+                        color: Theme.hoverMuted
+                        radius: Theme.radius
+                        border.color: number.activeFocus ? Theme.accent : Theme.hoverMuted
+                    }
+                    onTextEdited: AgentSettingsStore.edit(control.modelData.section, control.modelData.key, text)
+                }
+            }
+        }
+    }
+
+    Item {
+        id: body
+        transform: Translate { id: screenOffset }
+        anchors {
+            top: header.bottom; bottom: footer.top; left: parent.left; right: parent.right
+            leftMargin: Theme.panelPadding; rightMargin: Theme.panelPadding
+            topMargin: Theme.spaceLg; bottomMargin: root.drawer ? 0 : Theme.spaceLg
+        }
+        Column {
+            id: greeting
+            readonly property bool stacked: root.compact && (body.width < Theme.controlHeight * 12 || body.height > body.width)
+            anchors.left: parent.left
+            anchors.leftMargin: root.compact ? Theme.cardPadding : Theme.panelPadding + Theme.cardPadding
+            y: Math.max(0, (parent.height - height) * (stacked ? 0.18 : 0.5))
+            width: (stacked ? parent.width : parent.width * 0.6) - anchors.leftMargin
+            visible: root.greeting
+            spacing: Theme.spaceSm
+
+            Caption {
+                width: parent.width
+                text: !root.setup ? "How can I help?" : AgentService.sourceState === "missing"
+                    ? "Set up Tensey" : "Tensey is unavailable"
+                font.pixelSize: Theme.fontSize + (root.compact ? 5 : 9)
+                font.weight: Font.DemiBold
+                color: root.primaryText
+            }
+            Caption {
+                width: parent.width
+                font.pixelSize: root.chatFontSize
+                text: !root.setup ? "Chat locally on this device." : AgentService.sourceState === "missing"
+                    ? "Clone Tensey Agent to start chatting on this device."
+                    : "Check your local setup in Agent settings."
+            }
+            ChatAction {
+                id: setupButton
+                objectName: "agentSetup"
+                visible: root.setup
+                width: setupLabel.advanceWidth + Theme.cardPadding * 2
+                text: "Open Agent settings"
+                selected: true
+                onClicked: root.requestSettings()
+                TextMetrics { id: setupLabel; text: setupButton.text; font.family: Theme.fontFamily; font.pixelSize: Theme.fontSize }
+            }
+        }
+
+        ListView {
+            id: transcript
+            objectName: "agent-transcript"
+            anchors.fill: parent
+            visible: !AgentService.unavailable && !root.drawer && count > 0
+            model: AgentService.messages
+            clip: true
+            reuseItems: true
+            spacing: Theme.spaceLg
+            readonly property real rowWidth: Math.max(0, width - transcriptScrollbar.width - Theme.spaceXs)
+            readonly property real avatarSize: Theme.controlHeight - Theme.spaceSm
+            property bool followLatest: true
+            Controls.ScrollBar.vertical: Motion.HScrollBar { id: transcriptScrollbar }
+
+            function scrollToLatest() {
+                followLatest = true
+                scheduleScroll()
+            }
+            function scheduleScroll() {
+                if (visible && followLatest && !moving && !scrollUpdate.running) scrollUpdate.start()
+            }
+
+            onCountChanged: scheduleScroll()
+            onContentHeightChanged: scheduleScroll()
+            onVisibleChanged: if (visible) scheduleScroll()
+            onMovementStarted: background.noteActivity()
+            onMovementEnded: followLatest = atYEnd
+
+            Timer {
+                id: scrollUpdate
+                interval: 32
+                onTriggered: if (transcript.visible && transcript.followLatest && !transcript.moving)
+                    transcript.positionViewAtEnd()
+            }
+
+            delegate: Item {
+                id: messageDelegate
+                required property int index
+                required property string role
+                required property string text
+                required property string reasoning
+                required property string notice
+                readonly property bool user: role === "user"
+                readonly property real bodyHeight: user ? userBubble.height : Math.max(transcript.avatarSize, assistantBody.implicitHeight)
+                width: transcript.rowWidth
+                height: bodyHeight + (copyMessage.visible ? Theme.spaceXs + copyMessage.height : 0)
+                property real promptReveal: 1
+                opacity: promptReveal
+                transform: Translate { y: Theme.spaceSm * (1 - messageDelegate.promptReveal) }
+
+                function animateNewPrompt() {
+                    promptReveal = 1
+                    if (user && AgentService.takePromptAnimation(index) && !background.reducedMotion) {
+                        promptReveal = 0
+                        promptEntrance.start()
+                    }
+                }
+
+                Component.onCompleted: animateNewPrompt()
+                ListView.onPooled: promptEntrance.stop()
+                ListView.onReused: animateNewPrompt()
+
+                NumberAnimation {
+                    id: promptEntrance
+                    target: messageDelegate
+                    property: "promptReveal"
+                    to: 1
+                    duration: HAnimation.dashboardWidgetSwitchDuration
+                    easing.type: Easing.BezierSpline
+                    easing.bezierCurve: HAnimation.dashboardWidgetSwitchCurve
+                }
+
+                Rectangle {
+                    id: userBubble
+                    objectName: "agentUserBubble"
+                    visible: messageDelegate.user
+                    anchors.right: parent.right
+                    width: Math.min(parent.width * 0.8, Math.max(
+                        userContent.hasCode ? Theme.controlHeight * 3 : 0,
+                        userTextMeasure.implicitWidth + Theme.cardPadding * 2))
+                    height: userContent.implicitHeight + Theme.spaceMd * 2
+                    radius: Theme.largeRadius
+                    color: root.composerFill
 
                     Text {
-                        anchors.left: root.chatMode ? parent.left : addPathButton.right
-                        anchors.right: parent.right
-                        anchors.verticalCenter: parent.verticalCenter
-                        anchors.leftMargin: Theme.spaceSm
-                        visible: promptInput.text.length === 0
-                        elide: Text.ElideRight
+                        id: userTextMeasure
+                        visible: false
                         font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize
-                        color: root.mutedText
-                        text: AgentService.models.length > 0 && !AgentService.selectedModelInstalled
-                            ? "Download " + AgentService.selectedModel + " to send messages…"
-                            : "Message Tensey…"
+                        font.pixelSize: root.chatFontSize
+                        text: messageDelegate.user ? messageDelegate.text : ""
+                        textFormat: Text.PlainText
                     }
 
-                    TextInput {
-                        id: promptInput
-                        onTextEdited: background.noteActivity()
-                        onCursorPositionChanged: background.noteActivity()
-                        objectName: "agent-prompt"
-                        anchors.left: root.chatMode ? parent.left : addPathButton.right
-                        anchors.right: parent.right
-                        anchors.verticalCenter: parent.verticalCenter
-                        anchors.leftMargin: Theme.spaceSm
-                        anchors.rightMargin: Theme.spaceXs
-                        enabled: root.panelActive && !UiState.nativeDialogOpen
-                        activeFocusOnTab: true
-                        inputMethodHints: Qt.ImhNoAutoUppercase
-                        onVisibleChanged: if (visible) root.applyPromptFocus()
-                        onEnabledChanged: if (enabled) root.applyPromptFocus()
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize
-                        color: root.primaryText
-                        selectionColor: Theme.accent
-                        selectedTextColor: Theme.onAccentColor
-                        Keys.onReturnPressed: event => {
-                            event.accepted = !inputMethodComposing
-                            if (event.accepted) root._submitPrompt()
+                    MessageContent {
+                        id: userContent
+                        x: Theme.cardPadding
+                        y: Theme.spaceMd
+                        width: Math.max(0, userBubble.width - Theme.cardPadding * 2)
+                        message: messageDelegate.user ? messageDelegate.text : ""
+                    }
+                }
+
+                Loader {
+                    id: assistantAvatar
+                    active: !messageDelegate.user
+                    sourceComponent: transcriptAvatar
+                }
+
+                Column {
+                    id: assistantBody
+                    objectName: "agentAssistantBody"
+                    visible: !messageDelegate.user
+                    x: transcript.avatarSize + Theme.spaceMd
+                    width: Math.max(0, parent.width - x)
+                    spacing: Theme.spaceSm
+                    Caption {
+                        visible: !!messageDelegate.reasoning
+                        width: parent.width
+                        text: "Reasoning\n" + messageDelegate.reasoning
+                    }
+                    Loader {
+                        width: parent.width
+                        active: !messageDelegate.user && !!messageDelegate.text
+                        sourceComponent: MessageContent { markdown: true; message: messageDelegate.text }
+                    }
+                    Caption {
+                        objectName: "agentTurnNotice"
+                        visible: !!text
+                        width: parent.width
+                        text: messageDelegate.notice
+                        color: messageDelegate.role === "error" ? Theme.danger : root.secondaryText
+                    }
+                }
+
+                CopyAction {
+                    id: copyMessage
+                    objectName: "agentCopyMessage"
+                    visible: payload.length > 0
+                    x: messageDelegate.user ? messageDelegate.width - width : assistantBody.x
+                    y: messageDelegate.bodyHeight + Theme.spaceXs
+                    payload: messageDelegate.text
+                    description: "Copy message"
+                }
+            }
+
+            footer: Row {
+                width: transcript.rowWidth
+                visible: AgentService.asking
+                height: visible ? Math.max(transcript.avatarSize, implicitHeight) : 0
+                spacing: Theme.spaceMd
+                onHeightChanged: transcript.scheduleScroll()
+
+                Loader {
+                    active: AgentService.asking
+                    sourceComponent: transcriptAvatar
+                }
+
+                Column {
+                    width: Math.max(0, parent.width - transcript.avatarSize - Theme.spaceMd)
+                    spacing: Theme.spaceSm
+                    Caption {
+                        width: parent.width
+                        visible: !!AgentService.reasoning
+                        text: "Reasoning\n" + AgentService.reasoning
+                    }
+                    Loader {
+                        width: parent.width
+                        active: AgentService.asking && !!AgentService.content
+                        sourceComponent: MessageContent {
+                            markdown: true
+                            message: AgentService.content
+                            streaming: true
                         }
-                        Keys.onEnterPressed: event => {
-                            event.accepted = !inputMethodComposing
-                            if (event.accepted) root._submitPrompt()
+                    }
+                    Caption {
+                        width: parent.width
+                        visible: !AgentService.content
+                        text: AgentService.cancelling ? "Cancelling…" : "Thinking…"
+                        color: root.primaryText
+                        font.pixelSize: Theme.fontSize
+                    }
+                }
+            }
+        }
+
+        Component {
+            id: transcriptAvatar
+            Rectangle {
+                objectName: "agentTranscriptAvatar"
+                width: transcript.avatarSize
+                height: width
+                radius: width / 2
+                color: root.subtleFill
+                Text {
+                    anchors.centerIn: parent
+                    text: "󱁷"
+                    font.family: Theme.iconFontFamily
+                    font.pixelSize: Theme.fontSize
+                    color: Theme.accent
+                }
+            }
+        }
+
+        Flickable {
+            id: runtimeView
+            objectName: "runtimePerformanceView"
+            anchors.fill: parent
+            visible: !root.setup && root.drawer === "runtime"
+            clip: true
+            boundsBehavior: Flickable.StopAtBounds
+            contentWidth: width
+            contentHeight: runtimeContent.implicitHeight + Theme.spaceSm
+            Controls.ScrollBar.vertical: Motion.HScrollBar {}
+            readonly property var info: AgentService.runtime
+            readonly property string stateName: info.state || ""
+            readonly property bool running: stateName === "ready" || stateName === "restart required"
+            readonly property string modelName: (info.model_path || "").split("/").pop()
+            readonly property int runtimePid: info.pid || 0
+            readonly property bool sampling: visible && root.panelActive
+            property var samples: []
+            property var previousSnapshot: null
+            property var processStart: null
+
+            function resetSamples() {
+                samples = []
+                previousSnapshot = null
+                processStart = null
+            }
+
+            function sample() {
+                if (!sampling || performanceSnapshot.running) return
+                performanceSnapshot.sampledPid = runtimePid
+                performanceSnapshot.running = true
+            }
+
+            onRuntimePidChanged: resetSamples()
+            onSamplingChanged: {
+                if (sampling) sample()
+                else {
+                    performanceSnapshot.running = false
+                    resetSamples()
+                }
+            }
+
+            Timer {
+                interval: 2000
+                repeat: true
+                running: runtimeView.sampling
+                onTriggered: runtimeView.sample()
+            }
+
+            Process {
+                id: performanceSnapshot
+                property int sampledPid: 0
+                command: ["env", "--", Env.binDir + "/sysstats_snapshot.sh", "--pid", String(sampledPid)]
+                stdout: StdioCollector { id: performanceOutput }
+                onExited: (code, status) => {
+                    if (!runtimeView.sampling || sampledPid !== runtimeView.runtimePid) return
+                    const data = {}
+                    if (code === 0 && status === 0) {
+                        for (const line of performanceOutput.text.trim().split("\n")) {
+                            const [key, value] = line.split("=")
+                            if (value && Number.isFinite(Number(value))) data[key] = Number(value)
+                        }
+                    }
+                    if (data.PROCESS_START !== undefined) {
+                        if (runtimeView.processStart === null) runtimeView.processStart = data.PROCESS_START
+                        if (runtimeView.processStart !== data.PROCESS_START) {
+                            delete data.PROCESS_START
+                            delete data.PROCESS_TICKS
+                            delete data.PROCESS_RSS_KIB
+                        }
+                    }
+                    const previous = runtimeView.previousSnapshot
+                    const totalDelta = data.CPU_TOTAL - previous?.CPU_TOTAL
+                    const processDelta = data.PROCESS_TICKS - previous?.PROCESS_TICKS
+                    const validCpu = data.PROCESS_START !== undefined && data.PROCESS_START === previous?.PROCESS_START
+                        && totalDelta > 0 && processDelta >= 0
+                    runtimeView.samples = runtimeView.samples.concat([{
+                        cpu: validCpu ? Math.min(100, 100 * processDelta / totalDelta) : null,
+                        ram: data.PROCESS_RSS_KIB === undefined ? null : data.PROCESS_RSS_KIB / 1024,
+                        temperature: data.TEMP_MILLIC === undefined ? null : data.TEMP_MILLIC / 1000,
+                        totalRam: data.MEM_TOTAL_KB ? data.MEM_TOTAL_KB / 1024 : null
+                    }]).slice(-30)
+                    runtimeView.previousSnapshot = data
+                }
+            }
+
+            onVisibleChanged: if (visible) contentY = 0
+
+            Column {
+                id: runtimeContent
+                width: runtimeView.width
+                spacing: Theme.sectionGap
+                Caption {
+                    width: parent.width
+                    visible: !!text
+                    text: AgentService.error
+                    color: Theme.danger
+                }
+
+                Rectangle {
+                    width: parent.width
+                    height: summary.implicitHeight + Theme.cardPadding * 2
+                    color: root.subtleFill
+                    radius: Theme.largeRadius
+
+                    Flow {
+                        id: summary
+                        x: Theme.cardPadding
+                        y: Theme.cardPadding
+                        width: parent.width - Theme.cardPadding * 2
+                        spacing: Theme.spaceLg
+                        readonly property bool stacked: root.compact || width < actions.implicitWidth + Theme.fontSize * 24
+                        Column {
+                            width: summary.stacked ? summary.width : Math.max(0, summary.width - actions.width - summary.spacing)
+                            spacing: Theme.spaceSm
+                            Row {
+                                spacing: Theme.spaceSm
+                                Rectangle {
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    width: Theme.spaceSm
+                                    height: width
+                                    radius: width / 2
+                                    color: runtimeView.stateName === "ready" ? Theme.success : Theme.fgMuted
+                                }
+                                Caption {
+                                    text: runtimeView.stateName ? runtimeView.stateName[0].toUpperCase() + runtimeView.stateName.slice(1)
+                                        : AgentService.busy ? "Checking…" : "Status unavailable"
+                                    font.pixelSize: Theme.fontSize + 3
+                                    font.weight: Font.DemiBold
+                                }
+                            }
+                            Caption {
+                                width: parent.width
+                                color: root.secondaryText
+                                font.pixelSize: Theme.fontSize
+                                text: runtimeView.modelName || (runtimeView.stateName === "stopped"
+                                    ? "Start the runtime or run Doctor to check your setup." : "")
+                                visible: !!text
+                            }
+                        }
+                        Grid {
+                            id: actions
+                            readonly property real buttonWidth: Math.max(Theme.controlHeight * 3, actionLabel.advanceWidth + Theme.cardPadding * 2)
+                            columns: summary.width >= 2 * buttonWidth + spacing ? 2 : 1
+                            TextMetrics { id: actionLabel; text: "Restart"; font.family: Theme.fontFamily; font.pixelSize: Theme.fontSize }
+                            topPadding: summary.stacked ? 0 : Theme.spaceXs
+                            spacing: Theme.spaceMd
+                            Repeater {
+                                model: runtimeView.running ? ["Stop", "Restart"] : runtimeView.stateName === "stopped" ? ["Start"] : []
+                                delegate: ChatAction {
+                                    required property string modelData
+                                    objectName: "runtime" + modelData
+                                    width: actions.buttonWidth
+                                    text: modelData
+                                    idleColor: Theme.hoverMuted
+                                    selected: modelData === "Start" || modelData === "Restart"
+                                    enabled: !AgentService.busy
+                                    onClicked: AgentService.manage(modelData.toLowerCase())
+                                }
+                            }
                         }
                     }
                 }
 
-                // Bottom composer toolbar: Model + Level selectors on left, Send/Stop on right
-                Item {
+                Flow {
                     width: parent.width
-                    height: Theme.controlHeight
+                    spacing: Theme.spaceSm
+                    Caption {
+                        height: Theme.controlHeight
+                        width: root.compact ? parent.width : parent.width - refresh.width - doctor.width - parent.spacing * 2
+                        verticalAlignment: Text.AlignVCenter
+                        text: runtimeView.info.model_path ? "Runtime details" : "Diagnostics"
+                        font.pixelSize: Theme.fontSize + 2
+                        font.weight: Font.DemiBold
+                    }
+                    ChatAction {
+                        id: refresh
+                        objectName: "runtimeRefresh"
+                        text: "Refresh"
+                        width: Theme.controlHeight * 3
+                        enabled: !AgentService.busy
+                        onClicked: AgentService.manage("status")
+                    }
+                    ChatAction {
+                        id: doctor
+                        objectName: "runtimeDoctor"
+                        text: "Doctor"
+                        width: Theme.controlHeight * 3
+                        enabled: !AgentService.busy
+                        onClicked: AgentService.manage("doctor")
+                    }
+                }
 
-                    Row {
-                        anchors.left: parent.left
-                        anchors.verticalCenter: parent.verticalCenter
-                        spacing: Theme.spaceMd
-
-                        Item {
-                            id: modelSlot
-                            width: Theme.controlHeight * 4 + Theme.spaceSm
-                            height: Theme.controlHeight
-                            visible: AgentService.models.length > 0
-
-                            Settings.SettingsChoiceRow {
-                                id: modelChoice
-                                hoverScaleOnly: true
-                                objectName: "agent-model-choice"
-                                anchors.fill: parent
-                                popupParent: modelSlot
-                                radius: Theme.radius
-                                enabled: AgentService.canSwitchMode && !UiState.nativeDialogOpen
-                                showTriggerSubtitle: false
-                                compactTrigger: true
-                                showFocusUnderline: false
-                                optionTitleWidth: Theme.controlHeight * 2.25
-                                triggerIconColor: Theme.accent
-                                opensAbove: true
-                                popupFadeOnly: true
-                                popupWidth: Math.min(root.width, Theme.comfortableControlHeight * 9)
-                                idleColor: root.subtleFill
-                                hoverColor: Theme.hoverMuted
-                                foregroundColor: root.primaryText
-                                popupBackgroundColor: Theme.surface
-                                popupBorderWidth: 1
-                                options: root.modelOptions
-                                value: AgentService.selectedModel
-                                Accessible.name: "Model: " + currentLabel
-                                onChosen: value => AgentService.selectModel(value)
-                            }
+                Column {
+                    width: parent.width
+                    spacing: Theme.spaceMd
+                    Repeater {
+                        model: {
+                            const data = runtimeView.info
+                            return [
+                                ["Address", data.host && data.port ? data.host + ":" + data.port : ""],
+                                ["Process ID", data.pid],
+                                ["Model file", data.model_path],
+                                ["Server", data.server_bin],
+                                ["Available RAM", data.available_ram_mb === undefined ? "" : data.available_ram_mb + " MiB"],
+                                ["CPU temperature", data.cpu_temperature_c === undefined ? "" : data.cpu_temperature_c + " °C"]
+                            ].filter(pair => !!pair[1])
                         }
-
-                        Item {
-                            id: levelSlot
-                            width: Theme.controlHeight * 3.6 + Theme.spaceSm
-                            height: Theme.controlHeight
-                            visible: AgentService.models.length > 0
-
-                            ChatAction {
-                                id: levelChoice
-                                objectName: "agent-level-choice"
-                                anchors.fill: parent
-                                pressedColor: idleColor
-                                focusColor: idleColor
-                                enabled: AgentService.canSwitchMode && AgentService.levels.length > 0 && !UiState.nativeDialogOpen
-                                Accessible.name: "Level: " + AgentService.selectedLevel
-                                onClicked: levelPopup.visible ? levelPopup.close() : levelPopup.open()
-
-                                Row {
-                                    anchors.centerIn: parent
-                                    spacing: Theme.spaceSm
-
-                                    Text {
-                                        anchors.verticalCenter: parent.verticalCenter
-                                        font.family: Theme.iconFontFamily
-                                        font.pixelSize: Theme.fontSize
-                                        color: Theme.accent
-                                        text: "󰓅"
-                                    }
-
-                                    Text {
-                                        anchors.verticalCenter: parent.verticalCenter
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Theme.fontSize - 1
-                                        color: levelChoice.foreground
-                                        text: AgentService.selectedLevel
-                                    }
-                                }
+                        delegate: Grid {
+                            id: detail
+                            required property var modelData
+                            width: parent.width
+                            columns: root.compact ? 1 : 2
+                            columnSpacing: Theme.spaceMd
+                            rowSpacing: Theme.spaceXs
+                            Caption {
+                                id: key
+                                width: root.compact ? detail.width : detail.width * 0.23
+                                text: detail.modelData[0]
+                                font.pixelSize: Theme.fontSize
                             }
-
-                            Controls.Popup {
-                                id: levelPopup
-                                parent: levelSlot
-                                y: -height - Theme.spaceSm
-                                width: Math.min(root.width, Theme.comfortableControlHeight * 7)
-                                padding: Theme.spaceMd
-                                margins: Theme.spaceMd
-                                focus: true
-                                closePolicy: Controls.Popup.CloseOnEscape | Controls.Popup.CloseOnPressOutsideParent
-                                onOpened: levelSlider.forceActiveFocus()
-                                onClosed: if (root.panelActive && levelChoice.enabled) levelChoice.forceActiveFocus()
-
-                                enter: Transition {
-                                    NumberAnimation { property: "opacity"; from: 0; to: 1; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                                }
-                                exit: Transition {
-                                    NumberAnimation { property: "opacity"; to: 0; duration: HAnimation.fast; easing.type: Easing.OutCubic }
-                                }
-
-                                background: Rectangle {
-                                    radius: Theme.largeRadius
-                                    color: Theme.surface
-                                    border.color: Theme.hoverMuted
-                                    border.width: 1
-                                }
-
-                                contentItem: Column {
-                                    spacing: Theme.spaceXs
-
-                                    Text {
-                                        width: parent.width
-                                        height: Theme.fontSize + Theme.spaceXs
-                                        verticalAlignment: Text.AlignVCenter
-                                        horizontalAlignment: Text.AlignHCenter
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Theme.fontSize
-                                        color: root.primaryText
-                                        text: AgentService.selectedLevel
-                                    }
-
-                                    Text {
-                                        width: parent.width
-                                        horizontalAlignment: Text.AlignHCenter
-                                        wrapMode: Text.WordWrap
-                                        height: Theme.controlHeight
-                                        verticalAlignment: Text.AlignVCenter
-                                        maximumLineCount: 2
-                                        elide: Text.ElideRight
-                                        font.family: Theme.fontFamily
-                                        font.pixelSize: Theme.fontSize - 2
-                                        color: root.secondaryText
-                                        text: root.levelOptions.find(option => option.value === AgentService.selectedLevel)?.subtitle || ""
-                                    }
-
-                                    Settings.SettingsSlider {
-                                        id: levelSlider
-                                        objectName: "agent-level-slider"
-                                        animateStepsWhilePressed: true
-                                        trackHeight: 24
-                                        width: parent.width
-                                        from: 0
-                                        to: Math.max(0, AgentService.levels.length - 1)
-                                        value: Math.max(0, AgentService.levels.indexOf(AgentService.selectedLevel))
-                                        Accessible.name: "Reasoning level: " + AgentService.selectedLevel
-                                        onMoved: {
-                                            const level = AgentService.levels[Math.round(value)]
-                                            if (level) AgentService.selectLevel(level)
-                                        }
-                                    }
-
-                                    Item {
-                                        width: parent.width
-                                        height: Theme.fontSize + Theme.spaceXs
-
-                                        Repeater {
-                                            model: AgentService.levels
-                                            delegate: Text {
-                                                required property string modelData
-                                                required property int index
-                                                readonly property real travel: levelSlider.availableWidth - levelSlider.handle.width
-                                                x: levelSlider.leftPadding + levelSlider.handle.width / 2
-                                                    + travel * index / Math.max(1, AgentService.levels.length - 1) - width / 2
-                                                font.family: Theme.fontFamily
-                                                font.pixelSize: Theme.fontSize - 2
-                                                color: modelData === AgentService.selectedLevel ? Theme.accent : root.secondaryText
-                                                text: modelData
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        }
-
-                        // Download button if selected model is not installed
-                        Motion.MorphButton {
-                            hoverScaleOnly: true
-                            visible: AgentService.ready && AgentService.models.length > 0
-                                && !AgentService.selectedModelInstalled && !AgentService.busy
-                            Accessible.name: "Download " + AgentService.selectedModel
-                            height: Theme.controlHeight
-                            width: dlLabel.implicitWidth + Theme.spaceLg * 1.5
-                            radius: Theme.radius
-                            border.width: 0
-                            idleColor: Theme.accent
-                            hoverColor: Theme.accent
-                            pressedColor: Theme.accent
-                            hoverScaleDelta: 0.05
-                            hoverXScaleDelta: 0
-                            onClicked: AgentService.runSetup([AgentService.selectedModel])
-
-                            Text {
-                                id: dlLabel
-                                anchors.centerIn: parent
-                                text: "Download"
-                                font.family: Theme.fontFamily
-                                font.pixelSize: Math.max(11, Theme.fontSize - 2)
-                                font.weight: Font.DemiBold
-                                color: Theme.onAccentColor
+                            Caption {
+                                width: root.compact ? detail.width : detail.width - key.width - detail.columnSpacing
+                                text: String(detail.modelData[1])
+                                font.pixelSize: Theme.fontSize
+                                color: root.secondaryText
                             }
                         }
                     }
+                }
+                Column {
+                    width: parent.width
+                    spacing: Theme.spaceSm
 
-                    // Send / Stop icon button (right-aligned)
-                    Motion.MorphButton {
-                        hoverScaleOnly: true
-                        id: actionBtn
-                        anchors.right: parent.right
-                        anchors.verticalCenter: parent.verticalCenter
-                        height: Theme.controlHeight
-                        width: Theme.controlHeight
-                        radius: Theme.radius
-                        border.width: 0
-                        readonly property bool isRunning: AgentService.phase === "running"
-                        readonly property bool canSend: AgentService.phase === "ready"
-                            && AgentService.canSwitchMode && AgentService.selectedModelInstalled
-                            && promptInput.enabled && !promptInput.inputMethodComposing
-                            && promptInput.text.trim().length > 0
-                        enabled: isRunning || canSend
-                        idleColor: isRunning ? Theme.dangerFill : Theme.accent
-                        hoverColor: idleColor
-                        pressedColor: idleColor
-                        disabledColor: root.subtleFill
-                        disabledOpacity: 1.0
-                        hoverScaleDelta: 0.05
-                        hoverXScaleDelta: 0
-                        onClicked: {
-                            if (isRunning) AgentService.cancel()
-                            else root._submitPrompt()
-                        }
+                    Caption {
+                        text: "Performance"
+                        font.pixelSize: Theme.fontSize + 2
+                        font.weight: Font.DemiBold
+                    }
+                    Caption {
+                        width: parent.width
+                        text: "Last minute · llama-server CPU and RAM · system CPU temperature"
+                        color: root.secondaryText
+                    }
+                    Grid {
+                        id: performanceGrid
+                        width: parent.width
+                        columns: width >= Theme.controlHeight * 16 ? 3 : width >= Theme.controlHeight * 10 ? 2 : 1
+                        columnSpacing: Theme.spaceMd
+                        rowSpacing: Theme.spaceMd
 
-                        Text {
-                            anchors.fill: parent
-                            horizontalAlignment: Text.AlignHCenter
-                            verticalAlignment: Text.AlignVCenter
-                            objectName: "agent-send-icon"
-                            text: actionBtn.isRunning ? "■" : "▲"
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize + 4
-                            font.weight: Font.Bold
-                            color: actionBtn.enabled ? Theme.onAccentColor : root.mutedText
+                        Repeater {
+                            model: [
+                                {key: "cpu", label: "CPU (total capacity)", unit: "%"},
+                                {key: "ram", label: "RAM (RSS)", unit: " MiB"},
+                                {key: "temperature", label: "CPU temperature", unit: " °C"}
+                            ]
+                            delegate: Rectangle {
+                                id: metric
+                                required property var modelData
+                                readonly property var samples: runtimeView.samples
+                                readonly property var latest: samples[samples.length - 1]
+                                readonly property var value: latest?.[modelData.key]
+                                readonly property real ceiling: modelData.key === "ram" ? latest?.totalRam || 1 : 100
+                                width: (performanceGrid.width - (performanceGrid.columns - 1) * performanceGrid.columnSpacing) / performanceGrid.columns
+                                height: metricContent.implicitHeight + Theme.cardPadding * 2
+                                radius: Theme.largeRadius
+                                color: root.subtleFill
+
+                                Column {
+                                    id: metricContent
+                                    x: Theme.cardPadding
+                                    y: Theme.cardPadding
+                                    width: parent.width - Theme.cardPadding * 2
+                                    spacing: Theme.spaceXs
+                                    Caption {
+                                        width: parent.width
+                                        text: metric.modelData.label
+                                        font.weight: Font.DemiBold
+                                    }
+                                    Caption {
+                                        text: typeof metric.value !== "number" ? "—"
+                                            : (metric.modelData.key === "cpu" ? metric.value.toFixed(1) : Math.round(metric.value))
+                                                + metric.modelData.unit
+                                        color: root.primaryText
+                                        font.pixelSize: Theme.fontSize + 3
+                                        font.weight: Font.DemiBold
+                                    }
+                                    Canvas {
+                                        id: chart
+                                        width: parent.width
+                                        height: Theme.controlHeight * 1.5
+                                        onWidthChanged: requestPaint()
+                                        onHeightChanged: requestPaint()
+                                        onAvailableChanged: if (available) requestPaint()
+                                        Connections {
+                                            target: metric
+                                            function onSamplesChanged() { chart.requestPaint() }
+                                        }
+                                        Connections {
+                                            target: Theme
+                                            function onAccentChanged() { chart.requestPaint() }
+                                        }
+                                        onPaint: {
+                                            const ctx = getContext("2d")
+                                            ctx.reset()
+                                            ctx.strokeStyle = Theme.hoverMuted
+                                            ctx.beginPath()
+                                            for (const y of [1, height / 2, height - 1]) {
+                                                ctx.moveTo(0, y)
+                                                ctx.lineTo(width, y)
+                                            }
+                                            ctx.stroke()
+                                            ctx.strokeStyle = Theme.accent
+                                            ctx.lineWidth = 2
+                                            ctx.lineCap = "round"
+                                            ctx.beginPath()
+                                            const series = metric.samples
+                                            let connected = false
+                                            for (let i = 0; i < series.length; i++) {
+                                                const value = series[i][metric.modelData.key]
+                                                if (typeof value !== "number") { connected = false; continue }
+                                                const x = 1 + (width - 2) * (30 - series.length + i) / 29
+                                                const ratio = Math.max(0, Math.min(1, value / metric.ceiling))
+                                                const y = height - 2 - (height - 4) * ratio
+                                                if (connected) ctx.lineTo(x, y)
+                                                else { ctx.moveTo(x - 0.5, y); ctx.lineTo(x, y) }
+                                                connected = true
+                                            }
+                                            ctx.stroke()
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
             }
+        }
+
+        Column {
+            id: library
+            visible: !AgentService.unavailable && root.records
+            anchors.fill: parent
+            spacing: Theme.spaceSm
+            readonly property bool notes: root.drawer === "memory"
+            Caption {
+                width: parent.width
+                visible: !!text
+                text: AgentService.error
+                color: Theme.danger
+            }
+            Row {
+                spacing: Theme.spaceXs
+                Caption {
+                    width: library.width - Theme.controlHeight - parent.spacing
+                    text: library.notes ? "Shared memory" : "Conversations"
+                    font.weight: Font.DemiBold
+                    anchors.verticalCenter: parent.verticalCenter
+                }
+                IconAction {
+                    glyph: "󰐕"
+                    label: library.notes ? "Add memory" : "New conversation"
+                    enabled: !AgentService.busy
+                    onClicked: {
+                        if (!library.notes) { AgentService.newConversation(); root.openDrawer(""); return }
+                        recordForm.show({id: null}, false, "")
+                    }
+                }
+            }
+            Item {
+                id: recordForm
+                width: parent.width
+                height: card.implicitHeight * reveal
+                visible: expanded || reveal > 0
+                enabled: expanded
+                clip: true
+
+                property var record: null
+                property bool deleting: false
+                property bool expanded: false
+                property real reveal: 0
+
+                function show(item, remove, text) {
+                    record = item
+                    deleting = remove
+                    entry.text = text
+                    expanded = true
+                    animateTo(1, false)
+                    if (!remove) entry.forceActiveFocus()
+                }
+
+                function dismiss(immediate) {
+                    expanded = false
+                    animateTo(0, immediate)
+                }
+
+                function animateTo(target, immediate) {
+                    formSlide.stop()
+                    if (immediate || background.reducedMotion) {
+                        reveal = target
+                    } else if (reveal !== target) {
+                        formSlide.to = target
+                        formSlide.start()
+                    }
+                }
+
+                NumberAnimation {
+                    id: formSlide
+                    target: recordForm
+                    property: "reveal"
+                    duration: HAnimation.fast
+                    easing.type: Easing.BezierSpline
+                    easing.bezierCurve: HAnimation.dashboardWidgetSwitchCurve
+                }
+
+                Rectangle {
+                    id: card
+                    width: parent.width
+                    implicitHeight: formContent.implicitHeight + 2 * Theme.spaceMd
+                    y: parent.height - height
+                    radius: Theme.radius
+                    color: Qt.tint(Theme.surface, Qt.alpha(Theme.hoverMuted, 0.4))
+
+                    Column {
+                        id: formContent
+                        x: Theme.spaceMd
+                        y: Theme.spaceMd
+                        width: Math.max(0, parent.width - 2 * Theme.spaceMd)
+                        spacing: Theme.spaceSm
+                        Caption {
+                            width: parent.width
+                            visible: recordForm.deleting
+                            text: "Delete " + (library.notes ? "memory" : "conversation and all turns") + " #" + recordForm.record?.id + "?"
+                        }
+                        Editor {
+                            id: entry
+                            width: parent.width
+                            visible: !recordForm.deleting
+                            placeholderText: library.notes ? "Memory" : "Conversation name"
+                            height: Math.min(library.height / 3, implicitHeight)
+                            clip: true
+                        }
+                        Row {
+                            anchors.right: parent.right
+                            spacing: Theme.spaceSm
+                            ChatAction {
+                                text: recordForm.deleting ? "Delete" : "Save"
+                                idleColor: recordForm.deleting ? Theme.dangerFill : Theme.accent
+                                foregroundColor: Theme.onAccentColor
+                                disabledColor: root.subtleFill
+                                disabledForegroundColor: Theme.fgMuted
+                                width: Theme.controlHeight * 2.5
+                                enabled: !AgentService.busy && (recordForm.deleting || !!entry.text.trim())
+                                onClicked: {
+                                    const id = recordForm.record.id
+                                    const action = recordForm.deleting ? "delete" : !library.notes ? "rename" : id === null ? "add" : "edit"
+                                    AgentService.records(root.drawer, action, id, recordForm.deleting ? undefined : entry.text)
+                                    recordForm.dismiss(false)
+                                }
+                            }
+                            ChatAction { text: "Cancel"; width: Theme.controlHeight * 2.5; onClicked: recordForm.dismiss(false) }
+                        }
+                    }
+                }
+            }
+            ListView {
+                id: items
+                width: parent.width
+                height: Math.max(0, parent.height - y)
+                spacing: Theme.spaceSm
+                clip: true
+                model: library.notes ? AgentService.memories : AgentService.conversations
+                Controls.ScrollBar.vertical: Motion.HScrollBar {}
+                Caption {
+                    visible: !items.count && !AgentService.busy
+                    text: library.notes ? "No saved memories." : "No saved conversations."
+                }
+                delegate: Row {
+                    id: record
+                    required property var modelData
+                    width: items.width - Theme.spaceSm
+                    spacing: Theme.spaceXs
+                    enabled: !AgentService.busy
+                    readonly property string value: library.notes ? (modelData.content || "") : (modelData.name || "")
+                    Caption {
+                        anchors.verticalCenter: parent.verticalCenter
+                        width: parent.width - (Theme.controlHeight + parent.spacing) * (library.notes ? 2 : 3)
+                        text: "#" + record.modelData.id + "   " + record.value
+                    }
+                    IconAction {
+                        visible: !library.notes
+                        glyph: "󰍡"
+                        label: "Open conversation"
+                        onClicked: {
+                            AgentService.records("conversation", "show", record.modelData.id)
+                            root.openDrawer("")
+                            transcript.scrollToLatest()
+                        }
+                    }
+                    IconAction {
+                        glyph: "󰏫"
+                        label: library.notes ? "Edit memory" : "Rename"
+                        onClicked: {
+                            recordForm.show(record.modelData, false, record.value)
+                        }
+                    }
+                    IconAction {
+                        glyph: "󰆴"
+                        label: "Delete"
+                        onClicked: recordForm.show(record.modelData, true, "")
+                    }
+                }
+            }
+        }
+    }
+
+    Rectangle {
+        id: footer
+        transform: Translate { x: screenOffset.x }
+        objectName: "agentComposer"
+        visible: !root.setup && !root.drawer
+        height: visible ? Theme.controlHeight * 2 + Theme.spaceMd * 3 : 0
+        anchors { bottom: parent.bottom; left: parent.left; right: parent.right; margins: Theme.panelPadding }
+        radius: Theme.largeRadius
+        color: root.composerFill
+
+        MouseArea {
+            anchors.fill: parent
+            onClicked: promptInput.forceActiveFocus()
+        }
+
+        Controls.ScrollView {
+            objectName: "agentPromptScroll"
+            anchors {
+                top: parent.top; left: parent.left; right: parent.right
+                margins: Theme.spaceMd
+            }
+            height: Theme.controlHeight
+            clip: true
+            Controls.ScrollBar.vertical: Motion.HScrollBar {}
+
+            Editor {
+                id: promptInput
+                objectName: "agentPrompt"
+                Accessible.name: "Message Tensey"
+                font.pixelSize: root.chatFontSize
+                background: null
+                rightPadding: Theme.cardPadding
+                Keys.onPressed: event => {
+                    if ((event.key === Qt.Key_Return || event.key === Qt.Key_Enter) && !(event.modifiers & Qt.ShiftModifier)) {
+                        event.accepted = true
+                        if (!event.isAutoRepeat) root.submit()
+                    }
+                }
+            }
+        }
+
+        ChatAction {
+            id: send
+            objectName: "agentSend"
+            anchors { bottom: parent.bottom; right: parent.right; margins: Theme.spaceMd }
+            width: height
+            Accessible.name: AgentService.asking ? "Cancel request" : "Send"
+            selected: enabled
+            selectedColor: AgentService.asking ? Theme.dangerFill : Theme.accent
+            pressedColor: selectedColor
+            enabled: AgentService.asking ? !AgentService.cancelling : !AgentService.busy && !AgentSettingsStore.saving && !!promptInput.text.trim()
+            onClicked: AgentService.asking ? AgentService.cancel() : root.submit()
+
+            Text {
+                anchors.centerIn: parent
+                text: AgentService.asking ? "■" : "▲"
+                font.family: Theme.fontFamily
+                font.pixelSize: Theme.fontSize + Theme.spaceXs
+                font.bold: true
+                color: send.foreground
+            }
+            Settings.SettingsTooltip { target: send; active: send.hovered; text: send.Accessible.name }
         }
     }
 }

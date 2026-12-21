@@ -1,489 +1,417 @@
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Controls
-import QtQuick.Dialogs
-import Quickshell
 import "../../services"
-import "../../config/SettingsCatalog.js" as Catalog
 
 SettingsCategoryPage {
     id: root
     category: "Agent"
-    excludedGroups: ["Repository", "LLM Storage"]
+    property bool confirmClone: false
+    Component.onCompleted: AgentSettingsStore.reload()
 
-    Component.onCompleted: {
-        if (!AgentSettingsStore.anyBusy) AgentSettingsStore.reload()
+    function titleFor(key) {
+        return key.split("_").map(word => {
+            if (["gpu", "ram", "mb"].includes(word)) return word.toUpperCase()
+            if (word === "ctx") return "Context"
+            return word.charAt(0).toUpperCase() + word.slice(1)
+        }).join(" ")
+    }
+
+    readonly property var fieldUnits: ({
+        "runtime.threads": "threads",
+        "runtime.gpu_layers": "layers",
+        "runtime.ctx_size": "tokens",
+        "runtime.batch_size": "tokens",
+        "runtime.startup_timeout": "s",
+        "runtime.request_timeout": "s",
+        "runtime.reasoning_budget": "tokens",
+        "inference.max_tokens": "tokens",
+        "inference.top_k": "candidates",
+        "inference.repeat_penalty": "×",
+        "history.max_context_tokens": "tokens",
+        "memory.max_context_tokens": "tokens",
+        "safety.max_temperature": "°C",
+        "safety.min_available_ram_mb": "MiB"
+    })
+
+    component Action: SettingsActionButton {
+        id: button
+        width: Math.max(Theme.controlHeight * 2, label.advanceWidth + Theme.cardPadding * 2)
+        height: Theme.controlHeight
+        hoverScaleOnly: true
+        hoverXScaleDelta: 0
+        activeFocusOnTab: true
+        Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
+        focused: activeFocus
+        Keys.onReturnPressed: clicked()
+        Keys.onSpacePressed: clicked()
+        TextMetrics { id: label; font.family: Theme.fontFamily; font.pixelSize: Theme.fontSize; text: button.text }
+    }
+
+    component Hint: Text {
+        width: parent.width
+        font.family: Theme.fontFamily
+        font.pixelSize: Theme.fontSize - 1
+        color: Theme.fgDescription
+        textFormat: Text.PlainText
+        wrapMode: Text.Wrap
+    }
+
+    headerContent: Component {
+        Flow {
+            spacing: Theme.spaceSm
+            Action {
+                objectName: "agentApply"
+                visible: !AgentService.unavailable
+                text: AgentSettingsStore.saving ? "Saving…" : "Apply"
+                selected: enabled
+                enabled: AgentSettingsStore.dirty && AgentSettingsStore.valid && !AgentSettingsStore.anyBusy
+                onClicked: AgentSettingsStore.apply()
+            }
+            Action {
+                text: AgentSettingsStore.dirty ? "Discard and reload" : "Reload"
+                enabled: !AgentSettingsStore.anyBusy
+                onClicked: { root.confirmClone = false; AgentSettingsStore.reload(true) }
+            }
+            Hint {
+                id: status
+                visible: !!text
+                width: Math.min(implicitWidth, parent.width)
+                maximumLineCount: 1
+                elide: Text.ElideRight
+                height: Theme.controlHeight
+                verticalAlignment: Text.AlignVCenter
+                text: AgentService.unavailable ? "" : AgentSettingsStore.error || AgentSettingsStore.notice
+                    || (AgentSettingsStore.loading ? "Loading…" : "")
+                color: AgentSettingsStore.error ? Theme.danger : Theme.fg
+                HoverHandler { id: statusHover }
+                SettingsTooltip { target: status; active: statusHover.hovered && status.truncated; text: status.text }
+            }
+        }
     }
 
     leadingContent: Component {
+        SettingsSectionCard {
+            title: "Repository"
+            Hint { text: AgentService.checkout }
+            Flow {
+                width: parent.width
+                spacing: Theme.spaceSm
+                Action {
+                    objectName: "agentCheckout"
+                    text: AgentSettingsStore.updating ? "Working…" : AgentService.sourceState === "missing" ? "Clone" : "Update"
+                    enabled: !!AgentService.sourceState && !AgentService.busy && !AgentSettingsStore.anyBusy && !AgentSettingsStore.dirty
+                    onClicked: {
+                        root.confirmClone = false
+                        AgentSettingsStore.checkout(AgentService.sourceState === "missing" ? "clone" : "update")
+                    }
+                }
+                Action {
+                    objectName: "agentReclone"
+                    visible: AgentSettingsStore.canReclone
+                    text: root.confirmClone ? "Confirm clone again" : "Clone again"
+                    enabled: !AgentService.busy && !AgentSettingsStore.anyBusy && !AgentSettingsStore.dirty
+                    onClicked: {
+                        if (root.confirmClone) AgentSettingsStore.checkout("reclone")
+                        root.confirmClone = !root.confirmClone
+                    }
+                }
+            }
+            Hint {
+                visible: !!text
+                text: root.confirmClone ? "Replace the checkout after checking a fresh copy?"
+                    : AgentSettingsStore.checkoutError || (AgentService.unavailable ? AgentService.setupHint : AgentSettingsStore.checkoutNotice)
+                color: AgentSettingsStore.checkoutError || AgentService.sourceState === "invalid" ? Theme.danger : Theme.fgDescription
+            }
+        }
+    }
+
+    trailingContent: Component {
         Column {
-            id: customColumn
-            width: parent ? parent.width : 0
+            function sectionAt(offset) {
+                let name = ""
+                for (let i = 0; i < sections.count; ++i) {
+                    const card = sections.itemAt(i)
+                    if (card && card.y <= offset) name = card.title
+                }
+                return name
+            }
             spacing: Theme.sectionGap
-            readonly property string settingsNavSection: "Repository"
-
-            readonly property string savedRepoPath: AgentSettingsStore.savedValues.repo.repoPath || "~/.local/share/hakuspace/tensey"
-            property string repoDraft: savedRepoPath
-            readonly property string savedStorageDir: String(SettingsCoordinator.read("agent.env.storageDir") || "")
-            property string storageDraft: savedStorageDir
-            readonly property string savedLlamaServer: String(SettingsCoordinator.read("agent.env.llamaServer") || "")
-            property string serverDraft: savedLlamaServer
-
-            readonly property bool repoDraftChanged: repoDraft.trim().length > 0
-                && Catalog.folderPath(repoDraft.trim(), Quickshell.env("HOME")) !== Catalog.folderPath(savedRepoPath, Quickshell.env("HOME"))
-            readonly property bool repoControlsLocked: !AgentSettingsStore.ready || AgentSettingsStore.anyBusy || AgentService.busy
-
-            Connections {
-                target: AgentSettingsStore
-                function onSavedValuesChanged() {
-                    customColumn.repoDraft = customColumn.savedRepoPath
-                    customColumn.storageDraft = customColumn.savedStorageDir
-                    customColumn.serverDraft = customColumn.savedLlamaServer
-                }
-            }
-
-            function reveal(id) {
-                if (id === "agent.repo.repoPath") {
-                    repoField.forceActiveFocus()
-                    return repoCard
-                }
-                if (id === "agent.env.storageDir") {
-                    storageField.forceActiveFocus()
-                    return storageCard
-                }
-                if (id === "agent.env.llamaServer") {
-                    serverField.forceActiveFocus()
-                    return storageCard
-                }
-                return null
-            }
-
-            function commitStorage(nextPath) {
-                var clean = String(nextPath || "").trim()
-                storageDraft = clean
-                SettingsCoordinator.set("agent.env.storageDir", clean, false)
-            }
-
-            function commitLlamaServer(nextPath) {
-                var clean = String(nextPath || "").trim()
-                serverDraft = clean
-                SettingsCoordinator.set("agent.env.llamaServer", clean, false)
-            }
-
-            SettingsSectionCard {
-                id: repoCard
-                width: parent.width
-                title: "Repository"
-                highlighted: root.highlightedId === "agent.repo.repoPath"
-
-                Text {
+            enabled: AgentSettingsStore.ready && !AgentSettingsStore.anyBusy
+            Repeater {
+                id: sections
+                model: AgentService.unavailable ? [] : Object.keys(AgentSettingsStore.fields)
+                delegate: SettingsSectionCard {
+                    id: group
+                    required property string modelData
                     width: parent.width
-                    text: "Isolated Tensey repository managed by HakuSpace (default ~/.local/share/hakuspace/tensey). Moving this path safely relocates the cloned repo with lock and active-process checks."
-                    color: Theme.fgDescription
-                    font.family: Theme.fontFamily
-                    font.pixelSize: Theme.fontSize - 1
-                    wrapMode: Text.Wrap
-                }
+                    title: root.titleFor(modelData)
+                    Repeater {
+                        model: Object.keys(AgentSettingsStore.fields[group.modelData] || {})
+                        delegate: Column {
+                            id: row
+                            required property string modelData
+                            readonly property string section: group.modelData
+                            readonly property string path: section + "." + modelData
+                            readonly property var field: AgentSettingsStore.fields[section][modelData]
+                            readonly property var value: AgentSettingsStore.read(section, modelData)
+                            width: parent.width
+                            spacing: Theme.spaceSm
+                            readonly property bool numeric: field.type === "number" || field.type === "integer"
+                            readonly property bool useSlider: numeric && !["port", "seed"].includes(modelData)
+                            readonly property var options: (field.enum || []).map(v => ({label: root.titleFor(v), value: v}))
+                            readonly property string label: root.titleFor(modelData)
 
-                Row {
-                    width: parent.width
-                    spacing: Theme.spaceSm
+                            function update(value) { AgentSettingsStore.edit(section, modelData, value) }
 
-                    Rectangle {
-                        width: 8
-                        height: 8
-                        radius: 4
-                        anchors.verticalCenter: parent.verticalCenter
-                        color: AgentSettingsStore.repoError ? Theme.danger
-                            : AgentSettingsStore.repoBusy ? Theme.accent
-                            : AgentSettingsStore.repoStatus.installed ? Theme.accent
-                            : Theme.warning
-                    }
-
-                    Text {
-                        width: Math.max(0, parent.width - 16)
-                        wrapMode: Text.Wrap
-                        color: Theme.fg
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 1
-                        text: {
-                            var r = AgentSettingsStore.repoStatus
-                            if (AgentSettingsStore.repoBusy) return AgentSettingsStore.repoMessage || "Working on repository…"
-                            if (r.installed) {
-                                var ver = r.branch ? (r.branch + (r.commit ? " @ " + r.commit : "")) : "local copy"
-                                return "Installed (" + ver + ") · " + r.displayPath
+                            Row {
+                                width: parent.width
+                                spacing: Theme.spaceSm
+                                Column {
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    width: Math.max(0, parent.width - (toggle.visible ? toggle.width + parent.spacing : 0)
+                                        - (reset.visible ? reset.width + parent.spacing : 0))
+                                    spacing: Theme.spaceXs
+                                    Hint {
+                                        text: row.label
+                                        color: Theme.fg
+                                        font.pixelSize: Theme.fontSize + 1
+                                        font.weight: Font.DemiBold
+                                    }
+                                    Hint {
+                                        text: row.field.description + (row.field.restart_required ? "  ·  Restart required" : "")
+                                    }
+                                }
+                                Action {
+                                    id: reset
+                                    visible: String(row.value) !== String(row.field.default)
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    width: Theme.controlHeight
+                                    text: ""
+                                    idleColor: "transparent"
+                                    Accessible.name: "Reset " + row.label + " to default"
+                                    onClicked: row.update(row.field.default)
+                                    SettingsTooltip { target: reset; active: reset.hovered || reset.activeFocus; text: reset.Accessible.name }
+                                }
+                                SettingsSwitch {
+                                    id: toggle
+                                    visible: row.field.type === "boolean"
+                                    objectName: visible ? row.path : ""
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    Accessible.name: row.label
+                                    checked: row.value === true
+                                    shortcutTarget: root.shortcutTarget
+                                    onToggled: value => row.update(value)
+                                }
                             }
-                            return "Not cloned yet · Target: " + (r.displayPath || "~/.local/share/hakuspace/tensey")
-                        }
-                    }
-                }
-
-                Row {
-                    width: parent.width
-                    spacing: Theme.spaceSm
-
-                    TextField {
-                        id: repoField
-                        ContextMenu.menu: null
-                        property bool settingsNavItem: true
-                        property string settingsNavRole: "input"
-                        verticalAlignment: TextInput.AlignVCenter
-                        leftPadding: Theme.spaceLg
-                        rightPadding: Theme.spaceLg
-                        topPadding: Theme.spaceSm
-                        bottomPadding: Theme.spaceSm
-                        width: Math.max(0, parent.width - repoBrowse.width - parent.spacing)
-                        height: Theme.comfortableControlHeight
-                        enabled: !customColumn.repoControlsLocked
-                        text: customColumn.repoDraft
-                        placeholderText: "~/.local/share/hakuspace/tensey"
-                        placeholderTextColor: Theme.fgDim
-                        color: Theme.fg
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 1
-                        selectByMouse: true
-                        Accessible.name: "Tensey repository path"
-                        Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
-                        background: Rectangle {
-                            radius: Theme.radius
-                            color: Theme.hoverMuted
-                            border.width: repoField.activeFocus ? 1 : 0
-                            border.color: Theme.accent
-                        }
-                        onTextEdited: customColumn.repoDraft = text
-                    }
-
-                    SettingsActionButton {
-                        id: repoBrowse
-                        width: 100
-                        height: Theme.comfortableControlHeight
-                        text: "󰉋 Browse"
-                        enabled: !customColumn.repoControlsLocked
-                        activeFocusOnTab: true
-                        focused: activeFocus
-                        Accessible.name: "Browse Tensey repository folder"
-                        onClicked: {
-                            repoFolderDialog.lease = UiState.beginNativeDialog("settings")
-                            repoFolderDialog.open()
-                        }
-                        Keys.onReturnPressed: clicked()
-                        Keys.onSpacePressed: clicked()
-                    }
-                }
-
-                Flow {
-                    width: parent.width
-                    spacing: Theme.spaceSm
-
-                    SettingsActionButton {
-                        height: Theme.comfortableControlHeight
-                        width: 132
-                        text: AgentSettingsStore.repoStatus.installed ? "Move Repo" : "Save Path"
-                        selected: customColumn.repoDraftChanged
-                        enabled: customColumn.repoDraftChanged && !customColumn.repoControlsLocked
-                        activeFocusOnTab: true
-                        focused: activeFocus
-                        onClicked: AgentSettingsStore.moveRepo(customColumn.repoDraft.trim())
-                        Keys.onReturnPressed: clicked()
-                        Keys.onSpacePressed: clicked()
-                    }
-
-                    SettingsActionButton {
-                        height: Theme.comfortableControlHeight
-                        width: 132
-                        text: AgentSettingsStore.repoStatus.installed ? "Update Repo" : "Clone Repo"
-                        enabled: !customColumn.repoControlsLocked
-                            && (!AgentSettingsStore.repoStatus.installed || AgentSettingsStore.repoStatus.isGitRepo)
-                        activeFocusOnTab: true
-                        focused: activeFocus
-                        onClicked: {
-                            if (AgentSettingsStore.repoStatus.installed) AgentSettingsStore.updateRepo()
-                            else AgentSettingsStore.cloneRepo()
-                        }
-                        Keys.onReturnPressed: clicked()
-                        Keys.onSpacePressed: clicked()
-                    }
-
-                    SettingsActionButton {
-                        height: Theme.comfortableControlHeight
-                        width: 124
-                        text: "Default Path"
-                        enabled: !customColumn.repoControlsLocked
-                            && Catalog.folderPath(customColumn.repoDraft.trim(), Quickshell.env("HOME"))
-                                !== Catalog.folderPath("~/.local/share/hakuspace/tensey", Quickshell.env("HOME"))
-                        activeFocusOnTab: true
-                        focused: activeFocus
-                        onClicked: customColumn.repoDraft = "~/.local/share/hakuspace/tensey"
-                        Keys.onReturnPressed: clicked()
-                        Keys.onSpacePressed: clicked()
-                    }
-                }
-
-                Text {
-                    width: parent.width
-                    visible: !!text
-                    wrapMode: Text.Wrap
-                    font.family: Theme.fontFamily
-                    font.pixelSize: Theme.fontSize - 2
-                    color: AgentSettingsStore.repoError ? Theme.danger
-                        : AgentService.busy ? Theme.warning
-                        : AgentSettingsStore.repoStatus.warning ? Theme.warning
-                        : Theme.fgDescription
-                    text: AgentSettingsStore.repoError
-                        || (AgentService.busy ? "Agent is currently busy; repository actions are temporarily locked." : "")
-                        || AgentSettingsStore.repoMessage
-                        || AgentSettingsStore.repoStatus.warning
-                        || ""
-                }
-            }
-
-            SettingsSectionCard {
-                id: storageCard
-                width: parent.width
-                title: "LLM Storage"
-                highlighted: root.highlightedId === "agent.env.storageDir" || root.highlightedId === "agent.env.llamaServer"
-
-                Column {
-                    width: parent.width
-                    spacing: Theme.spaceSm
-
-                    Text {
-                        width: parent.width
-                        text: "LLM storage path"
-                        color: Theme.fg
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize + 1
-                        font.weight: Font.DemiBold
-                        wrapMode: Text.Wrap
-                    }
-
-                    Text {
-                        width: parent.width
-                        text: "Source directory for GGUF models and llama.cpp (TENSEY_STORAGE_DIR in ~/.config/tensey/.env). Files are never moved when changing this path; leave empty to use Tensey's default."
-                        color: Theme.fgDescription
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 1
-                        wrapMode: Text.Wrap
-                    }
-
-                    Row {
-                        width: parent.width
-                        spacing: Theme.spaceSm
-
-                        TextField {
-                            id: storageField
-                            ContextMenu.menu: null
-                            property bool settingsNavItem: true
-                            property string settingsNavRole: "input"
-                            verticalAlignment: TextInput.AlignVCenter
-                            leftPadding: Theme.spaceLg
-                            rightPadding: Theme.spaceLg
-                            topPadding: Theme.spaceSm
-                            bottomPadding: Theme.spaceSm
-                            width: Math.max(0, parent.width - storageBrowse.width - storageDefault.width - parent.spacing * 2)
-                            height: Theme.comfortableControlHeight
-                            enabled: AgentSettingsStore.ready && !AgentSettingsStore.loading
-                            text: customColumn.storageDraft
-                            placeholderText: "Tensey default (" + (AgentSettingsStore.storageStatus.displayPath || "~/.local/share/tensey") + ")"
-                            placeholderTextColor: Theme.fgDim
-                            color: Theme.fg
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize - 1
-                            selectByMouse: true
-                            Accessible.name: "LLM storage path"
-                            Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
-                            background: Rectangle {
-                                radius: Theme.radius
-                                color: Theme.hoverMuted
-                                border.width: storageField.activeFocus ? 1 : 0
-                                border.color: Theme.accent
+                            Loader {
+                                width: parent.width
+                                active: row.field.type !== "boolean"
+                                sourceComponent: row.field.enum ? (row.options.length <= 4 && width >= row.options.length * Theme.fontSize * 10 ? segmented : choices)
+                                    : row.numeric ? numericControl : editor
                             }
-                            onTextEdited: customColumn.storageDraft = text
-                            onEditingFinished: customColumn.commitStorage(text)
-                        }
-
-                        SettingsActionButton {
-                            id: storageBrowse
-                            width: 100
-                            height: Theme.comfortableControlHeight
-                            text: "󰉋 Browse"
-                            enabled: AgentSettingsStore.ready && !AgentSettingsStore.loading
-                            activeFocusOnTab: true
-                            focused: activeFocus
-                            Accessible.name: "Browse LLM storage folder"
-                            onClicked: {
-                                storageFolderDialog.lease = UiState.beginNativeDialog("settings")
-                                storageFolderDialog.open()
+                            Component {
+                                id: segmented
+                                SettingsSegmentedControl {
+                                    objectName: row.path
+                                    options: row.options
+                                    value: row.value
+                                    shortcutTarget: root.shortcutTarget
+                                    onChosen: value => row.update(value)
+                                }
                             }
-                            Keys.onReturnPressed: clicked()
-                            Keys.onSpacePressed: clicked()
-                        }
+                            Component {
+                                id: choices
+                                SettingsChoiceRow {
+                                    objectName: row.path
+                                    height: Theme.comfortableControlHeight
+                                    options: row.options
+                                    value: row.value
+                                    shortcutTarget: root.shortcutTarget
+                                    onChosen: value => row.update(value)
+                                }
+                            }
+                            Component {
+                                id: numericControl
+                                Column {
+                                    id: numbers
+                                    spacing: Theme.spaceSm
+                                    readonly property bool integer: row.field.type === "integer"
+                                    readonly property real step: integer ? 1 : 0.01
+                                    readonly property real lower: row.field.minimum ?? (row.field.exclusive_minimum + step)
+                                    // An int64 ceiling is a storage limit, not a useful drag range.
+                                    readonly property bool adjustable: row.useSlider && (row.field.maximum === undefined
+                                        || Number(row.field.maximum) > Number.MAX_SAFE_INTEGER)
+                                    readonly property real initialMax: {
+                                        const saved = Number(AgentSettingsStore.values[row.section]?.[row.modelData])
+                                        // Give positive defaults room on both sides. A disabled budget uses the context window.
+                                        const extent = row.field.default > 0 ? Math.ceil(row.field.default * 2)
+                                            : row.modelData === "reasoning_budget" ? AgentSettingsStore.values.runtime?.ctx_size : 100
+                                        return Math.min(Number.MAX_SAFE_INTEGER, Math.max(saved || 0, extent || step))
+                                    }
+                                    readonly property real upper: adjustable ? (AgentSettingsStore.sliderMaxima[row.path] ?? initialMax)
+                                        : Number(row.field.maximum)
+                                    readonly property string unit: row.field.unit || root.fieldUnits[row.path] || ""
 
-                        SettingsActionButton {
-                            id: storageDefault
-                            width: 96
-                            height: Theme.comfortableControlHeight
-                            text: "Default"
-                            enabled: AgentSettingsStore.ready && !AgentSettingsStore.loading && customColumn.storageDraft.trim().length > 0
-                            activeFocusOnTab: true
-                            focused: activeFocus
-                            Accessible.name: "Reset LLM storage path to Tensey default"
-                            onClicked: customColumn.commitStorage("")
-                            Keys.onReturnPressed: clicked()
-                            Keys.onSpacePressed: clicked()
-                        }
-                    }
+                                    Row {
+                                        spacing: Theme.spaceXs
+                                        TextField {
+                                            id: valueInput
+                                            property bool settingsNavItem: true
+                                            property string settingsNavRole: "input"
+                                            height: Theme.comfortableControlHeight
+                                            color: Theme.fg
+                                            font.family: Theme.fontFamily
+                                            font.pixelSize: Theme.fontSize - 1
+                                            horizontalAlignment: TextInput.AlignHCenter
+                                            selectByMouse: true
+                                            Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
+                                            background: Rectangle {
+                                                radius: Theme.radius
+                                                color: Theme.hoverMuted
+                                                border.width: valueInput.activeFocus ? 1 : 0
+                                                border.color: Theme.accent
+                                            }
+                                            objectName: row.path
+                                            Accessible.name: row.label + (numbers.unit ? " (" + numbers.unit + ")" : "")
+                                            width: Theme.fontSize * 8
+                                            text: String(row.value)
+                                            onTextEdited: row.update(text)
+                                        }
+                                        Hint {
+                                            width: implicitWidth
+                                            anchors.verticalCenter: parent.verticalCenter
+                                            visible: !!text
+                                            text: numbers.unit
+                                        }
+                                    }
 
-                    Rectangle {
-                        width: parent.width
-                        height: storageBannerText.implicitHeight + Theme.spaceMd * 2
-                        radius: Theme.radius
-                        visible: AgentSettingsStore.ready
-                        readonly property string sev: AgentSettingsStore.storageStatus.severity || "ok"
-                        color: sev === "error" ? Qt.alpha(Theme.danger, 0.14)
-                            : sev === "warning" ? Qt.alpha(Theme.warning, 0.14)
-                            : Qt.alpha(Theme.hoverMuted, 0.5)
-                        border.width: sev === "ok" ? 0 : 1
-                        border.color: sev === "error" ? Theme.danger : Theme.warning
-
-                        Text {
-                            id: storageBannerText
-                            x: Theme.spaceMd
-                            y: Theme.spaceMd
-                            width: Math.max(0, parent.width - Theme.spaceMd * 2)
-                            wrapMode: Text.Wrap
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize - 2
-                            color: parent.sev === "error" ? Theme.danger
-                                : parent.sev === "warning" ? Theme.warning
-                                : Theme.fgDescription
-                            text: {
-                                var st = AgentSettingsStore.storageStatus
-                                if (st.warning) return (parent.sev === "error" ? "⚠ " : "• ") + st.warning
-                                var found = Array.isArray(st.modelsFound) && st.modelsFound.length
-                                    ? st.modelsFound.join(", ")
-                                    : "none"
-                                return "Active path: " + st.displayPath + " · Models found: " + found + (st.llamaServerExists ? " · llama-server ready" : "")
+                                    Row {
+                                        id: rangeRow
+                                        width: parent.width
+                                        visible: row.useSlider
+                                        spacing: Theme.spaceXs
+                                        Hint {
+                                            id: minimum
+                                            width: implicitWidth
+                                            anchors.verticalCenter: parent.verticalCenter
+                                            text: String(numbers.lower)
+                                            Accessible.name: "Minimum " + text
+                                        }
+                                        SettingsSlider {
+                                            id: slider
+                                            objectName: row.path + ".slider"
+                                            width: Math.max(0, rangeRow.width - minimum.width - maximum.width - rangeRow.spacing * 2)
+                                            height: Theme.controlHeight
+                                            audioStyle: true
+                                            markerValue: row.field.default
+                                            shortcutTarget: root.shortcutTarget
+                                            Accessible.name: row.label
+                                            from: numbers.lower
+                                            to: numbers.upper
+                                            stepSize: numbers.step
+                                            function current() {
+                                                const n = Number(row.value)
+                                                return Number.isFinite(n) ? Math.max(from, Math.min(to, n)) : from
+                                            }
+                                            value: current()
+                                            onMoved: {
+                                                const target = row.field.default
+                                                const distance = Math.abs(value - target) * Math.max(1, availableWidth - handle.width) / (to - from)
+                                                const snap = pressed && !keyboardEditing && target >= from && target <= to
+                                                    && value !== from && value !== to && distance <= Theme.spaceSm
+                                                row.update(snap ? target : Number(value.toFixed(numbers.integer ? 0 : 2)))
+                                                // The draft may already equal the default, leaving the handle at the pointer.
+                                                if (snap) value = Qt.binding(() => current())
+                                            }
+                                        }
+                                        Loader {
+                                            id: maximum
+                                            anchors.verticalCenter: parent.verticalCenter
+                                            sourceComponent: numbers.adjustable ? maximumInput : maximumLabel
+                                        }
+                                        Component {
+                                            id: maximumLabel
+                                            Hint {
+                                                width: implicitWidth
+                                                text: String(numbers.upper)
+                                                Accessible.name: "Maximum " + text
+                                            }
+                                        }
+                                        Component {
+                                            id: maximumInput
+                                            TextField {
+                                                id: maxInput
+                                                property bool settingsNavItem: true
+                                                property string settingsNavRole: "input"
+                                                color: Theme.fg
+                                                font.family: Theme.fontFamily
+                                                font.pixelSize: Theme.fontSize - 1
+                                                horizontalAlignment: TextInput.AlignHCenter
+                                                selectByMouse: true
+                                                Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
+                                                background: Rectangle {
+                                                    radius: Theme.radius
+                                                    color: Theme.hoverMuted
+                                                    border.width: maxInput.activeFocus ? 1 : 0
+                                                    border.color: Theme.accent
+                                                }
+                                                objectName: row.path + ".max"
+                                                Accessible.name: row.label + " slider maximum"
+                                                width: Math.max(Theme.controlHeight, Math.min(rangeRow.width / 3, maxText.advanceWidth + Theme.spaceMd))
+                                                height: Theme.controlHeight - Theme.spaceSm
+                                                leftPadding: Theme.spaceXs
+                                                rightPadding: Theme.spaceXs
+                                                text: String(numbers.upper)
+                                                TextMetrics {
+                                                    id: maxText
+                                                    text: String(numbers.upper)
+                                                    font: maxInput.font
+                                                }
+                                                onEditingFinished: {
+                                                    const n = Number(text)
+                                                    if (text.trim() && Number.isFinite(n) && n >= numbers.lower + numbers.step && n <= Number.MAX_SAFE_INTEGER
+                                                            && (!numbers.integer || Number.isSafeInteger(n))) {
+                                                        const ranges = Object.assign({}, AgentSettingsStore.sliderMaxima)
+                                                        ranges[row.path] = n
+                                                        AgentSettingsStore.sliderMaxima = ranges
+                                                    }
+                                                    text = Qt.binding(() => String(numbers.upper))
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                            Component {
+                                id: editor
+                                TextArea {
+                                    objectName: row.path
+                                    Accessible.name: row.path
+                                    property bool settingsNavItem: true
+                                    property string settingsNavRole: "input"
+                                    text: String(row.value ?? "")
+                                    textFormat: TextEdit.PlainText
+                                    wrapMode: TextEdit.Wrap
+                                    color: Theme.fg
+                                    selectionColor: Theme.accent
+                                    selectedTextColor: Theme.onAccentColor
+                                    font.family: Theme.fontFamily
+                                    font.pixelSize: Theme.fontSize
+                                    selectByMouse: true
+                                    padding: Theme.spaceSm
+                                    background: Rectangle {
+                                        color: Theme.hoverMuted
+                                        radius: Theme.radius
+                                        border.width: parent.activeFocus ? 1 : 0
+                                        border.color: Theme.accent
+                                    }
+                                    onTextChanged: if (activeFocus && text !== String(row.value)) row.update(text)
+                                }
                             }
                         }
                     }
                 }
-
-                Rectangle {
-                    width: parent.width
-                    height: 1
-                    color: Theme.hoverMuted
-                }
-
-                Column {
-                    width: parent.width
-                    spacing: Theme.spaceSm
-
-                    Text {
-                        width: parent.width
-                        text: "llama-server binary path"
-                        color: Theme.fg
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize + 1
-                        font.weight: Font.DemiBold
-                        wrapMode: Text.Wrap
-                    }
-
-                    Text {
-                        width: parent.width
-                        text: "Optional explicit path to llama-server (TENSEY_LLAMA_SERVER). Leave empty to auto-detect inside LLM storage or PATH."
-                        color: Theme.fgDescription
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 1
-                        wrapMode: Text.Wrap
-                    }
-
-                    Row {
-                        width: parent.width
-                        spacing: Theme.spaceSm
-
-                        TextField {
-                            id: serverField
-                            ContextMenu.menu: null
-                            property bool settingsNavItem: true
-                            property string settingsNavRole: "input"
-                            verticalAlignment: TextInput.AlignVCenter
-                            leftPadding: Theme.spaceLg
-                            rightPadding: Theme.spaceLg
-                            topPadding: Theme.spaceSm
-                            bottomPadding: Theme.spaceSm
-                            width: Math.max(0, parent.width - serverAuto.width - parent.spacing)
-                            height: Theme.comfortableControlHeight
-                            enabled: AgentSettingsStore.ready && !AgentSettingsStore.loading
-                            text: customColumn.serverDraft
-                            placeholderText: "Auto-detect (" + (AgentSettingsStore.storageStatus.llamaServerPath || "llama-server") + ")"
-                            placeholderTextColor: Theme.fgDim
-                            color: Theme.fg
-                            font.family: Theme.fontFamily
-                            font.pixelSize: Theme.fontSize - 1
-                            selectByMouse: true
-                            Accessible.name: "llama-server binary path"
-                            Keys.forwardTo: root.shortcutTarget ? [root.shortcutTarget] : []
-                            background: Rectangle {
-                                radius: Theme.radius
-                                color: Theme.hoverMuted
-                                border.width: serverField.activeFocus ? 1 : 0
-                                border.color: Theme.accent
-                            }
-                            onTextEdited: customColumn.serverDraft = text
-                            onEditingFinished: customColumn.commitLlamaServer(text)
-                        }
-
-                        SettingsActionButton {
-                            id: serverAuto
-                            width: 96
-                            height: Theme.comfortableControlHeight
-                            text: "Auto"
-                            enabled: AgentSettingsStore.ready && !AgentSettingsStore.loading && customColumn.serverDraft.trim().length > 0
-                            activeFocusOnTab: true
-                            focused: activeFocus
-                            Accessible.name: "Reset llama-server binary path to auto-detect"
-                            onClicked: customColumn.commitLlamaServer("")
-                            Keys.onReturnPressed: clicked()
-                            Keys.onSpacePressed: clicked()
-                        }
-                    }
-
-                    Text {
-                        width: parent.width
-                        visible: !!AgentSettingsStore.storageStatus.llamaServerWarning
-                        wrapMode: Text.Wrap
-                        color: Theme.warning
-                        font.family: Theme.fontFamily
-                        font.pixelSize: Theme.fontSize - 2
-                        text: "⚠ " + (AgentSettingsStore.storageStatus.llamaServerWarning || "")
-                    }
-                }
-            }
-
-            FolderDialog {
-                id: repoFolderDialog
-                property int lease: 0
-                title: "Select Tensey repository folder"
-                currentFolder: WallpaperService.fileUrl(Catalog.folderPath(customColumn.repoDraft || "~/.local/share/hakuspace/tensey", Quickshell.env("HOME")))
-                onAccepted: {
-                    customColumn.repoDraft = decodeURIComponent(String(selectedFolder).substring(7))
-                    UiState.endNativeDialog(lease)
-                }
-                onRejected: UiState.endNativeDialog(lease)
-                Component.onDestruction: UiState.endNativeDialog(lease)
-            }
-
-            FolderDialog {
-                id: storageFolderDialog
-                property int lease: 0
-                title: "Select LLM storage folder"
-                currentFolder: WallpaperService.fileUrl(Catalog.folderPath(customColumn.storageDraft || AgentSettingsStore.storageStatus.effectivePath || "~/.local/share/tensey", Quickshell.env("HOME")))
-                onAccepted: {
-                    customColumn.commitStorage(decodeURIComponent(String(selectedFolder).substring(7)))
-                    UiState.endNativeDialog(lease)
-                }
-                onRejected: UiState.endNativeDialog(lease)
-                Component.onDestruction: UiState.endNativeDialog(lease)
             }
         }
     }

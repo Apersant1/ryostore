@@ -665,6 +665,36 @@
       "sha": "ed1f5271d21405351087d6c6fa3538f814a2daa7",
       "subject": "README: add troubleshooting note for dark band issue with Hyprland windows",
       "url": "https://github.com/hakuimaku/hakuspace/commit/ed1f5271d21405351087d6c6fa3538f814a2daa7"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "1eb9f896493c3eeccc464fe9588fcca4013b5255",
+      "subject": "hikai(dock): improve app desktop entry and icon fallback resolution",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/1eb9f896493c3eeccc464fe9588fcca4013b5255"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "e79aee4ae47a6365e3e94673e1f10d30b363be86",
+      "subject": "classic(appbar): improve desktop entry and icon fallback resolution",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/e79aee4ae47a6365e3e94673e1f10d30b363be86"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "8b2b6fab62f69a6487def78c650609c7549d4299",
+      "subject": "feat(hikai): integrate optional Tensey Agent from a user-managed checkout",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/8b2b6fab62f69a6487def78c650609c7549d4299"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "5eda7d16165bf5fa866f8e54110830647cc54da4",
+      "subject": "feat(hikai): refine Agent controls and add runtime telemetry",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/5eda7d16165bf5fa866f8e54110830647cc54da4"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "35f827950532ccc6108affde7b711b20e27f9fc5",
+      "subject": "feat(hikai): refine Agent chat and conversation workflows",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/35f827950532ccc6108affde7b711b20e27f9fc5"
     }
   ]
 }
