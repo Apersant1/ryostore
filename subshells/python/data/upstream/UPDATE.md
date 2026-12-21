@@ -1,6 +1,6 @@
 ## Upstream update: python
 
-- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [1d66ea8a6c1a → 98d5178f0efb](https://github.com/ilyamiro/serpantinum/compare/1d66ea8a6c1ad083c06436241842225063590608...98d5178f0efb9a4007ee8ef970572de144919ce6)
+- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [98d5178f0efb → 3ab092c6be4e](https://github.com/ilyamiro/serpantinum/compare/98d5178f0efb9a4007ee8ef970572de144919ce6...3ab092c6be4ea9903a373b3ce5d7c97a35244fa3)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -113,26 +113,50 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| src/quickshell/calendar/CalendarPopup.qml | qml/calendar/CalendarPopup.qml | shared | conflict |
-| src/quickshell/network/NetworkCoreLayer.qml | qml/network/NetworkCoreLayer.qml | shared | conflict |
-| src/quickshell/network/NetworkPopup.qml | qml/network/NetworkPopup.qml | shared | conflict |
-| src/quickshell/singletons/system/CommunityPresets.qml | outside port | shared | excluded: Serpantinum&#x27;s settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through &#x27;ryoku-shell shells apply&#x27;, which the Theme tab already offers. |
+| install/requirements.json | outside port | shared | outside port |
+| packaging/aur/serpantinum-git/PKGBUILD | outside port | shared | outside port |
+| packaging/aur/serpantinum/PKGBUILD | outside port | shared | outside port |
+| services/presets-worker/README.md | outside port | services | outside port |
+| services/presets-worker/scripts/e2e-local.sh | outside port | services | outside port |
+| services/presets-worker/src/github.ts | outside port | services | outside port |
+| services/presets-worker/src/presets.ts | outside port | services | outside port |
+| services/presets-worker/src/storage.ts | outside port | services | outside port |
+| services/presets-worker/test/github.test.ts | outside port | services | outside port |
+| src/quickshell/guide/bar/general/BarGeneralState.qml | qml/guide/bar/general/BarGeneralState.qml | bar, guide | conflict |
+| src/quickshell/guide/bar/modules/BarModulesSettings.qml | qml/guide/bar/modules/BarModulesSettings.qml | bar, guide, settings | merged; local changes preserved |
+| src/quickshell/guide/general/GeneralPresetsTab.qml | outside port | guide | excluded: Serpantinum&#x27;s settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through &#x27;ryoku-shell shells apply&#x27;, which the Theme tab already offers. |
+| src/quickshell/lock/Lock.qml | outside port | shared | excluded: Ryoku&#x27;s lock screen owns locking (Super+L); Serpantinum&#x27;s lock, its intro effects and its lock redactor are not ported. |
+| src/quickshell/lock/LockScreen.qml | outside port | shared | excluded: Ryoku&#x27;s lock screen owns locking (Super+L); Serpantinum&#x27;s lock, its intro effects and its lock redactor are not ported. |
+| src/quickshell/singletons/system/CompositorStateBase.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
+| src/quickshell/singletons/system/MangoState.qml | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| src/quickshell/singletons/system/NiriState.qml | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| src/quickshell/singletons/system/SwayState.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
+| src/quickshell/singletons/system/UmbrielState.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
+| website/src/components/Presets/api.ts | outside port | shared | outside port |
+| website/src/components/Presets/styles.module.css | outside port | shared | outside port |
+| website/src/pages/presets/index.tsx | outside port | shared | outside port |
+| website/src/pages/presets/upload.tsx | outside port | shared | outside port |
+| website/src/pages/presets/view.tsx | outside port | shared | outside port |
 
 ### Changed shortcut definitions
 
-- src/quickshell/calendar/CalendarPopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- src/quickshell/network/NetworkCoreLayer.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- src/quickshell/network/NetworkPopup.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/bar/general/BarGeneralState.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/guide/bar/modules/BarModulesSettings.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [80d551ca4f07](https://github.com/ilyamiro/serpantinum/commit/80d551ca4f07b76300d90be3730960fdf8502188) — ilyamiro: style(network): remove the floating background orbs from the network popup
-- [b38aeb4f06a1](https://github.com/ilyamiro/serpantinum/commit/b38aeb4f06a1dcebd2453ca324b607ba84cb47f9) — ilyamiro: style(calendar): remove the big background weather icon from the calendar popup
-- [a28f958f50d1](https://github.com/ilyamiro/serpantinum/commit/a28f958f50d1244a6b66b4b9d8c105a521a0bd46) — ilyamiro: style(calendar): remove the floating background blobs from the calendar popup
-- [5b3bbf202c47](https://github.com/ilyamiro/serpantinum/commit/5b3bbf202c471d2d0415461462e74dd9ae45b8cd) — ilyamiro: fix(presets): quote preset link handler Exec arguments only when needed so openers that keep the quotes can run it (#728)
-- [98d5178f0efb](https://github.com/ilyamiro/serpantinum/commit/98d5178f0efb9a4007ee8ef970572de144919ce6) — ilyamiro: fix(network): keep the core shadow enabled while it fades so power-off doesn&#x27;t crop it into a square
+- [88f6d40371e1](https://github.com/ilyamiro/serpantinum/commit/88f6d40371e1b9df71e738ee28ad096461599dab) — ilyamiro: perf(lock): start PAM after the intro animation so its fork doesn&#x27;t stutter the lock animation
+- [ca1bcdfe316f](https://github.com/ilyamiro/serpantinum/commit/ca1bcdfe316f9bc468ab23d9957fb663a80fe44b) — ilyamiro: chore(aur): bundle Ski 0.7.13
+- [630fda4f6a16](https://github.com/ilyamiro/serpantinum/commit/630fda4f6a164efec65a21a03d0f7522b4599c35) — ilyamiro: chore(install): require Ski 0.7.13
+- [60193b055d38](https://github.com/ilyamiro/serpantinum/commit/60193b055d384c1bec31470b20e37881a961392b) — ilyamiro: chore(aur): bundle Ski 0.7.14
+- [aba38ba3545b](https://github.com/ilyamiro/serpantinum/commit/aba38ba3545b48fec20838c7f1dfe3ba3dda388c) — ilyamiro: chore(install): require Ski 0.7.14
+- [8e93a1ded83b](https://github.com/ilyamiro/serpantinum/commit/8e93a1ded83b01387989b8f87c89f72141b2ded0) — ilyamiro: fix(guide): save dragged menu buttons and sysmon stats as arrays so the order doesn&#x27;t reset
+- [bf3541af7854](https://github.com/ilyamiro/serpantinum/commit/bf3541af7854e07e2059fe1bab36ede2f5e2ca46) — ilyamiro: fix(compositor): pass core state as JSON text so Qt 6.12 keeps Sway, Mango and Umbriel window lists
+- [75875ddeeade](https://github.com/ilyamiro/serpantinum/commit/75875ddeeadeba86599aa21bb7fb4a47c9fb252f) — ilyamiro: fix(guide): keep the bar&#x27;s selected monitors on Qt 6.12 instead of resetting to all
+- [67cd8e576b1d](https://github.com/ilyamiro/serpantinum/commit/67cd8e576b1df45904255ad24a79a9d023f46a14) — ilyamiro: fix(presets): apply system presets from the loaded list so Qt 6.12 keeps their widgets and lockscreen
+- [3ab092c6be4e](https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3) — ilyamiro: feat(presets): delete user presets on ban and add admin ban UI
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

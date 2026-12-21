@@ -2663,11 +2663,11 @@
       "upstream": "ilyamiro/serpantinum"
     },
     "qml/guide/bar/modules/BarModulesSettings.qml": {
-      "blob": "03de2c57d74a9c43d04c597477bde823054c928f",
+      "blob": "6ad21e6a4614304931a4490095e9ebaa730dbd56",
       "path": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
-      "sha256": "eb0bb8c6ac5641e12484691eb3de094256478206e38b99b11cdb139031c93f4f",
-      "since": "1d66ea8a6c1ad083c06436241842225063590608",
-      "transformed": "eb0bb8c6ac5641e12484691eb3de094256478206e38b99b11cdb139031c93f4f",
+      "sha256": "4592ca6a091c56fb599bafac726c599e168030a6d31f150d1b8616677feaecc8",
+      "since": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+      "transformed": "4592ca6a091c56fb599bafac726c599e168030a6d31f150d1b8616677feaecc8",
       "upstream": "ilyamiro/serpantinum"
     },
     "qml/guide/bar/modules/BarPreviewWidget.qml": {

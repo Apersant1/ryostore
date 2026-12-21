@@ -4,50 +4,253 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "98d5178f0efb9a4007ee8ef970572de144919ce6",
+  "acceptedRevision": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
   "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "98d5178f0efb9a4007ee8ef970572de144919ce6",
+  "candidate": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
   "changes": [
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/calendar/CalendarPopup.qml",
-      "new": "src/quickshell/calendar/CalendarPopup.qml",
-      "old": "src/quickshell/calendar/CalendarPopup.qml",
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/requirements.json",
+      "old": "install/requirements.json",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/network/NetworkCoreLayer.qml",
-      "new": "src/quickshell/network/NetworkCoreLayer.qml",
-      "old": "src/quickshell/network/NetworkCoreLayer.qml",
+      "disposition": "outside port",
+      "local": null,
+      "new": "packaging/aur/serpantinum-git/PKGBUILD",
+      "old": "packaging/aur/serpantinum-git/PKGBUILD",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/network/NetworkPopup.qml",
-      "new": "src/quickshell/network/NetworkPopup.qml",
-      "old": "src/quickshell/network/NetworkPopup.qml",
+      "disposition": "outside port",
+      "local": null,
+      "new": "packaging/aur/serpantinum/PKGBUILD",
+      "old": "packaging/aur/serpantinum/PKGBUILD",
       "status": "M"
     },
     {
       "components": [
-        "shared"
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/README.md",
+      "old": "services/presets-worker/README.md",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/scripts/e2e-local.sh",
+      "old": "services/presets-worker/scripts/e2e-local.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/src/github.ts",
+      "old": "services/presets-worker/src/github.ts",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/src/presets.ts",
+      "old": "services/presets-worker/src/presets.ts",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/src/storage.ts",
+      "old": "services/presets-worker/src/storage.ts",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "services/presets-worker/test/github.test.ts",
+      "old": "services/presets-worker/test/github.test.ts",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide"
+      ],
+      "disposition": "conflict",
+      "local": "qml/guide/bar/general/BarGeneralState.qml",
+      "new": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "old": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "guide",
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
+      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "guide"
       ],
       "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
       "local": null,
-      "new": "src/quickshell/singletons/system/CommunityPresets.qml",
-      "old": "src/quickshell/singletons/system/CommunityPresets.qml",
+      "new": "src/quickshell/guide/general/GeneralPresetsTab.qml",
+      "old": "src/quickshell/guide/general/GeneralPresetsTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/Lock.qml",
+      "old": "src/quickshell/lock/Lock.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
+      "local": null,
+      "new": "src/quickshell/lock/LockScreen.qml",
+      "old": "src/quickshell/lock/LockScreen.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/CompositorStateBase.qml",
+      "old": "src/quickshell/singletons/system/CompositorStateBase.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/MangoState.qml",
+      "old": "src/quickshell/singletons/system/MangoState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/NiriState.qml",
+      "old": "src/quickshell/singletons/system/NiriState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/SwayState.qml",
+      "old": "src/quickshell/singletons/system/SwayState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
+      "local": null,
+      "new": "src/quickshell/singletons/system/UmbrielState.qml",
+      "old": "src/quickshell/singletons/system/UmbrielState.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "website/src/components/Presets/api.ts",
+      "old": "website/src/components/Presets/api.ts",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "website/src/components/Presets/styles.module.css",
+      "old": "website/src/components/Presets/styles.module.css",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "website/src/pages/presets/index.tsx",
+      "old": "website/src/pages/presets/index.tsx",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "website/src/pages/presets/upload.tsx",
+      "old": "website/src/pages/presets/upload.tsx",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "website/src/pages/presets/view.tsx",
+      "old": "website/src/pages/presets/view.tsx",
       "status": "M"
     }
   ],
@@ -568,36 +771,27 @@
     {
       "added": [],
       "components": [
-        "shared"
+        "bar",
+        "guide"
       ],
       "disposition": "conflict",
-      "local": "qml/calendar/CalendarPopup.qml",
-      "new": "src/quickshell/calendar/CalendarPopup.qml",
-      "old": "src/quickshell/calendar/CalendarPopup.qml",
+      "local": "qml/guide/bar/general/BarGeneralState.qml",
+      "new": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "old": "src/quickshell/guide/bar/general/BarGeneralState.qml",
       "removed": [],
       "status": "M"
     },
     {
       "added": [],
       "components": [
-        "shared"
+        "bar",
+        "guide",
+        "settings"
       ],
-      "disposition": "conflict",
-      "local": "qml/network/NetworkCoreLayer.qml",
-      "new": "src/quickshell/network/NetworkCoreLayer.qml",
-      "old": "src/quickshell/network/NetworkCoreLayer.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/network/NetworkPopup.qml",
-      "new": "src/quickshell/network/NetworkPopup.qml",
-      "old": "src/quickshell/network/NetworkPopup.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
+      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
       "removed": [],
       "status": "M"
     }
@@ -735,7 +929,7 @@
     }
   ],
   "new": [],
-  "previous": "1d66ea8a6c1ad083c06436241842225063590608",
+  "previous": "98d5178f0efb9a4007ee8ef970572de144919ce6",
   "repository": "ilyamiro/serpantinum",
   "schema": 2,
   "todo": [
@@ -747,40 +941,70 @@
   "upstreamCommits": [
     {
       "author": "ilyamiro",
-      "sha": "80d551ca4f07b76300d90be3730960fdf8502188",
-      "subject": "style(network): remove the floating background orbs from the network popup",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/80d551ca4f07b76300d90be3730960fdf8502188"
+      "sha": "88f6d40371e1b9df71e738ee28ad096461599dab",
+      "subject": "perf(lock): start PAM after the intro animation so its fork doesn't stutter the lock animation",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/88f6d40371e1b9df71e738ee28ad096461599dab"
     },
     {
       "author": "ilyamiro",
-      "sha": "b38aeb4f06a1dcebd2453ca324b607ba84cb47f9",
-      "subject": "style(calendar): remove the big background weather icon from the calendar popup",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/b38aeb4f06a1dcebd2453ca324b607ba84cb47f9"
+      "sha": "ca1bcdfe316f9bc468ab23d9957fb663a80fe44b",
+      "subject": "chore(aur): bundle Ski 0.7.13",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ca1bcdfe316f9bc468ab23d9957fb663a80fe44b"
     },
     {
       "author": "ilyamiro",
-      "sha": "a28f958f50d1244a6b66b4b9d8c105a521a0bd46",
-      "subject": "style(calendar): remove the floating background blobs from the calendar popup",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/a28f958f50d1244a6b66b4b9d8c105a521a0bd46"
+      "sha": "630fda4f6a164efec65a21a03d0f7522b4599c35",
+      "subject": "chore(install): require Ski 0.7.13",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/630fda4f6a164efec65a21a03d0f7522b4599c35"
     },
     {
       "author": "ilyamiro",
-      "sha": "5b3bbf202c471d2d0415461462e74dd9ae45b8cd",
-      "subject": "fix(presets): quote preset link handler Exec arguments only when needed so openers that keep the quotes can run it (#728)",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/5b3bbf202c471d2d0415461462e74dd9ae45b8cd"
+      "sha": "60193b055d384c1bec31470b20e37881a961392b",
+      "subject": "chore(aur): bundle Ski 0.7.14",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/60193b055d384c1bec31470b20e37881a961392b"
     },
     {
       "author": "ilyamiro",
-      "sha": "98d5178f0efb9a4007ee8ef970572de144919ce6",
-      "subject": "fix(network): keep the core shadow enabled while it fades so power-off doesn't crop it into a square",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/98d5178f0efb9a4007ee8ef970572de144919ce6"
+      "sha": "aba38ba3545b48fec20838c7f1dfe3ba3dda388c",
+      "subject": "chore(install): require Ski 0.7.14",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/aba38ba3545b48fec20838c7f1dfe3ba3dda388c"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "8e93a1ded83b01387989b8f87c89f72141b2ded0",
+      "subject": "fix(guide): save dragged menu buttons and sysmon stats as arrays so the order doesn't reset",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/8e93a1ded83b01387989b8f87c89f72141b2ded0"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "bf3541af7854e07e2059fe1bab36ede2f5e2ca46",
+      "subject": "fix(compositor): pass core state as JSON text so Qt 6.12 keeps Sway, Mango and Umbriel window lists",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/bf3541af7854e07e2059fe1bab36ede2f5e2ca46"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "75875ddeeadeba86599aa21bb7fb4a47c9fb252f",
+      "subject": "fix(guide): keep the bar's selected monitors on Qt 6.12 instead of resetting to all",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/75875ddeeadeba86599aa21bb7fb4a47c9fb252f"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "67cd8e576b1df45904255ad24a79a9d023f46a14",
+      "subject": "fix(presets): apply system presets from the loaded list so Qt 6.12 keeps their widgets and lockscreen",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/67cd8e576b1df45904255ad24a79a9d023f46a14"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+      "subject": "feat(presets): delete user presets on ban and add admin ban UI",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3"
     }
   ],
   "upstreams": [
     {
-      "accepted": "98d5178f0efb9a4007ee8ef970572de144919ce6",
-      "candidate": "98d5178f0efb9a4007ee8ef970572de144919ce6",
-      "previous": "1d66ea8a6c1ad083c06436241842225063590608",
+      "accepted": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+      "candidate": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+      "previous": "98d5178f0efb9a4007ee8ef970572de144919ce6",
       "repo": "ilyamiro/serpantinum"
     }
   ],

@@ -1065,9 +1065,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/bar/faces/wifi/WifiFace.qml
 
 
-### src/quickshell/guide/bar/general/BarGeneralState.qml
-
-
 ### src/quickshell/notifications/NotificationPopups.qml
 
 
@@ -1139,9 +1136,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L1159 `sequences: [&quot;Ctrl+PgUp&quot;, &quot;Ctrl+Shift+Tab&quot;]`; keys: CTRL+PGUP / CTRL+SHIFT+TAB (0760cdb64106e57f)
 - L1163 `Shortcut {`; keys: dynamic (4743fce7964e9f94)
 - L1164 `sequences: [StandardKey.Close, &quot;Ctrl+Q&quot;]`; keys: CTRL+Q (152a6f5fda1f20d9)
-
-### src/quickshell/guide/bar/modules/BarModulesSettings.qml
-
 
 ### src/quickshell/guide/general/LocationInfo.qml
 
@@ -1316,3 +1310,9 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L519 `Shortcut {`; keys: dynamic (ce0144a27b3a94d7)
 - L520 `sequence: &quot;Tab&quot;`; keys: TAB (324df281eae1a771)
+
+### src/quickshell/guide/bar/general/BarGeneralState.qml
+
+
+### src/quickshell/guide/bar/modules/BarModulesSettings.qml
+

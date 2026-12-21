@@ -1848,6 +1848,66 @@
       "sha": "98d5178f0efb9a4007ee8ef970572de144919ce6",
       "subject": "fix(network): keep the core shadow enabled while it fades so power-off doesn't crop it into a square",
       "url": "https://github.com/ilyamiro/serpantinum/commit/98d5178f0efb9a4007ee8ef970572de144919ce6"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "88f6d40371e1b9df71e738ee28ad096461599dab",
+      "subject": "perf(lock): start PAM after the intro animation so its fork doesn't stutter the lock animation",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/88f6d40371e1b9df71e738ee28ad096461599dab"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "ca1bcdfe316f9bc468ab23d9957fb663a80fe44b",
+      "subject": "chore(aur): bundle Ski 0.7.13",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ca1bcdfe316f9bc468ab23d9957fb663a80fe44b"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "630fda4f6a164efec65a21a03d0f7522b4599c35",
+      "subject": "chore(install): require Ski 0.7.13",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/630fda4f6a164efec65a21a03d0f7522b4599c35"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "60193b055d384c1bec31470b20e37881a961392b",
+      "subject": "chore(aur): bundle Ski 0.7.14",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/60193b055d384c1bec31470b20e37881a961392b"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "aba38ba3545b48fec20838c7f1dfe3ba3dda388c",
+      "subject": "chore(install): require Ski 0.7.14",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/aba38ba3545b48fec20838c7f1dfe3ba3dda388c"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "8e93a1ded83b01387989b8f87c89f72141b2ded0",
+      "subject": "fix(guide): save dragged menu buttons and sysmon stats as arrays so the order doesn't reset",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/8e93a1ded83b01387989b8f87c89f72141b2ded0"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "bf3541af7854e07e2059fe1bab36ede2f5e2ca46",
+      "subject": "fix(compositor): pass core state as JSON text so Qt 6.12 keeps Sway, Mango and Umbriel window lists",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/bf3541af7854e07e2059fe1bab36ede2f5e2ca46"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "75875ddeeadeba86599aa21bb7fb4a47c9fb252f",
+      "subject": "fix(guide): keep the bar's selected monitors on Qt 6.12 instead of resetting to all",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/75875ddeeadeba86599aa21bb7fb4a47c9fb252f"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "67cd8e576b1df45904255ad24a79a9d023f46a14",
+      "subject": "fix(presets): apply system presets from the loaded list so Qt 6.12 keeps their widgets and lockscreen",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/67cd8e576b1df45904255ad24a79a9d023f46a14"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+      "subject": "feat(presets): delete user presets on ban and add admin ban UI",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3"
     }
   ]
 }

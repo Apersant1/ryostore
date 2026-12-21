@@ -7254,11 +7254,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/guide/bar/general/BarGeneralState.qml",
-      "sha256": "e2d65e079e038ee080a3873841221c05b06d1c8c68dc10e301eb0726b7b35a92"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/notifications/NotificationPopups.qml",
       "sha256": "aaebdf008f5735ce88ac8bbcdaa9ba032703dfe7cfb8baf8734916876491d377"
     },
@@ -7470,11 +7465,6 @@
       ],
       "path": "src/quickshell/guide/GuidePopup.qml",
       "sha256": "c135fd6142dd8a2316280b996131ae9e08061726066948fdeb8cf0cf3e477614"
-    },
-    {
-      "inventory": [],
-      "path": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
-      "sha256": "eb0bb8c6ac5641e12484691eb3de094256478206e38b99b11cdb139031c93f4f"
     },
     {
       "inventory": [],
@@ -8058,6 +8048,16 @@
       ],
       "path": "src/quickshell/network/NetworkPopup.qml",
       "sha256": "dbc082e89bd6526a2728a86a0028929bf7d70dc5b947837f4702cd3e95e1c353"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "sha256": "1b48340f62bf03a24f6f5f5afea640fdc348f10b2f468e7ab4401f66fb121712"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "sha256": "4592ca6a091c56fb599bafac726c599e168030a6d31f150d1b8616677feaecc8"
     }
   ]
 }

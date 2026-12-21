@@ -297,10 +297,10 @@ GuideTab {
     function setVisContinuous(val) { barCfg.set("visContinuous", val); }
     function setVisHideWhenIdle(val) { barCfg.set("visHideWhenIdle", val); }
     function setSysmonStyle(styleName) { barCfg.set("sysmonStyle", styleName); }
-    function setSysmonStats(list) { barCfg.set("sysmonStats", list); }
+    function setSysmonStats(list) { barCfg.set("sysmonStats", Array.from(list)); }
     function setWellbeingStyle(styleName) { barCfg.set("wellbeingStyle", styleName); }
     function setMenuStyle(styleName) { barCfg.set("menuStyle", styleName); }
-    function setMenuItems(list) { if (list && list.length > 0) barCfg.set("menuItems", list); }
+    function setMenuItems(list) { if (list && list.length > 0) barCfg.set("menuItems", Array.from(list)); }
     function setMediaInfoMode(val) { barCfg.set("mediaInfoMode", val); }
     function setMediaWidth(val) { barCfg.set("mediaWidth", val); }
     function setMediaShowIcon(val) { barCfg.set("mediaShowIcon", val); }
