@@ -87,6 +87,180 @@
       "sha": "86d44cad45a50c8bb210659d4aef75f36f7cf136",
       "subject": "chore(nix): update flake inputs [CI]",
       "url": "https://github.com/caelestia-dots/cli/commit/86d44cad45a50c8bb210659d4aef75f36f7cf136"
+    },
+    {
+      "author": "github-actions[bot]",
+      "sha": "886941fe29f8bcefe0a0d2cddeb6bd3ed0eee20e",
+      "subject": "chore(nix): update flake inputs [CI]",
+      "url": "https://github.com/caelestia-dots/shell/commit/886941fe29f8bcefe0a0d2cddeb6bd3ed0eee20e"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "691289d4dbfdaa23437f62276ff1ffd6c9327880",
+      "subject": "refactor: use lib in multimedia module (#2241)",
+      "url": "https://github.com/caelestia-dots/shell/commit/691289d4dbfdaa23437f62276ff1ffd6c9327880"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "d7da41fdad86f1b8f72d65633be1172629fdcfd1",
+      "subject": "feat: add C++ scheme module (#2242)",
+      "url": "https://github.com/caelestia-dots/shell/commit/d7da41fdad86f1b8f72d65633be1172629fdcfd1"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "a16c9a396ed82e212eed4a30fd0ec7b1b1526f61",
+      "subject": "refactor!: migrate to C++ scheme module (#2244)",
+      "url": "https://github.com/caelestia-dots/shell/commit/a16c9a396ed82e212eed4a30fd0ec7b1b1526f61"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "d80556bc2e37e6aaabce57157a8723ba38d82289",
+      "subject": "build: use lib CMake macros (#2245)",
+      "url": "https://github.com/caelestia-dots/shell/commit/d80556bc2e37e6aaabce57157a8723ba38d82289"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "db5a1e571f0253807d2293cbabf23fd83944671a",
+      "subject": "feat(models): add notif models (#2246)",
+      "url": "https://github.com/caelestia-dots/shell/commit/db5a1e571f0253807d2293cbabf23fd83944671a"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "5c96659ba4f7d8dfa003d26527585cd7987b3b70",
+      "subject": "refactor: wire up notif models to QML (#2247)",
+      "url": "https://github.com/caelestia-dots/shell/commit/5c96659ba4f7d8dfa003d26527585cd7987b3b70"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "bad3e455a0aac89c3e80061f6c85062efc67600d",
+      "subject": "refactor(models,notifs): per monitor popup notifs (#2255)",
+      "url": "https://github.com/caelestia-dots/shell/commit/bad3e455a0aac89c3e80061f6c85062efc67600d"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "7490f463be2db2fb13331180ca0c935860fad755",
+      "subject": "feat(notifs): support custom notif actions via hints (#2259)",
+      "url": "https://github.com/caelestia-dots/shell/commit/7490f463be2db2fb13331180ca0c935860fad755"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "8c92a8cffdeba9cd3768fc9eb26762e0c2b7d74f",
+      "subject": "fix(notifs): invoke default for actionOnClick (#2262)",
+      "url": "https://github.com/caelestia-dots/shell/commit/8c92a8cffdeba9cd3768fc9eb26762e0c2b7d74f"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "039ff5c89730d1044ef38d1f34a5a88cc287a214",
+      "subject": "feat(components)!: improve file dialog (#2267)",
+      "url": "https://github.com/caelestia-dots/shell/commit/039ff5c89730d1044ef38d1f34a5a88cc287a214"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "c0451ad8fb4d65e3ee16f6b7d45fa1db6cd14ec0",
+      "subject": "perf(multimedia): thumbnail videos without loading player (#2268)",
+      "url": "https://github.com/caelestia-dots/shell/commit/c0451ad8fb4d65e3ee16f6b7d45fa1db6cd14ec0"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "36cc254b2a9abfb61c1a5c6789c49e4b334a56f6",
+      "subject": "feat(dash,lock): allow video profile pics (#2269)",
+      "url": "https://github.com/caelestia-dots/shell/commit/36cc254b2a9abfb61c1a5c6789c49e4b334a56f6"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "de243690eaf07e32e1616d77cdafdca10e2467fc",
+      "subject": "feat!: improve region picker + add annotations (#2296)",
+      "url": "https://github.com/caelestia-dots/shell/commit/de243690eaf07e32e1616d77cdafdca10e2467fc"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "94e2e4b4a974c68899fe5a3f4d3ee86c96360642",
+      "subject": "feat: add standalone region picker, annotate & IPC (#2297)",
+      "url": "https://github.com/caelestia-dots/shell/commit/94e2e4b4a974c68899fe5a3f4d3ee86c96360642"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "0314f12c46e69ce3bd64d0b8ac1925b84603c378",
+      "subject": "fix: resolve opaque qml types (#2300)",
+      "url": "https://github.com/caelestia-dots/shell/commit/0314f12c46e69ce3bd64d0b8ac1925b84603c378"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "ffd9b9cf43f5a0177c1b923d98c17cf6a061ea6f",
+      "subject": "refactor(scheme,settings): use FileWatcher from lib (#2385)",
+      "url": "https://github.com/caelestia-dots/shell/commit/ffd9b9cf43f5a0177c1b923d98c17cf6a061ea6f"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "8b3ba15e1daae75a1c53d9c91c31262bd3b2fe74",
+      "subject": "feat(services): use recording state from the lib (#2437)",
+      "url": "https://github.com/caelestia-dots/shell/commit/8b3ba15e1daae75a1c53d9c91c31262bd3b2fe74"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "4a11471febb83d54e95a5196aee7af2db34dd0cb",
+      "subject": "feat!: add internal IPC registry + wallpaper IPC (#2438)",
+      "url": "https://github.com/caelestia-dots/shell/commit/4a11471febb83d54e95a5196aee7af2db34dd0cb"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "23152036d05a1292a8449a990d25b108ac482327",
+      "subject": "refactor(config)!: move wall dir & smart scheme to lib config (#2443)",
+      "url": "https://github.com/caelestia-dots/shell/commit/23152036d05a1292a8449a990d25b108ac482327"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "2db5a09bbce3876703419cee31be631335570d81",
+      "subject": "feat(scheme): support all dynamic schemes (#2444)",
+      "url": "https://github.com/caelestia-dots/shell/commit/2db5a09bbce3876703419cee31be631335570d81"
+    },
+    {
+      "author": "Danny Atropos",
+      "sha": "dd7414e21f7185ac0c4b1bea15b7beb9cff9ff91",
+      "subject": "chore(nix): add caelestia-lib input mapping (#2448)",
+      "url": "https://github.com/caelestia-dots/shell/commit/dd7414e21f7185ac0c4b1bea15b7beb9cff9ff91"
+    },
+    {
+      "author": "github-actions[bot]",
+      "sha": "9e9bc9b93eb67a560aa5f685d29acc8e6d1beedc",
+      "subject": "chore(nix): update flake inputs [CI]",
+      "url": "https://github.com/caelestia-dots/shell/commit/9e9bc9b93eb67a560aa5f685d29acc8e6d1beedc"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "2d186dd796cff6fc0f171fa10773ddb295de84c7",
+      "subject": "ci: use reusable workflows from .github (#2446)",
+      "url": "https://github.com/caelestia-dots/shell/commit/2d186dd796cff6fc0f171fa10773ddb295de84c7"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "392906cbcc7a6c8397f81af1140fb23020f964d7",
+      "subject": "build(nix): expose plugin manifest on main derivation (#2451)",
+      "url": "https://github.com/caelestia-dots/shell/commit/392906cbcc7a6c8397f81af1140fb23020f964d7"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "686e9c08cc1bb3b01becc9daa2520d3acabb3179",
+      "subject": "ci: add workflow to generate CI image (#196)",
+      "url": "https://github.com/caelestia-dots/cli/commit/686e9c08cc1bb3b01becc9daa2520d3acabb3179"
+    },
+    {
+      "author": "github-actions[bot]",
+      "sha": "e4ab3b834cc8bcb58e620fd447b144481b9e328f",
+      "subject": "chore(nix): update flake inputs [CI]",
+      "url": "https://github.com/caelestia-dots/cli/commit/e4ab3b834cc8bcb58e620fd447b144481b9e328f"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "1f428513a79742df2365f297a089b96821e96b61",
+      "subject": "feat!: rewrite in C++ backed by lib (#189)",
+      "url": "https://github.com/caelestia-dots/cli/commit/1f428513a79742df2365f297a089b96821e96b61"
+    },
+    {
+      "author": "github-actions[bot]",
+      "sha": "979a5e79299cbd4144f59435c1754093f85f9a8b",
+      "subject": "chore(nix): update flake inputs [CI]",
+      "url": "https://github.com/caelestia-dots/cli/commit/979a5e79299cbd4144f59435c1754093f85f9a8b"
     }
   ]
 }
