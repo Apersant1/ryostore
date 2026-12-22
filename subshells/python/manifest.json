@@ -30,7 +30,7 @@
       "destination": "data/KEYBINDINGS.md",
       "install": true,
       "mode": "0644",
-      "sha256": "cd5e0991b7d441f59d2c537d5ed150f7d8914a486e2a01fa496a49d2ea065b69",
+      "sha256": "c141b05f156978716b49c6cd0632651cd8617ffab4250b9d0bf71304ca4d9701",
       "size": 132588,
       "source": "data/KEYBINDINGS.md"
     },
@@ -790,7 +790,7 @@
       "destination": "data/keybindings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "0a81b18895412464277139e565227dd44dc29af9a7cfed673cf41d4363deb9a6",
+      "sha256": "706f451fc87789bb05413a051f29bd65f362ebd0885644f10b4bf41ee05d2dff",
       "size": 284512,
       "source": "data/keybindings.json"
     },
@@ -1558,8 +1558,8 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "5a65541eed2c03dd131fe2ece4e2bfd073fe42bc6fb4957fafb7ba0018c19433",
-      "size": 18036,
+      "sha256": "3fb21071fe92e1ec18e010a5692228fb2c99792ceef866a7cc58bb33ef4c1ea0",
+      "size": 18260,
       "source": "data/upstream/UPDATE.md"
     },
     {
@@ -1590,8 +1590,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "49b3841fdc058160984e52cd5a33e0289496f08f3382c150c6f30fa40189abe4",
-      "size": 91174,
+      "sha256": "c2db0373454b230bdf65457d9c885fb2d390045821276e96f8cc95659441d7d1",
+      "size": 93625,
       "source": "data/upstream/credits.json"
     },
     {
@@ -1606,7 +1606,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "040a5bd7391dc48d21c077993f111e897531963f1be089195a5465349387ad62",
+      "sha256": "09f24d8e3e9767572ba82e7f40a10dc48b17eaac0d846cd9268a464c6c15bc47",
       "size": 41796,
       "source": "data/upstream/integration.json"
     },
@@ -1614,7 +1614,7 @@
       "destination": "data/upstream/lock.json",
       "install": true,
       "mode": "0644",
-      "sha256": "73722166c514709813880c58876ba8c154c297eaf8c874819238251e67f4cde1",
+      "sha256": "09ebe48e9d950f6bc2f5cbcad0cfefc70b8c78015ccf339e333019b2b8f03015",
       "size": 325547,
       "source": "data/upstream/lock.json"
     },
@@ -1622,8 +1622,8 @@
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "dfb59130dc25326df2d6a09f76570fb615585e19ea4de9cfeedb8bb53a51c15a",
-      "size": 39116,
+      "sha256": "8a4cfe91a665de9a8c8e7caed9b2ae8eca47383ece245d9fb5e106490a0f983b",
+      "size": 40341,
       "source": "data/upstream/report.json"
     },
     {
@@ -1766,32 +1766,32 @@
       "destination": "qml/assets/languages/ar.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6aa6d849e95e8eaefc9723e44112e1ab56283bc3082caa81f45f4b0f86784e60",
-      "size": 151692,
+      "sha256": "edf7e90825c3453520919086cacc3f6a84b9dfe9e60e6543f07f97a6b263f973",
+      "size": 151772,
       "source": "qml/assets/languages/ar.json"
     },
     {
       "destination": "qml/assets/languages/az.json",
       "install": true,
       "mode": "0755",
-      "sha256": "852c5fa1fac13f26f6745b2b231ab49539a65d5bf80b120d554a5e892751553f",
-      "size": 131774,
+      "sha256": "4b55c048387a83a0f023db902b8e3b24654a6e38eafaa3da44bc6f701ab9843f",
+      "size": 131863,
       "source": "qml/assets/languages/az.json"
     },
     {
       "destination": "qml/assets/languages/bg.json",
       "install": true,
       "mode": "0644",
-      "sha256": "12bbe9738da0c361e68734dd715956f7fb1075922cba750e878b8ece3d960be3",
-      "size": 174200,
+      "sha256": "6878bff2f8588338dbeead790194715de7cf4ac557c86a02e3332cf66d35efe6",
+      "size": 174312,
       "source": "qml/assets/languages/bg.json"
     },
     {
       "destination": "qml/assets/languages/bn.json",
       "install": true,
       "mode": "0644",
-      "sha256": "692345c83c77ad974ab2aad0079256edb33aba870f8f11f980bcb1a629855cea",
-      "size": 194776,
+      "sha256": "9c9bc205a6b899b378358976fedaebe6675cb9637ed18ec91fc38aba0fc748fc",
+      "size": 194901,
       "source": "qml/assets/languages/bn.json"
     },
     {
@@ -1822,8 +1822,8 @@
       "destination": "qml/assets/languages/fa.json",
       "install": true,
       "mode": "0644",
-      "sha256": "cfae3a6122e81f29294ef818a627c7d36a36679071dd419453fbc2e20fcac13c",
-      "size": 156461,
+      "sha256": "8c9cda976cafd307e2a279915d7c3c83fd4e0336c8f083a5df1f9e6057d089bb",
+      "size": 156542,
       "source": "qml/assets/languages/fa.json"
     },
     {
@@ -1838,32 +1838,32 @@
       "destination": "qml/assets/languages/hi.json",
       "install": true,
       "mode": "0644",
-      "sha256": "9b4db199a8d83e03c84abee6cd4d24275ed8948bebc5633b804898f9b6347729",
-      "size": 198209,
+      "sha256": "88d2150f409057bcceaaaf3188a3e6b76bf1b1ed3232d3ea16c3f375a77f8515",
+      "size": 198362,
       "source": "qml/assets/languages/hi.json"
     },
     {
       "destination": "qml/assets/languages/hr.json",
       "install": true,
       "mode": "0644",
-      "sha256": "35cebdc26b3640a8e7b9e1029b84d17d822daaf856c89dbc49a398af82a70bd3",
-      "size": 125678,
+      "sha256": "aea566f08c01163de9f243e36070f988986b2230c4ecb5ed721a107bdc3e6d21",
+      "size": 125746,
       "source": "qml/assets/languages/hr.json"
     },
     {
       "destination": "qml/assets/languages/hy.json",
       "install": true,
       "mode": "0755",
-      "sha256": "cc8e65bee0d7fd485ce11414d4d93606f3b4905939449e4fb06b6f4df413acc1",
-      "size": 171433,
+      "sha256": "a4f80d229129d85afa578f4f55169cd88005043c60c0912c287d1e44bf137423",
+      "size": 171552,
       "source": "qml/assets/languages/hy.json"
     },
     {
       "destination": "qml/assets/languages/id.json",
       "install": true,
       "mode": "0644",
-      "sha256": "f36c10e16bdb7f771bd9b612b0b2486fff20e3af97dea557070bfc676ffd08f1",
-      "size": 120783,
+      "sha256": "7784e574f8c22c3a56bdf71ffdb623bc713f9a5bf13386ea6c50aa1a9785613f",
+      "size": 120856,
       "source": "qml/assets/languages/id.json"
     },
     {
@@ -1878,16 +1878,16 @@
       "destination": "qml/assets/languages/ja.json",
       "install": true,
       "mode": "0644",
-      "sha256": "6d4cc2be5af8915a969d305717c02403d6cd4c9d514065944f2bab26eeaba7da",
-      "size": 141225,
+      "sha256": "2c2317d40a5048f0b040c1fd3f6c8db21f33e1c922afb4ce015b35ad459bf574",
+      "size": 141295,
       "source": "qml/assets/languages/ja.json"
     },
     {
       "destination": "qml/assets/languages/ko.json",
       "install": true,
       "mode": "0755",
-      "sha256": "67485b3e0797dd719696729ada8faf35835e6a10289b6d6c55a09363331dc897",
-      "size": 129389,
+      "sha256": "0fd0a2112baa91a68e1ad651ee1be8ec4d72433ab98f7af5e30922e56428cafd",
+      "size": 129476,
       "source": "qml/assets/languages/ko.json"
     },
     {
@@ -1926,16 +1926,16 @@
       "destination": "qml/assets/languages/sr.json",
       "install": true,
       "mode": "0644",
-      "sha256": "b1b9460e62befd589ef5710a5d958988190841cd6d45e59c137739578ee3fe12",
-      "size": 168853,
+      "sha256": "6b8eac8b30c5033a0cbbcee1809efffeb99568eeec25cbc845c2922e7861adb8",
+      "size": 168953,
       "source": "qml/assets/languages/sr.json"
     },
     {
       "destination": "qml/assets/languages/tr.json",
       "install": true,
       "mode": "0644",
-      "sha256": "c1700928a78c43a435150c85a7d1a548797add584a4aad835692310023ca782a",
-      "size": 126818,
+      "sha256": "1317b26601823eecbd17febb1fdcf7b912a78acd361e0580334847aad56a2f32",
+      "size": 126904,
       "source": "qml/assets/languages/tr.json"
     },
     {
@@ -1950,24 +1950,24 @@
       "destination": "qml/assets/languages/vi.json",
       "install": true,
       "mode": "0755",
-      "sha256": "39903de30f7d4f25ad542667239b50d131479336f5940a199c0c31c38d8509d0",
-      "size": 136808,
+      "sha256": "4ed59f32b3c6d8b0dac7ea9cf5def47200ae9708b0d7c97184e728d4cf36da9a",
+      "size": 136888,
       "source": "qml/assets/languages/vi.json"
     },
     {
       "destination": "qml/assets/languages/zh.json",
       "install": true,
       "mode": "0644",
-      "sha256": "89885891596d7eabb0d63dd2f35bb8f797248437d57bcc6faeb543effe99c537",
-      "size": 113819,
+      "sha256": "ee19fc83c2d831daaa1d7d1634f6faae23d616d78db1bf1145da8e9ddee0e218",
+      "size": 113877,
       "source": "qml/assets/languages/zh.json"
     },
     {
       "destination": "qml/assets/languages/zh_tw.json",
       "install": true,
       "mode": "0644",
-      "sha256": "5323aa9070ea1c5abc61d3cccca7cd2bcf08aaa44800a9c2fe43a9ae45507a2a",
-      "size": 114841,
+      "sha256": "ec6f5640fd5c74ec1856c78b2ebc63de8cc102ce2171c8227ea13cfe4800ed7e",
+      "size": 114899,
       "source": "qml/assets/languages/zh_tw.json"
     },
     {
@@ -4118,8 +4118,8 @@
       "destination": "qml/bar/faces/bt/BtFace.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7f51842e8c09f9d51a08e387fed7f83c8ce21dd3df40de50489d453fcb9f8726",
-      "size": 11541,
+      "sha256": "dd3e0cfaeb7b4d79fce098996b873049ac7b8d313d2fe1b87f5c10a890d4ea7a",
+      "size": 11559,
       "source": "qml/bar/faces/bt/BtFace.qml"
     },
     {
@@ -9830,7 +9830,7 @@
   "id": "python",
   "parts": {
     "bar": {
-      "bytes": 70848766,
+      "bytes": 70850223,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -10410,7 +10410,7 @@
       ]
     },
     "clipboard/python-clipboard": {
-      "bytes": 70883674,
+      "bytes": 70885131,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -10993,571 +10993,571 @@
       ]
     },
     "colorscheme/python-alexandrite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-alexandrite.json"
       ]
     },
     "colorscheme/python-amber": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-amber.json"
       ]
     },
     "colorscheme/python-amethyst": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-amethyst.json"
       ]
     },
     "colorscheme/python-ametrine": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-ametrine.json"
       ]
     },
     "colorscheme/python-andromeda": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-andromeda.json"
       ]
     },
     "colorscheme/python-aquamarine": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-aquamarine.json"
       ]
     },
     "colorscheme/python-aventurine": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-aventurine.json"
       ]
     },
     "colorscheme/python-ayu-dark": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-ayu-dark.json"
       ]
     },
     "colorscheme/python-ayu-mirage": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-ayu-mirage.json"
       ]
     },
     "colorscheme/python-benitoite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-benitoite.json"
       ]
     },
     "colorscheme/python-beryl": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-beryl.json"
       ]
     },
     "colorscheme/python-bloodstone": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-bloodstone.json"
       ]
     },
     "colorscheme/python-bronze": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-bronze.json"
       ]
     },
     "colorscheme/python-carbonfox": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-carbonfox.json"
       ]
     },
     "colorscheme/python-carnelian": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-carnelian.json"
       ]
     },
     "colorscheme/python-charoite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-charoite.json"
       ]
     },
     "colorscheme/python-chrysocolla": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-chrysocolla.json"
       ]
     },
     "colorscheme/python-citrine": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-citrine.json"
       ]
     },
     "colorscheme/python-cobalt2": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-cobalt2.json"
       ]
     },
     "colorscheme/python-copper": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-copper.json"
       ]
     },
     "colorscheme/python-coral": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-coral.json"
       ]
     },
     "colorscheme/python-cyberpunk": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-cyberpunk.json"
       ]
     },
     "colorscheme/python-dracula": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-dracula.json"
       ]
     },
     "colorscheme/python-duskfox": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-duskfox.json"
       ]
     },
     "colorscheme/python-emerald": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-emerald.json"
       ]
     },
     "colorscheme/python-espresso": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-espresso.json"
       ]
     },
     "colorscheme/python-everforest": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-everforest.json"
       ]
     },
     "colorscheme/python-flexoki-dark": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-flexoki-dark.json"
       ]
     },
     "colorscheme/python-flexoki-light": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-flexoki-light.json"
       ]
     },
     "colorscheme/python-frappe": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-frappe.json"
       ]
     },
     "colorscheme/python-garnet": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-garnet.json"
       ]
     },
     "colorscheme/python-github-dark": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-github-dark.json"
       ]
     },
     "colorscheme/python-github-light": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-github-light.json"
       ]
     },
     "colorscheme/python-gruvbox": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-gruvbox.json"
       ]
     },
     "colorscheme/python-heliodor": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-heliodor.json"
       ]
     },
     "colorscheme/python-hematite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-hematite.json"
       ]
     },
     "colorscheme/python-horizon": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-horizon.json"
       ]
     },
     "colorscheme/python-iolite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-iolite.json"
       ]
     },
     "colorscheme/python-jade": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-jade.json"
       ]
     },
     "colorscheme/python-jasper": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-jasper.json"
       ]
     },
     "colorscheme/python-kanagawa": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-kanagawa.json"
       ]
     },
     "colorscheme/python-kanagawa-dragon": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-kanagawa-dragon.json"
       ]
     },
     "colorscheme/python-kunzite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-kunzite.json"
       ]
     },
     "colorscheme/python-lapis": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-lapis.json"
       ]
     },
     "colorscheme/python-larimar": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-larimar.json"
       ]
     },
     "colorscheme/python-latte": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-latte.json"
       ]
     },
     "colorscheme/python-macchiato": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-macchiato.json"
       ]
     },
     "colorscheme/python-malachite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-malachite.json"
       ]
     },
     "colorscheme/python-mariana": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-mariana.json"
       ]
     },
     "colorscheme/python-material-darker": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-material-darker.json"
       ]
     },
     "colorscheme/python-material-ocean": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-material-ocean.json"
       ]
     },
     "colorscheme/python-mocha": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-mocha.json"
       ]
     },
     "colorscheme/python-monokai": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-monokai.json"
       ]
     },
     "colorscheme/python-moonstone": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-moonstone.json"
       ]
     },
     "colorscheme/python-morganite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-morganite.json"
       ]
     },
     "colorscheme/python-night-owl": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-night-owl.json"
       ]
     },
     "colorscheme/python-nord": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-nord.json"
       ]
     },
     "colorscheme/python-obsidian": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-obsidian.json"
       ]
     },
     "colorscheme/python-one-dark": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-one-dark.json"
       ]
     },
     "colorscheme/python-onyx": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-onyx.json"
       ]
     },
     "colorscheme/python-opal": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-opal.json"
       ]
     },
     "colorscheme/python-palenight": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-palenight.json"
       ]
     },
     "colorscheme/python-panda": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-panda.json"
       ]
     },
     "colorscheme/python-papercolor-light": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-papercolor-light.json"
       ]
     },
     "colorscheme/python-pearl": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-pearl.json"
       ]
     },
     "colorscheme/python-peridot": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-peridot.json"
       ]
     },
     "colorscheme/python-platinum": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-platinum.json"
       ]
     },
     "colorscheme/python-poimandres": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-poimandres.json"
       ]
     },
     "colorscheme/python-pyrite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-pyrite.json"
       ]
     },
     "colorscheme/python-quartz": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-quartz.json"
       ]
     },
     "colorscheme/python-rhodochrosite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-rhodochrosite.json"
       ]
     },
     "colorscheme/python-rhodonite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-rhodonite.json"
       ]
     },
     "colorscheme/python-rose-pine": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-rose-pine.json"
       ]
     },
     "colorscheme/python-rose-pine-dawn": {
-      "bytes": 61920262,
+      "bytes": 61921701,
       "files": [
         "data/colorschemes/python-rose-pine-dawn.json"
       ]
     },
     "colorscheme/python-rose-pine-moon": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-rose-pine-moon.json"
       ]
     },
     "colorscheme/python-ruby": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-ruby.json"
       ]
     },
     "colorscheme/python-sapphire": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-sapphire.json"
       ]
     },
     "colorscheme/python-shades-of-purple": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-shades-of-purple.json"
       ]
     },
     "colorscheme/python-solarized": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-solarized.json"
       ]
     },
     "colorscheme/python-sphene": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-sphene.json"
       ]
     },
     "colorscheme/python-spinel": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-spinel.json"
       ]
     },
     "colorscheme/python-sugilite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-sugilite.json"
       ]
     },
     "colorscheme/python-sunburst": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-sunburst.json"
       ]
     },
     "colorscheme/python-sunstone": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-sunstone.json"
       ]
     },
     "colorscheme/python-synthwave-84": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-synthwave-84.json"
       ]
     },
     "colorscheme/python-tanzanite": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-tanzanite.json"
       ]
     },
     "colorscheme/python-titanium": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-titanium.json"
       ]
     },
     "colorscheme/python-tokyo": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-tokyo.json"
       ]
     },
     "colorscheme/python-tokyo-storm": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-tokyo-storm.json"
       ]
     },
     "colorscheme/python-topaz": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-topaz.json"
       ]
     },
     "colorscheme/python-tourmaline": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-tourmaline.json"
       ]
     },
     "colorscheme/python-turquoise": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-turquoise.json"
       ]
     },
     "colorscheme/python-vesper": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-vesper.json"
       ]
     },
     "colorscheme/python-zircon": {
-      "bytes": 61920261,
+      "bytes": 61921700,
       "files": [
         "data/colorschemes/python-zircon.json"
       ]
     },
     "core": {
-      "bytes": 61919837,
+      "bytes": 61921276,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -11673,7 +11673,7 @@
       ]
     },
     "desktop": {
-      "bytes": 88565147,
+      "bytes": 88570504,
       "files": [
         "data/KEYBINDINGS.md",
         "data/colorschemes/python-alexandrite.json",
@@ -12795,7 +12795,7 @@
       ]
     },
     "desktopWidgets/python": {
-      "bytes": 70835396,
+      "bytes": 70836853,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -13397,7 +13397,7 @@
       ]
     },
     "dock/python": {
-      "bytes": 70782915,
+      "bytes": 70784372,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -13971,7 +13971,7 @@
       ]
     },
     "launcher/python": {
-      "bytes": 71257748,
+      "bytes": 71259205,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -14559,7 +14559,7 @@
       ]
     },
     "notification/python-notifications": {
-      "bytes": 70785992,
+      "bytes": 70787449,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -15134,7 +15134,7 @@
       ]
     },
     "osd/python-osd": {
-      "bytes": 70784836,
+      "bytes": 70786293,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -15709,7 +15709,7 @@
       ]
     },
     "polkit/python-polkit": {
-      "bytes": 70791002,
+      "bytes": 70792459,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -16286,577 +16286,577 @@
       ]
     },
     "preset/python-alexandrite": {
-      "bytes": 61920141,
+      "bytes": 61921580,
       "files": [
         "data/presets/python-alexandrite.json"
       ]
     },
     "preset/python-amber": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-amber.json"
       ]
     },
     "preset/python-amethyst": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-amethyst.json"
       ]
     },
     "preset/python-ametrine": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-ametrine.json"
       ]
     },
     "preset/python-andromeda": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-andromeda.json"
       ]
     },
     "preset/python-aquamarine": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-aquamarine.json"
       ]
     },
     "preset/python-aventurine": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-aventurine.json"
       ]
     },
     "preset/python-ayu-dark": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-ayu-dark.json"
       ]
     },
     "preset/python-ayu-mirage": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-ayu-mirage.json"
       ]
     },
     "preset/python-benitoite": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-benitoite.json"
       ]
     },
     "preset/python-beryl": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-beryl.json"
       ]
     },
     "preset/python-bloodstone": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-bloodstone.json"
       ]
     },
     "preset/python-bronze": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-bronze.json"
       ]
     },
     "preset/python-carbonfox": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-carbonfox.json"
       ]
     },
     "preset/python-carnelian": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-carnelian.json"
       ]
     },
     "preset/python-charoite": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-charoite.json"
       ]
     },
     "preset/python-chrysocolla": {
-      "bytes": 61920141,
+      "bytes": 61921580,
       "files": [
         "data/presets/python-chrysocolla.json"
       ]
     },
     "preset/python-citrine": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-citrine.json"
       ]
     },
     "preset/python-cobalt2": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-cobalt2.json"
       ]
     },
     "preset/python-copper": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-copper.json"
       ]
     },
     "preset/python-coral": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-coral.json"
       ]
     },
     "preset/python-cyberpunk": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-cyberpunk.json"
       ]
     },
     "preset/python-default": {
-      "bytes": 61920062,
+      "bytes": 61921501,
       "files": [
         "data/presets/python-default.json"
       ]
     },
     "preset/python-dracula": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-dracula.json"
       ]
     },
     "preset/python-duskfox": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-duskfox.json"
       ]
     },
     "preset/python-emerald": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-emerald.json"
       ]
     },
     "preset/python-espresso": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-espresso.json"
       ]
     },
     "preset/python-everforest": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-everforest.json"
       ]
     },
     "preset/python-flexoki-dark": {
-      "bytes": 61920142,
+      "bytes": 61921581,
       "files": [
         "data/presets/python-flexoki-dark.json"
       ]
     },
     "preset/python-flexoki-light": {
-      "bytes": 61920144,
+      "bytes": 61921583,
       "files": [
         "data/presets/python-flexoki-light.json"
       ]
     },
     "preset/python-frappe": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-frappe.json"
       ]
     },
     "preset/python-garnet": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-garnet.json"
       ]
     },
     "preset/python-github-dark": {
-      "bytes": 61920141,
+      "bytes": 61921580,
       "files": [
         "data/presets/python-github-dark.json"
       ]
     },
     "preset/python-github-light": {
-      "bytes": 61920143,
+      "bytes": 61921582,
       "files": [
         "data/presets/python-github-light.json"
       ]
     },
     "preset/python-gruvbox": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-gruvbox.json"
       ]
     },
     "preset/python-heliodor": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-heliodor.json"
       ]
     },
     "preset/python-hematite": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-hematite.json"
       ]
     },
     "preset/python-horizon": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-horizon.json"
       ]
     },
     "preset/python-iolite": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-iolite.json"
       ]
     },
     "preset/python-jade": {
-      "bytes": 61920134,
+      "bytes": 61921573,
       "files": [
         "data/presets/python-jade.json"
       ]
     },
     "preset/python-jasper": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-jasper.json"
       ]
     },
     "preset/python-kanagawa": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-kanagawa.json"
       ]
     },
     "preset/python-kanagawa-dragon": {
-      "bytes": 61920145,
+      "bytes": 61921584,
       "files": [
         "data/presets/python-kanagawa-dragon.json"
       ]
     },
     "preset/python-kunzite": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-kunzite.json"
       ]
     },
     "preset/python-lapis": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-lapis.json"
       ]
     },
     "preset/python-larimar": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-larimar.json"
       ]
     },
     "preset/python-latte": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-latte.json"
       ]
     },
     "preset/python-macchiato": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-macchiato.json"
       ]
     },
     "preset/python-malachite": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-malachite.json"
       ]
     },
     "preset/python-mariana": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-mariana.json"
       ]
     },
     "preset/python-material-darker": {
-      "bytes": 61920145,
+      "bytes": 61921584,
       "files": [
         "data/presets/python-material-darker.json"
       ]
     },
     "preset/python-material-ocean": {
-      "bytes": 61920144,
+      "bytes": 61921583,
       "files": [
         "data/presets/python-material-ocean.json"
       ]
     },
     "preset/python-mocha": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-mocha.json"
       ]
     },
     "preset/python-monokai": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-monokai.json"
       ]
     },
     "preset/python-moonstone": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-moonstone.json"
       ]
     },
     "preset/python-morganite": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-morganite.json"
       ]
     },
     "preset/python-night-owl": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-night-owl.json"
       ]
     },
     "preset/python-nord": {
-      "bytes": 61920134,
+      "bytes": 61921573,
       "files": [
         "data/presets/python-nord.json"
       ]
     },
     "preset/python-obsidian": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-obsidian.json"
       ]
     },
     "preset/python-one-dark": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-one-dark.json"
       ]
     },
     "preset/python-onyx": {
-      "bytes": 61920134,
+      "bytes": 61921573,
       "files": [
         "data/presets/python-onyx.json"
       ]
     },
     "preset/python-opal": {
-      "bytes": 61920134,
+      "bytes": 61921573,
       "files": [
         "data/presets/python-opal.json"
       ]
     },
     "preset/python-palenight": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-palenight.json"
       ]
     },
     "preset/python-panda": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-panda.json"
       ]
     },
     "preset/python-papercolor-light": {
-      "bytes": 61920147,
+      "bytes": 61921586,
       "files": [
         "data/presets/python-papercolor-light.json"
       ]
     },
     "preset/python-pearl": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-pearl.json"
       ]
     },
     "preset/python-peridot": {
-      "bytes": 61920137,
+      "bytes": 61921576,
       "files": [
         "data/presets/python-peridot.json"
       ]
     },
     "preset/python-platinum": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-platinum.json"
       ]
     },
     "preset/python-poimandres": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-poimandres.json"
       ]
     },
     "preset/python-pyrite": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-pyrite.json"
       ]
     },
     "preset/python-quartz": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-quartz.json"
       ]
     },
     "preset/python-rhodochrosite": {
-      "bytes": 61920143,
+      "bytes": 61921582,
       "files": [
         "data/presets/python-rhodochrosite.json"
       ]
     },
     "preset/python-rhodonite": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-rhodonite.json"
       ]
     },
     "preset/python-rose-pine": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-rose-pine.json"
       ]
     },
     "preset/python-rose-pine-dawn": {
-      "bytes": 61920145,
+      "bytes": 61921584,
       "files": [
         "data/presets/python-rose-pine-dawn.json"
       ]
     },
     "preset/python-rose-pine-moon": {
-      "bytes": 61920144,
+      "bytes": 61921583,
       "files": [
         "data/presets/python-rose-pine-moon.json"
       ]
     },
     "preset/python-ruby": {
-      "bytes": 61920134,
+      "bytes": 61921573,
       "files": [
         "data/presets/python-ruby.json"
       ]
     },
     "preset/python-sapphire": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-sapphire.json"
       ]
     },
     "preset/python-shades-of-purple": {
-      "bytes": 61920146,
+      "bytes": 61921585,
       "files": [
         "data/presets/python-shades-of-purple.json"
       ]
     },
     "preset/python-solarized": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-solarized.json"
       ]
     },
     "preset/python-sphene": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-sphene.json"
       ]
     },
     "preset/python-spinel": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-spinel.json"
       ]
     },
     "preset/python-sugilite": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-sugilite.json"
       ]
     },
     "preset/python-sunburst": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-sunburst.json"
       ]
     },
     "preset/python-sunstone": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-sunstone.json"
       ]
     },
     "preset/python-synthwave-84": {
-      "bytes": 61920142,
+      "bytes": 61921581,
       "files": [
         "data/presets/python-synthwave-84.json"
       ]
     },
     "preset/python-tanzanite": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-tanzanite.json"
       ]
     },
     "preset/python-titanium": {
-      "bytes": 61920138,
+      "bytes": 61921577,
       "files": [
         "data/presets/python-titanium.json"
       ]
     },
     "preset/python-tokyo": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-tokyo.json"
       ]
     },
     "preset/python-tokyo-storm": {
-      "bytes": 61920141,
+      "bytes": 61921580,
       "files": [
         "data/presets/python-tokyo-storm.json"
       ]
     },
     "preset/python-topaz": {
-      "bytes": 61920135,
+      "bytes": 61921574,
       "files": [
         "data/presets/python-topaz.json"
       ]
     },
     "preset/python-tourmaline": {
-      "bytes": 61920140,
+      "bytes": 61921579,
       "files": [
         "data/presets/python-tourmaline.json"
       ]
     },
     "preset/python-turquoise": {
-      "bytes": 61920139,
+      "bytes": 61921578,
       "files": [
         "data/presets/python-turquoise.json"
       ]
     },
     "preset/python-vesper": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-vesper.json"
       ]
     },
     "preset/python-zircon": {
-      "bytes": 61920136,
+      "bytes": 61921575,
       "files": [
         "data/presets/python-zircon.json"
       ]
     },
     "sidebar/python-syspanel": {
-      "bytes": 70784951,
+      "bytes": 70786408,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",
@@ -17431,7 +17431,7 @@
       ]
     },
     "wallpaperPicker/python-wallpapers": {
-      "bytes": 73128358,
+      "bytes": 73129815,
       "files": [
         "qml/HostedPanel.qml",
         "qml/ShellOverlayWindow.qml",

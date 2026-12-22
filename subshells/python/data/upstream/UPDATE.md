@@ -1,6 +1,6 @@
 ## Upstream update: python
 
-- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [98d5178f0efb → 3ab092c6be4e](https://github.com/ilyamiro/serpantinum/compare/98d5178f0efb9a4007ee8ef970572de144919ce6...3ab092c6be4ea9903a373b3ce5d7c97a35244fa3)
+- [ilyamiro/serpantinum](https://github.com/ilyamiro/serpantinum): [3ab092c6be4e → d954444aebba](https://github.com/ilyamiro/serpantinum/compare/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3...d954444aebba629945fa7721e4969da2afe3f8c2)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -81,6 +81,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve python <file>`.
 
 ### Warnings
 
+- Upstream changed the source of Ryoku adapter qml/singletons/environment/Gamma.qml: src/quickshell/singletons/environment/Gamma.qml (Ryoku seam: keeps upstream&#x27;s members over Ryoku&#x27;s services.)
 - Derive on upstream head failed: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key &#x27;defaultWidthRatio&#x27;
 
 ### Review and acceptance
@@ -113,50 +114,56 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| install/requirements.json | outside port | shared | outside port |
-| packaging/aur/serpantinum-git/PKGBUILD | outside port | shared | outside port |
-| packaging/aur/serpantinum/PKGBUILD | outside port | shared | outside port |
-| services/presets-worker/README.md | outside port | services | outside port |
-| services/presets-worker/scripts/e2e-local.sh | outside port | services | outside port |
-| services/presets-worker/src/github.ts | outside port | services | outside port |
-| services/presets-worker/src/presets.ts | outside port | services | outside port |
-| services/presets-worker/src/storage.ts | outside port | services | outside port |
-| services/presets-worker/test/github.test.ts | outside port | services | outside port |
-| src/quickshell/guide/bar/general/BarGeneralState.qml | qml/guide/bar/general/BarGeneralState.qml | bar, guide | conflict |
-| src/quickshell/guide/bar/modules/BarModulesSettings.qml | qml/guide/bar/modules/BarModulesSettings.qml | bar, guide, settings | merged; local changes preserved |
-| src/quickshell/guide/general/GeneralPresetsTab.qml | outside port | guide | excluded: Serpantinum&#x27;s settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through &#x27;ryoku-shell shells apply&#x27;, which the Theme tab already offers. |
-| src/quickshell/lock/Lock.qml | outside port | shared | excluded: Ryoku&#x27;s lock screen owns locking (Super+L); Serpantinum&#x27;s lock, its intro effects and its lock redactor are not ported. |
-| src/quickshell/lock/LockScreen.qml | outside port | shared | excluded: Ryoku&#x27;s lock screen owns locking (Super+L); Serpantinum&#x27;s lock, its intro effects and its lock redactor are not ported. |
-| src/quickshell/singletons/system/CompositorStateBase.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
-| src/quickshell/singletons/system/MangoState.qml | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
-| src/quickshell/singletons/system/NiriState.qml | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
-| src/quickshell/singletons/system/SwayState.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
-| src/quickshell/singletons/system/UmbrielState.qml | outside port | shared | excluded: Compositor state comes from Ryoku&#x27;s Wm through the Compositor seam; upstream&#x27;s per-compositor event streams are not ported. |
-| website/src/components/Presets/api.ts | outside port | shared | outside port |
-| website/src/components/Presets/styles.module.css | outside port | shared | outside port |
-| website/src/pages/presets/index.tsx | outside port | shared | outside port |
-| website/src/pages/presets/upload.tsx | outside port | shared | outside port |
-| website/src/pages/presets/view.tsx | outside port | shared | outside port |
+| .gitignore | outside port | shared | outside port |
+| src/assets/languages/ar.json | qml/assets/languages/ar.json | shared | merged; local changes preserved |
+| src/assets/languages/az.json | qml/assets/languages/az.json | shared | merged; local changes preserved |
+| src/assets/languages/bg.json | qml/assets/languages/bg.json | shared | merged; local changes preserved |
+| src/assets/languages/bn.json | qml/assets/languages/bn.json | shared | merged; local changes preserved |
+| src/assets/languages/de.json | qml/assets/languages/de.json | shared | conflict |
+| src/assets/languages/en.json | qml/assets/languages/en.json | shared | conflict |
+| src/assets/languages/es.json | qml/assets/languages/es.json | shared | conflict |
+| src/assets/languages/fa.json | qml/assets/languages/fa.json | shared | merged; local changes preserved |
+| src/assets/languages/fr.json | qml/assets/languages/fr.json | shared | conflict |
+| src/assets/languages/hi.json | qml/assets/languages/hi.json | shared | merged; local changes preserved |
+| src/assets/languages/hr.json | qml/assets/languages/hr.json | shared | merged; local changes preserved |
+| src/assets/languages/hy.json | qml/assets/languages/hy.json | shared | merged; local changes preserved |
+| src/assets/languages/id.json | qml/assets/languages/id.json | shared | merged; local changes preserved |
+| src/assets/languages/it.json | qml/assets/languages/it.json | shared | conflict |
+| src/assets/languages/ja.json | qml/assets/languages/ja.json | shared | merged; local changes preserved |
+| src/assets/languages/ko.json | qml/assets/languages/ko.json | shared | merged; local changes preserved |
+| src/assets/languages/nl.json | qml/assets/languages/nl.json | shared | conflict |
+| src/assets/languages/pl.json | qml/assets/languages/pl.json | shared | conflict |
+| src/assets/languages/pt.json | qml/assets/languages/pt.json | shared | conflict |
+| src/assets/languages/ru.json | qml/assets/languages/ru.json | shared | conflict |
+| src/assets/languages/sr.json | qml/assets/languages/sr.json | shared | merged; local changes preserved |
+| src/assets/languages/tr.json | qml/assets/languages/tr.json | shared | merged; local changes preserved |
+| src/assets/languages/ua.json | qml/assets/languages/ua.json | shared | conflict |
+| src/assets/languages/vi.json | qml/assets/languages/vi.json | shared | merged; local changes preserved |
+| src/assets/languages/zh.json | qml/assets/languages/zh.json | shared | merged; local changes preserved |
+| src/assets/languages/zh_tw.json | qml/assets/languages/zh_tw.json | shared | merged; local changes preserved |
+| src/assets/matugen/apps/fastfetch/serpantinum.jsonc | outside port | shared | excluded: Serpantinum&#x27;s app theming writes Matugen templates into other apps&#x27; configs; Ryoku&#x27;s palette bridge themes apps, so the app list, its popups and templates are not ported. |
+| src/quickshell/bar/faces/bt/BtFace.qml | qml/bar/faces/bt/BtFace.qml | bar | merged; local changes preserved |
+| src/quickshell/guide/display/DisplayMonitorCard.qml | outside port | guide | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| src/quickshell/singletons/environment/Gamma.qml | qml/singletons/environment/Gamma.qml | shared | Ryoku adapter |
+| src/scripts/system/exit.sh | outside port | shared | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
 
 ### Changed shortcut definitions
 
-- src/quickshell/guide/bar/general/BarGeneralState.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- src/quickshell/guide/bar/modules/BarModulesSettings.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/bar/faces/bt/BtFace.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- src/quickshell/singletons/environment/Gamma.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [88f6d40371e1](https://github.com/ilyamiro/serpantinum/commit/88f6d40371e1b9df71e738ee28ad096461599dab) — ilyamiro: perf(lock): start PAM after the intro animation so its fork doesn&#x27;t stutter the lock animation
-- [ca1bcdfe316f](https://github.com/ilyamiro/serpantinum/commit/ca1bcdfe316f9bc468ab23d9957fb663a80fe44b) — ilyamiro: chore(aur): bundle Ski 0.7.13
-- [630fda4f6a16](https://github.com/ilyamiro/serpantinum/commit/630fda4f6a164efec65a21a03d0f7522b4599c35) — ilyamiro: chore(install): require Ski 0.7.13
-- [60193b055d38](https://github.com/ilyamiro/serpantinum/commit/60193b055d384c1bec31470b20e37881a961392b) — ilyamiro: chore(aur): bundle Ski 0.7.14
-- [aba38ba3545b](https://github.com/ilyamiro/serpantinum/commit/aba38ba3545b48fec20838c7f1dfe3ba3dda388c) — ilyamiro: chore(install): require Ski 0.7.14
-- [8e93a1ded83b](https://github.com/ilyamiro/serpantinum/commit/8e93a1ded83b01387989b8f87c89f72141b2ded0) — ilyamiro: fix(guide): save dragged menu buttons and sysmon stats as arrays so the order doesn&#x27;t reset
-- [bf3541af7854](https://github.com/ilyamiro/serpantinum/commit/bf3541af7854e07e2059fe1bab36ede2f5e2ca46) — ilyamiro: fix(compositor): pass core state as JSON text so Qt 6.12 keeps Sway, Mango and Umbriel window lists
-- [75875ddeeade](https://github.com/ilyamiro/serpantinum/commit/75875ddeeadeba86599aa21bb7fb4a47c9fb252f) — ilyamiro: fix(guide): keep the bar&#x27;s selected monitors on Qt 6.12 instead of resetting to all
-- [67cd8e576b1d](https://github.com/ilyamiro/serpantinum/commit/67cd8e576b1df45904255ad24a79a9d023f46a14) — ilyamiro: fix(presets): apply system presets from the loaded list so Qt 6.12 keeps their widgets and lockscreen
-- [3ab092c6be4e](https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3) — ilyamiro: feat(presets): delete user presets on ban and add admin ban UI
+- [411d2dc73348](https://github.com/ilyamiro/serpantinum/commit/411d2dc73348a920d81b97f9de81a1fc0e37b283) — ilyamiro: chore: drop codebase-memory from gitignore
+- [f38e7992a03d](https://github.com/ilyamiro/serpantinum/commit/f38e7992a03dbaf0946152387ddec36f300153c6) — ilyamiro: fix(bar): show bluetooth module whenever an adapter exists instead of hiding it on desktops
+- [6e6d8319b0e6](https://github.com/ilyamiro/serpantinum/commit/6e6d8319b0e6ca1a4b366e85b9f6736d835e59b5) — ilyamiro: fix(logout): run exit.sh in its own systemd scope so stopping the session target no longer kills it before the compositor exits
+- [884b7541e884](https://github.com/ilyamiro/serpantinum/commit/884b7541e884bf9c3a80d9e0a0cbe59c182ea0c2) — Claniel: fix(gamma): use the temperature slider as the night temperature in auto mode
+- [1e0b9685b439](https://github.com/ilyamiro/serpantinum/commit/1e0b9685b4396b3353e8aa8c5e6b5566bad33890) — ilyamiro: feat(theme): show a compact Serpantinum logo in the fastfetch theme
+- [ac169d76ba65](https://github.com/ilyamiro/serpantinum/commit/ac169d76ba65bed702f52a5f9aa76e16fbdad116) — Illia Miroshnichenko: Merge pull request #736 from Claniel/fix/gamma-auto-night-temperature
+- [06eddb8395f6](https://github.com/ilyamiro/serpantinum/commit/06eddb8395f6ae8396d89b9dca535f901872901c) — ilyamiro: feat(gamma): keep the temperature slider visible in auto mode so the night temperature can be adjusted
+- [d954444aebba](https://github.com/ilyamiro/serpantinum/commit/d954444aebba629945fa7721e4969da2afe3f8c2) — ilyamiro: feat(i18n): describe the temperature slider as night warmth in auto mode in every language
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

@@ -1056,9 +1056,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L102 `Shortcut {`; keys: dynamic (c7a3ecdf69987fe3)
 - L103 `sequence: &quot;Escape&quot;`; keys: ESCAPE (769f29728c077ae2)
 
-### src/quickshell/bar/faces/bt/BtFace.qml
-
-
 ### src/quickshell/bar/faces/media/MediaFace.qml
 
 
@@ -1262,9 +1259,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### src/quickshell/singletons/audio/Sounds.qml
 
 
-### src/quickshell/singletons/environment/Gamma.qml
-
-
 ### src/quickshell/singletons/system/AppMatcher.qml
 
 
@@ -1315,4 +1309,10 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 
 ### src/quickshell/guide/bar/modules/BarModulesSettings.qml
+
+
+### src/quickshell/bar/faces/bt/BtFace.qml
+
+
+### src/quickshell/singletons/environment/Gamma.qml
 

@@ -1908,6 +1908,54 @@
       "sha": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
       "subject": "feat(presets): delete user presets on ban and add admin ban UI",
       "url": "https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "411d2dc73348a920d81b97f9de81a1fc0e37b283",
+      "subject": "chore: drop codebase-memory from gitignore",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/411d2dc73348a920d81b97f9de81a1fc0e37b283"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "f38e7992a03dbaf0946152387ddec36f300153c6",
+      "subject": "fix(bar): show bluetooth module whenever an adapter exists instead of hiding it on desktops",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f38e7992a03dbaf0946152387ddec36f300153c6"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "6e6d8319b0e6ca1a4b366e85b9f6736d835e59b5",
+      "subject": "fix(logout): run exit.sh in its own systemd scope so stopping the session target no longer kills it before the compositor exits",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/6e6d8319b0e6ca1a4b366e85b9f6736d835e59b5"
+    },
+    {
+      "author": "Claniel",
+      "sha": "884b7541e884bf9c3a80d9e0a0cbe59c182ea0c2",
+      "subject": "fix(gamma): use the temperature slider as the night temperature in auto mode",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/884b7541e884bf9c3a80d9e0a0cbe59c182ea0c2"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "1e0b9685b4396b3353e8aa8c5e6b5566bad33890",
+      "subject": "feat(theme): show a compact Serpantinum logo in the fastfetch theme",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1e0b9685b4396b3353e8aa8c5e6b5566bad33890"
+    },
+    {
+      "author": "Illia Miroshnichenko",
+      "sha": "ac169d76ba65bed702f52a5f9aa76e16fbdad116",
+      "subject": "Merge pull request #736 from Claniel/fix/gamma-auto-night-temperature",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ac169d76ba65bed702f52a5f9aa76e16fbdad116"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "06eddb8395f6ae8396d89b9dca535f901872901c",
+      "subject": "feat(gamma): keep the temperature slider visible in auto mode so the night temperature can be adjusted",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/06eddb8395f6ae8396d89b9dca535f901872901c"
+    },
+    {
+      "author": "ilyamiro",
+      "sha": "d954444aebba629945fa7721e4969da2afe3f8c2",
+      "subject": "feat(i18n): describe the temperature slider as night warmth in auto mode in every language",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/d954444aebba629945fa7721e4969da2afe3f8c2"
     }
   ]
 }

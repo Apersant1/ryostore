@@ -7239,11 +7239,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/bar/faces/bt/BtFace.qml",
-      "sha256": "96a4ab4a09b8942580b205779d0eb7c2359b339a564ca9251a76fa55a71d3f21"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/bar/faces/media/MediaFace.qml",
       "sha256": "c7e1b6353042a7f4c6c37df7ec456076f439a005577775af097714733352ed71"
     },
@@ -7910,11 +7905,6 @@
     },
     {
       "inventory": [],
-      "path": "src/quickshell/singletons/environment/Gamma.qml",
-      "sha256": "16d280210976ceec1f26b99a3afbfa7829bdc9436db2498ab254fef33cd0d81c"
-    },
-    {
-      "inventory": [],
       "path": "src/quickshell/singletons/system/AppMatcher.qml",
       "sha256": "280dfb0f8812f08ea55048d8ee432e3ef952e84ae209ce2d0b1673180f8c14ed"
     },
@@ -8058,6 +8048,16 @@
       "inventory": [],
       "path": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
       "sha256": "4592ca6a091c56fb599bafac726c599e168030a6d31f150d1b8616677feaecc8"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/bar/faces/bt/BtFace.qml",
+      "sha256": "c1734fe3057efbe96692f63480f42102b3a9e4fbd4e460438ecbd7dbd8cbcf8a"
+    },
+    {
+      "inventory": [],
+      "path": "src/quickshell/singletons/environment/Gamma.qml",
+      "sha256": "5720615d1608d7928f32e34a75763368d979bdb963321354b6b149876a89cb42"
     }
   ]
 }

@@ -4,11 +4,11 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+  "acceptedRevision": "d954444aebba629945fa7721e4969da2afe3f8c2",
   "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
+  "candidate": "d954444aebba629945fa7721e4969da2afe3f8c2",
   "changes": [
     {
       "components": [
@@ -16,151 +16,308 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "install/requirements.json",
-      "old": "install/requirements.json",
+      "new": ".gitignore",
+      "old": ".gitignore",
       "status": "M"
     },
     {
       "components": [
         "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "packaging/aur/serpantinum-git/PKGBUILD",
-      "old": "packaging/aur/serpantinum-git/PKGBUILD",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "packaging/aur/serpantinum/PKGBUILD",
-      "old": "packaging/aur/serpantinum/PKGBUILD",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/README.md",
-      "old": "services/presets-worker/README.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/scripts/e2e-local.sh",
-      "old": "services/presets-worker/scripts/e2e-local.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/src/github.ts",
-      "old": "services/presets-worker/src/github.ts",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/src/presets.ts",
-      "old": "services/presets-worker/src/presets.ts",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/src/storage.ts",
-      "old": "services/presets-worker/src/storage.ts",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "services/presets-worker/test/github.test.ts",
-      "old": "services/presets-worker/test/github.test.ts",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "guide"
-      ],
-      "disposition": "conflict",
-      "local": "qml/guide/bar/general/BarGeneralState.qml",
-      "new": "src/quickshell/guide/bar/general/BarGeneralState.qml",
-      "old": "src/quickshell/guide/bar/general/BarGeneralState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar",
-        "guide",
-        "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
-      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
-      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "local": "qml/assets/languages/ar.json",
+      "new": "src/assets/languages/ar.json",
+      "old": "src/assets/languages/ar.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/az.json",
+      "new": "src/assets/languages/az.json",
+      "old": "src/assets/languages/az.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/bg.json",
+      "new": "src/assets/languages/bg.json",
+      "old": "src/assets/languages/bg.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/bn.json",
+      "new": "src/assets/languages/bn.json",
+      "old": "src/assets/languages/bn.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/de.json",
+      "new": "src/assets/languages/de.json",
+      "old": "src/assets/languages/de.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/en.json",
+      "new": "src/assets/languages/en.json",
+      "old": "src/assets/languages/en.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/es.json",
+      "new": "src/assets/languages/es.json",
+      "old": "src/assets/languages/es.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/fa.json",
+      "new": "src/assets/languages/fa.json",
+      "old": "src/assets/languages/fa.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/fr.json",
+      "new": "src/assets/languages/fr.json",
+      "old": "src/assets/languages/fr.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/hi.json",
+      "new": "src/assets/languages/hi.json",
+      "old": "src/assets/languages/hi.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/hr.json",
+      "new": "src/assets/languages/hr.json",
+      "old": "src/assets/languages/hr.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/hy.json",
+      "new": "src/assets/languages/hy.json",
+      "old": "src/assets/languages/hy.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/id.json",
+      "new": "src/assets/languages/id.json",
+      "old": "src/assets/languages/id.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/it.json",
+      "new": "src/assets/languages/it.json",
+      "old": "src/assets/languages/it.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/ja.json",
+      "new": "src/assets/languages/ja.json",
+      "old": "src/assets/languages/ja.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/ko.json",
+      "new": "src/assets/languages/ko.json",
+      "old": "src/assets/languages/ko.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/nl.json",
+      "new": "src/assets/languages/nl.json",
+      "old": "src/assets/languages/nl.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/pl.json",
+      "new": "src/assets/languages/pl.json",
+      "old": "src/assets/languages/pl.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/pt.json",
+      "new": "src/assets/languages/pt.json",
+      "old": "src/assets/languages/pt.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/ru.json",
+      "new": "src/assets/languages/ru.json",
+      "old": "src/assets/languages/ru.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/sr.json",
+      "new": "src/assets/languages/sr.json",
+      "old": "src/assets/languages/sr.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/tr.json",
+      "new": "src/assets/languages/tr.json",
+      "old": "src/assets/languages/tr.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/assets/languages/ua.json",
+      "new": "src/assets/languages/ua.json",
+      "old": "src/assets/languages/ua.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/vi.json",
+      "new": "src/assets/languages/vi.json",
+      "old": "src/assets/languages/vi.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/zh.json",
+      "new": "src/assets/languages/zh.json",
+      "old": "src/assets/languages/zh.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/assets/languages/zh_tw.json",
+      "new": "src/assets/languages/zh_tw.json",
+      "old": "src/assets/languages/zh_tw.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Serpantinum's app theming writes Matugen templates into other apps' configs; Ryoku's palette bridge themes apps, so the app list, its popups and templates are not ported.",
+      "local": null,
+      "new": "src/assets/matugen/apps/fastfetch/serpantinum.jsonc",
+      "old": "src/assets/matugen/apps/fastfetch/serpantinum.jsonc",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/bt/BtFace.qml",
+      "new": "src/quickshell/bar/faces/bt/BtFace.qml",
+      "old": "src/quickshell/bar/faces/bt/BtFace.qml",
       "status": "M"
     },
     {
       "components": [
         "guide"
       ],
-      "disposition": "excluded: Serpantinum's settings presets and community preset exchange (its own preset servers); on Ryoku a look is a store preset applied through `ryoku-shell shells apply`, which the Theme tab already offers.",
+      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
       "local": null,
-      "new": "src/quickshell/guide/general/GeneralPresetsTab.qml",
-      "old": "src/quickshell/guide/general/GeneralPresetsTab.qml",
+      "new": "src/quickshell/guide/display/DisplayMonitorCard.qml",
+      "old": "src/quickshell/guide/display/DisplayMonitorCard.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
-      "local": null,
-      "new": "src/quickshell/lock/Lock.qml",
-      "old": "src/quickshell/lock/Lock.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Ryoku's lock screen owns locking (Super+L); Serpantinum's lock, its intro effects and its lock redactor are not ported.",
-      "local": null,
-      "new": "src/quickshell/lock/LockScreen.qml",
-      "old": "src/quickshell/lock/LockScreen.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
-      "local": null,
-      "new": "src/quickshell/singletons/system/CompositorStateBase.qml",
-      "old": "src/quickshell/singletons/system/CompositorStateBase.qml",
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Gamma.qml",
+      "new": "src/quickshell/singletons/environment/Gamma.qml",
+      "old": "src/quickshell/singletons/environment/Gamma.qml",
       "status": "M"
     },
     {
@@ -169,88 +326,8 @@
       ],
       "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
       "local": null,
-      "new": "src/quickshell/singletons/system/MangoState.qml",
-      "old": "src/quickshell/singletons/system/MangoState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Not vendored in this baseline; see the reported diff before deciding to port it.",
-      "local": null,
-      "new": "src/quickshell/singletons/system/NiriState.qml",
-      "old": "src/quickshell/singletons/system/NiriState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
-      "local": null,
-      "new": "src/quickshell/singletons/system/SwayState.qml",
-      "old": "src/quickshell/singletons/system/SwayState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Compositor state comes from Ryoku's Wm through the Compositor seam; upstream's per-compositor event streams are not ported.",
-      "local": null,
-      "new": "src/quickshell/singletons/system/UmbrielState.qml",
-      "old": "src/quickshell/singletons/system/UmbrielState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "website/src/components/Presets/api.ts",
-      "old": "website/src/components/Presets/api.ts",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "website/src/components/Presets/styles.module.css",
-      "old": "website/src/components/Presets/styles.module.css",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "website/src/pages/presets/index.tsx",
-      "old": "website/src/pages/presets/index.tsx",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "website/src/pages/presets/upload.tsx",
-      "old": "website/src/pages/presets/upload.tsx",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "website/src/pages/presets/view.tsx",
-      "old": "website/src/pages/presets/view.tsx",
+      "new": "src/scripts/system/exit.sh",
+      "old": "src/scripts/system/exit.sh",
       "status": "M"
     }
   ],
@@ -771,27 +848,24 @@
     {
       "added": [],
       "components": [
-        "bar",
-        "guide"
+        "bar"
       ],
-      "disposition": "conflict",
-      "local": "qml/guide/bar/general/BarGeneralState.qml",
-      "new": "src/quickshell/guide/bar/general/BarGeneralState.qml",
-      "old": "src/quickshell/guide/bar/general/BarGeneralState.qml",
+      "disposition": "merged; local changes preserved",
+      "local": "qml/bar/faces/bt/BtFace.qml",
+      "new": "src/quickshell/bar/faces/bt/BtFace.qml",
+      "old": "src/quickshell/bar/faces/bt/BtFace.qml",
       "removed": [],
       "status": "M"
     },
     {
       "added": [],
       "components": [
-        "bar",
-        "guide",
-        "settings"
+        "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/guide/bar/modules/BarModulesSettings.qml",
-      "new": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
-      "old": "src/quickshell/guide/bar/modules/BarModulesSettings.qml",
+      "disposition": "Ryoku adapter",
+      "local": "qml/singletons/environment/Gamma.qml",
+      "new": "src/quickshell/singletons/environment/Gamma.qml",
+      "old": "src/quickshell/singletons/environment/Gamma.qml",
       "removed": [],
       "status": "M"
     }
@@ -929,7 +1003,7 @@
     }
   ],
   "new": [],
-  "previous": "98d5178f0efb9a4007ee8ef970572de144919ce6",
+  "previous": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
   "repository": "ilyamiro/serpantinum",
   "schema": 2,
   "todo": [
@@ -941,74 +1015,63 @@
   "upstreamCommits": [
     {
       "author": "ilyamiro",
-      "sha": "88f6d40371e1b9df71e738ee28ad096461599dab",
-      "subject": "perf(lock): start PAM after the intro animation so its fork doesn't stutter the lock animation",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/88f6d40371e1b9df71e738ee28ad096461599dab"
+      "sha": "411d2dc73348a920d81b97f9de81a1fc0e37b283",
+      "subject": "chore: drop codebase-memory from gitignore",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/411d2dc73348a920d81b97f9de81a1fc0e37b283"
     },
     {
       "author": "ilyamiro",
-      "sha": "ca1bcdfe316f9bc468ab23d9957fb663a80fe44b",
-      "subject": "chore(aur): bundle Ski 0.7.13",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/ca1bcdfe316f9bc468ab23d9957fb663a80fe44b"
+      "sha": "f38e7992a03dbaf0946152387ddec36f300153c6",
+      "subject": "fix(bar): show bluetooth module whenever an adapter exists instead of hiding it on desktops",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/f38e7992a03dbaf0946152387ddec36f300153c6"
     },
     {
       "author": "ilyamiro",
-      "sha": "630fda4f6a164efec65a21a03d0f7522b4599c35",
-      "subject": "chore(install): require Ski 0.7.13",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/630fda4f6a164efec65a21a03d0f7522b4599c35"
+      "sha": "6e6d8319b0e6ca1a4b366e85b9f6736d835e59b5",
+      "subject": "fix(logout): run exit.sh in its own systemd scope so stopping the session target no longer kills it before the compositor exits",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/6e6d8319b0e6ca1a4b366e85b9f6736d835e59b5"
+    },
+    {
+      "author": "Claniel",
+      "sha": "884b7541e884bf9c3a80d9e0a0cbe59c182ea0c2",
+      "subject": "fix(gamma): use the temperature slider as the night temperature in auto mode",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/884b7541e884bf9c3a80d9e0a0cbe59c182ea0c2"
     },
     {
       "author": "ilyamiro",
-      "sha": "60193b055d384c1bec31470b20e37881a961392b",
-      "subject": "chore(aur): bundle Ski 0.7.14",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/60193b055d384c1bec31470b20e37881a961392b"
+      "sha": "1e0b9685b4396b3353e8aa8c5e6b5566bad33890",
+      "subject": "feat(theme): show a compact Serpantinum logo in the fastfetch theme",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/1e0b9685b4396b3353e8aa8c5e6b5566bad33890"
+    },
+    {
+      "author": "Illia Miroshnichenko",
+      "sha": "ac169d76ba65bed702f52a5f9aa76e16fbdad116",
+      "subject": "Merge pull request #736 from Claniel/fix/gamma-auto-night-temperature",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/ac169d76ba65bed702f52a5f9aa76e16fbdad116"
     },
     {
       "author": "ilyamiro",
-      "sha": "aba38ba3545b48fec20838c7f1dfe3ba3dda388c",
-      "subject": "chore(install): require Ski 0.7.14",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/aba38ba3545b48fec20838c7f1dfe3ba3dda388c"
+      "sha": "06eddb8395f6ae8396d89b9dca535f901872901c",
+      "subject": "feat(gamma): keep the temperature slider visible in auto mode so the night temperature can be adjusted",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/06eddb8395f6ae8396d89b9dca535f901872901c"
     },
     {
       "author": "ilyamiro",
-      "sha": "8e93a1ded83b01387989b8f87c89f72141b2ded0",
-      "subject": "fix(guide): save dragged menu buttons and sysmon stats as arrays so the order doesn't reset",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/8e93a1ded83b01387989b8f87c89f72141b2ded0"
-    },
-    {
-      "author": "ilyamiro",
-      "sha": "bf3541af7854e07e2059fe1bab36ede2f5e2ca46",
-      "subject": "fix(compositor): pass core state as JSON text so Qt 6.12 keeps Sway, Mango and Umbriel window lists",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/bf3541af7854e07e2059fe1bab36ede2f5e2ca46"
-    },
-    {
-      "author": "ilyamiro",
-      "sha": "75875ddeeadeba86599aa21bb7fb4a47c9fb252f",
-      "subject": "fix(guide): keep the bar's selected monitors on Qt 6.12 instead of resetting to all",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/75875ddeeadeba86599aa21bb7fb4a47c9fb252f"
-    },
-    {
-      "author": "ilyamiro",
-      "sha": "67cd8e576b1df45904255ad24a79a9d023f46a14",
-      "subject": "fix(presets): apply system presets from the loaded list so Qt 6.12 keeps their widgets and lockscreen",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/67cd8e576b1df45904255ad24a79a9d023f46a14"
-    },
-    {
-      "author": "ilyamiro",
-      "sha": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
-      "subject": "feat(presets): delete user presets on ban and add admin ban UI",
-      "url": "https://github.com/ilyamiro/serpantinum/commit/3ab092c6be4ea9903a373b3ce5d7c97a35244fa3"
+      "sha": "d954444aebba629945fa7721e4969da2afe3f8c2",
+      "subject": "feat(i18n): describe the temperature slider as night warmth in auto mode in every language",
+      "url": "https://github.com/ilyamiro/serpantinum/commit/d954444aebba629945fa7721e4969da2afe3f8c2"
     }
   ],
   "upstreams": [
     {
-      "accepted": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
-      "candidate": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
-      "previous": "98d5178f0efb9a4007ee8ef970572de144919ce6",
+      "accepted": "d954444aebba629945fa7721e4969da2afe3f8c2",
+      "candidate": "d954444aebba629945fa7721e4969da2afe3f8c2",
+      "previous": "3ab092c6be4ea9903a373b3ce5d7c97a35244fa3",
       "repo": "ilyamiro/serpantinum"
     }
   ],
   "warnings": [
+    "Upstream changed the source of Ryoku adapter qml/singletons/environment/Gamma.qml: src/quickshell/singletons/environment/Gamma.qml (Ryoku seam: keeps upstream's members over Ryoku's services.)",
     "Derive on upstream head failed: src/quickshell/widgets/WidgetRegistry.qml: types.visualizer: unrecognised key 'defaultWidthRatio'"
   ]
 }
