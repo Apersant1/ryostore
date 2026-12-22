@@ -186,7 +186,7 @@
       "downloadPaused": true,
       "id": "caelestia",
       "manifest": "manifest.json",
-      "manifestSha256": "a984f7a9e88cf8ac3a25669213a88220097c71fc1b724d65e07da7d803d08bd4",
+      "manifestSha256": "d60f1117aae4896589904b66205274af671d63f70274b896104cdc7182e21cf9",
       "name": "Caelestia",
       "official": false,
       "origin": "upstream",
@@ -312,8 +312,8 @@
           "name": "Tokyonight"
         },
         "desktop": {
-          "bytes": 7258187,
-          "files": 585,
+          "bytes": 7048547,
+          "files": 586,
           "name": "Caelestia"
         },
         "desktopWidgets/caelestia-widgets": {
@@ -327,8 +327,8 @@
           "name": "Caelestia Launcher"
         },
         "lockscreen/caelestia-lock": {
-          "bytes": 4699443,
-          "files": 164,
+          "bytes": 4701296,
+          "files": 165,
           "name": "Caelestia Lock Screen"
         },
         "preset/caelestia-catppuccin-frappe": {
@@ -482,8 +482,8 @@
           "name": "Tokyonight"
         },
         "recording/caelestia-recording": {
-          "bytes": 5599148,
-          "files": 407,
+          "bytes": 5601139,
+          "files": 408,
           "name": "Caelestia Recorder Card"
         }
       },

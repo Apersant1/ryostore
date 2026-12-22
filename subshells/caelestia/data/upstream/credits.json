@@ -261,6 +261,24 @@
       "sha": "979a5e79299cbd4144f59435c1754093f85f9a8b",
       "subject": "chore(nix): update flake inputs [CI]",
       "url": "https://github.com/caelestia-dots/cli/commit/979a5e79299cbd4144f59435c1754093f85f9a8b"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "6243d2dd327d920b602083a2b5940178bc64e355",
+      "subject": "fix(models): emit notify when notif image changes (#2453)",
+      "url": "https://github.com/caelestia-dots/shell/commit/6243d2dd327d920b602083a2b5940178bc64e355"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "ebe500dd4262158962ddde541511141b3214d284",
+      "subject": "feat(components): animate notif replacements (#2454)",
+      "url": "https://github.com/caelestia-dots/shell/commit/ebe500dd4262158962ddde541511141b3214d284"
+    },
+    {
+      "author": "2 * r + 2 * t",
+      "sha": "5eed782b5e25a07529d0c4922af6449aac8ab61f",
+      "subject": "fix(overlays): set region select open on complete (#2456)",
+      "url": "https://github.com/caelestia-dots/shell/commit/5eed782b5e25a07529d0c4922af6449aac8ab61f"
     }
   ]
 }

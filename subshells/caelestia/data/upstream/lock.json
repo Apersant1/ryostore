@@ -776,6 +776,14 @@
       "transformed": "02e128a942477625e41394a504d625f23d4737477088ba16b70881ac4edd28b0",
       "upstream": "caelestia-dots/shell"
     },
+    "qml/components/widgets/FadeImage.qml": {
+      "blob": "a397863b57c402c3c65d47dad9786ccd5b4952ca",
+      "path": "components/widgets/FadeImage.qml",
+      "sha256": "0508b06456979d969c854ea21ed58ae83f625da0cbd71e2c399cbc243d40f57e",
+      "since": "5eed782b5e25a07529d0c4922af6449aac8ab61f",
+      "transformed": "63f4aba8f34193ee3ae4b722c266ba9aca3dc91347bd2bd9e1195182ad84310c",
+      "upstream": "caelestia-dots/shell"
+    },
     "qml/components/widgets/WallpaperImpl.qml": {
       "blob": "b22b80c73185574202e9cf1087be81fdc64cc4ed",
       "path": "components/widgets/WallpaperImpl.qml",
@@ -833,11 +841,11 @@
       "upstream": "caelestia-dots/shell"
     },
     "qml/components/widgets/notifs/NotifItem.qml": {
-      "blob": "e45b4b1417af79226f4360d3abed713d1bf46d70",
+      "blob": "ab6778366865eaa1799d16a0564c2859126331a8",
       "path": "components/widgets/notifs/NotifItem.qml",
-      "sha256": "0beb3c806798591ab90ab605febb2a4e0d26d7832ae159bea5d87106978125d0",
-      "since": "392906cbcc7a6c8397f81af1140fb23020f964d7",
-      "transformed": "0c06302325cffda5c32f7c61d158d593385d3ab1be7b7834ad9a4e577ee1c387",
+      "sha256": "a289a959bf7e9f7fe638862192946c2dff9a92bed33ef3a2b11888f094ca734f",
+      "since": "5eed782b5e25a07529d0c4922af6449aac8ab61f",
+      "transformed": "8af47a63026d93247aedf9b3334ed6a22d3720498faf1c19edc35212c3b86182",
       "upstream": "caelestia-dots/shell"
     },
     "qml/components/widgets/notifs/NotifSwipeArea.qml": {
@@ -2265,19 +2273,19 @@
       "upstream": "caelestia-dots/shell"
     },
     "qml/modules/overlays/RegionSelectOverlay.qml": {
-      "blob": "f0909daf23fcaa709b71315c74023bd90ba83794",
+      "blob": "f30b1eb90f1b419891f8005532d89aa5ff546c71",
       "path": "modules/overlays/RegionSelectOverlay.qml",
-      "sha256": "251a4bfd0a6fc85bc07732cadb253e178b079b66cc84b7c7d3299db9a7e4f37c",
-      "since": "392906cbcc7a6c8397f81af1140fb23020f964d7",
-      "transformed": "d234ac4485a6c1bd3209cd79aaae80de77ebd64d36e1281e12df4cf0a8b931b4",
+      "sha256": "43c14f73276ad2b73ea6c8422b10a8d0e681a957f42f85fd787c36b13220439f",
+      "since": "5eed782b5e25a07529d0c4922af6449aac8ab61f",
+      "transformed": "5d3407605ac8f621d4e4259fe368dcd8757661bbae7eb021261bcb52b9471e8b",
       "upstream": "caelestia-dots/shell"
     },
     "qml/modules/overlays/RegionSelectSurface.qml": {
-      "blob": "c4d7b3062e95de777e037f91a9f777df19b1ca7e",
+      "blob": "4d5e1f70d580d90abc3b716c7156672528a96b5c",
       "path": "modules/overlays/RegionSelectSurface.qml",
-      "sha256": "3370915b375100774ea3b1857ac77bc1885fc57013aa963a46ea9d5685023eab",
-      "since": "392906cbcc7a6c8397f81af1140fb23020f964d7",
-      "transformed": "af14a4c9a68d3ea436d31c843fc88f59461eac3edca9403bfc904f9d24875ac7",
+      "sha256": "4914e0aa701bd42fe4e6519c9b04dfbc00014664add428c337d7f332635eab59",
+      "since": "5eed782b5e25a07529d0c4922af6449aac8ab61f",
+      "transformed": "d800bcdd573090ee2f1837cf6aee33fdaad06f94393afd1397b3fbfa0e565519",
       "upstream": "caelestia-dots/shell"
     },
     "qml/modules/overlays/RegionSelection.qml": {
