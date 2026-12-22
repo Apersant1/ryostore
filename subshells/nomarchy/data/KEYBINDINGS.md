@@ -345,11 +345,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L21 `IpcHandler {`; keys: dynamic (dfaaabec2eefa90a)
 
-### bin/omarchy-menu-select
-
-- L137 `+ (if ($width \| length) &gt; 0 then { width: ($width \| tonumber? // 0 \| trunc) } else {} end)`; keys: dynamic (68f2c93564a56ca8)
-- L138 `+ (if ($maxHeight \| length) &gt; 0 then { maxHeight: ($maxHeight \| tonumber? // 0 \| trunc) } else {} end)`; keys: dynamic (bf8bf9a23694196e)
-
 ### config/hypr/bindings.lua
 
 
@@ -836,3 +831,8 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### shell/shell.qml
 
 - L1958 `GlobalShortcut {`; keys: dynamic (794b25910b67a28a)
+
+### bin/omarchy-menu-select
+
+- L141 `+ (if ($width \| length) &gt; 0 then { width: ($width \| tonumber? // 0 \| trunc) } else {} end)`; keys: dynamic (68f2c93564a56ca8)
+- L142 `+ (if ($maxHeight \| length) &gt; 0 then { maxHeight: ($maxHeight \| tonumber? // 0 \| trunc) } else {} end)`; keys: dynamic (bf8bf9a23694196e)

@@ -1,6 +1,6 @@
 ## Upstream update: nomarchy
 
-- [basecamp/omarchy](https://github.com/basecamp/omarchy): [60e48dc4c39b → b138f8af841b](https://github.com/basecamp/omarchy/compare/60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d...b138f8af841b95330e81515f4c502400e6f8df40)
+- [basecamp/omarchy](https://github.com/basecamp/omarchy): [b138f8af841b → d7fd1fb6b761](https://github.com/basecamp/omarchy/compare/b138f8af841b95330e81515f4c502400e6f8df40...d7fd1fb6b7615d89fe3530184e0efed1b1141604)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -39,13 +39,10 @@ Resolve each file by hand, then run `tools/upstream.py resolve nomarchy <file>`.
 
 ### Warnings
 
-- Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-add: bin/omarchy-agent-account-add (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter bin/omarchy-menu-images: bin/omarchy-menu-images (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter bin/omarchy-models: bin/omarchy-models (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter bin/omarchy-theme-switcher: bin/omarchy-theme-switcher (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter data/default/omarchy/omarchy-menu.jsonc: default/omarchy/omarchy-menu.jsonc (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter qml/nomarchy/Commons/Style.qml: shell/Commons/Style.qml (Ryoku adapter (protected in schema 1).)
-- Upstream changed the source of Ryoku adapter qml/Host.qml: shell/shell.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-brightness-display: bin/omarchy-brightness-display (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-menu-select: bin/omarchy-menu-select (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter bin/omarchy-update: bin/omarchy-update (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/services/BrightnessKeys.qml: shell/services/BrightnessKeys.qml (Ryoku adapter (protected in schema 1).)
 - Derive on upstream head failed: default/hypr/looknfeel.lua: unrecognised Lua
 
 ### Review and acceptance
@@ -78,81 +75,70 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| bin/omarchy-agent-account-add | bin/omarchy-agent-account-add | shared | Ryoku adapter |
-| bin/omarchy-hyprland-window-close-all | outside port | shared | outside port |
-| bin/omarchy-menu-images | bin/omarchy-menu-images | shared | Ryoku adapter |
-| bin/omarchy-models | bin/omarchy-models | shared | Ryoku adapter |
-| bin/omarchy-network-wifi-powersave | outside port | shared | outside port |
-| bin/omarchy-tailscale-bridge | outside port | shared | outside port |
-| bin/omarchy-theme-switcher | bin/omarchy-theme-switcher | shared | Ryoku adapter |
+| bin/omarchy-brightness-display | bin/omarchy-brightness-display | shared | Ryoku adapter |
+| bin/omarchy-menu-input | outside port | shared | outside port |
+| bin/omarchy-menu-select | bin/omarchy-menu-select | shared | Ryoku adapter |
 | bin/omarchy-tui-install | outside port | shared | outside port |
-| bin/omarchy-tui-remove | outside port | shared | outside port |
-| bin/omarchy-tui-remove-all | outside port | shared | outside port |
-| bin/omarchy-voice | outside port | shared | outside port |
+| bin/omarchy-update | bin/omarchy-update | shared | Ryoku adapter |
+| bin/omarchy-update-keyring | outside port | shared | outside port |
+| bin/omarchy-update-keyring-wkd-sync | outside port | shared | outside port |
 | bin/omarchy-webapp-install | outside port | shared | outside port |
-| bin/omarchy-webapp-remove | outside port | shared | outside port |
-| bin/omarchy-webapp-remove-all | outside port | shared | outside port |
-| default/agents/skills/omarchy-make-game/template.html | outside port | shared | outside port |
-| default/bash/fns/ssh-reconnect | outside port | shared | outside port |
-| default/games/vibes-server.mjs | outside port | shared | outside port |
-| default/games/vibes/cards/index.html | outside port | shared | outside port |
-| default/games/vibes/checkmate/index.html | outside port | shared | outside port |
-| default/games/vibes/death-wish/index.html | outside port | shared | outside port |
-| default/games/vibes/neon-swarm/index.html | outside port | shared | outside port |
-| default/hypr/bindings/utilities.lua | outside port | shared | outside port |
-| default/i18n/ar/cli.json | outside port | shared | outside port |
-| default/i18n/ar/keybindings.json | outside port | shared | outside port |
-| default/i18n/ar/menu.json | data/default/i18n/ar/menu.json | shared | merged; local changes preserved |
-| default/i18n/bg/cli.json | outside port | shared | outside port |
-| default/i18n/bg/keybindings.json | outside port | shared | outside port |
-| default/i18n/bg/menu.json | data/default/i18n/bg/menu.json | shared | merged; local changes preserved |
-| default/i18n/bn/cli.json | outside port | shared | outside port |
-| default/i18n/bn/keybindings.json | outside port | shared | outside port |
-| default/i18n/bn/menu.json | data/default/i18n/bn/menu.json | shared | merged; local changes preserved |
-| default/i18n/ca/cli.json | outside port | shared | outside port |
-| default/i18n/ca/keybindings.json | outside port | shared | outside port |
-| default/i18n/ca/menu.json | data/default/i18n/ca/menu.json | shared | merged; local changes preserved |
-| default/i18n/cs/cli.json | outside port | shared | outside port |
-| default/i18n/cs/keybindings.json | outside port | shared | outside port |
-| default/i18n/cs/menu.json | data/default/i18n/cs/menu.json | shared | merged; local changes preserved |
-| default/i18n/da/cli.json | outside port | shared | outside port |
-| default/i18n/da/keybindings.json | outside port | shared | outside port |
-| default/i18n/da/menu.json | data/default/i18n/da/menu.json | shared | merged; local changes preserved |
-| default/i18n/de/cli.json | outside port | shared | outside port |
-| default/i18n/de/keybindings.json | outside port | shared | outside port |
-| default/i18n/de/menu.json | data/default/i18n/de/menu.json | shared | merged; local changes preserved |
-| default/i18n/el/cli.json | outside port | shared | outside port |
-| default/i18n/el/keybindings.json | outside port | shared | outside port |
+| default/i18n/translation-manifest.json | outside port | shared | outside port |
+| etc/udev/rules.d/60-omarchy-io-scheduler.rules | outside port | shared | outside port |
+| install/hardware/all.sh | outside port | shared | outside port |
+| install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-boot.sh | outside port | shared | outside port |
+| install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-sleep.sh | outside port | shared | outside port |
+| install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-speakers.sh | outside port | shared | outside port |
+| install/helpers/logging.sh | outside port | shared | outside port |
+| install/omarchy-other-aarch64.packages | outside port | shared | outside port |
+| manual/34-monitors.md | outside port | shared | outside port |
+| manual/ar/34-monitors.md | outside port | shared | outside port |
+| manual/bg/34-monitors.md | outside port | shared | outside port |
+| manual/bn/34-monitors.md | outside port | shared | outside port |
+| manual/ca/34-monitors.md | outside port | shared | outside port |
+| manual/cs/34-monitors.md | outside port | shared | outside port |
+| manual/da/34-monitors.md | outside port | shared | outside port |
+| manual/de/34-monitors.md | outside port | shared | outside port |
+| manual/el/34-monitors.md | outside port | shared | outside port |
+| manual/es-MX/34-monitors.md | outside port | shared | outside port |
+| manual/et/34-monitors.md | outside port | shared | outside port |
+| manual/fa/34-monitors.md | outside port | shared | outside port |
+| manual/fi/34-monitors.md | outside port | shared | outside port |
+| manual/fil/34-monitors.md | outside port | shared | outside port |
+| manual/fr/34-monitors.md | outside port | shared | outside port |
+| manual/ga/34-monitors.md | outside port | shared | outside port |
+| manual/he/34-monitors.md | outside port | shared | outside port |
+| manual/hi/34-monitors.md | outside port | shared | outside port |
+| manual/hr/34-monitors.md | outside port | shared | outside port |
+| manual/hu/34-monitors.md | outside port | shared | outside port |
+| manual/id/34-monitors.md | outside port | shared | outside port |
+| manual/is/34-monitors.md | outside port | shared | outside port |
+| manual/it/34-monitors.md | outside port | shared | outside port |
+| manual/ja/34-monitors.md | outside port | shared | outside port |
+| manual/ko/34-monitors.md | outside port | shared | outside port |
+| manual/lt/34-monitors.md | outside port | shared | outside port |
+| manual/lv/34-monitors.md | outside port | shared | outside port |
+| manual/ms/34-monitors.md | outside port | shared | outside port |
+| manual/nl/34-monitors.md | outside port | shared | outside port |
 
-All 311 file changes are retained in `data/upstream/report.json`.
+All 83 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
-- default/hypr/bindings/utilities.lua: 67 added/changed, 0 removed/changed definitions, listed in the report.
-- shell/plugins/bar/Bar.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- shell/plugins/image-picker/ImagePicker.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
-- shell/shell.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- bin/omarchy-menu-select: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [bc71329e0b32](https://github.com/basecamp/omarchy/commit/bc71329e0b3206868eb04493504afdd78ba36868) — ThePrimeagen: Apply the theme picked in the terminal theme switcher (#23875)
-- [0e68d4fc9ed8](https://github.com/basecamp/omarchy/commit/0e68d4fc9ed82fa72a229e6df9521f23cb70f506) — David Heinemeier Hansson: Enable battery-only Wi-Fi power save on Intel Panther Lake BE211 (8086:e440) (#23894)
-- [a0b18be7c722](https://github.com/basecamp/omarchy/commit/a0b18be7c722188643b9c94ca4a76bc546a87855) — David Heinemeier Hansson: Wrap xdg-open so Antigravity sign-in uses the normal browser (#23892)
-- [1bc13eab92e3](https://github.com/basecamp/omarchy/commit/1bc13eab92e3adeff5169de9f6781a31ce6b36f8) — ThePrimeagen: Print usage for -h and --help across webapp and TUI install/remove commands (#20950)
-- [6662cd42be09](https://github.com/basecamp/omarchy/commit/6662cd42be095abad9d0a96fbb0a8bcd51a444cc) — ThePrimeagen: Allow theme deletion from the generic theme picker (#21143)
-- [5827a9bc59d3](https://github.com/basecamp/omarchy/commit/5827a9bc59d372a9bb65ac1628d1f2127f98231a) — Omarchybot: Set up Omavoice the first time it starts (#23699)
-- [d133b31ac0af](https://github.com/basecamp/omarchy/commit/d133b31ac0af80b0672c2fad82529ccf513383c0) — Omarchybot: Update translations (#23929)
-- [a47227bf1ca1](https://github.com/basecamp/omarchy/commit/a47227bf1ca1e5b7724b42fe71faa54303d86451) — David Heinemeier Hansson: Open Tailscale bridge and account sign-in in the normal browser (#23925)
-- [d1bc7be7e348](https://github.com/basecamp/omarchy/commit/d1bc7be7e34836e49d8fa85e0527cd64446aa2af) — David Heinemeier Hansson: Combine Tailscale bridge notifications into one (#23930)
-- [2aee2f513598](https://github.com/basecamp/omarchy/commit/2aee2f513598f8e509d107839e3b510441b7bbb9) — Omarchybot: Update translations (#23940)
-- [cc30f345e253](https://github.com/basecamp/omarchy/commit/cc30f345e253afb3f5abdf30844d22ab5813c5fd) — ThePrimeagen: Reject empty app names in require_plain_name (#23941)
-- [cfaa38a7169e](https://github.com/basecamp/omarchy/commit/cfaa38a7169e68739651ddcfe1d422e81177254d) — ThePrimeagen: Let Escape and Q leave a game whose WebGL failed to start (#23942)
-- [622bf390a77c](https://github.com/basecamp/omarchy/commit/622bf390a77c3b3e999712b6629b9f3c0965ca2f) — ThePrimeagen: Close shell overlays when closing all windows (#23943)
-- [88171d0507e8](https://github.com/basecamp/omarchy/commit/88171d0507e8d63e6f3069ac84e434e41f6bf23d) — David Heinemeier Hansson: Enable Panel Self Refresh on the ASUS Zenbook A14 (UX3407NA) (#23954)
-- [5e6f0e2deac6](https://github.com/basecamp/omarchy/commit/5e6f0e2deac6e0895a6f81d323c027e65a872025) — ThePrimeagen: Prevent async hyprctl probe from clobbering Style.reduceMotion in tests (#23966)
-- [b138f8af841b](https://github.com/basecamp/omarchy/commit/b138f8af841b95330e81515f4c502400e6f8df40) — ThePrimeagen: Fix sudo-keepalive and ssh-reconnect shell test races (#23967)
+- [7701b5b50179](https://github.com/basecamp/omarchy/commit/7701b5b501794bee6d318a442febeb8c72290d0d) — ThePrimeagen: Reject non-numeric --width and --maxheight values in menu commands (#20843)
+- [e82480ce1d01](https://github.com/basecamp/omarchy/commit/e82480ce1d015ccdde2efc087ebaba3c1c364cbb) — Omarchybot: Reject hidden or symlinked web app launchers (#24008)
+- [4d9abe893904](https://github.com/basecamp/omarchy/commit/4d9abe893904c4145fd7f2a7f99479f9401629ef) — Emir Beganović: Repair untrusted Arch and Omarchy keyrings on update (#23616)
+- [06c4b7aeb1ec](https://github.com/basecamp/omarchy/commit/06c4b7aeb1ec90ba05de04a92393fb48a7006331) — Andrés Villagrán: Scope Kyber I/O scheduler udev rule to non-rotational disks (#23302)
+- [459500615918](https://github.com/basecamp/omarchy/commit/4595006159189b4a96e0fa6b6279343f6c1622a4) — Wes Grimes: Make brightness keys work on external displays with a kernel backlight (#14323)
+- [d69d03744417](https://github.com/basecamp/omarchy/commit/d69d037444173c6ada50aa0ce821bd15d1da81e4) — Omarchybot: Update translations (#24112)
+- [c31e3efb8acb](https://github.com/basecamp/omarchy/commit/c31e3efb8acbd53da6bddca2de20b24fe1b5edfb) — David Heinemeier Hansson: Give the Lenovo Yoga Slim 7 14Q8Y11 and Slim 7x Gen 11 working speakers and microphones (#24135)
+- [d7fd1fb6b761](https://github.com/basecamp/omarchy/commit/d7fd1fb6b7615d89fe3530184e0efed1b1141604) — David Heinemeier Hansson: Enable PSR, USB runtime PM, and s2idle deep sleep on Lenovo Yoga Slim 7 14Q8Y11 (#24129)
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

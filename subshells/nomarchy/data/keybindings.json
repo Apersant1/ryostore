@@ -2703,26 +2703,6 @@
       "sha256": "582dcacda23124d55615ed4edf50314ffdbdeae3283fd553820c4c8c413fbeb4"
     },
     {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "+ (if ($width | length) > 0 then { width: ($width | tonumber? // 0 | trunc) } else {} end)",
-          "id": "68f2c93564a56ca8",
-          "line": 137,
-          "source": "bin/omarchy-menu-select"
-        },
-        {
-          "chord": "",
-          "definition": "+ (if ($maxHeight | length) > 0 then { maxHeight: ($maxHeight | tonumber? // 0 | trunc) } else {} end)",
-          "id": "bf8bf9a23694196e",
-          "line": 138,
-          "source": "bin/omarchy-menu-select"
-        }
-      ],
-      "path": "bin/omarchy-menu-select",
-      "sha256": "ddeb39f81b81d6a56df0f84416fb6fb5d289830279c3bf093d798ec95261c2fb"
-    },
-    {
       "inventory": [],
       "path": "config/hypr/bindings.lua",
       "sha256": "cacd3c26faab5ac4b31ec8819675db191b0680eb28fe99f88aa40ca2dc283214"
@@ -5231,6 +5211,26 @@
       ],
       "path": "shell/shell.qml",
       "sha256": "948638f502714f213702508a9dd4a4020d3a9762d336c5871e13d8df661f2c33"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "+ (if ($width | length) > 0 then { width: ($width | tonumber? // 0 | trunc) } else {} end)",
+          "id": "68f2c93564a56ca8",
+          "line": 141,
+          "source": "bin/omarchy-menu-select"
+        },
+        {
+          "chord": "",
+          "definition": "+ (if ($maxHeight | length) > 0 then { maxHeight: ($maxHeight | tonumber? // 0 | trunc) } else {} end)",
+          "id": "bf8bf9a23694196e",
+          "line": 142,
+          "source": "bin/omarchy-menu-select"
+        }
+      ],
+      "path": "bin/omarchy-menu-select",
+      "sha256": "eeecbc16aedc4f2756c10709f31a902335765b60cd392a0e1069b7203088cb2a"
     }
   ]
 }

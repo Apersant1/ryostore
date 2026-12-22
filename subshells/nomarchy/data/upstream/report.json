@@ -4,20 +4,20 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "b138f8af841b95330e81515f4c502400e6f8df40",
+  "acceptedRevision": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
   "adopted": [],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "b138f8af841b95330e81515f4c502400e6f8df40",
+  "candidate": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
   "changes": [
     {
       "components": [
         "shared"
       ],
       "disposition": "Ryoku adapter",
-      "local": "bin/omarchy-agent-account-add",
-      "new": "bin/omarchy-agent-account-add",
-      "old": "bin/omarchy-agent-account-add",
+      "local": "bin/omarchy-brightness-display",
+      "new": "bin/omarchy-brightness-display",
+      "old": "bin/omarchy-brightness-display",
       "status": "M"
     },
     {
@@ -26,8 +26,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "bin/omarchy-hyprland-window-close-all",
-      "old": "bin/omarchy-hyprland-window-close-all",
+      "new": "bin/omarchy-menu-input",
+      "old": "bin/omarchy-menu-input",
       "status": "M"
     },
     {
@@ -35,49 +35,9 @@
         "shared"
       ],
       "disposition": "Ryoku adapter",
-      "local": "bin/omarchy-menu-images",
-      "new": "bin/omarchy-menu-images",
-      "old": "bin/omarchy-menu-images",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "bin/omarchy-models",
-      "new": "bin/omarchy-models",
-      "old": "bin/omarchy-models",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-network-wifi-powersave",
-      "old": "bin/omarchy-network-wifi-powersave",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-tailscale-bridge",
-      "old": "bin/omarchy-tailscale-bridge",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "bin/omarchy-theme-switcher",
-      "new": "bin/omarchy-theme-switcher",
-      "old": "bin/omarchy-theme-switcher",
+      "local": "bin/omarchy-menu-select",
+      "new": "bin/omarchy-menu-select",
+      "old": "bin/omarchy-menu-select",
       "status": "M"
     },
     {
@@ -94,10 +54,10 @@
       "components": [
         "shared"
       ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-tui-remove",
-      "old": "bin/omarchy-tui-remove",
+      "disposition": "Ryoku adapter",
+      "local": "bin/omarchy-update",
+      "new": "bin/omarchy-update",
+      "old": "bin/omarchy-update",
       "status": "M"
     },
     {
@@ -106,8 +66,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "bin/omarchy-tui-remove-all",
-      "old": "bin/omarchy-tui-remove-all",
+      "new": "bin/omarchy-update-keyring",
+      "old": "bin/omarchy-update-keyring",
       "status": "M"
     },
     {
@@ -116,9 +76,9 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "bin/omarchy-voice",
-      "old": "bin/omarchy-voice",
-      "status": "M"
+      "new": "bin/omarchy-update-keyring-wkd-sync",
+      "old": "bin/omarchy-update-keyring-wkd-sync",
+      "status": "A"
     },
     {
       "components": [
@@ -128,1436 +88,6 @@
       "local": null,
       "new": "bin/omarchy-webapp-install",
       "old": "bin/omarchy-webapp-install",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-webapp-remove",
-      "old": "bin/omarchy-webapp-remove",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "bin/omarchy-webapp-remove-all",
-      "old": "bin/omarchy-webapp-remove-all",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/agents/skills/omarchy-make-game/template.html",
-      "old": "default/agents/skills/omarchy-make-game/template.html",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/bash/fns/ssh-reconnect",
-      "old": "default/bash/fns/ssh-reconnect",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/games/vibes-server.mjs",
-      "old": "default/games/vibes-server.mjs",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/games/vibes/cards/index.html",
-      "old": "default/games/vibes/cards/index.html",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/games/vibes/checkmate/index.html",
-      "old": "default/games/vibes/checkmate/index.html",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/games/vibes/death-wish/index.html",
-      "old": "default/games/vibes/death-wish/index.html",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/games/vibes/neon-swarm/index.html",
-      "old": "default/games/vibes/neon-swarm/index.html",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/hypr/bindings/utilities.lua",
-      "old": "default/hypr/bindings/utilities.lua",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ar/cli.json",
-      "old": "default/i18n/ar/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ar/keybindings.json",
-      "old": "default/i18n/ar/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ar/menu.json",
-      "new": "default/i18n/ar/menu.json",
-      "old": "default/i18n/ar/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/bg/cli.json",
-      "old": "default/i18n/bg/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/bg/keybindings.json",
-      "old": "default/i18n/bg/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/bg/menu.json",
-      "new": "default/i18n/bg/menu.json",
-      "old": "default/i18n/bg/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/bn/cli.json",
-      "old": "default/i18n/bn/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/bn/keybindings.json",
-      "old": "default/i18n/bn/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/bn/menu.json",
-      "new": "default/i18n/bn/menu.json",
-      "old": "default/i18n/bn/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ca/cli.json",
-      "old": "default/i18n/ca/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ca/keybindings.json",
-      "old": "default/i18n/ca/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ca/menu.json",
-      "new": "default/i18n/ca/menu.json",
-      "old": "default/i18n/ca/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/cs/cli.json",
-      "old": "default/i18n/cs/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/cs/keybindings.json",
-      "old": "default/i18n/cs/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/cs/menu.json",
-      "new": "default/i18n/cs/menu.json",
-      "old": "default/i18n/cs/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/da/cli.json",
-      "old": "default/i18n/da/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/da/keybindings.json",
-      "old": "default/i18n/da/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/da/menu.json",
-      "new": "default/i18n/da/menu.json",
-      "old": "default/i18n/da/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/de/cli.json",
-      "old": "default/i18n/de/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/de/keybindings.json",
-      "old": "default/i18n/de/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/de/menu.json",
-      "new": "default/i18n/de/menu.json",
-      "old": "default/i18n/de/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/el/cli.json",
-      "old": "default/i18n/el/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/el/keybindings.json",
-      "old": "default/i18n/el/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/el/menu.json",
-      "new": "default/i18n/el/menu.json",
-      "old": "default/i18n/el/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/en/cli.json",
-      "old": "default/i18n/en/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/en/keybindings.json",
-      "old": "default/i18n/en/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/en/menu.json",
-      "new": "default/i18n/en/menu.json",
-      "old": "default/i18n/en/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/es-MX/cli.json",
-      "old": "default/i18n/es-MX/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/es-MX/keybindings.json",
-      "old": "default/i18n/es-MX/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/es-MX/menu.json",
-      "new": "default/i18n/es-MX/menu.json",
-      "old": "default/i18n/es-MX/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/es/cli.json",
-      "old": "default/i18n/es/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/et/cli.json",
-      "old": "default/i18n/et/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/et/keybindings.json",
-      "old": "default/i18n/et/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/et/menu.json",
-      "new": "default/i18n/et/menu.json",
-      "old": "default/i18n/et/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fa/cli.json",
-      "old": "default/i18n/fa/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fa/keybindings.json",
-      "old": "default/i18n/fa/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/fa/menu.json",
-      "new": "default/i18n/fa/menu.json",
-      "old": "default/i18n/fa/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fi/cli.json",
-      "old": "default/i18n/fi/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fi/keybindings.json",
-      "old": "default/i18n/fi/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/fi/menu.json",
-      "new": "default/i18n/fi/menu.json",
-      "old": "default/i18n/fi/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fil/cli.json",
-      "old": "default/i18n/fil/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fil/keybindings.json",
-      "old": "default/i18n/fil/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/fil/menu.json",
-      "new": "default/i18n/fil/menu.json",
-      "old": "default/i18n/fil/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fr/cli.json",
-      "old": "default/i18n/fr/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/fr/keybindings.json",
-      "old": "default/i18n/fr/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/fr/menu.json",
-      "new": "default/i18n/fr/menu.json",
-      "old": "default/i18n/fr/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ga/cli.json",
-      "old": "default/i18n/ga/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ga/keybindings.json",
-      "old": "default/i18n/ga/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ga/menu.json",
-      "new": "default/i18n/ga/menu.json",
-      "old": "default/i18n/ga/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/he/cli.json",
-      "old": "default/i18n/he/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/he/keybindings.json",
-      "old": "default/i18n/he/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/he/menu.json",
-      "new": "default/i18n/he/menu.json",
-      "old": "default/i18n/he/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hi/cli.json",
-      "old": "default/i18n/hi/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hi/keybindings.json",
-      "old": "default/i18n/hi/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/hi/menu.json",
-      "new": "default/i18n/hi/menu.json",
-      "old": "default/i18n/hi/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hr/cli.json",
-      "old": "default/i18n/hr/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hr/keybindings.json",
-      "old": "default/i18n/hr/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/hr/menu.json",
-      "new": "default/i18n/hr/menu.json",
-      "old": "default/i18n/hr/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hu/cli.json",
-      "old": "default/i18n/hu/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/hu/keybindings.json",
-      "old": "default/i18n/hu/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/hu/menu.json",
-      "new": "default/i18n/hu/menu.json",
-      "old": "default/i18n/hu/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/id/cli.json",
-      "old": "default/i18n/id/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/id/keybindings.json",
-      "old": "default/i18n/id/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/id/menu.json",
-      "new": "default/i18n/id/menu.json",
-      "old": "default/i18n/id/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/is/cli.json",
-      "old": "default/i18n/is/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/is/keybindings.json",
-      "old": "default/i18n/is/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/is/menu.json",
-      "new": "default/i18n/is/menu.json",
-      "old": "default/i18n/is/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/it/cli.json",
-      "old": "default/i18n/it/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/it/keybindings.json",
-      "old": "default/i18n/it/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/it/menu.json",
-      "new": "default/i18n/it/menu.json",
-      "old": "default/i18n/it/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ja/cli.json",
-      "old": "default/i18n/ja/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ja/keybindings.json",
-      "old": "default/i18n/ja/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ja/menu.json",
-      "new": "default/i18n/ja/menu.json",
-      "old": "default/i18n/ja/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ko/cli.json",
-      "old": "default/i18n/ko/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ko/keybindings.json",
-      "old": "default/i18n/ko/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ko/menu.json",
-      "new": "default/i18n/ko/menu.json",
-      "old": "default/i18n/ko/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/lt/cli.json",
-      "old": "default/i18n/lt/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/lt/keybindings.json",
-      "old": "default/i18n/lt/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/lt/menu.json",
-      "new": "default/i18n/lt/menu.json",
-      "old": "default/i18n/lt/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/lv/cli.json",
-      "old": "default/i18n/lv/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/lv/keybindings.json",
-      "old": "default/i18n/lv/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/lv/menu.json",
-      "new": "default/i18n/lv/menu.json",
-      "old": "default/i18n/lv/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ms/cli.json",
-      "old": "default/i18n/ms/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ms/keybindings.json",
-      "old": "default/i18n/ms/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ms/menu.json",
-      "new": "default/i18n/ms/menu.json",
-      "old": "default/i18n/ms/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/nl/cli.json",
-      "old": "default/i18n/nl/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/nl/keybindings.json",
-      "old": "default/i18n/nl/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/nl/menu.json",
-      "new": "default/i18n/nl/menu.json",
-      "old": "default/i18n/nl/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/no/cli.json",
-      "old": "default/i18n/no/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/no/keybindings.json",
-      "old": "default/i18n/no/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/no/menu.json",
-      "new": "default/i18n/no/menu.json",
-      "old": "default/i18n/no/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pl/cli.json",
-      "old": "default/i18n/pl/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pl/keybindings.json",
-      "old": "default/i18n/pl/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/pl/menu.json",
-      "new": "default/i18n/pl/menu.json",
-      "old": "default/i18n/pl/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pt-BR/cli.json",
-      "old": "default/i18n/pt-BR/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pt-BR/keybindings.json",
-      "old": "default/i18n/pt-BR/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/pt-BR/menu.json",
-      "new": "default/i18n/pt-BR/menu.json",
-      "old": "default/i18n/pt-BR/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pt/cli.json",
-      "old": "default/i18n/pt/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/pt/keybindings.json",
-      "old": "default/i18n/pt/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/pt/menu.json",
-      "new": "default/i18n/pt/menu.json",
-      "old": "default/i18n/pt/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ro/cli.json",
-      "old": "default/i18n/ro/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ro/keybindings.json",
-      "old": "default/i18n/ro/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ro/menu.json",
-      "new": "default/i18n/ro/menu.json",
-      "old": "default/i18n/ro/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ru/cli.json",
-      "old": "default/i18n/ru/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ru/keybindings.json",
-      "old": "default/i18n/ru/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ru/menu.json",
-      "new": "default/i18n/ru/menu.json",
-      "old": "default/i18n/ru/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/si/cli.json",
-      "old": "default/i18n/si/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/si/keybindings.json",
-      "old": "default/i18n/si/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/si/menu.json",
-      "new": "default/i18n/si/menu.json",
-      "old": "default/i18n/si/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sk/cli.json",
-      "old": "default/i18n/sk/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sk/keybindings.json",
-      "old": "default/i18n/sk/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/sk/menu.json",
-      "new": "default/i18n/sk/menu.json",
-      "old": "default/i18n/sk/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sl/cli.json",
-      "old": "default/i18n/sl/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sl/keybindings.json",
-      "old": "default/i18n/sl/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/sl/menu.json",
-      "new": "default/i18n/sl/menu.json",
-      "old": "default/i18n/sl/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sr/cli.json",
-      "old": "default/i18n/sr/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sr/keybindings.json",
-      "old": "default/i18n/sr/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/sr/menu.json",
-      "new": "default/i18n/sr/menu.json",
-      "old": "default/i18n/sr/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sv/cli.json",
-      "old": "default/i18n/sv/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sv/keybindings.json",
-      "old": "default/i18n/sv/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/sv/menu.json",
-      "new": "default/i18n/sv/menu.json",
-      "old": "default/i18n/sv/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sw/cli.json",
-      "old": "default/i18n/sw/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/sw/keybindings.json",
-      "old": "default/i18n/sw/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/sw/menu.json",
-      "new": "default/i18n/sw/menu.json",
-      "old": "default/i18n/sw/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ta/cli.json",
-      "old": "default/i18n/ta/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ta/keybindings.json",
-      "old": "default/i18n/ta/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ta/menu.json",
-      "new": "default/i18n/ta/menu.json",
-      "old": "default/i18n/ta/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/th/cli.json",
-      "old": "default/i18n/th/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/th/keybindings.json",
-      "old": "default/i18n/th/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/th/menu.json",
-      "new": "default/i18n/th/menu.json",
-      "old": "default/i18n/th/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/tr/cli.json",
-      "old": "default/i18n/tr/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/tr/keybindings.json",
-      "old": "default/i18n/tr/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/tr/menu.json",
-      "new": "default/i18n/tr/menu.json",
-      "old": "default/i18n/tr/menu.json",
       "status": "M"
     },
     {
@@ -1576,248 +106,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "default/i18n/uk/cli.json",
-      "old": "default/i18n/uk/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/uk/keybindings.json",
-      "old": "default/i18n/uk/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/uk/menu.json",
-      "new": "default/i18n/uk/menu.json",
-      "old": "default/i18n/uk/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ur/cli.json",
-      "old": "default/i18n/ur/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/ur/keybindings.json",
-      "old": "default/i18n/ur/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/ur/menu.json",
-      "new": "default/i18n/ur/menu.json",
-      "old": "default/i18n/ur/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/uz/cli.json",
-      "old": "default/i18n/uz/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/uz/keybindings.json",
-      "old": "default/i18n/uz/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/uz/menu.json",
-      "new": "default/i18n/uz/menu.json",
-      "old": "default/i18n/uz/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/vi/cli.json",
-      "old": "default/i18n/vi/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/vi/keybindings.json",
-      "old": "default/i18n/vi/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/vi/menu.json",
-      "new": "default/i18n/vi/menu.json",
-      "old": "default/i18n/vi/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/zh-CN/cli.json",
-      "old": "default/i18n/zh-CN/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/zh-CN/keybindings.json",
-      "old": "default/i18n/zh-CN/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/zh-CN/menu.json",
-      "new": "default/i18n/zh-CN/menu.json",
-      "old": "default/i18n/zh-CN/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/zh-TW/cli.json",
-      "old": "default/i18n/zh-TW/cli.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/i18n/zh-TW/keybindings.json",
-      "old": "default/i18n/zh-TW/keybindings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "data/default/i18n/zh-TW/menu.json",
-      "new": "default/i18n/zh-TW/menu.json",
-      "old": "default/i18n/zh-TW/menu.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "Ryoku adapter",
-      "local": "data/default/omarchy/omarchy-menu.jsonc",
-      "new": "default/omarchy/omarchy-menu.jsonc",
-      "old": "default/omarchy/omarchy-menu.jsonc",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/voice/omarchy_voice/__main__.py",
-      "old": "default/voice/omarchy_voice/__main__.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/voice/omarchy_voice/audio.py",
-      "old": "default/voice/omarchy_voice/audio.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/voice/omarchy_voice/brain_settings.py",
-      "old": "default/voice/omarchy_voice/brain_settings.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/voice/omarchy_voice/engine.py",
-      "old": "default/voice/omarchy_voice/engine.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/voice/omarchy_voice/voice_setup.py",
-      "old": "default/voice/omarchy_voice/voice_setup.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "etc/NetworkManager/conf.d/omarchy-wifi-powersave.conf",
-      "old": "etc/NetworkManager/conf.d/omarchy-wifi-powersave.conf",
+      "new": "etc/udev/rules.d/60-omarchy-io-scheduler.rules",
+      "old": "etc/udev/rules.d/60-omarchy-io-scheduler.rules",
       "status": "M"
     },
     {
@@ -1836,8 +126,28 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "install/hardware/asus/fix-asus-zenbook-a14-ux3407na-boot.sh",
-      "old": "install/hardware/asus/fix-asus-zenbook-a14-ux3407na-boot.sh",
+      "new": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-boot.sh",
+      "old": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-boot.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-sleep.sh",
+      "old": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-sleep.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-speakers.sh",
+      "old": "install/hardware/lenovo/fix-lenovo-yoga-slim-7-14q8y11-speakers.sh",
       "status": "A"
     },
     {
@@ -1856,8 +166,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/10-hotkeys.md",
-      "old": "manual/10-hotkeys.md",
+      "new": "install/omarchy-other-aarch64.packages",
+      "old": "install/omarchy-other-aarch64.packages",
       "status": "M"
     },
     {
@@ -1866,8 +176,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/32-ai.md",
-      "old": "manual/32-ai.md",
+      "new": "manual/34-monitors.md",
+      "old": "manual/34-monitors.md",
       "status": "M"
     },
     {
@@ -1876,8 +186,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ar/10-hotkeys.md",
-      "old": "manual/ar/10-hotkeys.md",
+      "new": "manual/ar/34-monitors.md",
+      "old": "manual/ar/34-monitors.md",
       "status": "M"
     },
     {
@@ -1886,8 +196,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ar/32-ai.md",
-      "old": "manual/ar/32-ai.md",
+      "new": "manual/bg/34-monitors.md",
+      "old": "manual/bg/34-monitors.md",
       "status": "M"
     },
     {
@@ -1896,8 +206,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/bg/10-hotkeys.md",
-      "old": "manual/bg/10-hotkeys.md",
+      "new": "manual/bn/34-monitors.md",
+      "old": "manual/bn/34-monitors.md",
       "status": "M"
     },
     {
@@ -1906,8 +216,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/bg/32-ai.md",
-      "old": "manual/bg/32-ai.md",
+      "new": "manual/ca/34-monitors.md",
+      "old": "manual/ca/34-monitors.md",
       "status": "M"
     },
     {
@@ -1916,8 +226,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/bn/10-hotkeys.md",
-      "old": "manual/bn/10-hotkeys.md",
+      "new": "manual/cs/34-monitors.md",
+      "old": "manual/cs/34-monitors.md",
       "status": "M"
     },
     {
@@ -1926,8 +236,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/bn/32-ai.md",
-      "old": "manual/bn/32-ai.md",
+      "new": "manual/da/34-monitors.md",
+      "old": "manual/da/34-monitors.md",
       "status": "M"
     },
     {
@@ -1936,8 +246,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ca/10-hotkeys.md",
-      "old": "manual/ca/10-hotkeys.md",
+      "new": "manual/de/34-monitors.md",
+      "old": "manual/de/34-monitors.md",
       "status": "M"
     },
     {
@@ -1946,8 +256,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ca/32-ai.md",
-      "old": "manual/ca/32-ai.md",
+      "new": "manual/el/34-monitors.md",
+      "old": "manual/el/34-monitors.md",
       "status": "M"
     },
     {
@@ -1956,8 +266,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/cs/10-hotkeys.md",
-      "old": "manual/cs/10-hotkeys.md",
+      "new": "manual/es-MX/34-monitors.md",
+      "old": "manual/es-MX/34-monitors.md",
       "status": "M"
     },
     {
@@ -1966,8 +276,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/cs/32-ai.md",
-      "old": "manual/cs/32-ai.md",
+      "new": "manual/et/34-monitors.md",
+      "old": "manual/et/34-monitors.md",
       "status": "M"
     },
     {
@@ -1976,8 +286,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/da/10-hotkeys.md",
-      "old": "manual/da/10-hotkeys.md",
+      "new": "manual/fa/34-monitors.md",
+      "old": "manual/fa/34-monitors.md",
       "status": "M"
     },
     {
@@ -1986,8 +296,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/da/32-ai.md",
-      "old": "manual/da/32-ai.md",
+      "new": "manual/fi/34-monitors.md",
+      "old": "manual/fi/34-monitors.md",
       "status": "M"
     },
     {
@@ -1996,8 +306,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/de/10-hotkeys.md",
-      "old": "manual/de/10-hotkeys.md",
+      "new": "manual/fil/34-monitors.md",
+      "old": "manual/fil/34-monitors.md",
       "status": "M"
     },
     {
@@ -2006,8 +316,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/de/32-ai.md",
-      "old": "manual/de/32-ai.md",
+      "new": "manual/fr/34-monitors.md",
+      "old": "manual/fr/34-monitors.md",
       "status": "M"
     },
     {
@@ -2016,8 +326,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/el/10-hotkeys.md",
-      "old": "manual/el/10-hotkeys.md",
+      "new": "manual/ga/34-monitors.md",
+      "old": "manual/ga/34-monitors.md",
       "status": "M"
     },
     {
@@ -2026,8 +336,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/el/32-ai.md",
-      "old": "manual/el/32-ai.md",
+      "new": "manual/he/34-monitors.md",
+      "old": "manual/he/34-monitors.md",
       "status": "M"
     },
     {
@@ -2036,8 +346,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/es-MX/10-hotkeys.md",
-      "old": "manual/es-MX/10-hotkeys.md",
+      "new": "manual/hi/34-monitors.md",
+      "old": "manual/hi/34-monitors.md",
       "status": "M"
     },
     {
@@ -2046,8 +356,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/es-MX/32-ai.md",
-      "old": "manual/es-MX/32-ai.md",
+      "new": "manual/hr/34-monitors.md",
+      "old": "manual/hr/34-monitors.md",
       "status": "M"
     },
     {
@@ -2056,8 +366,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/et/10-hotkeys.md",
-      "old": "manual/et/10-hotkeys.md",
+      "new": "manual/hu/34-monitors.md",
+      "old": "manual/hu/34-monitors.md",
       "status": "M"
     },
     {
@@ -2066,8 +376,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/et/32-ai.md",
-      "old": "manual/et/32-ai.md",
+      "new": "manual/id/34-monitors.md",
+      "old": "manual/id/34-monitors.md",
       "status": "M"
     },
     {
@@ -2076,8 +386,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fa/10-hotkeys.md",
-      "old": "manual/fa/10-hotkeys.md",
+      "new": "manual/is/34-monitors.md",
+      "old": "manual/is/34-monitors.md",
       "status": "M"
     },
     {
@@ -2086,8 +396,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fa/32-ai.md",
-      "old": "manual/fa/32-ai.md",
+      "new": "manual/it/34-monitors.md",
+      "old": "manual/it/34-monitors.md",
       "status": "M"
     },
     {
@@ -2096,8 +406,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fi/10-hotkeys.md",
-      "old": "manual/fi/10-hotkeys.md",
+      "new": "manual/ja/34-monitors.md",
+      "old": "manual/ja/34-monitors.md",
       "status": "M"
     },
     {
@@ -2106,8 +416,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fi/32-ai.md",
-      "old": "manual/fi/32-ai.md",
+      "new": "manual/ko/34-monitors.md",
+      "old": "manual/ko/34-monitors.md",
       "status": "M"
     },
     {
@@ -2116,8 +426,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fil/10-hotkeys.md",
-      "old": "manual/fil/10-hotkeys.md",
+      "new": "manual/lt/34-monitors.md",
+      "old": "manual/lt/34-monitors.md",
       "status": "M"
     },
     {
@@ -2126,8 +436,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fil/32-ai.md",
-      "old": "manual/fil/32-ai.md",
+      "new": "manual/lv/34-monitors.md",
+      "old": "manual/lv/34-monitors.md",
       "status": "M"
     },
     {
@@ -2136,8 +446,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fr/10-hotkeys.md",
-      "old": "manual/fr/10-hotkeys.md",
+      "new": "manual/ms/34-monitors.md",
+      "old": "manual/ms/34-monitors.md",
       "status": "M"
     },
     {
@@ -2146,8 +456,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/fr/32-ai.md",
-      "old": "manual/fr/32-ai.md",
+      "new": "manual/nl/34-monitors.md",
+      "old": "manual/nl/34-monitors.md",
       "status": "M"
     },
     {
@@ -2156,8 +466,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ga/10-hotkeys.md",
-      "old": "manual/ga/10-hotkeys.md",
+      "new": "manual/no/34-monitors.md",
+      "old": "manual/no/34-monitors.md",
       "status": "M"
     },
     {
@@ -2166,8 +476,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ga/32-ai.md",
-      "old": "manual/ga/32-ai.md",
+      "new": "manual/pl/34-monitors.md",
+      "old": "manual/pl/34-monitors.md",
       "status": "M"
     },
     {
@@ -2176,8 +486,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/he/10-hotkeys.md",
-      "old": "manual/he/10-hotkeys.md",
+      "new": "manual/pt-BR/34-monitors.md",
+      "old": "manual/pt-BR/34-monitors.md",
       "status": "M"
     },
     {
@@ -2186,8 +496,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/he/32-ai.md",
-      "old": "manual/he/32-ai.md",
+      "new": "manual/pt/34-monitors.md",
+      "old": "manual/pt/34-monitors.md",
       "status": "M"
     },
     {
@@ -2196,8 +506,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hi/10-hotkeys.md",
-      "old": "manual/hi/10-hotkeys.md",
+      "new": "manual/ro/34-monitors.md",
+      "old": "manual/ro/34-monitors.md",
       "status": "M"
     },
     {
@@ -2206,8 +516,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hi/32-ai.md",
-      "old": "manual/hi/32-ai.md",
+      "new": "manual/ru/34-monitors.md",
+      "old": "manual/ru/34-monitors.md",
       "status": "M"
     },
     {
@@ -2216,8 +526,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hr/10-hotkeys.md",
-      "old": "manual/hr/10-hotkeys.md",
+      "new": "manual/si/34-monitors.md",
+      "old": "manual/si/34-monitors.md",
       "status": "M"
     },
     {
@@ -2226,8 +536,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hr/32-ai.md",
-      "old": "manual/hr/32-ai.md",
+      "new": "manual/sk/34-monitors.md",
+      "old": "manual/sk/34-monitors.md",
       "status": "M"
     },
     {
@@ -2236,8 +546,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hu/10-hotkeys.md",
-      "old": "manual/hu/10-hotkeys.md",
+      "new": "manual/sl/34-monitors.md",
+      "old": "manual/sl/34-monitors.md",
       "status": "M"
     },
     {
@@ -2246,8 +556,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/hu/32-ai.md",
-      "old": "manual/hu/32-ai.md",
+      "new": "manual/sr/34-monitors.md",
+      "old": "manual/sr/34-monitors.md",
       "status": "M"
     },
     {
@@ -2256,8 +566,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/id/10-hotkeys.md",
-      "old": "manual/id/10-hotkeys.md",
+      "new": "manual/sv/34-monitors.md",
+      "old": "manual/sv/34-monitors.md",
       "status": "M"
     },
     {
@@ -2266,8 +576,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/id/32-ai.md",
-      "old": "manual/id/32-ai.md",
+      "new": "manual/sw/34-monitors.md",
+      "old": "manual/sw/34-monitors.md",
       "status": "M"
     },
     {
@@ -2276,8 +586,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/is/10-hotkeys.md",
-      "old": "manual/is/10-hotkeys.md",
+      "new": "manual/ta/34-monitors.md",
+      "old": "manual/ta/34-monitors.md",
       "status": "M"
     },
     {
@@ -2286,8 +596,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/is/32-ai.md",
-      "old": "manual/is/32-ai.md",
+      "new": "manual/th/34-monitors.md",
+      "old": "manual/th/34-monitors.md",
       "status": "M"
     },
     {
@@ -2296,8 +606,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/it/10-hotkeys.md",
-      "old": "manual/it/10-hotkeys.md",
+      "new": "manual/tr/34-monitors.md",
+      "old": "manual/tr/34-monitors.md",
       "status": "M"
     },
     {
@@ -2306,8 +616,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/it/32-ai.md",
-      "old": "manual/it/32-ai.md",
+      "new": "manual/uk/34-monitors.md",
+      "old": "manual/uk/34-monitors.md",
       "status": "M"
     },
     {
@@ -2316,8 +626,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ja/10-hotkeys.md",
-      "old": "manual/ja/10-hotkeys.md",
+      "new": "manual/ur/34-monitors.md",
+      "old": "manual/ur/34-monitors.md",
       "status": "M"
     },
     {
@@ -2326,8 +636,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ja/32-ai.md",
-      "old": "manual/ja/32-ai.md",
+      "new": "manual/uz/34-monitors.md",
+      "old": "manual/uz/34-monitors.md",
       "status": "M"
     },
     {
@@ -2336,8 +646,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ko/10-hotkeys.md",
-      "old": "manual/ko/10-hotkeys.md",
+      "new": "manual/vi/34-monitors.md",
+      "old": "manual/vi/34-monitors.md",
       "status": "M"
     },
     {
@@ -2346,8 +656,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/ko/32-ai.md",
-      "old": "manual/ko/32-ai.md",
+      "new": "manual/zh-CN/34-monitors.md",
+      "old": "manual/zh-CN/34-monitors.md",
       "status": "M"
     },
     {
@@ -2356,8 +666,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/lt/10-hotkeys.md",
-      "old": "manual/lt/10-hotkeys.md",
+      "new": "manual/zh-TW/34-monitors.md",
+      "old": "manual/zh-TW/34-monitors.md",
       "status": "M"
     },
     {
@@ -2366,568 +676,48 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "manual/lt/32-ai.md",
-      "old": "manual/lt/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/lv/10-hotkeys.md",
-      "old": "manual/lv/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/lv/32-ai.md",
-      "old": "manual/lv/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ms/10-hotkeys.md",
-      "old": "manual/ms/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ms/32-ai.md",
-      "old": "manual/ms/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/nl/10-hotkeys.md",
-      "old": "manual/nl/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/nl/32-ai.md",
-      "old": "manual/nl/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/no/10-hotkeys.md",
-      "old": "manual/no/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/no/32-ai.md",
-      "old": "manual/no/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pl/10-hotkeys.md",
-      "old": "manual/pl/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pl/32-ai.md",
-      "old": "manual/pl/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pt-BR/10-hotkeys.md",
-      "old": "manual/pt-BR/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pt-BR/32-ai.md",
-      "old": "manual/pt-BR/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pt/10-hotkeys.md",
-      "old": "manual/pt/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/pt/32-ai.md",
-      "old": "manual/pt/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ro/10-hotkeys.md",
-      "old": "manual/ro/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ro/32-ai.md",
-      "old": "manual/ro/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ru/10-hotkeys.md",
-      "old": "manual/ru/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ru/32-ai.md",
-      "old": "manual/ru/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/si/10-hotkeys.md",
-      "old": "manual/si/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/si/32-ai.md",
-      "old": "manual/si/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sk/10-hotkeys.md",
-      "old": "manual/sk/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sk/32-ai.md",
-      "old": "manual/sk/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sl/10-hotkeys.md",
-      "old": "manual/sl/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sl/32-ai.md",
-      "old": "manual/sl/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sr/10-hotkeys.md",
-      "old": "manual/sr/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sr/32-ai.md",
-      "old": "manual/sr/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sv/10-hotkeys.md",
-      "old": "manual/sv/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sv/32-ai.md",
-      "old": "manual/sv/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sw/10-hotkeys.md",
-      "old": "manual/sw/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/sw/32-ai.md",
-      "old": "manual/sw/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ta/10-hotkeys.md",
-      "old": "manual/ta/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ta/32-ai.md",
-      "old": "manual/ta/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/th/10-hotkeys.md",
-      "old": "manual/th/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/th/32-ai.md",
-      "old": "manual/th/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/tr/10-hotkeys.md",
-      "old": "manual/tr/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/tr/32-ai.md",
-      "old": "manual/tr/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/uk/10-hotkeys.md",
-      "old": "manual/uk/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/uk/32-ai.md",
-      "old": "manual/uk/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ur/10-hotkeys.md",
-      "old": "manual/ur/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/ur/32-ai.md",
-      "old": "manual/ur/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/uz/10-hotkeys.md",
-      "old": "manual/uz/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/uz/32-ai.md",
-      "old": "manual/uz/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/vi/10-hotkeys.md",
-      "old": "manual/vi/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/vi/32-ai.md",
-      "old": "manual/vi/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/zh-CN/10-hotkeys.md",
-      "old": "manual/zh-CN/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/zh-CN/32-ai.md",
-      "old": "manual/zh-CN/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/zh-TW/10-hotkeys.md",
-      "old": "manual/zh-TW/10-hotkeys.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "manual/zh-TW/32-ai.md",
-      "old": "manual/zh-TW/32-ai.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "migrations/1797807424.sh",
-      "old": "migrations/1797807424.sh",
+      "new": "migrations/1795943076.sh",
+      "old": "migrations/1795943076.sh",
       "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "Ryoku adapter",
-      "local": "qml/nomarchy/Commons/Style.qml",
-      "new": "shell/Commons/Style.qml",
-      "old": "shell/Commons/Style.qml",
-      "status": "M"
+      "disposition": "outside port",
+      "local": null,
+      "new": "migrations/1797949266.sh",
+      "old": "migrations/1797949266.sh",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/plugins/README.md",
-      "new": "shell/plugins/README.md",
-      "old": "shell/plugins/README.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/plugins/bar/Bar.qml",
-      "new": "shell/plugins/bar/Bar.qml",
-      "old": "shell/plugins/bar/Bar.qml",
-      "status": "M"
+      "disposition": "outside port",
+      "local": null,
+      "new": "migrations/1797949267.sh",
+      "old": "migrations/1797949267.sh",
+      "status": "A"
     },
     {
       "components": [
         "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/plugins/image-picker/ImagePicker.qml",
-      "new": "shell/plugins/image-picker/ImagePicker.qml",
-      "old": "shell/plugins/image-picker/ImagePicker.qml",
-      "status": "M"
+      "disposition": "outside port",
+      "local": null,
+      "new": "migrations/1797950753.sh",
+      "old": "migrations/1797950753.sh",
+      "status": "A"
     },
     {
       "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/plugins/panels/tailscale/Service.qml",
-      "new": "shell/plugins/panels/tailscale/Service.qml",
-      "old": "shell/plugins/panels/tailscale/Service.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/plugins/voice/manifest.json",
-      "new": "shell/plugins/voice/manifest.json",
-      "old": "shell/plugins/voice/manifest.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
+        "services"
       ],
       "disposition": "Ryoku adapter",
-      "local": "qml/Host.qml",
-      "new": "shell/shell.qml",
-      "old": "shell/shell.qml",
+      "local": "qml/services/BrightnessKeys.qml",
+      "new": "shell/services/BrightnessKeys.qml",
+      "old": "shell/services/BrightnessKeys.qml",
       "status": "M"
     },
     {
@@ -2936,38 +726,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/cli",
-      "old": "test/cli",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/agent-account-test.sh",
-      "old": "test/shell.d/agent-account-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/fixtures/bar-widget-contract/shell.qml",
-      "old": "test/shell.d/fixtures/bar-widget-contract/shell.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/fixtures/lock-fingerprint-indicator/shell.qml",
-      "old": "test/shell.d/fixtures/lock-fingerprint-indicator/shell.qml",
+      "new": "test/shell.d/brightness-display-test.sh",
+      "old": "test/shell.d/brightness-display-test.sh",
       "status": "M"
     },
     {
@@ -2986,8 +746,18 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/game-vibes-studio-test.sh",
-      "old": "test/shell.d/game-vibes-studio-test.sh",
+      "new": "test/shell.d/lenovo-yoga-slim-7-14q8y11-power-test.sh",
+      "old": "test/shell.d/lenovo-yoga-slim-7-14q8y11-power-test.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "test/shell.d/menu-test.sh",
+      "old": "test/shell.d/menu-test.sh",
       "status": "M"
     },
     {
@@ -2996,8 +766,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/hyprland-window-close-all-test.sh",
-      "old": "test/shell.d/hyprland-window-close-all-test.sh",
+      "new": "test/shell.d/update-keyring-test.sh",
+      "old": "test/shell.d/update-keyring-test.sh",
       "status": "M"
     },
     {
@@ -3006,68 +776,8 @@
       ],
       "disposition": "outside port",
       "local": null,
-      "new": "test/shell.d/image-picker-test.sh",
-      "old": "test/shell.d/image-picker-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/network-wifi-powersave-test.sh",
-      "old": "test/shell.d/network-wifi-powersave-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/runtime-smoke-test.sh",
-      "old": "test/shell.d/runtime-smoke-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/ssh-reconnect-test.sh",
-      "old": "test/shell.d/ssh-reconnect-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/tailscale-test.sh",
-      "old": "test/shell.d/tailscale-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/update-hook-security-test.sh",
-      "old": "test/shell.d/update-hook-security-test.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "test/shell.d/voice-test.sh",
-      "old": "test/shell.d/voice-test.sh",
+      "new": "test/shell.d/update-sequence-test.sh",
+      "old": "test/shell.d/update-sequence-test.sh",
       "status": "M"
     },
     {
@@ -3078,6 +788,16 @@
       "local": null,
       "new": "test/shell.d/webapp-install-test.sh",
       "old": "test/shell.d/webapp-install-test.sh",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "outside port",
+      "local": null,
+      "new": "test/shell.d/webapp-name-test.sh",
+      "old": "test/shell.d/webapp-name-test.sh",
       "status": "M"
     },
     {
@@ -3266,520 +986,14 @@
   "disabled": false,
   "keybindingChanges": [
     {
-      "added": [
-        {
-          "chord": "SUPER+SPACE",
-          "definition": "o.bind(\"SUPER + SPACE\", \"Omarchy menu\", { menu = \"root\" })",
-          "id": "1286dda7dd0eb0c4",
-          "line": 3,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+SPACE",
-          "definition": "o.bind(\"SUPER + ALT + SPACE\", \"Apps\", { ipc = \"omarchy.dock.apps\" })",
-          "id": "e04903e7502d9f92",
-          "line": 4,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+D",
-          "definition": "o.bind(\"SUPER + D\", \"Omavoice\", \"omarchy-voice toggle\")",
-          "id": "6cf1e11d9c09c07a",
-          "line": 5,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+E",
-          "definition": "o.bind(\"SUPER + CTRL + E\", \"Emojis\", { panel = \"omarchy.emojis\" })",
-          "id": "ebc999ae46ebd8cd",
-          "line": 6,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+C",
-          "definition": "o.bind(\"SUPER + CTRL + C\", \"Capture menu\", { menu = \"capture\" })",
-          "id": "9c7f6d00039ea7d1",
-          "line": 7,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+O",
-          "definition": "o.bind(\"SUPER + CTRL + O\", \"Toggle menu\", { menu = \"toggle\" })",
-          "id": "4cde61563bbec61c",
-          "line": 8,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+H",
-          "definition": "o.bind(\"SUPER + CTRL + H\", \"Hardware menu\", { menu = \"hardware\" })",
-          "id": "e3bdc6bb95d10c7f",
-          "line": 9,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+SHIFT+CODE:201",
-          "definition": "o.bind(\"SUPER + SHIFT + code:201\", \"Omarchy menu\", { menu = \"root\" })",
-          "id": "98b850f74b3fce35",
-          "line": 10,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ESCAPE",
-          "definition": "o.bind(\"SUPER + ESCAPE\", \"System menu\", { menu = \"system\" })",
-          "id": "0d5092fd2aa2bab7",
-          "line": 11,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "XF86POWEROFF",
-          "definition": "o.bind(\"XF86PowerOff\", \"Power menu\", { menu = \"system\" })",
-          "id": "30381e88fd61ebd4",
-          "line": 15,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+K",
-          "definition": "o.bind(\"SUPER + K\", \"Keybindings\", { menu = \"learn.keybindings\" })",
-          "id": "13ecde4136de3c24",
-          "line": 16,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+K",
-          "definition": "o.bind(\"SUPER + ALT + K\", \"Tmux keybindings\", \"omarchy-menu-tmux-keybindings\")",
-          "id": "e8fb76e5852c4c0a",
-          "line": 17,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+K",
-          "definition": "o.bind(\"SUPER + CTRL + K\", \"Herdr keybindings\", \"omarchy-menu-herdr-keybindings\")",
-          "id": "a5aa0bc68dd8d47f",
-          "line": 18,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+SPACE",
-          "definition": "o.bind(\"SUPER + CTRL + SPACE\", \"Background switcher\", { menu = \"background\" })",
-          "id": "801fc6ff455a40ee",
-          "line": 20,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+W",
-          "definition": "o.bind(\"SUPER + CTRL + W\", \"Background switcher\", { menu = \"background\" })",
-          "id": "733ad156c8fabec3",
-          "line": 21,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+SHIFT+SPACE",
-          "definition": "o.bind(\"SUPER + SHIFT + CTRL + SPACE\", \"Theme menu\", { menu = \"theme\" })",
-          "id": "b3aa1399c6ae428b",
-          "line": 22,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+T",
-          "definition": "o.bind(\"SUPER + CTRL + T\", \"Theme menu\", { menu = \"theme\" })",
-          "id": "97169545017ee2a2",
-          "line": 23,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+BACKSPACE",
-          "definition": "o.bind(\"SUPER + BACKSPACE\", \"Toggle transparency on a window\", \"omarchy-hyprland-window-transparency-toggle\")",
-          "id": "a17da8a0184c7998",
-          "line": 24,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+SHIFT+BACKSPACE",
-          "definition": "o.bind(\"SUPER + SHIFT + BACKSPACE\", \"Toggle window gaps\", \"omarchy-hyprland-window-gaps-toggle\")",
-          "id": "534303e6e017beb5",
-          "line": 25,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+BACKSPACE",
-          "definition": "o.bind(\"SUPER + CTRL + BACKSPACE\", \"Toggle single-window square aspect\", \"omarchy-hyprland-window-single-square-aspect-toggle\")",
-          "id": "9a5fdf973763f43e",
-          "line": 26,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+COMMA",
-          "definition": "o.bind(\"SUPER + comma\", \"Dismiss, invoke, or focus last notification\", { ipc = \"notifications.act\" })",
-          "id": "68309b799a740629",
-          "line": 30,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+SHIFT+COMMA",
-          "definition": "o.bind(\"SUPER + SHIFT + comma\", \"Dismiss all notifications\", { ipc = \"notifications.dismissAll\" })",
-          "id": "3ee39ca827ef6c13",
-          "line": 31,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+COMMA",
-          "definition": "o.bind(\"SUPER + CTRL + comma\", \"Control notifications with the keyboard\", { ipc = \"notifications.keyboard\" })",
-          "id": "020267d53cf59a3c",
-          "line": 32,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+COMMA",
-          "definition": "o.bind(\"SUPER + ALT + comma\", \"Dismiss last notification\", { ipc = \"notifications.dismissOne\" })",
-          "id": "0189296187f09859",
-          "line": 33,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+SHIFT+COMMA",
-          "definition": "o.bind(\"SUPER + SHIFT + ALT + comma\", \"Open notification history\", { ipc = \"notifications.showHistory\" })",
-          "id": "67a31a73b2f1fa05",
-          "line": 34,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+COMMA",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + comma\", \"Toggle silencing notifications\", { ipc = \"notifications.toggleDnd\" })",
-          "id": "cdf6ec1ebfec5fd2",
-          "line": 35,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+DELETE",
-          "definition": "o.bind(\"SUPER + CTRL + Delete\", \"Toggle laptop display\", \"omarchy-hyprland-monitor-internal toggle\")",
-          "id": "51b69480612e2048",
-          "line": 38,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+DELETE",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + Delete\", \"Toggle laptop display mirroring\", \"omarchy-hyprland-monitor-internal-mirror toggle\")",
-          "id": "8f3e69cb7a2ba6a1",
-          "line": 39,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:ON:LID SWITCH",
-          "definition": "o.bind(\"switch:on:Lid Switch\", nil, \"omarchy-system-lid-close\", { locked = true })",
-          "id": "709c5de92626b19e",
-          "line": 40,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:OFF:LID SWITCH",
-          "definition": "o.bind(\"switch:off:Lid Switch\", nil, \"omarchy-system-lid-open\", { locked = true })",
-          "id": "94503e99b3c86a07",
-          "line": 41,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:ON:APPLE SMC POWER/LID EVENTS",
-          "definition": "o.bind(\"switch:on:Apple SMC power/lid events\", nil, \"omarchy-system-lid-close\", { locked = true })",
-          "id": "6e95f0ac315750b8",
-          "line": 43,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:OFF:APPLE SMC POWER/LID EVENTS",
-          "definition": "o.bind(\"switch:off:Apple SMC power/lid events\", nil, \"omarchy-system-lid-open\", { locked = true })",
-          "id": "605a948b8287b66b",
-          "line": 44,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:ON:CROS_EC_BUTTONS",
-          "definition": "o.bind(\"switch:on:cros_ec_buttons\", nil, \"omarchy-system-lid-close\", { locked = true })",
-          "id": "4ae30c02540cb0c2",
-          "line": 46,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:OFF:CROS_EC_BUTTONS",
-          "definition": "o.bind(\"switch:off:cros_ec_buttons\", nil, \"omarchy-system-lid-open\", { locked = true })",
-          "id": "e9abffc1bc1c174b",
-          "line": 47,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:ON:GPIO-KEYS",
-          "definition": "o.bind(\"switch:on:gpio-keys\", nil, \"omarchy-system-lid-close\", { locked = true })",
-          "id": "080fe49afb8e3074",
-          "line": 49,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SWITCH:OFF:GPIO-KEYS",
-          "definition": "o.bind(\"switch:off:gpio-keys\", nil, \"omarchy-system-lid-open\", { locked = true })",
-          "id": "27fbd0525e6db478",
-          "line": 50,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "PRINT",
-          "definition": "o.bind(\"PRINT\", \"Screenshot\", \"omarchy-capture-screenshot\")",
-          "id": "2b33bcf65f4836f6",
-          "line": 52,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+C",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + C\", \"Screenshot\", \"omarchy-capture-screenshot\")",
-          "id": "5b504739d2c7a25a",
-          "line": 53,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+SHIFT+C",
-          "definition": "o.bind(\"SUPER + SHIFT + CTRL + ALT + C\", \"Screenrecording with no audio\", \"omarchy-capture-screenrecording\")",
-          "id": "6d99345643a2b575",
-          "line": 54,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "ALT+PRINT",
-          "definition": "o.bind(\"ALT + PRINT\", \"Screenrecording\", \"omarchy-capture-screenrecording --stop-recording || omarchy-menu toggle trigger.capture.screenrecord\")",
-          "id": "9c14d9df972d04b6",
-          "line": 55,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+CODE:34",
-          "definition": "o.bind(\"SUPER + ALT + code:34\", \"Make webcam overlay smaller\", \"omarchy-capture-webcam-resize smaller\")",
-          "id": "c1bbd187be94171d",
-          "line": 56,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+ALT+CODE:35",
-          "definition": "o.bind(\"SUPER + ALT + code:35\", \"Make webcam overlay larger\", \"omarchy-capture-webcam-resize larger\")",
-          "id": "2f7e90b641c5a04f",
-          "line": 57,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+PRINT",
-          "definition": "o.bind(\"SUPER + PRINT\", \"Color picker\", \"omarchy-capture-color\")",
-          "id": "7760851899b42187",
-          "line": 58,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+PRINT",
-          "definition": "o.bind(\"SUPER + CTRL + PRINT\", \"Extract text (OCR) from screenshot\", \"omarchy-capture-text\")",
-          "id": "363dff0050412e35",
-          "line": 59,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "OMARCHY-CAPTURE-REGION",
-          "definition": "selection_binds[keys] = hl.bind(keys, hl.dsp.exec_cmd(\"omarchy-capture-region \" .. mode))",
-          "id": "4485a41bf34401d9",
-          "line": 92,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+S",
-          "definition": "o.bind(\"SUPER + CTRL + S\", \"Share\", { menu = \"share\" })",
-          "id": "19d702a631c2a6a7",
-          "line": 113,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL",
-          "definition": "o.bind(\"SUPER + CTRL + \" .. keyboard.key(\"PERIOD\"), \"Transcode\", \"omarchy-transcode\")",
-          "id": "348633611e7d4cee",
-          "line": 115,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+R",
-          "definition": "o.bind(\"SUPER + CTRL + R\", \"Set reminder\", { menu = \"reminder-set\" })",
-          "id": "fd754672dba9cede",
-          "line": 117,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+R",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + R\", \"Show reminders\", \"omarchy-reminder show\")",
-          "id": "cd7b50f39a071b6a",
-          "line": 118,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+SHIFT+R",
-          "definition": "o.bind(\"SUPER + SHIFT + CTRL + R\", \"Clear reminders\", \"omarchy-reminder clear\")",
-          "id": "bb08ef315914f37c",
-          "line": 119,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+T",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + T\", \"Show time\", \"omarchy-notification-time\")",
-          "id": "862a3866519d440e",
-          "line": 121,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+B",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + B\", \"Show battery remaining\", \"omarchy-notification-battery\")",
-          "id": "19552795d2cdbae7",
-          "line": 122,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+W",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + W\", \"Toggle weather\", \"omarchy-notification-weather\")",
-          "id": "72a10bae2d9d296f",
-          "line": 123,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+SHIFT+A",
-          "definition": "o.bind(\"SUPER + SHIFT + CTRL + A\", \"Agent\", \"omarchy-agent --pick\")",
-          "id": "1726d0e7d5092dcf",
-          "line": 125,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+A",
-          "definition": "o.bind(\"SUPER + CTRL + A\", \"Audio\", { panel = \"omarchy.audio\" })",
-          "id": "6d913c9d5c516909",
-          "line": 126,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+B",
-          "definition": "o.bind(\"SUPER + CTRL + B\", \"Bluetooth\", { panel = \"omarchy.bluetooth\" })",
-          "id": "7166bf18eaa0ce5f",
-          "line": 127,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+D",
-          "definition": "o.bind(\"SUPER + CTRL + D\", \"Display\", { panel = \"omarchy.monitor\" })",
-          "id": "51b8c1af99fdfc40",
-          "line": 128,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+D",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + D\", \"Calendar\", { panel = \"omarchy.clock\" })",
-          "id": "d11bfc05e6301369",
-          "line": 129,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+E",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + E\", \"World clock\", { panel = \"omarchy.elsewhen\" })",
-          "id": "a4ee5949b938eb4c",
-          "line": 130,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+N",
-          "definition": "o.bind(\"SUPER + CTRL + N\", \"Network\", { panel = \"omarchy.network\" })",
-          "id": "e0639a2bc2ba2b48",
-          "line": 131,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+P",
-          "definition": "o.bind(\"SUPER + CTRL + P\", \"Power\", { panel = \"omarchy.power\" })",
-          "id": "9210b1a32fb22af0",
-          "line": 132,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+X",
-          "definition": "o.bind(\"SUPER + CTRL + X\", \"Agents\", { panel = \"omarchy.agents\" })",
-          "id": "282e6d8e8d5905ea",
-          "line": 133,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+SHIFT+T",
-          "definition": "o.bind(\"SUPER + SHIFT + T\", \"Activity\", { tui = \"btop\" })",
-          "id": "9d97ca3a8c38b743",
-          "line": 134,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "",
-          "definition": "o.bind(",
-          "id": "9503f18efaf81ec7",
-          "line": 141,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+Z",
-          "definition": "o.bind(\"SUPER + CTRL + Z\", \"Zoom in\", function()",
-          "id": "5b009772d0cd76d9",
-          "line": 148,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+ALT+Z",
-          "definition": "o.bind(\"SUPER + CTRL + ALT + Z\", \"Reset zoom\", function()",
-          "id": "2a1c201a241b093b",
-          "line": 153,
-          "source": "default/hypr/bindings/utilities.lua"
-        },
-        {
-          "chord": "SUPER+CTRL+L",
-          "definition": "o.bind(\"SUPER + CTRL + L\", \"Lock system\", \"omarchy-system-lock\")",
-          "id": "a8061b2ee9ae664a",
-          "line": 157,
-          "source": "default/hypr/bindings/utilities.lua"
-        }
-      ],
-      "components": [
-        "shared"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "default/hypr/bindings/utilities.lua",
-      "old": "default/hypr/bindings/utilities.lua",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "bar"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/plugins/bar/Bar.qml",
-      "new": "shell/plugins/bar/Bar.qml",
-      "old": "shell/plugins/bar/Bar.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
-      "added": [],
-      "components": [
-        "shared"
-      ],
-      "disposition": "conflict",
-      "local": "qml/plugins/image-picker/ImagePicker.qml",
-      "new": "shell/plugins/image-picker/ImagePicker.qml",
-      "old": "shell/plugins/image-picker/ImagePicker.qml",
-      "removed": [],
-      "status": "M"
-    },
-    {
       "added": [],
       "components": [
         "shared"
       ],
       "disposition": "Ryoku adapter",
-      "local": "qml/Host.qml",
-      "new": "shell/shell.qml",
-      "old": "shell/shell.qml",
+      "local": "bin/omarchy-menu-select",
+      "new": "bin/omarchy-menu-select",
+      "old": "bin/omarchy-menu-select",
       "removed": [],
       "status": "M"
     }
@@ -3857,124 +1071,73 @@
     }
   ],
   "new": [],
-  "previous": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+  "previous": "b138f8af841b95330e81515f4c502400e6f8df40",
   "repository": "basecamp/omarchy",
   "schema": 2,
   "todo": [],
   "upstreamCommits": [
     {
       "author": "ThePrimeagen",
-      "sha": "bc71329e0b3206868eb04493504afdd78ba36868",
-      "subject": "Apply the theme picked in the terminal theme switcher (#23875)",
-      "url": "https://github.com/basecamp/omarchy/commit/bc71329e0b3206868eb04493504afdd78ba36868"
-    },
-    {
-      "author": "David Heinemeier Hansson",
-      "sha": "0e68d4fc9ed82fa72a229e6df9521f23cb70f506",
-      "subject": "Enable battery-only Wi-Fi power save on Intel Panther Lake BE211 (8086:e440) (#23894)",
-      "url": "https://github.com/basecamp/omarchy/commit/0e68d4fc9ed82fa72a229e6df9521f23cb70f506"
-    },
-    {
-      "author": "David Heinemeier Hansson",
-      "sha": "a0b18be7c722188643b9c94ca4a76bc546a87855",
-      "subject": "Wrap xdg-open so Antigravity sign-in uses the normal browser (#23892)",
-      "url": "https://github.com/basecamp/omarchy/commit/a0b18be7c722188643b9c94ca4a76bc546a87855"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "1bc13eab92e3adeff5169de9f6781a31ce6b36f8",
-      "subject": "Print usage for -h and --help across webapp and TUI install/remove commands (#20950)",
-      "url": "https://github.com/basecamp/omarchy/commit/1bc13eab92e3adeff5169de9f6781a31ce6b36f8"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "6662cd42be095abad9d0a96fbb0a8bcd51a444cc",
-      "subject": "Allow theme deletion from the generic theme picker (#21143)",
-      "url": "https://github.com/basecamp/omarchy/commit/6662cd42be095abad9d0a96fbb0a8bcd51a444cc"
+      "sha": "7701b5b501794bee6d318a442febeb8c72290d0d",
+      "subject": "Reject non-numeric --width and --maxheight values in menu commands (#20843)",
+      "url": "https://github.com/basecamp/omarchy/commit/7701b5b501794bee6d318a442febeb8c72290d0d"
     },
     {
       "author": "Omarchybot",
-      "sha": "5827a9bc59d372a9bb65ac1628d1f2127f98231a",
-      "subject": "Set up Omavoice the first time it starts (#23699)",
-      "url": "https://github.com/basecamp/omarchy/commit/5827a9bc59d372a9bb65ac1628d1f2127f98231a"
+      "sha": "e82480ce1d015ccdde2efc087ebaba3c1c364cbb",
+      "subject": "Reject hidden or symlinked web app launchers (#24008)",
+      "url": "https://github.com/basecamp/omarchy/commit/e82480ce1d015ccdde2efc087ebaba3c1c364cbb"
+    },
+    {
+      "author": "Emir Beganović",
+      "sha": "4d9abe893904c4145fd7f2a7f99479f9401629ef",
+      "subject": "Repair untrusted Arch and Omarchy keyrings on update (#23616)",
+      "url": "https://github.com/basecamp/omarchy/commit/4d9abe893904c4145fd7f2a7f99479f9401629ef"
+    },
+    {
+      "author": "Andrés Villagrán",
+      "sha": "06c4b7aeb1ec90ba05de04a92393fb48a7006331",
+      "subject": "Scope Kyber I/O scheduler udev rule to non-rotational disks (#23302)",
+      "url": "https://github.com/basecamp/omarchy/commit/06c4b7aeb1ec90ba05de04a92393fb48a7006331"
+    },
+    {
+      "author": "Wes Grimes",
+      "sha": "4595006159189b4a96e0fa6b6279343f6c1622a4",
+      "subject": "Make brightness keys work on external displays with a kernel backlight (#14323)",
+      "url": "https://github.com/basecamp/omarchy/commit/4595006159189b4a96e0fa6b6279343f6c1622a4"
     },
     {
       "author": "Omarchybot",
-      "sha": "d133b31ac0af80b0672c2fad82529ccf513383c0",
-      "subject": "Update translations (#23929)",
-      "url": "https://github.com/basecamp/omarchy/commit/d133b31ac0af80b0672c2fad82529ccf513383c0"
+      "sha": "d69d037444173c6ada50aa0ce821bd15d1da81e4",
+      "subject": "Update translations (#24112)",
+      "url": "https://github.com/basecamp/omarchy/commit/d69d037444173c6ada50aa0ce821bd15d1da81e4"
     },
     {
       "author": "David Heinemeier Hansson",
-      "sha": "a47227bf1ca1e5b7724b42fe71faa54303d86451",
-      "subject": "Open Tailscale bridge and account sign-in in the normal browser (#23925)",
-      "url": "https://github.com/basecamp/omarchy/commit/a47227bf1ca1e5b7724b42fe71faa54303d86451"
+      "sha": "c31e3efb8acbd53da6bddca2de20b24fe1b5edfb",
+      "subject": "Give the Lenovo Yoga Slim 7 14Q8Y11 and Slim 7x Gen 11 working speakers and microphones (#24135)",
+      "url": "https://github.com/basecamp/omarchy/commit/c31e3efb8acbd53da6bddca2de20b24fe1b5edfb"
     },
     {
       "author": "David Heinemeier Hansson",
-      "sha": "d1bc7be7e34836e49d8fa85e0527cd64446aa2af",
-      "subject": "Combine Tailscale bridge notifications into one (#23930)",
-      "url": "https://github.com/basecamp/omarchy/commit/d1bc7be7e34836e49d8fa85e0527cd64446aa2af"
-    },
-    {
-      "author": "Omarchybot",
-      "sha": "2aee2f513598f8e509d107839e3b510441b7bbb9",
-      "subject": "Update translations (#23940)",
-      "url": "https://github.com/basecamp/omarchy/commit/2aee2f513598f8e509d107839e3b510441b7bbb9"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "cc30f345e253afb3f5abdf30844d22ab5813c5fd",
-      "subject": "Reject empty app names in require_plain_name (#23941)",
-      "url": "https://github.com/basecamp/omarchy/commit/cc30f345e253afb3f5abdf30844d22ab5813c5fd"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "cfaa38a7169e68739651ddcfe1d422e81177254d",
-      "subject": "Let Escape and Q leave a game whose WebGL failed to start (#23942)",
-      "url": "https://github.com/basecamp/omarchy/commit/cfaa38a7169e68739651ddcfe1d422e81177254d"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "622bf390a77c3b3e999712b6629b9f3c0965ca2f",
-      "subject": "Close shell overlays when closing all windows (#23943)",
-      "url": "https://github.com/basecamp/omarchy/commit/622bf390a77c3b3e999712b6629b9f3c0965ca2f"
-    },
-    {
-      "author": "David Heinemeier Hansson",
-      "sha": "88171d0507e8d63e6f3069ac84e434e41f6bf23d",
-      "subject": "Enable Panel Self Refresh on the ASUS Zenbook A14 (UX3407NA) (#23954)",
-      "url": "https://github.com/basecamp/omarchy/commit/88171d0507e8d63e6f3069ac84e434e41f6bf23d"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "5e6f0e2deac6e0895a6f81d323c027e65a872025",
-      "subject": "Prevent async hyprctl probe from clobbering Style.reduceMotion in tests (#23966)",
-      "url": "https://github.com/basecamp/omarchy/commit/5e6f0e2deac6e0895a6f81d323c027e65a872025"
-    },
-    {
-      "author": "ThePrimeagen",
-      "sha": "b138f8af841b95330e81515f4c502400e6f8df40",
-      "subject": "Fix sudo-keepalive and ssh-reconnect shell test races (#23967)",
-      "url": "https://github.com/basecamp/omarchy/commit/b138f8af841b95330e81515f4c502400e6f8df40"
+      "sha": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "subject": "Enable PSR, USB runtime PM, and s2idle deep sleep on Lenovo Yoga Slim 7 14Q8Y11 (#24129)",
+      "url": "https://github.com/basecamp/omarchy/commit/d7fd1fb6b7615d89fe3530184e0efed1b1141604"
     }
   ],
   "upstreams": [
     {
-      "accepted": "b138f8af841b95330e81515f4c502400e6f8df40",
-      "candidate": "b138f8af841b95330e81515f4c502400e6f8df40",
-      "previous": "60e48dc4c39b957f37abcb1ec4e3b816cb02bc4d",
+      "accepted": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "candidate": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "previous": "b138f8af841b95330e81515f4c502400e6f8df40",
       "repo": "basecamp/omarchy"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter bin/omarchy-agent-account-add: bin/omarchy-agent-account-add (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter bin/omarchy-menu-images: bin/omarchy-menu-images (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter bin/omarchy-models: bin/omarchy-models (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter bin/omarchy-theme-switcher: bin/omarchy-theme-switcher (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter data/default/omarchy/omarchy-menu.jsonc: default/omarchy/omarchy-menu.jsonc (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/nomarchy/Commons/Style.qml: shell/Commons/Style.qml (Ryoku adapter (protected in schema 1).)",
-    "Upstream changed the source of Ryoku adapter qml/Host.qml: shell/shell.qml (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-brightness-display: bin/omarchy-brightness-display (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-menu-select: bin/omarchy-menu-select (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter bin/omarchy-update: bin/omarchy-update (Ryoku adapter (protected in schema 1).)",
+    "Upstream changed the source of Ryoku adapter qml/services/BrightnessKeys.qml: shell/services/BrightnessKeys.qml (Ryoku adapter (protected in schema 1).)",
     "Derive on upstream head failed: default/hypr/looknfeel.lua: unrecognised Lua"
   ]
 }

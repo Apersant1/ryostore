@@ -225,11 +225,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-brightness-display": {
-      "blob": "c175542d1e119d13efc8eeb2b13b126b0b326095",
+      "blob": "31fa958feccb7b818d8452fe1e4232b68ffcab7a",
       "path": "bin/omarchy-brightness-display",
-      "sha256": "c4ef88ebc3e0ebe822cd311bfc85e7d38475c2eba0555a682ffa40fe4cd03c18",
-      "since": "71f8737a9c6fae9e7cf809201a5d71a7cace5cfa",
-      "transformed": "c4ef88ebc3e0ebe822cd311bfc85e7d38475c2eba0555a682ffa40fe4cd03c18",
+      "sha256": "8b01938c601c11057493533a1116ca31c6fae134953560291cd2d69192b1f8a7",
+      "since": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "transformed": "8b01938c601c11057493533a1116ca31c6fae134953560291cd2d69192b1f8a7",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-brightness-keyboard": {
@@ -505,11 +505,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-menu-select": {
-      "blob": "f0c516e3cb5b063842c56a6aa0cfcdccfffbab5a",
+      "blob": "3acc8887eb0146d55790d8910056ba79c334237c",
       "path": "bin/omarchy-menu-select",
-      "sha256": "ddeb39f81b81d6a56df0f84416fb6fb5d289830279c3bf093d798ec95261c2fb",
-      "since": "9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b",
-      "transformed": "ddeb39f81b81d6a56df0f84416fb6fb5d289830279c3bf093d798ec95261c2fb",
+      "sha256": "eeecbc16aedc4f2756c10709f31a902335765b60cd392a0e1069b7203088cb2a",
+      "since": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "transformed": "eeecbc16aedc4f2756c10709f31a902335765b60cd392a0e1069b7203088cb2a",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-menu-timezone": {
@@ -801,11 +801,11 @@
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-update": {
-      "blob": "e55f43cde2819585f1a1a7de2ae44892895470d3",
+      "blob": "edf65717c086ef16ca0c2df53f5b1fbcf120008e",
       "path": "bin/omarchy-update",
-      "sha256": "ed0596cbb658112fa6053f947b4fe034f9e12f4b169d18e7a84e4a7cf8044346",
-      "since": "71f8737a9c6fae9e7cf809201a5d71a7cace5cfa",
-      "transformed": "ed0596cbb658112fa6053f947b4fe034f9e12f4b169d18e7a84e4a7cf8044346",
+      "sha256": "db9fe77117c7d4d748942f6b9729d8ee6c207c1afa6b9c520e4d6c082592af89",
+      "since": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "transformed": "db9fe77117c7d4d748942f6b9729d8ee6c207c1afa6b9c520e4d6c082592af89",
       "upstream": "basecamp/omarchy"
     },
     "bin/omarchy-update-available": {
@@ -4236,11 +4236,11 @@
       "upstream": "basecamp/omarchy"
     },
     "qml/services/BrightnessKeys.qml": {
-      "blob": "ffcc75046b277aba0a6419f46b168556c1a3b11a",
+      "blob": "eddb19efd10bef2526a4d6c8abd2f60551ab1dd4",
       "path": "shell/services/BrightnessKeys.qml",
-      "sha256": "493709be151ca5b518be0ea11384dc2615bda7fb5cceffca9a78be6452218248",
-      "since": "9bc01e7ce6f1b1f30fde9605acc64a86fe11b08b",
-      "transformed": "bc0976ae9a5bb7119f959c314c9331432004c8182d1666391b81d785d177ac58",
+      "sha256": "f6ed61d2a75f625b113c4874634b34282bd4613646cae01d4e5d51e78c660419",
+      "since": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "transformed": "9977523028169b99e2c5a601e1cb9155f2fe06409cc2c284f1a1685cd1d9195a",
       "upstream": "basecamp/omarchy"
     },
     "qml/services/PluginAppLibraryApi.qml": {

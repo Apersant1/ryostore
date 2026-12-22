@@ -4692,6 +4692,54 @@
       "sha": "b138f8af841b95330e81515f4c502400e6f8df40",
       "subject": "Fix sudo-keepalive and ssh-reconnect shell test races (#23967)",
       "url": "https://github.com/basecamp/omarchy/commit/b138f8af841b95330e81515f4c502400e6f8df40"
+    },
+    {
+      "author": "ThePrimeagen",
+      "sha": "7701b5b501794bee6d318a442febeb8c72290d0d",
+      "subject": "Reject non-numeric --width and --maxheight values in menu commands (#20843)",
+      "url": "https://github.com/basecamp/omarchy/commit/7701b5b501794bee6d318a442febeb8c72290d0d"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "e82480ce1d015ccdde2efc087ebaba3c1c364cbb",
+      "subject": "Reject hidden or symlinked web app launchers (#24008)",
+      "url": "https://github.com/basecamp/omarchy/commit/e82480ce1d015ccdde2efc087ebaba3c1c364cbb"
+    },
+    {
+      "author": "Emir Beganović",
+      "sha": "4d9abe893904c4145fd7f2a7f99479f9401629ef",
+      "subject": "Repair untrusted Arch and Omarchy keyrings on update (#23616)",
+      "url": "https://github.com/basecamp/omarchy/commit/4d9abe893904c4145fd7f2a7f99479f9401629ef"
+    },
+    {
+      "author": "Andrés Villagrán",
+      "sha": "06c4b7aeb1ec90ba05de04a92393fb48a7006331",
+      "subject": "Scope Kyber I/O scheduler udev rule to non-rotational disks (#23302)",
+      "url": "https://github.com/basecamp/omarchy/commit/06c4b7aeb1ec90ba05de04a92393fb48a7006331"
+    },
+    {
+      "author": "Wes Grimes",
+      "sha": "4595006159189b4a96e0fa6b6279343f6c1622a4",
+      "subject": "Make brightness keys work on external displays with a kernel backlight (#14323)",
+      "url": "https://github.com/basecamp/omarchy/commit/4595006159189b4a96e0fa6b6279343f6c1622a4"
+    },
+    {
+      "author": "Omarchybot",
+      "sha": "d69d037444173c6ada50aa0ce821bd15d1da81e4",
+      "subject": "Update translations (#24112)",
+      "url": "https://github.com/basecamp/omarchy/commit/d69d037444173c6ada50aa0ce821bd15d1da81e4"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "c31e3efb8acbd53da6bddca2de20b24fe1b5edfb",
+      "subject": "Give the Lenovo Yoga Slim 7 14Q8Y11 and Slim 7x Gen 11 working speakers and microphones (#24135)",
+      "url": "https://github.com/basecamp/omarchy/commit/c31e3efb8acbd53da6bddca2de20b24fe1b5edfb"
+    },
+    {
+      "author": "David Heinemeier Hansson",
+      "sha": "d7fd1fb6b7615d89fe3530184e0efed1b1141604",
+      "subject": "Enable PSR, USB runtime PM, and s2idle deep sleep on Lenovo Yoga Slim 7 14Q8Y11 (#24129)",
+      "url": "https://github.com/basecamp/omarchy/commit/d7fd1fb6b7615d89fe3530184e0efed1b1141604"
     }
   ]
 }
