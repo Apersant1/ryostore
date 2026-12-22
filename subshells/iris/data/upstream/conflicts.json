@@ -499,6 +499,21 @@
       "path": "services/DateTime.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: uptimeDisplay (used by qml/inir/modules/iris/bar/island/IslandDashboard.qml, qml/inir/modules/iris/preview/scenes/IslandPageScene.qml, qml/inir/modules/iris/widgets/IrisProfileFace.qml and more)",
       "target": "qml/inir/services/DateTime.qml"
+    },
+    {
+      "path": "snowarch/inir-hub:components/inir-cast/LICENSE",
+      "reason": "upstream licence/notice changed; review and preserve credit",
+      "target": null
+    },
+    {
+      "path": "snowarch/inir-hub:families/iris/widgets/IrisWeatherFace.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/inir/modules/iris/widgets/IrisWeatherFace.qml"
+    },
+    {
+      "path": "services/Weather.qml",
+      "reason": "the Ryoku adapter lacks what merged files now use: probability (used by qml/inir/modules/iris/bar/island/designs/forecast/Face.qml, qml/inir/modules/iris/widgets/WeatherWeek.qml, qml/inir/modules/iris/widgets/prism/PrismWeather.qml); rainChance (used by qml/inir/modules/iris/bar/island/IslandCompactColumn.qml, qml/inir/modules/iris/widgets/prism/PrismWeather.qml); rainLabel (used by qml/inir/modules/iris/bar/island/IslandCompactColumn.qml, qml/inir/modules/iris/widgets/prism/PrismWeather.qml); withRain (used by qml/inir/modules/iris/bar/island/IslandDashboard.qml, qml/inir/modules/iris/bar/island/designs/duo/Face.qml, qml/inir/modules/iris/bar/island/designs/forecast/Face.qml and more)",
+      "target": "qml/inir/services/Weather.qml"
     }
   ],
   "schema": 1

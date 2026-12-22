@@ -3904,11 +3904,6 @@
     },
     {
       "inventory": [],
-      "path": "services/LyricsService.qml",
-      "sha256": "005b6119232420b992aad70398b1837a1f4add24a06b7ef58a49d56b7ce4ddb0"
-    },
-    {
-      "inventory": [],
       "path": "services/TimerService.qml",
       "sha256": "8418eabbe612d8f3f0d2c5a9f8ea8302f853702bd6e5c2d1f8f9e76cd697c6c9"
     },
@@ -4992,39 +4987,8 @@
     },
     {
       "inventory": [],
-      "path": "services/Booru.qml",
-      "sha256": "18f4d8bf8ef098d88fdab0cc7b139ccbce6117631b36ab79b3853f5bbaea886b"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "+ ` && grim -o '${StringUtils.shellSingleQuoteEscape(screenScope.screenName)}' -`",
-          "id": "196a8c3e0fe5e644",
-          "line": 736,
-          "source": "services/Brightness.qml"
-        },
-        {
-          "chord": "",
-          "definition": "IpcHandler {",
-          "id": "06f64b9a525db150",
-          "line": 753,
-          "source": "services/Brightness.qml",
-          "target": "brightness"
-        }
-      ],
-      "path": "services/Brightness.qml",
-      "sha256": "08e68c39c18fcb8c479513d65f515aa536dfb649fd4d1df70fbcb5f79fc01929"
-    },
-    {
-      "inventory": [],
       "path": "services/CavaTheme.qml",
       "sha256": "a9206fa5940a2b0e6adace4c7baff9b4f6f594bbdee4c13d1b6bb95b97f8a5f3"
-    },
-    {
-      "inventory": [],
-      "path": "services/CompositorService.qml",
-      "sha256": "c0f3c5081d88c2dac493adae209e2944d897cb1cc25d35d5cbf6b88087465252"
     },
     {
       "inventory": [],
@@ -5129,11 +5093,6 @@
       "inventory": [],
       "path": "services/Wallpapers.qml",
       "sha256": "c548bc33bbf7deedbb0ae2a9e16b63898fb1702d443d3702c9154050a7e7577c"
-    },
-    {
-      "inventory": [],
-      "path": "services/Weather.qml",
-      "sha256": "dcd06c1c83211d854ff257f8bff6b1565eacb68f9e6beb6749d573e59b9a3467"
     },
     {
       "inventory": [
@@ -5450,33 +5409,6 @@
         {
           "chord": "",
           "definition": "Shortcut {",
-          "id": "d0ff5c50f5cd5162",
-          "line": 151,
-          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
-        },
-        {
-          "chord": "ESCAPE",
-          "definition": "sequence: \"Escape\"",
-          "id": "3e5545d5d3c09573",
-          "line": 152,
-          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
-        },
-        {
-          "chord": "CTRL+E",
-          "definition": "Shortcut { sequence: \"Ctrl+E\"; enabled: root.open; onActivated: root.editing = !root.editing }",
-          "id": "c86fd7719b21bfb5",
-          "line": 156,
-          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
-        }
-      ],
-      "path": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml",
-      "sha256": "8575641a0835806e9ee7a37f55ef25ecfc6172c0c2574906404d35ed47bd2b23"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
-          "definition": "Shortcut {",
           "id": "5cb6f734cf1b1caa",
           "line": 117,
           "source": "snowarch/inir-hub:families/iris/studio/IrisStudio.qml"
@@ -5587,20 +5519,6 @@
       "inventory": [
         {
           "chord": "",
-          "definition": "IpcHandler {",
-          "id": "1858c03d62277fd8",
-          "line": 1646,
-          "source": "services/MprisController.qml",
-          "target": "mpris"
-        }
-      ],
-      "path": "services/MprisController.qml",
-      "sha256": "13ef855a2d021f60afda62c01c5662099bc48dea14c74a34c44ae34a07c94490"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
           "definition": "Shortcut {",
           "id": "0f4fa359b73b51fc",
           "line": 73,
@@ -5693,6 +5611,88 @@
       ],
       "path": "snowarch/inir-hub:families/iris/settings/IrisSettings.qml",
       "sha256": "63fa4ff3afde59ff57df961aa9f098d9b53bfbed2c81ef1c59b067b7c99a0461"
+    },
+    {
+      "inventory": [],
+      "path": "services/Booru.qml",
+      "sha256": "428e605b9157b48e8dc7277f98748ca1db00f481e6d5883dc9075fb41b7ac6c7"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "+ ` && grim -o '${StringUtils.shellSingleQuoteEscape(screenScope.screenName)}' -`",
+          "id": "196a8c3e0fe5e644",
+          "line": 749,
+          "source": "services/Brightness.qml"
+        },
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "06f64b9a525db150",
+          "line": 766,
+          "source": "services/Brightness.qml",
+          "target": "brightness"
+        }
+      ],
+      "path": "services/Brightness.qml",
+      "sha256": "7e70e6434011ce8c64152066b69d97988b01ee4e27ede84cf926337a9ab107de"
+    },
+    {
+      "inventory": [],
+      "path": "services/CompositorService.qml",
+      "sha256": "b4bd21c9082a8c84896571d415a5674f45aaf9ef29b5e7c89f75e598e53c989c"
+    },
+    {
+      "inventory": [],
+      "path": "services/LyricsService.qml",
+      "sha256": "441033a64e98f4ba83ddf9f5bcbe71e6a87d67f40635ae2fc0d87ff906c2646f"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "1858c03d62277fd8",
+          "line": 1646,
+          "source": "services/MprisController.qml",
+          "target": "mpris"
+        }
+      ],
+      "path": "services/MprisController.qml",
+      "sha256": "41a8718f6c58bb531e941e40cca4cb98fea43bfad2a392074d2f29e5f61a13b5"
+    },
+    {
+      "inventory": [],
+      "path": "services/Weather.qml",
+      "sha256": "1f124bc0ba7a805e05857067ce04b9ef9d9bc3275a1e4af2a5724f7bc25f6081"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "d0ff5c50f5cd5162",
+          "line": 162,
+          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "3e5545d5d3c09573",
+          "line": 163,
+          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
+        },
+        {
+          "chord": "CTRL+E",
+          "definition": "Shortcut { sequence: \"Ctrl+E\"; enabled: root.open; onActivated: root.editing = !root.editing }",
+          "id": "c86fd7719b21bfb5",
+          "line": 167,
+          "source": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml"
+        }
+      ],
+      "path": "snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml",
+      "sha256": "db0004f1945d9b81319500346c9950041bc936a832badfd999ba064f1ebce1ea"
     }
   ]
 }

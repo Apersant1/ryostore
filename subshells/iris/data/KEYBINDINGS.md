@@ -611,9 +611,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### services/Events.qml
 
 
-### services/LyricsService.qml
-
-
 ### services/TimerService.qml
 
 
@@ -888,18 +885,7 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 - L54 `IpcHandler {`; keys: dynamic (132f5fa545e02f7f)
 
-### services/Booru.qml
-
-
-### services/Brightness.qml
-
-- L736 `+ &#x27; &amp;&amp; grim -o &#x27;${StringUtils.shellSingleQuoteEscape(screenScope.screenName)}&#x27; -&#x27;`; keys: dynamic (196a8c3e0fe5e644)
-- L753 `IpcHandler {`; keys: dynamic (06f64b9a525db150)
-
 ### services/CavaTheme.qml
-
-
-### services/CompositorService.qml
 
 
 ### services/CustomWidgets.qml
@@ -941,9 +927,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 
 
 ### services/Wallpapers.qml
-
-
-### services/Weather.qml
 
 
 ### services/WidgetPowerManager.qml
@@ -1013,12 +996,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L68 `Shortcut { sequences: [&quot;Ctrl+Z&quot;]; enabled: root.active &amp;&amp; IrisOptions.canUndo; onActivated: IrisOptions.undo() }`; keys: CTRL+Z (dd0aee546127a729)
 - L69 `Shortcut { sequences: [&quot;Ctrl+Shift+Z&quot;, &quot;Ctrl+Y&quot;]; enabled: root.active &amp;&amp; IrisOptions.canRedo; onActivated: IrisOptions.redo() }`; keys: CTRL+SHIFT+Z / CTRL+Y (48be3d7251e68ebe)
 
-### snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml
-
-- L151 `Shortcut {`; keys: dynamic (d0ff5c50f5cd5162)
-- L152 `sequence: &quot;Escape&quot;`; keys: ESCAPE (3e5545d5d3c09573)
-- L156 `Shortcut { sequence: &quot;Ctrl+E&quot;; enabled: root.open; onActivated: root.editing = !root.editing }`; keys: CTRL+E (c86fd7719b21bfb5)
-
 ### snowarch/inir-hub:families/iris/studio/IrisStudio.qml
 
 - L117 `Shortcut {`; keys: dynamic (5cb6f734cf1b1caa)
@@ -1050,10 +1027,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 ### services/DateTime.qml
 
 
-### services/MprisController.qml
-
-- L1646 `IpcHandler {`; keys: dynamic (1858c03d62277fd8)
-
 ### snowarch/inir-hub:families/iris/session/IrisSessionScreen.qml
 
 - L73 `Shortcut {`; keys: dynamic (0f4fa359b73b51fc)
@@ -1070,3 +1043,30 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L782 `Shortcut { sequence: &quot;Ctrl+Up&quot;; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.stepSection(-1) }`; keys: CTRL+UP (956a2a75c9d14b72)
 - L783 `Shortcut { sequences: [&quot;Alt+Left&quot;, &quot;Ctrl+[&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goBack() }`; keys: ALT+LEFT / CTRL+[ (dfcc213599483ed3)
 - L784 `Shortcut { sequences: [&quot;Alt+Right&quot;, &quot;Ctrl+]&quot;]; enabled: GlobalStates.settingsOverlayOpen; onActivated: root.goForward() }`; keys: ALT+RIGHT (331bc133bbd51e3f)
+
+### services/Booru.qml
+
+
+### services/Brightness.qml
+
+- L749 `+ &#x27; &amp;&amp; grim -o &#x27;${StringUtils.shellSingleQuoteEscape(screenScope.screenName)}&#x27; -&#x27;`; keys: dynamic (196a8c3e0fe5e644)
+- L766 `IpcHandler {`; keys: dynamic (06f64b9a525db150)
+
+### services/CompositorService.qml
+
+
+### services/LyricsService.qml
+
+
+### services/MprisController.qml
+
+- L1646 `IpcHandler {`; keys: dynamic (1858c03d62277fd8)
+
+### services/Weather.qml
+
+
+### snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml
+
+- L162 `Shortcut {`; keys: dynamic (d0ff5c50f5cd5162)
+- L163 `sequence: &quot;Escape&quot;`; keys: ESCAPE (3e5545d5d3c09573)
+- L167 `Shortcut { sequence: &quot;Ctrl+E&quot;; enabled: root.open; onActivated: root.editing = !root.editing }`; keys: CTRL+E (c86fd7719b21bfb5)

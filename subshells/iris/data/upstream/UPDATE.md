@@ -1,7 +1,7 @@
 ## Upstream update: iris
 
-- [snowarch/iNiR](https://github.com/snowarch/iNiR): [f8484cada07a → f8484cada07a](https://github.com/snowarch/iNiR/compare/f8484cada07aa27f04a52da40af4cf1e45dd923a...f8484cada07aa27f04a52da40af4cf1e45dd923a)
-- [snowarch/inir-hub](https://github.com/snowarch/inir-hub): [84b8bd9db5f5 → d1b2cca48029](https://github.com/snowarch/inir-hub/compare/84b8bd9db5f587b19bc32896a53b29de2d7b28d4...d1b2cca48029dc01e3102fa19a3be82efd84f90d)
+- [snowarch/iNiR](https://github.com/snowarch/iNiR): [f8484cada07a → 519af9909198](https://github.com/snowarch/iNiR/compare/f8484cada07aa27f04a52da40af4cf1e45dd923a...519af99091988c91a1ccce14738ebcc2a4ed5eec)
+- [snowarch/inir-hub](https://github.com/snowarch/inir-hub): [d1b2cca48029 → 4083e6c67d6f](https://github.com/snowarch/inir-hub/compare/d1b2cca48029dc01e3102fa19a3be82efd84f90d...4083e6c67d6f78cd83f0f7bb64b356445487e7ea)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
 
@@ -69,7 +69,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve iris <file>`.
 - [ ] qml/inir/modules/iris/prism/parts/PrismHeading.qml (snowarch/inir-hub:families/iris/prism/parts/PrismHeading.qml): removed or moved upstream but still listed in the Ryoku adapter qml/inir/modules/iris/prism/parts/qmldir; update both by hand
 - [ ] qml/inir/modules/iris/prism/parts/PrismHero.qml (snowarch/inir-hub:families/iris/prism/parts/PrismHero.qml): removed or moved upstream but still listed in the Ryoku adapter qml/inir/modules/iris/prism/parts/qmldir; update both by hand
 - [ ] qml/inir/modules/iris/prism/parts/PrismHomeDeck.qml (snowarch/inir-hub:families/iris/prism/parts/PrismHomeDeck.qml): removed or moved upstream but still listed in the Ryoku adapter qml/inir/modules/iris/prism/parts/qmldir; update both by hand
-- All 100 conflicts are retained in `data/upstream/report.json`.
+- All 103 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -83,6 +83,17 @@ Resolve each file by hand, then run `tools/upstream.py resolve iris <file>`.
 
 ### Warnings
 
+- Upstream changed the source of Ryoku adapter qml/inir/scripts/lib/keyboard-backlight.sh: scripts/lib/keyboard-backlight.sh (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Booru.qml: services/Booru.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Brightness.qml: services/Brightness.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/CompositorService.qml: services/CompositorService.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Idle.qml: services/Idle.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/LyricsService.qml: services/LyricsService.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/MprisController.qml: services/MprisController.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Network.qml: services/Network.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Plugins.qml: services/Plugins.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/RecorderStatus.qml: services/RecorderStatus.qml (Ryoku adapter (protected in schema 1).)
+- Upstream changed the source of Ryoku adapter qml/inir/services/Weather.qml: services/Weather.qml (Ryoku adapter (protected in schema 1).)
 - Derive on upstream head failed: snowarch/inir-hub:families/iris/settings/IrisThemes.qml: sources from a second upstream are read offline only
 
 ### Review and acceptance
@@ -115,59 +126,133 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| snowarch/inir-hub:components/rest-mode-plus/Backing.js | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/CardSurface.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/Choice.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/IdleRules.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/IdleWindow.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/LevelCard.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/LyricWord.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/Panel.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/README.md | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/Scene.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/SettingsWindow.qml | outside port | settings | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/SongCard.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/SongKey.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/WordLine.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/Words.qml | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/hub.json | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/icon.svg | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/plugin.json | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/preview.webp | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/qmldir | outside port | shared | outside port |
-| snowarch/inir-hub:components/rest-mode-plus/translations/en_US.json | outside port | shared | outside port |
-| snowarch/inir-hub:components/video-editor/README.md | outside port | shared | outside port |
-| snowarch/inir-hub:components/video-editor/hub.json | outside port | shared | outside port |
-| snowarch/inir-hub:components/video-editor/plugin.json | outside port | shared | outside port |
-| snowarch/inir-hub:components/video-editor/scripts/open_with.py | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/REST-MODE-PLUS.md | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/demo.webp | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/docs.json | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/shots/bars.webp | outside port | bar | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/shots/clock.webp | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/shots/lyrics.webp | outside port | shared | outside port |
-| snowarch/inir-hub:docs/rest-mode-plus/shots/settings.webp | outside port | settings | outside port |
-| snowarch/inir-hub:families/iris/prism/controls/PrismModes.qml | qml/inir/modules/iris/prism/controls/PrismModes.qml | shared | conflict |
-| snowarch/inir-hub:families/iris/screens/IrisRest.qml | qml/inir/modules/iris/screens/IrisRest.qml | shared | conflict |
-| snowarch/inir-hub:families/iris/settings/IrisWindowRules.qml | qml/inir/modules/iris/settings/IrisWindowRules.qml | settings | conflict |
+| defaults/config.json | outside port | shared | outside port |
+| docs/AUDIO_MEDIA.md | outside port | shared | outside port |
+| docs/FLOATING_TOOLS.md | outside port | shared | outside port |
+| docs/LIMITATIONS.md | outside port | shared | outside port |
+| docs/NOTIFICATIONS.md | outside port | shared | outside port |
+| docs/SERVICES.md | outside port | services | outside port |
+| dots/sddm/pixel/ClassicLogin.qml | outside port | shared | outside port |
+| dots/sddm/pixel/LoginCover.qml | outside port | shared | outside port |
+| dots/sddm/pixel/LoginEntry.qml | outside port | shared | outside port |
+| dots/sddm/pixel/LoginFrame.qml | outside port | shared | outside port |
+| dots/sddm/pixel/LoginLens.qml | outside port | shared | outside port |
+| dots/sddm/pixel/WaffleLogin.qml | outside port | shared | outside port |
+| modules/common/ConfigOptions.qml | qml/inir/modules/common/ConfigOptions.qml | shared | merged; local changes preserved |
+| modules/common/functions/ConfigMigrations.js | qml/inir/modules/common/functions/ConfigMigrations.js | shared | merged; local changes preserved |
+| modules/common/models/quickToggles/NightLightToggle.qml | qml/inir/modules/common/models/quickToggles/NightLightToggle.qml | shared | merged; local changes preserved |
+| modules/common/widgets/EffectiveWallpaperView.qml | qml/inir/modules/common/widgets/EffectiveWallpaperView.qml | shared | merged; local changes preserved |
+| modules/common/widgets/WallpaperMaterialPool.qml | qml/inir/modules/common/widgets/WallpaperMaterialPool.qml | shared | merged; local changes preserved |
+| modules/shared/background/Background.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/background/widgets/dateBadge/DateBadgeWidget.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/background/widgets/userCard/UserCardWidget.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/background/widgets/weather/WeatherForecast.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/background/widgets/weather/WeatherWidget.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/bootGreeting/BootGreeting.qml | outside port | shared | outside port |
+| modules/shared/lock/LockSurface.qml | outside port | shared | outside port |
+| modules/shared/lock/LoginStage.qml | outside port | shared | outside port |
+| modules/shared/overlay/recorder/Recorder.qml | outside port | shared | excluded: Held with Shima&#x27;s iris family at its iNiR 2.33 content until the Shima 3.x re-port: in 2.33 these modules draw the iris faces and style directly (import inir.modules.iris), while 3.x takes every family&#x27;s look from the family plugin (FamilyStyle/FamilyPart from inir-hub), so a 3.x copy would drop Shima&#x27;s look. |
+| modules/shared/overview/OverviewDashboard.qml | outside port | shared | outside port |
+| modules/shared/rest/RestWindow.qml | outside port | shared | outside port |
+| scripts/lib/keyboard-backlight.sh | qml/inir/scripts/lib/keyboard-backlight.sh | shared | Ryoku adapter |
+| sdata/lib/cli-binary.sh | outside port | shared | outside port |
+| sdata/prebuilt.json | outside port | shared | outside port |
+| services/Ai.qml | outside port | services | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| services/Booru.qml | qml/inir/services/Booru.qml | services | Ryoku adapter |
+| services/Brightness.qml | qml/inir/services/Brightness.qml | services | Ryoku adapter |
+| services/CompositorService.qml | qml/inir/services/CompositorService.qml | services | Ryoku adapter |
+| services/Idle.qml | qml/inir/services/Idle.qml | services | Ryoku adapter |
+| services/LyricsService.qml | qml/inir/services/LyricsService.qml | services | Ryoku adapter |
+| services/MprisController.qml | qml/inir/services/MprisController.qml | services | Ryoku adapter |
+| services/Network.qml | qml/inir/services/Network.qml | services | Ryoku adapter |
+| services/NiriService.qml | outside port | services | excluded: Not vendored in this baseline; see the reported diff before deciding to port it. |
+| services/Plugins.qml | qml/inir/services/Plugins.qml | services | Ryoku adapter |
+| services/RecorderStatus.qml | qml/inir/services/RecorderStatus.qml | services | Ryoku adapter |
+| services/Weather.qml | qml/inir/services/Weather.qml | services | Ryoku adapter |
+| translations/ar_SA.json | outside port | shared | outside port |
+| translations/de_DE.json | outside port | shared | outside port |
+
+All 257 file changes are retained in `data/upstream/report.json`.
+
+### Changed shortcut definitions
+
+- services/Booru.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/Brightness.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/CompositorService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/Idle.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/LyricsService.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/MprisController.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/Network.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/Weather.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- snowarch/inir-hub:families/iris/sidebar/IrisSidebar.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 
 ### Contributor credit
 
 Upstream commits (original authors and links):
 
-- [1a14ebb4aa0b](https://github.com/snowarch/inir-hub/commit/1a14ebb4aa0bb8dd15653218ee2c08ff734e2b36) — moon-cross: feat(rest-mode-plus): add Rest Mode+ 1.0.0
-- [56fc4e8fc452](https://github.com/snowarch/inir-hub/commit/56fc4e8fc452cca57bf8d2ce5e82ced7b67143b2) — moon-cross: feat(rest-mode-plus): scroll the volume card up to 150 %
-- [7ef28ec8177a](https://github.com/snowarch/inir-hub/commit/7ef28ec8177abf91324b6b2547c975f332367252) — moon-cross: feat(rest-mode-plus): lyrics swell word by word, centred, with dots in pauses
-- [08c4e79fe048](https://github.com/snowarch/inir-hub/commit/08c4e79fe048d338e7ffed2e3302a42b5d029e18) — moon-cross: docs(rest-mode-plus): list known issues
-- [390476498db5](https://github.com/snowarch/inir-hub/commit/390476498db58d28da75cdf066cdb211b98eb844) — moon-cross: docs(rest-mode-plus): note that lyrics can be a word or two off
-- [a17ba6fa0fd7](https://github.com/snowarch/inir-hub/commit/a17ba6fa0fd7edb48d40e3b28405fad2a7f8978b) — moon-cross: fix(rest-mode-plus): stop words dragging into a pause
-- [5dd18f2d4d24](https://github.com/snowarch/inir-hub/commit/5dd18f2d4d247ddc1f2d8488e4716ad9f333fa7a) — moon-cross: feat(rest-mode-plus): backing vocals sing along under the line
-- [4290ab0da38b](https://github.com/snowarch/inir-hub/commit/4290ab0da38b087c3481140f6fe8622c9db7a382) — moon-cross: fix(rest-mode-plus): backing vocals fill when they are sung
-- [bfbe42d95e7f](https://github.com/snowarch/inir-hub/commit/bfbe42d95e7f45a0d100894af47b538e8f1ab452) — moon-cross: feat(rest-mode-plus): click a lyric line to play from it
-- [38423723aa68](https://github.com/snowarch/inir-hub/commit/38423723aa68ced692b96252ab5dd7caac2a133a) — moon-cross: feat(rest-mode-plus): count YouTube, Spotify and Apple Music in a browser as music
-- [fc44c11c45cf](https://github.com/snowarch/inir-hub/commit/fc44c11c45cfe4399f2c280602e3a282deec89ea) — moon-cross: fix(rest-mode-plus): look for lyrics again when the shown song changes
-- [c4535170559d](https://github.com/snowarch/inir-hub/commit/c4535170559dac848da2e79db98007f75dfe5979) — SnowF: Merge pull request #81 from moon-cross/rest-mode-plus
-- [d1b2cca48029](https://github.com/snowarch/inir-hub/commit/d1b2cca48029dc01e3102fa19a3be82efd84f90d) — ruiya: video-editor: migrate desktop entry to fileOpen schema (#84)
+- [62d837cc5b13](https://github.com/snowarch/iNiR/commit/62d837cc5b13ceac0cc9e36d685b3d9fc66bd739) — yeggis: refactor(notifications): drop the unused timeout key
+- [2300014b9fac](https://github.com/snowarch/iNiR/commit/2300014b9fac8fb01032e928071c1e75d61b2cb7) — yeggis: fix(wallpaper): keep glass on the old image while decoding
+- [d47a157cc22c](https://github.com/snowarch/iNiR/commit/d47a157cc22cfc000ca98419a121860748d39342) — alvarossantos: fix(niri-service): avoid re-maximizing when opening tiled windows
+- [f92094b8b330](https://github.com/snowarch/iNiR/commit/f92094b8b330178d348275e92be6497d3871935a) — dxvid: fix(network): read live Wi-Fi RSSI for the signal icon
+- [6c06d5acee93](https://github.com/snowarch/iNiR/commit/6c06d5acee9368f8389c68f02d839f89b0cff662) — snowarch: merge(config): retire the unused notification timeout
+- [5ea7f6e9683a](https://github.com/snowarch/iNiR/commit/5ea7f6e9683a5a3c900d8749162b0e2db5f83de9) — snowarch: merge(glass): keep wallpaper texture until replacement
+- [0f118d324c97](https://github.com/snowarch/iNiR/commit/0f118d324c97b07fecdc70205be3c028cd66f3d1) — snowarch: merge(tiling): honor compositor restore
+- [f02d70850a25](https://github.com/snowarch/iNiR/commit/f02d70850a254fd16aab1f84cf5d4729928a3790) — snowarch: fix(media): follow resolved tracks through page changes
+- [8d607ab91075](https://github.com/snowarch/iNiR/commit/8d607ab91075267c999583940d48972b679468c5) — snowarch: feat(rest): make playback visibility a shared choice
+- [8f1c9682a5c1](https://github.com/snowarch/iNiR/commit/8f1c9682a5c135e963c96f276a9282c20a006dc4) — snowarch: fix(i18n): share the rest timeout label across families
+- [d655d96bfedd](https://github.com/snowarch/iNiR/commit/d655d96bfedd33c50b394bebb1d97ebc21602fad) — snowarch: fix(audio): stop mixer updates invalidating themselves
+- [9f277189bbed](https://github.com/snowarch/iNiR/commit/9f277189bbed5b09a4343616f47c4c2a98b9bef1) — snowarch: fix(plugins): seed hyphenated components at login
+- [9a7406aafc94](https://github.com/snowarch/iNiR/commit/9a7406aafc941f0b019522bb36498a8cc3f86491) — snowarch: fix(setup): verify the first CLI against the base pin
+- [1e561e5959b8](https://github.com/snowarch/iNiR/commit/1e561e5959b8623180cb1922854ba21288ff943a) — snowarch: perf(jay): publish window changes without fixed delays
+- [6a8c695aa278](https://github.com/snowarch/iNiR/commit/6a8c695aa2782626e6b0f0e91823b88d9fd87a4f) — snowarch: build(runtime): pin all four verified releases
+- [675a71689f95](https://github.com/snowarch/iNiR/commit/675a71689f95bc3e4ab310466a4637ea55398037) — yeggis: fix(background): no blur flash on wallpaper change
+- [f023d5052c96](https://github.com/snowarch/iNiR/commit/f023d5052c96dd2d72c087d1a55bbea6719a5bfd) — yeggis: feat(wallpaper): crossfade glass to the new wallpaper
+- [32bdae3f33df](https://github.com/snowarch/iNiR/commit/32bdae3f33dfe0178339b740a40191ee87f0fac7) — Qiiks: fix(persistent): serialize writes against save echoes
+- [9b478fa4c1fa](https://github.com/snowarch/iNiR/commit/9b478fa4c1fa95a5f4938d179ac7d81a27775942) — Qiiks: feat(recorder): add native replay and advanced provider
+- [bcdaf983cc0d](https://github.com/snowarch/iNiR/commit/bcdaf983cc0d8937092e3c98008f5b2eef98d365) — snowarch: fix(sddm): refine clocks, keyboard focus and blur
+- [7978d1caa129](https://github.com/snowarch/iNiR/commit/7978d1caa1291e8586036469b1e9fd18290670b6) — snowarch: fix(idle): restore keyboard lighting after sleep
+- [3e3e9a18a8b6](https://github.com/snowarch/iNiR/commit/3e3e9a18a8b6190aebe307667f766d613d66804e) — AbddallahRR: feat(gamemode): inhibit idle while game mode is active
+- [0763bbdfa6b9](https://github.com/snowarch/iNiR/commit/0763bbdfa6b929de15e98507feb389635ebef84d) — Qiiks: docs(recorder): trim narrating comments
+- [fe7da47b56b2](https://github.com/snowarch/iNiR/commit/fe7da47b56b2f39e203e100cd7a44260d98cf723) — snowarch: fix(weather): prefer Open-Meteo at local forecast time
+- [5c34e3181bd0](https://github.com/snowarch/iNiR/commit/5c34e3181bd098e98790f56b6fc5127c25280db0) — snowarch: feat(weather): show precipitation chances in widgets
+- [daa073d9dff2](https://github.com/snowarch/iNiR/commit/daa073d9dff2d979201139b098e4dfc023d8d1d7) — snowarch: fix(i18n): translate shared messages in all locales
+- [db981a166062](https://github.com/snowarch/iNiR/commit/db981a166062ec634bb01eb411a062fd90ee046b) — snowarch: fix(i18n): refine login, monitor and time labels
+- [af78561edb13](https://github.com/snowarch/iNiR/commit/af78561edb13c05d8aa83eb561fe8959e99f4298) — snowarch: merge(network): use live Wi-Fi readings (#394)
+- [54116f419b17](https://github.com/snowarch/iNiR/commit/54116f419b176eaeffb49c2f5a8d3eb1ba48dc3a) — snowarch: merge(background): hold focus blur during changes
+- [8d3fc487773f](https://github.com/snowarch/iNiR/commit/8d3fc487773ff8eaffddf944c2ac360bdf8ce7f3) — snowarch: merge(glass): blend wallpaper textures
+- [bcded91ecc85](https://github.com/snowarch/iNiR/commit/bcded91ecc85c003b8fb33274dcc9b9188db7653) — snowarch: merge(idle): keep game inhibition session-only
+- [61c8f1a49358](https://github.com/snowarch/iNiR/commit/61c8f1a49358ceaf8885a6f3ec5ff8a0a976a24d) — snowarch: fix(network): fall back when live RSSI is missing
+- [881dba067b1c](https://github.com/snowarch/iNiR/commit/881dba067b1cb971b8d70fba52aa176db02fffe1) — snowarch: build(prebuilt): pin verified CLI 0.2.30 packages
+- [fea3ee222995](https://github.com/snowarch/iNiR/commit/fea3ee2229953a724b621d14691178dde3d3e096) — snowarch: merge(recorder): add native instant replay
+- [519af9909198](https://github.com/snowarch/iNiR/commit/519af99091988c91a1ccce14738ebcc2a4ed5eec) — snowarch: build(prebuilt): pin CLI 0.2.31 for instant replay
+- [83be3df5f299](https://github.com/snowarch/inir-hub/commit/83be3df5f2990130e32c67dca756d9e257154c7e) — snowarch: feat(nihil): add the rest dial and idle controls
+- [e31eff1411d7](https://github.com/snowarch/inir-hub/commit/e31eff1411d77188745cbbd0f8d1235906cd2e71) — snowarch: perf(ii): let the rest dial sleep between ticks
+- [c7761d31c235](https://github.com/snowarch/inir-hub/commit/c7761d31c235819efd1e1adcac0597a9825281ee) — snowarch: feat(waffle): adapt rest media and clock rendering
+- [39572925ac9e](https://github.com/snowarch/inir-hub/commit/39572925ac9e3e49053c5eacdc313c8d9be3e1f6) — snowarch: feat(iris): refine rest contrast and media controls
+- [3d634b0795f1](https://github.com/snowarch/inir-hub/commit/3d634b0795f1c356b8758c678c20b99fac1a0d1c) — snowarch: merge(hub): integrate the accepted Rest Mode+ component
+- [73bbc33a0f95](https://github.com/snowarch/inir-hub/commit/73bbc33a0f95482c250c458c34bf6ea7906d6835) — snowarch: chore(families): publish the rest screen updates
+- [eb7f0a3dbd3c](https://github.com/snowarch/inir-hub/commit/eb7f0a3dbd3c7b7565de6ed9a689068d99eb71a2) — slop vibecoder: feat(rest-mode-plus): scroll through the lyrics (#82)
+- [f89328ebe8ad](https://github.com/snowarch/inir-hub/commit/f89328ebe8ad3ced94185d5fd0fd755495e11444) — slop vibecoder: fix(rest-mode-plus): scroll the lyrics faster (#83)
+- [3db0e7f73d9d](https://github.com/snowarch/inir-hub/commit/3db0e7f73d9d62d88b4553b9cc6d48958d18ec79) — Imperiumjervi: feat(components): add iNiR Cast 1.0.1 (address review: clean choices, native discovery, docs)
+- [c89108de2679](https://github.com/snowarch/inir-hub/commit/c89108de267951bcc0658e46e8ba6481872d55d1) — slop vibecoder: fix(rest-mode-plus): don&#x27;t open over YouTube videos without lyrics (#87)
+- [12587c44f764](https://github.com/snowarch/inir-hub/commit/12587c44f76441efe489a8289018e52000959ff6) — slop vibecoder: fix(rest-mode-plus): open over songs playing in a browser (#88)
+- [639bb2337c9a](https://github.com/snowarch/inir-hub/commit/639bb2337c9aeb1e718f42aa3b88b83ffa564751) — snowarch: fix(ii): round fractional output sizes like niri
+- [ea6d144fa9dd](https://github.com/snowarch/inir-hub/commit/ea6d144fa9dd86b1d36582fb3fb5025253063509) — moon-cross: feat(rest-mode-plus): lyrics for slowed and sped up songs
+- [e9034027938d](https://github.com/snowarch/inir-hub/commit/e9034027938d70bcb12094f33323f954c8ecc7db) — snowarch: fix(ii): correct weather provider order in Settings
+- [77872dcda17a](https://github.com/snowarch/inir-hub/commit/77872dcda17ab4a29b235a5293ff2d3db630accb) — snowarch: feat(weather): integrate rain chances across family faces
+- [8aa1936e51ea](https://github.com/snowarch/inir-hub/commit/8aa1936e51eac05bec72c103844541aa6aabd5e7) — snowarch: fix(iris): include rain in the Settings greeting
+- [c37d06681120](https://github.com/snowarch/inir-hub/commit/c37d0668112095d231d8b8eb0d572e253b4c6c48) — snowarch: fix(iris): hold sidebar peek and loader grace
+- [a1d2ffaf5216](https://github.com/snowarch/inir-hub/commit/a1d2ffaf521674d3e724ef13a48ea190b65d6fd4) — snowarch: fix(ii): localize complete messages and durations
+- [9f62eaf27b83](https://github.com/snowarch/inir-hub/commit/9f62eaf27b8366a9f0ecaf2d9fe9cba34306a317) — snowarch: fix(waffle): localize seconds and share monitor labels
+- [ad12caccf08e](https://github.com/snowarch/inir-hub/commit/ad12caccf08e39dea9e2bb82e9e5cff47c484235) — snowarch: fix(ii): clarify mouse actions and translated labels
+- [760bf085a668](https://github.com/snowarch/inir-hub/commit/760bf085a668d681c4fc34d710f6fc27b1c977d4) — snowarch: merge(hub): follow published Rest Mode+ updates
+- [b50fe3e3b06b](https://github.com/snowarch/inir-hub/commit/b50fe3e3b06b103be21dff735a56bb9c6403d1a2) — snowarch: merge(hub): retain video editor file opening
+- [ce5d4da09c4d](https://github.com/snowarch/inir-hub/commit/ce5d4da09c4d4ab6a013a9955624f8333b43d02c) — snowarch: merge(hub): sync lyrics for speed edits (#90)
+- [fb5ce616a9c6](https://github.com/snowarch/inir-hub/commit/fb5ce616a9c695438db9179581d9e7c541088529) — snowarch: build(hub): advance weather and family packages
+- [6b2b1c0eea41](https://github.com/snowarch/inir-hub/commit/6b2b1c0eea41b65a0c003fae80d17494382e3cfb) — snowarch: fix(lyrics): retain titles in caseless scripts
+- [d5e189dc99aa](https://github.com/snowarch/inir-hub/commit/d5e189dc99aa0e929b285af3269bcc69179c489e) — snowarch: merge(cast): scope screen sharing to trusted sessions
+- [98dac5492994](https://github.com/snowarch/inir-hub/commit/98dac5492994d2f89b30fca635bda78767573d50) — snowarch: fix(cast): use MJPEG when H.264 is unavailable
+- [4083e6c67d6f](https://github.com/snowarch/inir-hub/commit/4083e6c67d6f78cd83f0f7bb64b356445487e7ea) — snowarch: fix(iris): keep Hyprland window blur even below 1x
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

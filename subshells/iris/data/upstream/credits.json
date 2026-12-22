@@ -11355,6 +11355,384 @@
       "sha": "d1b2cca48029dc01e3102fa19a3be82efd84f90d",
       "subject": "video-editor: migrate desktop entry to fileOpen schema (#84)",
       "url": "https://github.com/snowarch/inir-hub/commit/d1b2cca48029dc01e3102fa19a3be82efd84f90d"
+    },
+    {
+      "author": "yeggis",
+      "sha": "62d837cc5b13ceac0cc9e36d685b3d9fc66bd739",
+      "subject": "refactor(notifications): drop the unused timeout key",
+      "url": "https://github.com/snowarch/iNiR/commit/62d837cc5b13ceac0cc9e36d685b3d9fc66bd739"
+    },
+    {
+      "author": "yeggis",
+      "sha": "2300014b9fac8fb01032e928071c1e75d61b2cb7",
+      "subject": "fix(wallpaper): keep glass on the old image while decoding",
+      "url": "https://github.com/snowarch/iNiR/commit/2300014b9fac8fb01032e928071c1e75d61b2cb7"
+    },
+    {
+      "author": "alvarossantos",
+      "sha": "d47a157cc22cfc000ca98419a121860748d39342",
+      "subject": "fix(niri-service): avoid re-maximizing when opening tiled windows",
+      "url": "https://github.com/snowarch/iNiR/commit/d47a157cc22cfc000ca98419a121860748d39342"
+    },
+    {
+      "author": "dxvid",
+      "sha": "f92094b8b330178d348275e92be6497d3871935a",
+      "subject": "fix(network): read live Wi-Fi RSSI for the signal icon",
+      "url": "https://github.com/snowarch/iNiR/commit/f92094b8b330178d348275e92be6497d3871935a"
+    },
+    {
+      "author": "snowarch",
+      "sha": "6c06d5acee9368f8389c68f02d839f89b0cff662",
+      "subject": "merge(config): retire the unused notification timeout",
+      "url": "https://github.com/snowarch/iNiR/commit/6c06d5acee9368f8389c68f02d839f89b0cff662"
+    },
+    {
+      "author": "snowarch",
+      "sha": "5ea7f6e9683a5a3c900d8749162b0e2db5f83de9",
+      "subject": "merge(glass): keep wallpaper texture until replacement",
+      "url": "https://github.com/snowarch/iNiR/commit/5ea7f6e9683a5a3c900d8749162b0e2db5f83de9"
+    },
+    {
+      "author": "snowarch",
+      "sha": "0f118d324c97b07fecdc70205be3c028cd66f3d1",
+      "subject": "merge(tiling): honor compositor restore",
+      "url": "https://github.com/snowarch/iNiR/commit/0f118d324c97b07fecdc70205be3c028cd66f3d1"
+    },
+    {
+      "author": "snowarch",
+      "sha": "f02d70850a254fd16aab1f84cf5d4729928a3790",
+      "subject": "fix(media): follow resolved tracks through page changes",
+      "url": "https://github.com/snowarch/iNiR/commit/f02d70850a254fd16aab1f84cf5d4729928a3790"
+    },
+    {
+      "author": "snowarch",
+      "sha": "8d607ab91075267c999583940d48972b679468c5",
+      "subject": "feat(rest): make playback visibility a shared choice",
+      "url": "https://github.com/snowarch/iNiR/commit/8d607ab91075267c999583940d48972b679468c5"
+    },
+    {
+      "author": "snowarch",
+      "sha": "8f1c9682a5c135e963c96f276a9282c20a006dc4",
+      "subject": "fix(i18n): share the rest timeout label across families",
+      "url": "https://github.com/snowarch/iNiR/commit/8f1c9682a5c135e963c96f276a9282c20a006dc4"
+    },
+    {
+      "author": "snowarch",
+      "sha": "d655d96bfedd33c50b394bebb1d97ebc21602fad",
+      "subject": "fix(audio): stop mixer updates invalidating themselves",
+      "url": "https://github.com/snowarch/iNiR/commit/d655d96bfedd33c50b394bebb1d97ebc21602fad"
+    },
+    {
+      "author": "snowarch",
+      "sha": "9f277189bbed5b09a4343616f47c4c2a98b9bef1",
+      "subject": "fix(plugins): seed hyphenated components at login",
+      "url": "https://github.com/snowarch/iNiR/commit/9f277189bbed5b09a4343616f47c4c2a98b9bef1"
+    },
+    {
+      "author": "snowarch",
+      "sha": "9a7406aafc941f0b019522bb36498a8cc3f86491",
+      "subject": "fix(setup): verify the first CLI against the base pin",
+      "url": "https://github.com/snowarch/iNiR/commit/9a7406aafc941f0b019522bb36498a8cc3f86491"
+    },
+    {
+      "author": "snowarch",
+      "sha": "1e561e5959b8623180cb1922854ba21288ff943a",
+      "subject": "perf(jay): publish window changes without fixed delays",
+      "url": "https://github.com/snowarch/iNiR/commit/1e561e5959b8623180cb1922854ba21288ff943a"
+    },
+    {
+      "author": "snowarch",
+      "sha": "6a8c695aa2782626e6b0f0e91823b88d9fd87a4f",
+      "subject": "build(runtime): pin all four verified releases",
+      "url": "https://github.com/snowarch/iNiR/commit/6a8c695aa2782626e6b0f0e91823b88d9fd87a4f"
+    },
+    {
+      "author": "yeggis",
+      "sha": "675a71689f95bc3e4ab310466a4637ea55398037",
+      "subject": "fix(background): no blur flash on wallpaper change",
+      "url": "https://github.com/snowarch/iNiR/commit/675a71689f95bc3e4ab310466a4637ea55398037"
+    },
+    {
+      "author": "yeggis",
+      "sha": "f023d5052c96dd2d72c087d1a55bbea6719a5bfd",
+      "subject": "feat(wallpaper): crossfade glass to the new wallpaper",
+      "url": "https://github.com/snowarch/iNiR/commit/f023d5052c96dd2d72c087d1a55bbea6719a5bfd"
+    },
+    {
+      "author": "Qiiks",
+      "sha": "32bdae3f33dfe0178339b740a40191ee87f0fac7",
+      "subject": "fix(persistent): serialize writes against save echoes",
+      "url": "https://github.com/snowarch/iNiR/commit/32bdae3f33dfe0178339b740a40191ee87f0fac7"
+    },
+    {
+      "author": "Qiiks",
+      "sha": "9b478fa4c1fa95a5f4938d179ac7d81a27775942",
+      "subject": "feat(recorder): add native replay and advanced provider",
+      "url": "https://github.com/snowarch/iNiR/commit/9b478fa4c1fa95a5f4938d179ac7d81a27775942"
+    },
+    {
+      "author": "snowarch",
+      "sha": "bcdaf983cc0d8937092e3c98008f5b2eef98d365",
+      "subject": "fix(sddm): refine clocks, keyboard focus and blur",
+      "url": "https://github.com/snowarch/iNiR/commit/bcdaf983cc0d8937092e3c98008f5b2eef98d365"
+    },
+    {
+      "author": "snowarch",
+      "sha": "7978d1caa1291e8586036469b1e9fd18290670b6",
+      "subject": "fix(idle): restore keyboard lighting after sleep",
+      "url": "https://github.com/snowarch/iNiR/commit/7978d1caa1291e8586036469b1e9fd18290670b6"
+    },
+    {
+      "author": "AbddallahRR",
+      "sha": "3e3e9a18a8b6190aebe307667f766d613d66804e",
+      "subject": "feat(gamemode): inhibit idle while game mode is active",
+      "url": "https://github.com/snowarch/iNiR/commit/3e3e9a18a8b6190aebe307667f766d613d66804e"
+    },
+    {
+      "author": "Qiiks",
+      "sha": "0763bbdfa6b929de15e98507feb389635ebef84d",
+      "subject": "docs(recorder): trim narrating comments",
+      "url": "https://github.com/snowarch/iNiR/commit/0763bbdfa6b929de15e98507feb389635ebef84d"
+    },
+    {
+      "author": "snowarch",
+      "sha": "fe7da47b56b2f39e203e100cd7a44260d98cf723",
+      "subject": "fix(weather): prefer Open-Meteo at local forecast time",
+      "url": "https://github.com/snowarch/iNiR/commit/fe7da47b56b2f39e203e100cd7a44260d98cf723"
+    },
+    {
+      "author": "snowarch",
+      "sha": "5c34e3181bd098e98790f56b6fc5127c25280db0",
+      "subject": "feat(weather): show precipitation chances in widgets",
+      "url": "https://github.com/snowarch/iNiR/commit/5c34e3181bd098e98790f56b6fc5127c25280db0"
+    },
+    {
+      "author": "snowarch",
+      "sha": "daa073d9dff2d979201139b098e4dfc023d8d1d7",
+      "subject": "fix(i18n): translate shared messages in all locales",
+      "url": "https://github.com/snowarch/iNiR/commit/daa073d9dff2d979201139b098e4dfc023d8d1d7"
+    },
+    {
+      "author": "snowarch",
+      "sha": "db981a166062ec634bb01eb411a062fd90ee046b",
+      "subject": "fix(i18n): refine login, monitor and time labels",
+      "url": "https://github.com/snowarch/iNiR/commit/db981a166062ec634bb01eb411a062fd90ee046b"
+    },
+    {
+      "author": "snowarch",
+      "sha": "af78561edb13c05d8aa83eb561fe8959e99f4298",
+      "subject": "merge(network): use live Wi-Fi readings (#394)",
+      "url": "https://github.com/snowarch/iNiR/commit/af78561edb13c05d8aa83eb561fe8959e99f4298"
+    },
+    {
+      "author": "snowarch",
+      "sha": "54116f419b176eaeffb49c2f5a8d3eb1ba48dc3a",
+      "subject": "merge(background): hold focus blur during changes",
+      "url": "https://github.com/snowarch/iNiR/commit/54116f419b176eaeffb49c2f5a8d3eb1ba48dc3a"
+    },
+    {
+      "author": "snowarch",
+      "sha": "8d3fc487773ff8eaffddf944c2ac360bdf8ce7f3",
+      "subject": "merge(glass): blend wallpaper textures",
+      "url": "https://github.com/snowarch/iNiR/commit/8d3fc487773ff8eaffddf944c2ac360bdf8ce7f3"
+    },
+    {
+      "author": "snowarch",
+      "sha": "bcded91ecc85c003b8fb33274dcc9b9188db7653",
+      "subject": "merge(idle): keep game inhibition session-only",
+      "url": "https://github.com/snowarch/iNiR/commit/bcded91ecc85c003b8fb33274dcc9b9188db7653"
+    },
+    {
+      "author": "snowarch",
+      "sha": "61c8f1a49358ceaf8885a6f3ec5ff8a0a976a24d",
+      "subject": "fix(network): fall back when live RSSI is missing",
+      "url": "https://github.com/snowarch/iNiR/commit/61c8f1a49358ceaf8885a6f3ec5ff8a0a976a24d"
+    },
+    {
+      "author": "snowarch",
+      "sha": "881dba067b1cb971b8d70fba52aa176db02fffe1",
+      "subject": "build(prebuilt): pin verified CLI 0.2.30 packages",
+      "url": "https://github.com/snowarch/iNiR/commit/881dba067b1cb971b8d70fba52aa176db02fffe1"
+    },
+    {
+      "author": "snowarch",
+      "sha": "fea3ee2229953a724b621d14691178dde3d3e096",
+      "subject": "merge(recorder): add native instant replay",
+      "url": "https://github.com/snowarch/iNiR/commit/fea3ee2229953a724b621d14691178dde3d3e096"
+    },
+    {
+      "author": "snowarch",
+      "sha": "519af99091988c91a1ccce14738ebcc2a4ed5eec",
+      "subject": "build(prebuilt): pin CLI 0.2.31 for instant replay",
+      "url": "https://github.com/snowarch/iNiR/commit/519af99091988c91a1ccce14738ebcc2a4ed5eec"
+    },
+    {
+      "author": "snowarch",
+      "sha": "83be3df5f2990130e32c67dca756d9e257154c7e",
+      "subject": "feat(nihil): add the rest dial and idle controls",
+      "url": "https://github.com/snowarch/inir-hub/commit/83be3df5f2990130e32c67dca756d9e257154c7e"
+    },
+    {
+      "author": "snowarch",
+      "sha": "e31eff1411d77188745cbbd0f8d1235906cd2e71",
+      "subject": "perf(ii): let the rest dial sleep between ticks",
+      "url": "https://github.com/snowarch/inir-hub/commit/e31eff1411d77188745cbbd0f8d1235906cd2e71"
+    },
+    {
+      "author": "snowarch",
+      "sha": "c7761d31c235819efd1e1adcac0597a9825281ee",
+      "subject": "feat(waffle): adapt rest media and clock rendering",
+      "url": "https://github.com/snowarch/inir-hub/commit/c7761d31c235819efd1e1adcac0597a9825281ee"
+    },
+    {
+      "author": "snowarch",
+      "sha": "39572925ac9e3e49053c5eacdc313c8d9be3e1f6",
+      "subject": "feat(iris): refine rest contrast and media controls",
+      "url": "https://github.com/snowarch/inir-hub/commit/39572925ac9e3e49053c5eacdc313c8d9be3e1f6"
+    },
+    {
+      "author": "snowarch",
+      "sha": "3d634b0795f1c356b8758c678c20b99fac1a0d1c",
+      "subject": "merge(hub): integrate the accepted Rest Mode+ component",
+      "url": "https://github.com/snowarch/inir-hub/commit/3d634b0795f1c356b8758c678c20b99fac1a0d1c"
+    },
+    {
+      "author": "snowarch",
+      "sha": "73bbc33a0f95482c250c458c34bf6ea7906d6835",
+      "subject": "chore(families): publish the rest screen updates",
+      "url": "https://github.com/snowarch/inir-hub/commit/73bbc33a0f95482c250c458c34bf6ea7906d6835"
+    },
+    {
+      "author": "slop vibecoder",
+      "sha": "eb7f0a3dbd3c7b7565de6ed9a689068d99eb71a2",
+      "subject": "feat(rest-mode-plus): scroll through the lyrics (#82)",
+      "url": "https://github.com/snowarch/inir-hub/commit/eb7f0a3dbd3c7b7565de6ed9a689068d99eb71a2"
+    },
+    {
+      "author": "slop vibecoder",
+      "sha": "f89328ebe8ad3ced94185d5fd0fd755495e11444",
+      "subject": "fix(rest-mode-plus): scroll the lyrics faster (#83)",
+      "url": "https://github.com/snowarch/inir-hub/commit/f89328ebe8ad3ced94185d5fd0fd755495e11444"
+    },
+    {
+      "author": "Imperiumjervi",
+      "sha": "3db0e7f73d9d62d88b4553b9cc6d48958d18ec79",
+      "subject": "feat(components): add iNiR Cast 1.0.1 (address review: clean choices, native discovery, docs)",
+      "url": "https://github.com/snowarch/inir-hub/commit/3db0e7f73d9d62d88b4553b9cc6d48958d18ec79"
+    },
+    {
+      "author": "slop vibecoder",
+      "sha": "c89108de267951bcc0658e46e8ba6481872d55d1",
+      "subject": "fix(rest-mode-plus): don't open over YouTube videos without lyrics (#87)",
+      "url": "https://github.com/snowarch/inir-hub/commit/c89108de267951bcc0658e46e8ba6481872d55d1"
+    },
+    {
+      "author": "slop vibecoder",
+      "sha": "12587c44f76441efe489a8289018e52000959ff6",
+      "subject": "fix(rest-mode-plus): open over songs playing in a browser (#88)",
+      "url": "https://github.com/snowarch/inir-hub/commit/12587c44f76441efe489a8289018e52000959ff6"
+    },
+    {
+      "author": "snowarch",
+      "sha": "639bb2337c9aeb1e718f42aa3b88b83ffa564751",
+      "subject": "fix(ii): round fractional output sizes like niri",
+      "url": "https://github.com/snowarch/inir-hub/commit/639bb2337c9aeb1e718f42aa3b88b83ffa564751"
+    },
+    {
+      "author": "moon-cross",
+      "sha": "ea6d144fa9dd86b1d36582fb3fb5025253063509",
+      "subject": "feat(rest-mode-plus): lyrics for slowed and sped up songs",
+      "url": "https://github.com/snowarch/inir-hub/commit/ea6d144fa9dd86b1d36582fb3fb5025253063509"
+    },
+    {
+      "author": "snowarch",
+      "sha": "e9034027938d70bcb12094f33323f954c8ecc7db",
+      "subject": "fix(ii): correct weather provider order in Settings",
+      "url": "https://github.com/snowarch/inir-hub/commit/e9034027938d70bcb12094f33323f954c8ecc7db"
+    },
+    {
+      "author": "snowarch",
+      "sha": "77872dcda17ab4a29b235a5293ff2d3db630accb",
+      "subject": "feat(weather): integrate rain chances across family faces",
+      "url": "https://github.com/snowarch/inir-hub/commit/77872dcda17ab4a29b235a5293ff2d3db630accb"
+    },
+    {
+      "author": "snowarch",
+      "sha": "8aa1936e51eac05bec72c103844541aa6aabd5e7",
+      "subject": "fix(iris): include rain in the Settings greeting",
+      "url": "https://github.com/snowarch/inir-hub/commit/8aa1936e51eac05bec72c103844541aa6aabd5e7"
+    },
+    {
+      "author": "snowarch",
+      "sha": "c37d0668112095d231d8b8eb0d572e253b4c6c48",
+      "subject": "fix(iris): hold sidebar peek and loader grace",
+      "url": "https://github.com/snowarch/inir-hub/commit/c37d0668112095d231d8b8eb0d572e253b4c6c48"
+    },
+    {
+      "author": "snowarch",
+      "sha": "a1d2ffaf521674d3e724ef13a48ea190b65d6fd4",
+      "subject": "fix(ii): localize complete messages and durations",
+      "url": "https://github.com/snowarch/inir-hub/commit/a1d2ffaf521674d3e724ef13a48ea190b65d6fd4"
+    },
+    {
+      "author": "snowarch",
+      "sha": "9f62eaf27b8366a9f0ecaf2d9fe9cba34306a317",
+      "subject": "fix(waffle): localize seconds and share monitor labels",
+      "url": "https://github.com/snowarch/inir-hub/commit/9f62eaf27b8366a9f0ecaf2d9fe9cba34306a317"
+    },
+    {
+      "author": "snowarch",
+      "sha": "ad12caccf08e39dea9e2bb82e9e5cff47c484235",
+      "subject": "fix(ii): clarify mouse actions and translated labels",
+      "url": "https://github.com/snowarch/inir-hub/commit/ad12caccf08e39dea9e2bb82e9e5cff47c484235"
+    },
+    {
+      "author": "snowarch",
+      "sha": "760bf085a668d681c4fc34d710f6fc27b1c977d4",
+      "subject": "merge(hub): follow published Rest Mode+ updates",
+      "url": "https://github.com/snowarch/inir-hub/commit/760bf085a668d681c4fc34d710f6fc27b1c977d4"
+    },
+    {
+      "author": "snowarch",
+      "sha": "b50fe3e3b06b103be21dff735a56bb9c6403d1a2",
+      "subject": "merge(hub): retain video editor file opening",
+      "url": "https://github.com/snowarch/inir-hub/commit/b50fe3e3b06b103be21dff735a56bb9c6403d1a2"
+    },
+    {
+      "author": "snowarch",
+      "sha": "ce5d4da09c4d4ab6a013a9955624f8333b43d02c",
+      "subject": "merge(hub): sync lyrics for speed edits (#90)",
+      "url": "https://github.com/snowarch/inir-hub/commit/ce5d4da09c4d4ab6a013a9955624f8333b43d02c"
+    },
+    {
+      "author": "snowarch",
+      "sha": "fb5ce616a9c695438db9179581d9e7c541088529",
+      "subject": "build(hub): advance weather and family packages",
+      "url": "https://github.com/snowarch/inir-hub/commit/fb5ce616a9c695438db9179581d9e7c541088529"
+    },
+    {
+      "author": "snowarch",
+      "sha": "6b2b1c0eea41b65a0c003fae80d17494382e3cfb",
+      "subject": "fix(lyrics): retain titles in caseless scripts",
+      "url": "https://github.com/snowarch/inir-hub/commit/6b2b1c0eea41b65a0c003fae80d17494382e3cfb"
+    },
+    {
+      "author": "snowarch",
+      "sha": "d5e189dc99aa0e929b285af3269bcc69179c489e",
+      "subject": "merge(cast): scope screen sharing to trusted sessions",
+      "url": "https://github.com/snowarch/inir-hub/commit/d5e189dc99aa0e929b285af3269bcc69179c489e"
+    },
+    {
+      "author": "snowarch",
+      "sha": "98dac5492994d2f89b30fca635bda78767573d50",
+      "subject": "fix(cast): use MJPEG when H.264 is unavailable",
+      "url": "https://github.com/snowarch/inir-hub/commit/98dac5492994d2f89b30fca635bda78767573d50"
+    },
+    {
+      "author": "snowarch",
+      "sha": "4083e6c67d6f78cd83f0f7bb64b356445487e7ea",
+      "subject": "fix(iris): keep Hyprland window blur even below 1x",
+      "url": "https://github.com/snowarch/inir-hub/commit/4083e6c67d6f78cd83f0f7bb64b356445487e7ea"
     }
   ]
 }
