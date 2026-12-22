@@ -49,11 +49,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/defaults/dependencies.json": {
-      "blob": "afe13062df15daea3f90787a60fa639f9f9a59a3",
+      "blob": "46111078255b4913b12a2f00331636c40517a0e0",
       "path": "defaults/dependencies.json",
-      "sha256": "9e3adbcfe2334f2f3157523a905bd71feb37b64088c7cdd92178c32af34e0995",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "9e3adbcfe2334f2f3157523a905bd71feb37b64088c7cdd92178c32af34e0995",
+      "sha256": "81e19914f46a5c901093adfe96f95d4e4dea8d7af645c0e7fc8df08e7f41bfc8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "81e19914f46a5c901093adfe96f95d4e4dea8d7af645c0e7fc8df08e7f41bfc8",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/defaults/keybinds/templates.json": {
@@ -664,11 +664,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/apps/render_app_icons.py": {
-      "blob": "68249e651df427503943d5f52c816447d41a6517",
+      "blob": "c2220c4539933c132bedf1253691f9b08503501a",
       "path": "scripts/apps/render_app_icons.py",
-      "sha256": "23a6859fd6da9ba6775f406130c9486671805c7c7215ccc80f36415ba44c2929",
-      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
-      "transformed": "23a6859fd6da9ba6775f406130c9486671805c7c7215ccc80f36415ba44c2929",
+      "sha256": "0e8b2debed78b39f8dc78563d18b3321def7db87fae299d82e49bfb5c9f26ac6",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0e8b2debed78b39f8dc78563d18b3321def7db87fae299d82e49bfb5c9f26ac6",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/apps/render_iitools_banner.py": {
@@ -677,6 +677,14 @@
       "sha256": "adcb20fff33ba09280b5f2fcaeecc3a20ef16771e9cded3650b7bc9114397117",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "adcb20fff33ba09280b5f2fcaeecc3a20ef16771e9cded3650b7bc9114397117",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/apps/render_music_banner.py": {
+      "blob": "de3905f9e376e75b4cb3c9b4d177a82619bcd3a7",
+      "path": "scripts/apps/render_music_banner.py",
+      "sha256": "9c1ae2c33fde7ab0f5bd93adba5cbf08b00877899cc5d26895fe9ef46c02bf6d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9c1ae2c33fde7ab0f5bd93adba5cbf08b00877899cc5d26895fe9ef46c02bf6d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/askpass/askpass-setup.sh": {
@@ -767,6 +775,14 @@
       "transformed": "e31e1b41b32c9d41dfedb828c6d8e46977b793ad3a67ea65f409ae65ddd99151",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "data/scripts/cava/app_spectrum.sh": {
+      "blob": "60f9deaad5ff106e501cc2850b5f8dea1164298e",
+      "path": "scripts/cava/app_spectrum.sh",
+      "sha256": "60ebac09034a9dee73f1d31f8476f18b6e5e4aba6b1bd94b3efda9f3e6d773f8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "60ebac09034a9dee73f1d31f8476f18b6e5e4aba6b1bd94b3efda9f3e6d773f8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "data/scripts/clipboard/copy_file_to_clipboard.py": {
       "blob": "b586f54f3343345dcf29d3586deb6bf70627727b",
       "path": "scripts/clipboard/copy_file_to_clipboard.py",
@@ -789,6 +805,14 @@
       "sha256": "b4ac20345ee8eae92ac0ec5f3253789491b49f7e85ba5df65880447052a7558b",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "b4ac20345ee8eae92ac0ec5f3253789491b49f7e85ba5df65880447052a7558b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/colors/music_cover_palette.py": {
+      "blob": "cc98323a4d452b48608a5f664d0dd2ba5b1960de",
+      "path": "scripts/colors/music_cover_palette.py",
+      "sha256": "551e5ceb06f0503eb8b90eaa78f5d290ae380ff456bb10157bda4e0568c883a2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "551e5ceb06f0503eb8b90eaa78f5d290ae380ff456bb10157bda4e0568c883a2",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "data/scripts/colors/random/random_konachan_wall.sh": {
@@ -1927,6 +1951,606 @@
       "transformed": "b576bda585961b184107fdcebabcd3f5bd03ac1fb89632701caf67f99e36506c",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "data/scripts/ytmusic/DESEMPENHO.md": {
+      "blob": "6f14686f130c4c3d8543627d8f456a0f21a40c38",
+      "path": "scripts/ytmusic/DESEMPENHO.md",
+      "sha256": "6c7b801230d7864653cbc2899539d51fc3147df51a7f3a948de9f5c23c353318",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6c7b801230d7864653cbc2899539d51fc3147df51a7f3a948de9f5c23c353318",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/INTEGRACOES.md": {
+      "blob": "a02bba83812b1c93097ba9959c6492d3fc2e442f",
+      "path": "scripts/ytmusic/INTEGRACOES.md",
+      "sha256": "607a9e45d928e97eb9099e517efd033539e4b25772bd86689ece7179d4ac197a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "607a9e45d928e97eb9099e517efd033539e4b25772bd86689ece7179d4ac197a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/PENDENCIAS.md": {
+      "blob": "b5ab2707b6df8445511689d2e8c84c12191982f9",
+      "path": "scripts/ytmusic/PENDENCIAS.md",
+      "sha256": "462f3112c6710e70d712adbcfa473bf0153055adf1498c6c8d76a1740ffa2e17",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "462f3112c6710e70d712adbcfa473bf0153055adf1498c6c8d76a1740ffa2e17",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/PROTOTIPO.md": {
+      "blob": "2fd7658086dd32d52e735f1d27ffa6acb7a38686",
+      "path": "scripts/ytmusic/PROTOTIPO.md",
+      "sha256": "bb56e0ec3e4bfb12b47548b51ef9207fa9bb2fef3829e0ea99245442878acf1c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bb56e0ec3e4bfb12b47548b51ef9207fa9bb2fef3829e0ea99245442878acf1c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/SOURCES.md": {
+      "blob": "012a3cf4eac12a870c693718e4152440c42c1eb7",
+      "path": "scripts/ytmusic/SOURCES.md",
+      "sha256": "b7a5bc91a61aec2af1ce761b11441aa2442e4ea5b043a3b96d0efedd010a4bb3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b7a5bc91a61aec2af1ce761b11441aa2442e4ea5b043a3b96d0efedd010a4bb3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/WebLogin.qml": {
+      "blob": "d3ca7b3a3651aa16a02c2797bf44aff66ccb499d",
+      "path": "scripts/ytmusic/WebLogin.qml",
+      "sha256": "0c0c98f506b5f7722d4391b21490bc6b038a58222c0e65424f7b280f7df3c79a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0c0c98f506b5f7722d4391b21490bc6b038a58222c0e65424f7b280f7df3c79a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/account.py": {
+      "blob": "f9ba208e1f68930558bf4bf19a1d266d0d0b8550",
+      "path": "scripts/ytmusic/account.py",
+      "sha256": "0f27c288d54fe81ab424c221a4619f8a73b7ebb6e6b575e8cefc48294f5a9828",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0f27c288d54fe81ab424c221a4619f8a73b7ebb6e6b575e8cefc48294f5a9828",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/backend-bundle.sh": {
+      "blob": "f27445e68e60cfdcd55e30b9dc98a1e76ab4dfb6",
+      "path": "scripts/ytmusic/backend-bundle.sh",
+      "sha256": "06699ae4c325b087e29ea499aae113c300a488f6d04c006c83facadf18577365",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "06699ae4c325b087e29ea499aae113c300a488f6d04c006c83facadf18577365",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/backend.py": {
+      "blob": "6a1b21da951962b39aad88ea560fcf29e1a0d06f",
+      "path": "scripts/ytmusic/backend.py",
+      "sha256": "686484bb7998397e67ceeee5ea3694ba057a519c516e5e22b534b7af829c74b8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "686484bb7998397e67ceeee5ea3694ba057a519c516e5e22b534b7af829c74b8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/benchmark.py": {
+      "blob": "46b241dee3974849b71f5ecfb6ab8eb00786251a",
+      "path": "scripts/ytmusic/benchmark.py",
+      "sha256": "04681dd11ece30fd823773a409548d183dbdf2d213710e2707a58573c3797652",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "04681dd11ece30fd823773a409548d183dbdf2d213710e2707a58573c3797652",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/catalog.py": {
+      "blob": "4dbda29ce82370b87073b87e725c040e39ed54c4",
+      "path": "scripts/ytmusic/catalog.py",
+      "sha256": "890636a91d364f55b8b7b61cfdb2129c0c1239ed79abd949e56694fd14895e00",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "890636a91d364f55b8b7b61cfdb2129c0c1239ed79abd949e56694fd14895e00",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/env.sh": {
+      "blob": "6888f1cbe9729785f6ed9a219ed6f2a0d4fbd9e5",
+      "path": "scripts/ytmusic/env.sh",
+      "sha256": "cda913e9c5460697d7d5677e65c01f181a486cde0cd803a2d7e6f9d190703588",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cda913e9c5460697d7d5677e65c01f181a486cde0cd803a2d7e6f9d190703588",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/ii-music.desktop": {
+      "blob": "86eecfad81d45b42e2cc478f697cb79af8699179",
+      "path": "scripts/ytmusic/ii-music.desktop",
+      "sha256": "4849813b21b9e1eb2814163f3a93530c65870c64b4a46e88f1ce3476a99d3633",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4849813b21b9e1eb2814163f3a93530c65870c64b4a46e88f1ce3476a99d3633",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/install-desktop.sh": {
+      "blob": "c897adef95ab98c0927d67f5c81e325e0c9711ed",
+      "path": "scripts/ytmusic/install-desktop.sh",
+      "sha256": "5e6007101710d218f3904f1b60e63e620734be24499c01fe6748c1e8cedc5f28",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5e6007101710d218f3904f1b60e63e620734be24499c01fe6748c1e8cedc5f28",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/integrations": {
+      "blob": "55abbb74571d09cfe64257b721443e8488eccdcf",
+      "path": "scripts/ytmusic/integrations",
+      "sha256": "5a96ca5dc3c6382fff2df34122974903e8b86d3c1bce3e6eb9bddddc87093547",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5a96ca5dc3c6382fff2df34122974903e8b86d3c1bce3e6eb9bddddc87093547",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/build.gradle.kts": {
+      "blob": "a75dba7473a2bf84c93ed316e2a2ad39b830e081",
+      "path": "scripts/ytmusic/kotlin/build.gradle.kts",
+      "sha256": "a7c7fc60f61a115f88df71fe2af20b3d5e4c5a682c2022c5315386a99849a75e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a7c7fc60f61a115f88df71fe2af20b3d5e4c5a682c2022c5315386a99849a75e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/gradle.properties": {
+      "blob": "60bd975994f9369e79e1b87e484a31db2ea372d1",
+      "path": "scripts/ytmusic/kotlin/gradle.properties",
+      "sha256": "eebf208e220e0109ef0a8e2398ba33ac8b45fbbe8f405d2665fa6f4bc2768dec",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "eebf208e220e0109ef0a8e2398ba33ac8b45fbbe8f405d2665fa6f4bc2768dec",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar": {
+      "blob": "51cbd2a6f8121b2ce12daf979b128058fb9672ee",
+      "path": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar",
+      "sha256": "621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties": {
+      "blob": "94c356a03a3bb60b2e852748e5a3a3cb36aada9c",
+      "path": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties",
+      "sha256": "d087d7b46a4b10dcce17ed9bd693fa57849cb180f2490cc8e3126b599010b140",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d087d7b46a4b10dcce17ed9bd693fa57849cb180f2490cc8e3126b599010b140",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/gradlew": {
+      "blob": "249efbb032ce46a80c687c0723eb172e85f6a136",
+      "path": "scripts/ytmusic/kotlin/gradlew",
+      "sha256": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a5a5c199ba02189ae8c46a334223371a20599d9c298ef65e7540ede4a3f72d59",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/gradlew.bat": {
+      "blob": "03754c4c3d9206f5c9ef69e41990dfe26a05251e",
+      "path": "scripts/ytmusic/kotlin/gradlew.bat",
+      "sha256": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f17917f8dbe61182b149273ee78090fec1197442c3f38276af907bfa5190db16",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/native-build": {
+      "blob": "24bd8b1e2027abf6bd723b89936ca8b51d5d90b0",
+      "path": "scripts/ytmusic/kotlin/native-build",
+      "sha256": "a522453cec9682b7f5e9c280435feb880ef217abb0075505ef0146178517b9eb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a522453cec9682b7f5e9c280435feb880ef217abb0075505ef0146178517b9eb",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/settings.gradle.kts": {
+      "blob": "a16ebe96acae7c07901ded281e840be3c03ad16d",
+      "path": "scripts/ytmusic/kotlin/settings.gradle.kts",
+      "sha256": "5996a2e3d99b496560b22d13f2a3e14dfb78ec7b245d0e5185014e26381e46ab",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5996a2e3d99b496560b22d13f2a3e14dfb78ec7b245d0e5185014e26381e46ab",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt": {
+      "blob": "9cfd286c5b697c9512d6c2a7cf2ad35a1a204feb",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt",
+      "sha256": "f973368bbb12b193beab9af87d85ae1faca46cb9c271e0467c86d14c67d9da1c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f973368bbb12b193beab9af87d85ae1faca46cb9c271e0467c86d14c67d9da1c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt": {
+      "blob": "c7e69091ac71613a29c1aedd1ad350fc4cb03f15",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt",
+      "sha256": "34dd4b1a78b31d435262bb3889e4450ee2d0a1a65cf85ad46d6b04b4c3b92b27",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "34dd4b1a78b31d435262bb3889e4450ee2d0a1a65cf85ad46d6b04b4c3b92b27",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt": {
+      "blob": "ebf000eeb27abc59a343d0af9e0bce4b5ffedeed",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt",
+      "sha256": "21dc53eef4858bbfd4e12ffbeb382832233c785f667ef0c8e5a0aef3ffbd8035",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "21dc53eef4858bbfd4e12ffbeb382832233c785f667ef0c8e5a0aef3ffbd8035",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt": {
+      "blob": "3a8ebd296c13f64a9c5412d093930a0f4d33e1c2",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt",
+      "sha256": "c6fed4d4b10d76e34fdbceb5d5ca7b969f4d90b5bf6ae3050ae72a26f6fb0be5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c6fed4d4b10d76e34fdbceb5d5ca7b969f4d90b5bf6ae3050ae72a26f6fb0be5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt": {
+      "blob": "38530031bb284b651cdef28d5609e703c042dc65",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt",
+      "sha256": "6598caab6e80b12ca07fb7bb4c712abe0a5ff94af2fae6dfa29453495354007c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6598caab6e80b12ca07fb7bb4c712abe0a5ff94af2fae6dfa29453495354007c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt": {
+      "blob": "f56f4efc2785af14c2771591bef626a835a45829",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt",
+      "sha256": "b1c694498a6ee65d82c25a9432c4a920771b4aec845b22afa04d6dfc041e4fdd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b1c694498a6ee65d82c25a9432c4a920771b4aec845b22afa04d6dfc041e4fdd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/History.kt": {
+      "blob": "60571faa39b99a75a2e661199c69331ac32142f8",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/History.kt",
+      "sha256": "7c1f4d43e4ef86aefa2fa90795aee6d103de08f71ad6032df548f529d04dc4d3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7c1f4d43e4ef86aefa2fa90795aee6d103de08f71ad6032df548f529d04dc4d3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt": {
+      "blob": "d463297b8e3226ae517cd87a267a380e6f908bb0",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt",
+      "sha256": "819ab02aa1fc1fbc73aef43df0de73dbe7b362898f1b27a82513baed6f72b78e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "819ab02aa1fc1fbc73aef43df0de73dbe7b362898f1b27a82513baed6f72b78e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt": {
+      "blob": "3d260b71c2f3b6fa5d3aef0967059b56c908964e",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt",
+      "sha256": "9e6b656cf600bd3a8065c7bd9cdd54cfbeb0f3cb029b322168026bbd96b03e91",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9e6b656cf600bd3a8065c7bd9cdd54cfbeb0f3cb029b322168026bbd96b03e91",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt": {
+      "blob": "edb55a3259516f983a3defa4f4eeda3b8e9316c3",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt",
+      "sha256": "3c5a30a6f49d185b6af824ba05cdfae4c5daba4d36fd70061f8754af0086d00b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3c5a30a6f49d185b6af824ba05cdfae4c5daba4d36fd70061f8754af0086d00b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Main.kt": {
+      "blob": "5a890ccd738ca20105bfeee571358a6b6f52b0f8",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Main.kt",
+      "sha256": "b606fa65865383e93e6322ea32473f351b809c2be0c8ca53b7dd68904809af66",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b606fa65865383e93e6322ea32473f351b809c2be0c8ca53b7dd68904809af66",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt": {
+      "blob": "5b37a233a460b7954440f671cea2cd86f9f7daac",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt",
+      "sha256": "a1f680d0b9ee0e4d96a1bf0841762bb113fe27b5542f7900501ac1a41182bfda",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a1f680d0b9ee0e4d96a1bf0841762bb113fe27b5542f7900501ac1a41182bfda",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt": {
+      "blob": "16cbfa24f1a16d6890415d6e350c6a16b189a6c2",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt",
+      "sha256": "ae6b098369bfed2430dcfe87e79e793a328d58c1508abb6804d5cdf4ff572bbc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ae6b098369bfed2430dcfe87e79e793a328d58c1508abb6804d5cdf4ff572bbc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Player.kt": {
+      "blob": "4546b87bfbfc2f2c362f290f2801dca5efdfa866",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Player.kt",
+      "sha256": "69b1fb4c2ec0eecb273cb7e1d2fc661df9667861210d3267e76b3af724c0397d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "69b1fb4c2ec0eecb273cb7e1d2fc661df9667861210d3267e76b3af724c0397d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt": {
+      "blob": "585d974c57929fdce2f5482740f683acb76b3692",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt",
+      "sha256": "ff0ef7aa5bd5210d8f0224cfa001e7f9d32b7f67f494db271a1258bac429c893",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ff0ef7aa5bd5210d8f0224cfa001e7f9d32b7f67f494db271a1258bac429c893",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt": {
+      "blob": "867520197855b59aa95c5f0adcf8a309fccfd47f",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt",
+      "sha256": "13fafca1edaa1ff10a162b01d4472fa8834944c863476f89cbd48119ee8d424a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "13fafca1edaa1ff10a162b01d4472fa8834944c863476f89cbd48119ee8d424a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt": {
+      "blob": "b5a6ccde8180c8715331d446a0363c258c976065",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt",
+      "sha256": "5cf4bb8eabf941c275c48fce5e32d339df4352499aa9aecf36642b96f9597af4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5cf4bb8eabf941c275c48fce5e32d339df4352499aa9aecf36642b96f9597af4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Service.kt": {
+      "blob": "4f05046966cb82e8769a6ea24cc02d91d3426da5",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Service.kt",
+      "sha256": "c888eac871c9def335ddc9aa4fd16f023dd79e6129cf933ab09f46b58d0a529e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c888eac871c9def335ddc9aa4fd16f023dd79e6129cf933ab09f46b58d0a529e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt": {
+      "blob": "998e40a45473a4db6535ee463a3690a888471b88",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt",
+      "sha256": "fe202f2da915333acbb01243fe2bb8fdaf1681d40d633d05ee37213ab2f912fc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fe202f2da915333acbb01243fe2bb8fdaf1681d40d633d05ee37213ab2f912fc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt": {
+      "blob": "be155fbd96758ba350186a57106bf6a30103b37c",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt",
+      "sha256": "07dbc6735bfa8d8ca097e0a8f2fa17ee44c52694323da2587ae3f2cb80064110",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "07dbc6735bfa8d8ca097e0a8f2fa17ee44c52694323da2587ae3f2cb80064110",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt": {
+      "blob": "496ee26d8db09a6e2d0b42e6f40d78fc78f90bbe",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt",
+      "sha256": "df6086514492b7557bfe575cc1819ed6fc67ae00860ab3fa9db6304c91c53cee",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "df6086514492b7557bfe575cc1819ed6fc67ae00860ab3fa9db6304c91c53cee",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt": {
+      "blob": "042a71cb43283c00f45fe9620918ed594cd37f11",
+      "path": "scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt",
+      "sha256": "ed451dd9a43121c3e46bfb32eca0238b7750b50676e4e8c0fb848e571fe1d5e0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ed451dd9a43121c3e46bfb32eca0238b7750b50676e4e8c0fb848e571fe1d5e0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json": {
+      "blob": "1b45d235be91c076bd336255848b51ed5ca58d82",
+      "path": "scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json",
+      "sha256": "fab5b719c95b3d4dc8a28d6fa6ded2a04abd35b9febbf6d2f760387f14e12697",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fab5b719c95b3d4dc8a28d6fa6ded2a04abd35b9febbf6d2f760387f14e12697",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt": {
+      "blob": "f92c9775e5a18d3de2c949c0d26528fee642d1c0",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt",
+      "sha256": "536339aa3ea1e5128f5ac4a83c7c71dd3ea26495628d9453414a0b42f5c50279",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "536339aa3ea1e5128f5ac4a83c7c71dd3ea26495628d9453414a0b42f5c50279",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt": {
+      "blob": "ca5dfb90ca6e72d0d011651ade37ad5083b19dc6",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt",
+      "sha256": "0813de6cb7ce9c5b0c066cf288a9989d86d25a22e3102bc999ad2890472e830d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0813de6cb7ce9c5b0c066cf288a9989d86d25a22e3102bc999ad2890472e830d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt": {
+      "blob": "ff7a770c86dda2d2eca77502e922b42557f15a45",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt",
+      "sha256": "c4fe778755bb6d0ff87140ac219125680ec4563c0f19fb4595c238bd311414d0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c4fe778755bb6d0ff87140ac219125680ec4563c0f19fb4595c238bd311414d0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt": {
+      "blob": "d79a6051d7ae4f0799ee73b9353ff6b679988e54",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt",
+      "sha256": "7e3633f753f12bc67ec7e407bdf861169ebe8eb404d8c0597665768230523ddb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7e3633f753f12bc67ec7e407bdf861169ebe8eb404d8c0597665768230523ddb",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt": {
+      "blob": "5fc9ed53e587d2e9968bd2f30cb1d79c03b361ee",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt",
+      "sha256": "826cb313d238314c02c18da6816e2a3363eb15fde2911a8eabde1e8f204509b3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "826cb313d238314c02c18da6816e2a3363eb15fde2911a8eabde1e8f204509b3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt": {
+      "blob": "021014f6d780a1e82e7248a9ac82b3b1a64a4f95",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt",
+      "sha256": "0b01f7d7421bb1ab1e3ef88fef434345d85857e4de52843889fe06d22aca14a9",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0b01f7d7421bb1ab1e3ef88fef434345d85857e4de52843889fe06d22aca14a9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt": {
+      "blob": "46d24685aa1fc11b91791365034167b1cca82452",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt",
+      "sha256": "34e91c241555d5b0f4dfcc66f70d30c629b4e8878101b7afe6437fc62bde88e8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "34e91c241555d5b0f4dfcc66f70d30c629b4e8878101b7afe6437fc62bde88e8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt": {
+      "blob": "194d6ccf7789ec3c9a707ef2d0cddb8f15114d28",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt",
+      "sha256": "e04d7ab064518e119cea6930310e264edd4205ef9b0fa12bf10d378aaa6c1ae8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e04d7ab064518e119cea6930310e264edd4205ef9b0fa12bf10d378aaa6c1ae8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt": {
+      "blob": "c9d52928ae4d6d37294f2a99de8485511f026943",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt",
+      "sha256": "94810fc7f73e9f18096ec215a4273f27b2ebca7e929bb7f6b6242f1594e6293b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "94810fc7f73e9f18096ec215a4273f27b2ebca7e929bb7f6b6242f1594e6293b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt": {
+      "blob": "eef9c4dbdf0cd147c0ead648377a4575f8f8ba31",
+      "path": "scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt",
+      "sha256": "a82267fa5c45134b3d936a4cf5ee2578e4705d2474f5afca988a1a43901bc929",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a82267fa5c45134b3d936a4cf5ee2578e4705d2474f5afca988a1a43901bc929",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/launch.sh": {
+      "blob": "acdcd302c18dc6d89449ebc95108a37e4cea69ad",
+      "path": "scripts/ytmusic/launch.sh",
+      "sha256": "cff034c1c5a6f2dbd5f5a19f10d3b5e8cf7902e8004bcc0aaa9c310b92dbedd8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cff034c1c5a6f2dbd5f5a19f10d3b5e8cf7902e8004bcc0aaa9c310b92dbedd8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/login.py": {
+      "blob": "54396be0a395300ae73dfbfe6f7d673af4dfd155",
+      "path": "scripts/ytmusic/login.py",
+      "sha256": "fb57f0f1907b1eb3563a25c498b65daa92b28a18b423ed52110c4a5211161d18",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fb57f0f1907b1eb3563a25c498b65daa92b28a18b423ed52110c4a5211161d18",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/mpris.py": {
+      "blob": "73acc47330f6113fbb69d6a61ba85e6e0581fdd6",
+      "path": "scripts/ytmusic/mpris.py",
+      "sha256": "6f552db8dc8119da2fa52160b317d3826c338b676281a0c0ec89eea878dcb204",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6f552db8dc8119da2fa52160b317d3826c338b676281a0c0ec89eea878dcb204",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/music": {
+      "blob": "570c71a70718a9505f7655a3787c48f1d16a634e",
+      "path": "scripts/ytmusic/music",
+      "sha256": "d707e5bf97437736496b8999728f0fc2daae86ce567a2d7a2c1f0c230d427a62",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d707e5bf97437736496b8999728f0fc2daae86ce567a2d7a2c1f0c230d427a62",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/music_tv.py": {
+      "blob": "e98696a885c417754414b2acf2af5eff9c4618c8",
+      "path": "scripts/ytmusic/music_tv.py",
+      "sha256": "71e1c082d5e5d7479f4c8af912cb3a5607bc95796caebcffda8f67f79fafd0b1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "71e1c082d5e5d7479f4c8af912cb3a5607bc95796caebcffda8f67f79fafd0b1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/music_web.py": {
+      "blob": "a46c030804f1c8c11674f4a6d07ef55ca987979c",
+      "path": "scripts/ytmusic/music_web.py",
+      "sha256": "d24717c53053b416048c89d0068a91c3ea64cee5b6e694ae50c8da97349cebf7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d24717c53053b416048c89d0068a91c3ea64cee5b6e694ae50c8da97349cebf7",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/perf.py": {
+      "blob": "af9060c1c36c08ba96ee825c0f024cead1a762fa",
+      "path": "scripts/ytmusic/perf.py",
+      "sha256": "4896d88fe16b01fc985db46b5190fcf44502894e397b46f083f8ee917c156f16",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4896d88fe16b01fc985db46b5190fcf44502894e397b46f083f8ee917c156f16",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/region.py": {
+      "blob": "5805001270c3734e9ee7ab1bfb383358e8e15aaf",
+      "path": "scripts/ytmusic/region.py",
+      "sha256": "cdf7457e55219065a670039e6217c60e8036cac69de43d2913b86195af09edce",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cdf7457e55219065a670039e6217c60e8036cac69de43d2913b86195af09edce",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/scrobbler.py": {
+      "blob": "48b3e395a3e68d3811661e2a74da688f8cb6fb90",
+      "path": "scripts/ytmusic/scrobbler.py",
+      "sha256": "1d35ce40196897e9534babba89bfa5260bc2c24b582d39d170357cf4cdc253d2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1d35ce40196897e9534babba89bfa5260bc2c24b582d39d170357cf4cdc253d2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/sources.py": {
+      "blob": "2a783891615bde13e09f118f4034441fdc4a3f1e",
+      "path": "scripts/ytmusic/sources.py",
+      "sha256": "bc72c2eb019206f1534836ed4607591ae1dba18abcf115f40947fc2fa66f600a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bc72c2eb019206f1534836ed4607591ae1dba18abcf115f40947fc2fa66f600a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/subsonic.py": {
+      "blob": "52f1f0b37e8d6fcc7be4c67463db73c3c505b397",
+      "path": "scripts/ytmusic/subsonic.py",
+      "sha256": "accea9f13c4a0f0654effa6b96c902595bccc96654644e7fb1041c4950cd61fd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "accea9f13c4a0f0654effa6b96c902595bccc96654644e7fb1041c4950cd61fd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/test_backend.py": {
+      "blob": "fd76082e26770f66e19f89d99ad9ecb83cf036fa",
+      "path": "scripts/ytmusic/test_backend.py",
+      "sha256": "12f9552e20abd75477a670b560bdf9d26dc91fb4c885610715eec936962aa7a2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "12f9552e20abd75477a670b560bdf9d26dc91fb4c885610715eec936962aa7a2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/test_music_web.py": {
+      "blob": "fa3c52c2ee511c76e8f5fe4ac35be2d2edf96485",
+      "path": "scripts/ytmusic/test_music_web.py",
+      "sha256": "7a78c595a0cedd8fc26b6f15729a2b05539c02c0068f2c5440205046be6f1595",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7a78c595a0cedd8fc26b6f15729a2b05539c02c0068f2c5440205046be6f1595",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/test_source_scan.py": {
+      "blob": "2ccdc63991f2a5986c5b977a2f87d46785c1fed1",
+      "path": "scripts/ytmusic/test_source_scan.py",
+      "sha256": "7a5859fe78aad993f0b341430d5bfaefccba0cdc05f9edcc44ef5ef745c6495b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7a5859fe78aad993f0b341430d5bfaefccba0cdc05f9edcc44ef5ef745c6495b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/test_sources.py": {
+      "blob": "289e48936e1b8369724e7f4226cd4b97057aa02b",
+      "path": "scripts/ytmusic/test_sources.py",
+      "sha256": "f4f4c43fe36fe2dc1cbd0f5cef744b9fc41f30ac063b2dfb3f7912aff9621366",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f4f4c43fe36fe2dc1cbd0f5cef744b9fc41f30ac063b2dfb3f7912aff9621366",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/web-login.py": {
+      "blob": "a41f0b714c1d5c376d72476ff6135afaf88f3da4",
+      "path": "scripts/ytmusic/web-login.py",
+      "sha256": "7e0265cfb81ce0b1695928ac545751c63dc6c589786d4b5986e29732260ac31d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7e0265cfb81ce0b1695928ac545751c63dc6c589786d4b5986e29732260ac31d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/window-place.sh": {
+      "blob": "c87259c6c0e5d5b7eae0d95db3f19d9a9d899a5a",
+      "path": "scripts/ytmusic/window-place.sh",
+      "sha256": "09d70f8b7d60fc4d3399b4d8ce67ca772237344fa14b4f8024e017210eeedaef",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "09d70f8b7d60fc4d3399b4d8ce67ca772237344fa14b4f8024e017210eeedaef",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/worker": {
+      "blob": "b8facf37f0a8e933396075cbfaa616f9a2d9e06e",
+      "path": "scripts/ytmusic/worker",
+      "sha256": "57fc0058c679afe554edac8b4e2de9105e4b24df60407f2f41a049e6f37c739d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "57fc0058c679afe554edac8b4e2de9105e4b24df60407f2f41a049e6f37c739d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "data/scripts/ytmusic/youtube.py": {
+      "blob": "dadbb300fe9f394f59aef2555414b2c4e3e9a192",
+      "path": "scripts/ytmusic/youtube.py",
+      "sha256": "9944e5f25513af7727828d43eb3c76e927f19b17a6ca46fc39545014e12b31d4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9944e5f25513af7727828d43eb3c76e927f19b17a6ca46fc39545014e12b31d4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/CONTRIBUTORS.json": {
       "blob": "6a136c676c4beaceaedd425697bf9811e0137634",
       "path": "CONTRIBUTORS.json",
@@ -2206,11 +2830,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/calendar/EventSidebar.qml": {
-      "blob": "ecaafb528e1b07c8d9120a0f860e0d478b2e13ab",
+      "blob": "28c34b63fb9cca06c19f84f6286bb461448d144f",
       "path": "apps/calendar/EventSidebar.qml",
-      "sha256": "89f4f7bea8cc3c78fcdf031a7d04f918dac6523351b16e746eaffd1eeb5fe189",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "2e57d372d66ea2895339fccb9c0e749f72b0ad89e9804fb815f5664b4d6264ab",
+      "sha256": "34ece6fbfffab959e023ce2576df6992efeb6cc1f6f1a7d8f566076ed412a4f5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "868993519242490bfe025221d96e7346288aef3705cac1bd0cc14d325860d8f0",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/calendar/EventTimeline.js": {
@@ -3699,19 +4323,27 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/modules/common/Config.qml": {
-      "blob": "9da52875ccd72b72f5859a25b7b5ebe80a1108ba",
+      "blob": "ec2954f5d6c8fa5f37af57de74088a65b195fee5",
       "path": "apps/modules/common/Config.qml",
-      "sha256": "3e7cfce94eaaff80e45391b1f194ec671d8f182ccf7040fe6d5fdc4d8074b613",
-      "since": "b91c7a30ab4931bbc1da22401331000387c996a7",
-      "transformed": "f5010da414d3bf5682e566c06c5382e55a4c201a3368c926d645515d5a9d5625",
+      "sha256": "1d5dfe6fa7b5cbc57dacbd7767ec4451ab4ad20d75e30c1bf7ddc966727c9ed1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d09a3aa413a360ba3a61a56bb1cebb7f08d69ce89568357e5f545b5351dec5ae",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/modules/common/Directories.qml": {
-      "blob": "b40b2061dae40a6aa0f17c8791a018a0b03ad5f0",
+      "blob": "86c170cc2e45bdd129dc919f4fc8fff127417852",
       "path": "apps/modules/common/Directories.qml",
-      "sha256": "475558dbbee6c0b61dff089a0545f32bd3670329a6254da74fcfd2b3337a8f00",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "452fcbee23a3565d0b327613761251cf19e3092fd3594d1bf0769aa4ee834dd6",
+      "sha256": "59d0baf344f49c8820f46984e73010aa21c4800c896d39c2063c109032d313b1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d2712c35f58a238487c060a2e4fd91150d94350fb9b55953b72e79085bbe8754",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/modules/common/PanelSchedule.qml": {
+      "blob": "2d9eadf3c1ab98f9a134d4dca0da38e294cc6542",
+      "path": "apps/modules/common/PanelSchedule.qml",
+      "sha256": "f69c0a6acfe43dd46662d55844438ffb7aec06fe81510fb49f393227ec340691",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f69c0a6acfe43dd46662d55844438ffb7aec06fe81510fb49f393227ec340691",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/modules/common/Persistent.qml": {
@@ -3720,6 +4352,1822 @@
       "sha256": "27de3c53d605fb19dfb54de217f56eb0e3dac545d42e534a49fdf99bcd5736bf",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "78b48633a6f39ac54ee83d1f3d3507ff7f506aa85ae4b273fb94c16ad863cfba",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/INVENTORY.md": {
+      "blob": "128b6cc5552bd75000a2b155f071e53b432927eb",
+      "path": "apps/music/INVENTORY.md",
+      "sha256": "1ec5dd7898dbcaaec627d60a98b55e32e97085ccc22e614f630435ba6db257cd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1ec5dd7898dbcaaec627d60a98b55e32e97085ccc22e614f630435ba6db257cd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicBackend.qml": {
+      "blob": "93e6ef39470f9a407fc2af72890c906b2b11a364",
+      "path": "apps/music/MusicBackend.qml",
+      "sha256": "c036d21d6b4b5ef7d0196312b562f4113d8a6a6dafbe04d3d25eb5ff78740296",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1e6e1a8a3218b0c6e3e87d21f9e7e8ba377cf378f46f0a580680439ed774c9bf",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicCatalogIndex.qml": {
+      "blob": "f704b47675c47975697f161b74a2e8ee542d79e6",
+      "path": "apps/music/MusicCatalogIndex.qml",
+      "sha256": "21b11f41929c5b664e6d0db2fad1fc0c8a4b60f6d86c9a3b3131cea30bcc10a3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a25d686888daeaff9bdf7fe6ac14bf4c8be4888843d0296c58621ff12c453d4e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicHandoff.qml": {
+      "blob": "21f7f395031d9a2e417922c90708172c70f5b387",
+      "path": "apps/music/MusicHandoff.qml",
+      "sha256": "5e796bc235dde3e5dfb72e316c5c186dd722ce50b6e93bcd6aa74d4991317b6f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5e796bc235dde3e5dfb72e316c5c186dd722ce50b6e93bcd6aa74d4991317b6f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicHomeFeed.qml": {
+      "blob": "798eaebf04aee30798a1c9e1f2b65ec7b0a62172",
+      "path": "apps/music/MusicHomeFeed.qml",
+      "sha256": "363b1612878e97e6c3207833073b286562064a30532038647250e4fd03860522",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1478a3a2fcb9d0d611adf8b86b2e7a5950fcad7b325991767c5e350d4d8dae13",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicIntegrations.qml": {
+      "blob": "29409c8bd841aa01cd4a624c90f57d0b353e2eee",
+      "path": "apps/music/MusicIntegrations.qml",
+      "sha256": "534dd49eb1bcac4c4f1fa4483a1e0b71561846f56e5fd416fd39af18c6e241f4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "89b75b53385a40896ed936b6b39db1ab4b66407358db71639de748e8a21b57aa",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicLyricsTranslation.qml": {
+      "blob": "d5b8135f4296725dc70b01a831dafc0683535737",
+      "path": "apps/music/MusicLyricsTranslation.qml",
+      "sha256": "2396590ab2815a2db520295627e00e2145d6b5017282725e00fb37853af39137",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "25113dfc02a7b785e3769af9c8f73eeafb512ed3db3551266e04f1aef07c99c0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicMpris.qml": {
+      "blob": "c1723e60606cad97eeb87bbcd7d86439aa4c0461",
+      "path": "apps/music/MusicMpris.qml",
+      "sha256": "203adf3ea481a397e1fa89ac73f7c7a793ed585eab6e97c583bb59afa745173a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6db7c2ae108fd01be87543eac635f5984ebee215fbf9df8cbc90f52c8e3118d4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicNav.qml": {
+      "blob": "5f5155b6c5b5380a492476068ef12821d1374ede",
+      "path": "apps/music/MusicNav.qml",
+      "sha256": "a79ea05b5873824665d908cc93a2f5f76bf7ceaff7bd653f4fc8c8b13b074a31",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a21b4e48e86b16501e48b904db2404f96b8b16f70b80c3cad58d223cd700d9b1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicPlayer.qml": {
+      "blob": "b0f6b11358acf12cf7843408d89bcaf953fc4cd8",
+      "path": "apps/music/MusicPlayer.qml",
+      "sha256": "1669a05455530f6fff6d78a401ce444e00b6cc54629ac150571ee024479ebe55",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2ab37079c070329bfcec57853d5b1d9762eb0d22ab15793b451d22be3dbfadc1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicQuery.qml": {
+      "blob": "a99b85e89ef091119b80e8253926defb565cb6da",
+      "path": "apps/music/MusicQuery.qml",
+      "sha256": "4c1f23066bf2bcf9a81bff684c9539ba6bad633c0e30186d9665ac7ffd7d4d24",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "461d14ee959515e05442276c646ae7a51624c82a723a5ec4ecc605d555e218cc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicQueueLogic.js": {
+      "blob": "8fc7193f27d8ef518483402c05fc32cd5090bc54",
+      "path": "apps/music/MusicQueueLogic.js",
+      "sha256": "d3ce694b7501eddce6b55c40a4c3244c6aa0b8ec33456f4e7618d325ee9bfa5a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d3ce694b7501eddce6b55c40a4c3244c6aa0b8ec33456f4e7618d325ee9bfa5a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicSelection.qml": {
+      "blob": "353aec1b9eeb36509c219efd9c0f939dde75c1b8",
+      "path": "apps/music/MusicSelection.qml",
+      "sha256": "681fccce59397ba385b4fb620e5019a13451e0e99d9e417f4af852b5b5b8a5aa",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8120a0ba9b7be4d3f4f98492aa00252654e64622ef49bfb9eb8468dd6342ae28",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicSessionHelpers.js": {
+      "blob": "21c4beeea204753e0e24afdcdccf422a4b8ae49a",
+      "path": "apps/music/MusicSessionHelpers.js",
+      "sha256": "1a4b9daa09841572fe3092e7d88664069965017c85656766db36ab6bd299069a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1a4b9daa09841572fe3092e7d88664069965017c85656766db36ab6bd299069a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicSources.qml": {
+      "blob": "a189fc0e04caa2d4175fa56d4ee082126cb1c590",
+      "path": "apps/music/MusicSources.qml",
+      "sha256": "1d56248823633c71e8e1b29f31fcb0beb84afd547bf93a97e572ce9d37b42d88",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f0010c939dd3423727f7ce11bbb3123d0502e13f6265ebb3259ee2b62bdc1f8a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicSpectrum.qml": {
+      "blob": "fec7198b594e3bf5d14b24303c91040ff77e98d8",
+      "path": "apps/music/MusicSpectrum.qml",
+      "sha256": "3d60a8500dd92cecb05f040315773e9613671a24db364c502d08ec7255589fce",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d9ced0c31cf3577604bf7bdff99f19d979ab8618802885091d2ea9ab22568249",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicStats.qml": {
+      "blob": "4695d018699617b12805bd3450e786fb7115575d",
+      "path": "apps/music/MusicStats.qml",
+      "sha256": "4271073cd25834395bd28f76e6ffe47efc6d469fc10e6165df450e2c1f667b2d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a60d18022a2e76e88a942ff034c01bdb1f90a6e09cbf87bdb0d373dd4697e91e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicStatsLogic.js": {
+      "blob": "9b626ec4c4ac62a813b6f251b587e527369c7de6",
+      "path": "apps/music/MusicStatsLogic.js",
+      "sha256": "334f6efa62b96e467a36f548d82e752b1cf5539979fa2dff7c66c0d169826933",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "334f6efa62b96e467a36f548d82e752b1cf5539979fa2dff7c66c0d169826933",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicStore.qml": {
+      "blob": "8512388fde37fd844736f577ebb93c6b5d627581",
+      "path": "apps/music/MusicStore.qml",
+      "sha256": "e22fb846b08aed027f62c1c791b7fb099d7dea7d013263f0c5e00d66d2d91b2d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7b909251f0a004f2e2646d7e024951c2e4b830971a89d27c12205e4117f76df9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicStyle.qml": {
+      "blob": "ecc98a6a182bcdb6c32d2e4a3f44bde2484b3d5d",
+      "path": "apps/music/MusicStyle.qml",
+      "sha256": "2575d158c139ae0d070c7fe56c2c543b1aa25d741e00e0192304588e8ac4dd5c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "887999ec10e502d81a05c66da6021307451c7620cf8572c2937772a793d253cd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/MusicSwap.qml": {
+      "blob": "3cc8bb428a39710904e14b3402182d06a004b837",
+      "path": "apps/music/MusicSwap.qml",
+      "sha256": "8c9715c6f643cd32ecdc5c5364329ce76b20428e398b834978d7e679c1a52bd2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6feb63b34c65f87473e2f2fb7cb6a617a9f9ccdd9cc1a47ed4199578527b7c95",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeArtistCard.qml": {
+      "blob": "fdcde92e568417e44934944c900699ace7f74a6e",
+      "path": "apps/music/blocks/HomeArtistCard.qml",
+      "sha256": "645a1723ab7da720ed6304674fb72b8e0a52b895abbdd4a98900b70abddee8c4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b3cbb3433660b20da3bd6eb0a8cd05b7e7933875fe1556a64c94e75f4736aa6e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeArtistShapes.qml": {
+      "blob": "4cbd69496cbd582ef45a31a00a425f163c980da1",
+      "path": "apps/music/blocks/HomeArtistShapes.qml",
+      "sha256": "6150c5e5918326e12b144a6a2a051a98b32e016cfccbcfcabed322fb1b944b0c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "91a5bb2a13b786b408e8e0d98d8bec2fc263370f22a4aed3444b43767690e2e0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeBecause.qml": {
+      "blob": "9144450484a43585a7c3f458b75206330e7e370c",
+      "path": "apps/music/blocks/HomeBecause.qml",
+      "sha256": "bc9cb9b4dfb5b45b1cbd1d04c0a51e3d598427ba56c2e91b065242cc759454ec",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "90ce6098820b95054f6ae0a1b821262102d63be78096e71547f9e02e787f7b41",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeBento.qml": {
+      "blob": "a84a88b18b3cf8aed859b3e98b3745dd1abf8d0e",
+      "path": "apps/music/blocks/HomeBento.qml",
+      "sha256": "e0589b5ac8549757726e809f28c5ccbeafed7af7e9b3eed9933f0ce071d8863e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "25595691f800a218da301c4e2495f5978fb9f840db73daba443da8fbaa6fd915",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeCarousel.qml": {
+      "blob": "a217487b2ed9460a3a8a433a2e9bb00db77a4654",
+      "path": "apps/music/blocks/HomeCarousel.qml",
+      "sha256": "1938e85f479cf83f2ae62585f6a96fedbab7e16db4177900fd0c08e406dc7425",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5cf154501b6fc3f4b31136043e5bfe164632bfde3667988a5cd684a20124b9d7",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeChart.qml": {
+      "blob": "e37b7bc695daa8e112b4e71e24a2456507cb436f",
+      "path": "apps/music/blocks/HomeChart.qml",
+      "sha256": "337c0f17a65c57e31c7e3ae65b650899d1bfa89a5dc8a2eb561adc917c84b69e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "60093d58de79a3ff34b47ef16f5a1e8a2f412929042e57a127e678e540e11629",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeCoverCard.qml": {
+      "blob": "e95df37515124dfb324f7702aa879242d3585b0e",
+      "path": "apps/music/blocks/HomeCoverCard.qml",
+      "sha256": "bea3ddfa1e66ad33aa78e08c774edc6be899880b85212690f0245a5e808f2ecc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "860bfe525e11819681456b72f75de6a402cb4e7015fbf6b5e632292c43c0c6c4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeFeedBlock.qml": {
+      "blob": "a43aa25d8317605422ee29bb30150efd9fead41c",
+      "path": "apps/music/blocks/HomeFeedBlock.qml",
+      "sha256": "41e7b962bde7fff12e6a5769859f18f96b2ebf4be5172e232a5895dae3e0c641",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d6aeb61db20149ae6a40b5e22d4a5a5bb0e1e083fc3598bf3f3425171df0cece",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeGenreBand.qml": {
+      "blob": "0e17aec4420e0c95226268121bafb6cc116a9684",
+      "path": "apps/music/blocks/HomeGenreBand.qml",
+      "sha256": "49a115b2e478604fee21b8901f2da83c5dd610a827244008dd183789557d4142",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9383e849373b553229b6143c63e0cadbff62ba899cb60476a782d0c3ea5226d9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeHead.qml": {
+      "blob": "9bb2791eae0b2217da020ac05d663bf3e0267bb1",
+      "path": "apps/music/blocks/HomeHead.qml",
+      "sha256": "f21eb65d61931e814218a2aedd9de09c9e375f33169a94f3533f3efe403b2f17",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2de2099f21f2b9f287bb6b67e705d2e31575e8eedb430612e026535cae5e41f8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomePosters.qml": {
+      "blob": "f6b4e2cfaab13df60a7a52029fc6c72acb7f4e29",
+      "path": "apps/music/blocks/HomePosters.qml",
+      "sha256": "237eb05d338a7bd5abd7ffc739d784b1391876ba801adb4c24bfd35244fb3a55",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9675661fa3d5bf473f5be0c91a6f90a6c1c736614b214637fde8e05ef5d1165d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeScenePhoto.qml": {
+      "blob": "b0a1ea2207fa5435649b461519bf4b0326406cee",
+      "path": "apps/music/blocks/HomeScenePhoto.qml",
+      "sha256": "1313f0c278336287803464d8ad46a4eb46b325ebe69b6ebd4bc9ccbbe6ba7330",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "77c5a5e2a9e9e7d28c6ecdf93054db58a3f7aa97dc3a83ce59a900c9460257c1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeStrip.qml": {
+      "blob": "aaf5176ef503371bf6c16ca5d1073965ff7754ce",
+      "path": "apps/music/blocks/HomeStrip.qml",
+      "sha256": "13c69d3d69e23d96cfa84c2f62e5c99b1a41dc2e3c31725276e323a02b1eaeeb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c76d87485c64003a9931216f46eb449f2be2b1136ab19aecae7adf156d289125",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/HomeWideShelf.qml": {
+      "blob": "ad15f0a894ece7858bdd19a03fd4a627e6b56ef7",
+      "path": "apps/music/blocks/HomeWideShelf.qml",
+      "sha256": "13b2f3181edf18f6c31bdea8d8ebb7ef0f6b47fd65b99f184cc3fd66acd4a9b5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c111e44352a1fbc517635c1f47a59f652e1ea97095cf7dcd832548984431a207",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveContinueRow.qml": {
+      "blob": "93c9ff3c60585dda59560981e34c902a95411f46",
+      "path": "apps/music/blocks/ImmersiveContinueRow.qml",
+      "sha256": "abd2ee46eaeab7f43d47bf043a7ad75d2ad24599621dca00b0786deab43e184c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9332b714c05bf1471000eed70c61c1b72557de770810f1221e8c4810d2ddeea8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveHero.qml": {
+      "blob": "44ca38c8a02c337223e8d52e4ba235d9931a0346",
+      "path": "apps/music/blocks/ImmersiveHero.qml",
+      "sha256": "9aaaaf00c2d98a247931946f217baa2d1322882db44c0a4a8d24054f88bb936d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "dae4f3371abc426cfc668c457aa8aa0db347dbab10b3605f486c10c122d1271b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveMixRow.qml": {
+      "blob": "fd056279d4a021851edb5b195d920389ee8b2620",
+      "path": "apps/music/blocks/ImmersiveMixRow.qml",
+      "sha256": "faebeb024211bc082c82931266c474e796bdf4d497bd52c3aafe75893c39c1da",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "58be1f06a379d83cc6986d466371b1aa908b16e2a03b243340b708084b73e045",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveRecapStatsRow.qml": {
+      "blob": "3016cfa382d74a0480a1e2278b0b71505a5ee01e",
+      "path": "apps/music/blocks/ImmersiveRecapStatsRow.qml",
+      "sha256": "1dba80a852f7145d342f1f3a098e5de5a8e3530cd6420c5cf8cfa824b0398bd1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "973e4f663105ed52ef9ba933bbe2ab4b473e0d69df62131e14588a9b89d50024",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveReleaseBanner.qml": {
+      "blob": "bf2bf4a2f766367139fbae6f88bae3d2c25705ea",
+      "path": "apps/music/blocks/ImmersiveReleaseBanner.qml",
+      "sha256": "a1ec7b627da1a30fd15b7ab81fac2a1af5400cafe0b44842dab2607d5cf89ac7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5ed7f9d2bfd5ebe394fe448cbc1802b41847c90ce35ad5593e47a4c433ce8e72",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/ImmersiveTopArtistsRow.qml": {
+      "blob": "377b8155f0558b6f01a6e0a4eab44ea5f425d892",
+      "path": "apps/music/blocks/ImmersiveTopArtistsRow.qml",
+      "sha256": "f4f5de3f652839c045040d5d37a9f7853289aae6598a8adf316a3cb663c5dd40",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "77bb6c8dfb601abf30c9007bd9e1a5ff275b983d2f463aee87ec3a6e692b07cd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicArtistHero.qml": {
+      "blob": "1b44ae924093d8fdce4ea43dd5065cdb704d0ee3",
+      "path": "apps/music/blocks/MusicArtistHero.qml",
+      "sha256": "98a070143148876fe1fd7f83bcc4b761b7650cc082043a138a7c8aa723fc6009",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "39c80e0d40c1f9e9ae9a28de39823207cd5725312d3e2e7e5d6ed9391793dc62",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicBanner.qml": {
+      "blob": "250768bafb20203dc8418bf43dc08988dcbb5f6e",
+      "path": "apps/music/blocks/MusicBanner.qml",
+      "sha256": "ba85c53ff6df2dc8e7b234e5ca02f9be6727fa4dfa32dfc8e08ee8c082dbd413",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4f5b9957e9e3ebce928266d30fe7f87ddf0079b89473c4afc75841672b861a48",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicCard.qml": {
+      "blob": "8e9b35ad299be7697710a52e6717d97ed98df7bd",
+      "path": "apps/music/blocks/MusicCard.qml",
+      "sha256": "5707c5ce8bc5502f7630a6f83fa98162908375af61a97820cfcde1a3c33537ac",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "55837ee8d6195a5ca0783484edaff3b29ce5f044e6898ab4f8e942696fa08b9d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicCardRow.qml": {
+      "blob": "0e5a43a1a93374d20a25abf874d3866d24ef5153",
+      "path": "apps/music/blocks/MusicCardRow.qml",
+      "sha256": "bdfeb2e0d2bbab949ce0af8ef2c466af44f0d94ce13d80dd748a61bb69ae8c25",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "15f809ba82910696714a924521b9fd516eb09d003138a92c2c22c0a20e2458ea",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockCaption.qml": {
+      "blob": "05ccd97253548ebab18e08aca061218e13cef5ef",
+      "path": "apps/music/blocks/MusicDockCaption.qml",
+      "sha256": "339815d9a74870b2efbdb901acb39f94b0d2109659543cc6934acdbd3ebf3b1c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6d8ffc4e65a541415edb66ea4bfa3eb46daa510a482aec27c7d07640d6aef703",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockCard.qml": {
+      "blob": "eb04eb4ace339e6cdf6d365fcedb0d3f03115b74",
+      "path": "apps/music/blocks/MusicDockCard.qml",
+      "sha256": "7fe8f0dd6b00870b37f9c288664ff0d4ca741bd61980cea71090ffd440bdffaf",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2ccf71742ccf7c6fa6bf55fb9f98da708deb9f7b671eb391142cfa82a2b429e9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockHistory.qml": {
+      "blob": "163477477fa2a2469ed09871a0a5e9a2d445f2d2",
+      "path": "apps/music/blocks/MusicDockHistory.qml",
+      "sha256": "460fcdc7fddfcf2b6e2c86b4be668d6081729823f606bba3179a6e63269afb5e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "79e585b779a02d21a7722b74913b036d3588e1c16260bd535ecce6a10781deea",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockOption.qml": {
+      "blob": "e68d94db26b2c13a1c871876c7b2348836b5b742",
+      "path": "apps/music/blocks/MusicDockOption.qml",
+      "sha256": "350c6c5ad4eece9ea18ebb8b29064ad5820d8f824af1e8e9f40de3b0037bdb07",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "82a39d160191afd3f904240c537c6742d354fd8130f5f0736aa070e4d80762cf",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockRow4.qml": {
+      "blob": "d45568d81316553f97af150e82c892d389d35aa5",
+      "path": "apps/music/blocks/MusicDockRow4.qml",
+      "sha256": "17a578cb8d50036d50cccb2d683985e07d4ee2ae3f6e95058b61a492eaadb198",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2c155d7c436d6fa16ae3f2841927b5744ccaf26511f53fb5d26344a98a7cb876",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicDockRow5.qml": {
+      "blob": "7844dcc81332b09fa646eb5480286e6e1c57ebb1",
+      "path": "apps/music/blocks/MusicDockRow5.qml",
+      "sha256": "8f7b4493cfa0fb600f9602087ee6dfdf9709c3cb6fd1c0ff60200822758a4bb0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "007da6a8d8c68905cce6f0b0947b41af8e00636207076114d1c1dd5eaa5cdab9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicEpisodeCard.qml": {
+      "blob": "c4a9d70e6dc025015d1724fde7b8deb985cab723",
+      "path": "apps/music/blocks/MusicEpisodeCard.qml",
+      "sha256": "4190d75826c6a97ea7d9c10f5ec4dbe6475726c7bf243ae94559d5071fbab2c7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "809abd41192fafea9575e30baade9bdc3183eba696b839d0a8b9b66f7684b65e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicEpisodeGrid.qml": {
+      "blob": "cfc71cfbaea0a9112f17fc9129723123ae87a7f8",
+      "path": "apps/music/blocks/MusicEpisodeGrid.qml",
+      "sha256": "0ccf8d20a4fe3a3324549d787f31cdce46742eab0ba9accd245a5d046af435ad",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "44132433db4572dcd0598a5e216eade343537e9b7ddd1b0ea916a499e1fb2c0c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicEpisodeRow.qml": {
+      "blob": "dbd0f06438ea737899637c9455fe0260539185c6",
+      "path": "apps/music/blocks/MusicEpisodeRow.qml",
+      "sha256": "bfa223f038cb4714337ed2d8d68230272dce0a55a17fa17bf2e0ffa9333ff77e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ac7d36d3c912b375b2d6788e171fdb638e9ce9163bf230dd966b8908d29ee67d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicFeatureCard.qml": {
+      "blob": "0eede963519fabd56341ad821a807f0e78f102f7",
+      "path": "apps/music/blocks/MusicFeatureCard.qml",
+      "sha256": "1b7f81d1f0e352510323096d822a856b5ea0659aafe6b65900137f7d46783391",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a8883bef47ba11248d46d7b9bf110f96d06119f5ac2c6fb4f48f7f3e1deed51b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicFormRow.qml": {
+      "blob": "ad3c136d7c4c1f43812299ee402ebc5ecf10f6ba",
+      "path": "apps/music/blocks/MusicFormRow.qml",
+      "sha256": "ebdd8e2b42ce97e9b0c6c2731c0e488f07700138eb46f52e23ec9bf1e8782992",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "36e7149cd95d51509baaa561d97ae48822e268189e4914746381ff68bcd92884",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicGenreTile.qml": {
+      "blob": "e6bffb576245f9273fca25fd399ae0827ab7234e",
+      "path": "apps/music/blocks/MusicGenreTile.qml",
+      "sha256": "83624909b73ae6cfae7270d77f3c731a6256a29379f578624369d927923a4e20",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "df0e251ef572c8cc4731d5cc52d6a64114ec44f9e1b1b4326af26f96460d7ac3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicGrid.qml": {
+      "blob": "800d295bb671be5487d3c09478848b15037b3c83",
+      "path": "apps/music/blocks/MusicGrid.qml",
+      "sha256": "a4effbfa0e06024cfdb325d4940adf160dce0223010aa55012a052ff81d50657",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ec399f4d148869c044080b3cb07e3d34b2c7a50a62527a208ced2d35b5739bfe",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicHero.qml": {
+      "blob": "564530bba7909521c615782f4091209f58bf74f6",
+      "path": "apps/music/blocks/MusicHero.qml",
+      "sha256": "679adcb767677db99a3fa5f2449e56ea795406428cdd82d9f8e341c226a02207",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "42a609a591aaaca166d032a70f9ce474c9ce31742ffcf74d19cf1412ba6f239c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicLikeButton.qml": {
+      "blob": "d29ec9d49e0741cb299364feae348b53d257b557",
+      "path": "apps/music/blocks/MusicLikeButton.qml",
+      "sha256": "afa86bf75d423daddf786350892ed3f64a99dcf0b70c01354005b19ed1ef39d0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b27099c7b9b807674d99383777ffc448e0180575a9dba348d144692b9aaed3dc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicMoodGrid.qml": {
+      "blob": "3611bb4324fcc7baf22f47f495e3065189b70e3b",
+      "path": "apps/music/blocks/MusicMoodGrid.qml",
+      "sha256": "0d2b22103cbcbddc53c72258144c6839e38de478f331e7ff7497a1fbece56d1c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c61e1ca2db24fc1995f7f17ccc31ddd5e8d4682877801b04a44d570556d5a02f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicMoodTile.qml": {
+      "blob": "572244eea6d68f25a077c23433d54631601704a3",
+      "path": "apps/music/blocks/MusicMoodTile.qml",
+      "sha256": "77c0e6aaa34bcf73fed4d54c6604a6a97706bd8eccd763c79655496b2f096f7b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "26ce0c624adda8a443a2db54e29fd247c59cd42ab9b186a764f0478f87d7a659",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicNewPlaylistTile.qml": {
+      "blob": "ab03f2ca178de5bef799f1adaf841f494052fab9",
+      "path": "apps/music/blocks/MusicNewPlaylistTile.qml",
+      "sha256": "9e7a3227958b5f6a826da1442c98044a096bef609e55b0470824ba225e403640",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e53fb7a5ea7f566229740a897714add56a058a973b4abac49be12f838fb73271",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicPane.qml": {
+      "blob": "73b768ec2a1e61a2cf4c70278f18fe2beb51aae3",
+      "path": "apps/music/blocks/MusicPane.qml",
+      "sha256": "a6c8d982fd0d426b7009e1860e2c11f98782b49fc57d291dd3e3903bd43fe620",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "93423998edace9e472892522420cbb2a1d51a9ce89ad3d013c4977cc592fd089",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicQuickRow.qml": {
+      "blob": "6f4e0591ed583b8d7691ab3cd44b5cac94d7e74d",
+      "path": "apps/music/blocks/MusicQuickRow.qml",
+      "sha256": "33f150661434f789c74d92a275e7d3d933e10b48e359eecdb1a124c07fd020ae",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3c84d76ed062c88b5fdcccd28015261e77779dcdc9d5930bc3facb209ec4319b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicSectionHead.qml": {
+      "blob": "4d32a14b82c9c57dd7e41dcc9b0ba10a16a26ad7",
+      "path": "apps/music/blocks/MusicSectionHead.qml",
+      "sha256": "c3d581d3c8acd533f453af2545147081f856b1820f5757cf14501eddc43c2410",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0cacec6259e1f8f41fc6db3f72d254849557444c9cdf4f252a86e9793fddde1a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicShortcutCard.qml": {
+      "blob": "fa7a1a54a869558d431f7addae47d04e3f4eefe8",
+      "path": "apps/music/blocks/MusicShortcutCard.qml",
+      "sha256": "3b1d74b4f8f4e6333dfff675242d928b5a21b95756be93fa4e7ba3305185c626",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d2b99c71663a5be5a4ea44358f320b44c8436808de22fd55a928469648e0650f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicStyleOption.qml": {
+      "blob": "0e4e7fc73caba357b4152c41b9df9f0374f05cfc",
+      "path": "apps/music/blocks/MusicStyleOption.qml",
+      "sha256": "5814e7b0d27d8c69d3418f26c8f09ecd604c105c0b840f859123897aabc57646",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "741c936ca7a987f260e44b32441f3d3516ecaa4f66af4f63545b033cbf1cb5cc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicSwitchRow.qml": {
+      "blob": "ea5e3fabd5fd6b2825c624a637102f6aa86e33af",
+      "path": "apps/music/blocks/MusicSwitchRow.qml",
+      "sha256": "138f7cd705e0f00c051aaa24cac386a770652c70e95f1cf4452bf042b0837237",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bbfbb100575d23ca7cec1d29a188120012096d06ec9b8e0f382eb190e8cb4ad8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicTasteHero.qml": {
+      "blob": "21fc941873d9afc15e6592a47c636d50146dc11b",
+      "path": "apps/music/blocks/MusicTasteHero.qml",
+      "sha256": "2f90a45d225b0b97d5d0cb6f1d76fcfa79079b777332f3d18805b4514bf20008",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c32a8af3fa418cbda3cc6cd71b773f701b57eed825961df80d3a657d1a6e2bba",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicTile.qml": {
+      "blob": "94b26e04805cceb5c0e2d3da1a926b34718921f0",
+      "path": "apps/music/blocks/MusicTile.qml",
+      "sha256": "9bb31a864eb5eb9c80b50db58fe9848ae1189d94546572f733b0b091ede78fad",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e290ec3afdc746aca4cc690a16d9814274d235105de622dac460486e4a80a9f6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/blocks/MusicYoursRow.qml": {
+      "blob": "1151b594e354fb276b6bb9f61d70dd3076349690",
+      "path": "apps/music/blocks/MusicYoursRow.qml",
+      "sha256": "03ee7aef54786141e7b510f31d38592b86946818329b8efc9e335edf4379632a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f3ad5205ab4333c2a410719485372e0a89d5a6cbb19486f72d5102b73fb54c6a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDock.qml": {
+      "blob": "9c06651a8ff1291d1dad774f82248a0ad797d1a5",
+      "path": "apps/music/chrome/MusicDock.qml",
+      "sha256": "b6ba72bebf7103f961c6ac89dece424a9722438e423e7772f7529b1311698e45",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a1c1b2fa9a1efe4bcafa4a53a2a5780fc929567205c8d3096108dd14204d2e2f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockArt.qml": {
+      "blob": "1c456ffa1816f89078e0dd7b1ac746f0b303c0fb",
+      "path": "apps/music/chrome/MusicDockArt.qml",
+      "sha256": "eacc63c33ac075b0ee673863a984d3ac8d0845d8eb01cf3917d9bb898293981f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2f8b7bdbadd1cc2e7d50eb8bf09da0e5a7aaa4fa2e0f73bee2335be907186568",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockCover.qml": {
+      "blob": "313c35880d47fc89b9053bd9580e1e5d227387d6",
+      "path": "apps/music/chrome/MusicDockCover.qml",
+      "sha256": "8414828a00a762dbf81170c53410eb7a9c725240cdefaa7a74e932731b429627",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "faae07d7d774c5e5ac6be6478764b42d742717f5111d40beee5c78bcab7fd72d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockHost.qml": {
+      "blob": "b5945df7f84b703bf680fada1889410a7c9594af",
+      "path": "apps/music/chrome/MusicDockHost.qml",
+      "sha256": "53fa847fbe2f8577b441d4341aa491548ac8220087d2f64942d673cccc28232e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "48e9607c33acce32d96da8589b02b75ba017650e6bcce0405286ba6f88b512a4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockNav.qml": {
+      "blob": "7cc53ab37dec7c751837d8571aa29ecc23ec0e78",
+      "path": "apps/music/chrome/MusicDockNav.qml",
+      "sha256": "6af0e058fa924919e9cd5a2b79b18427b679db30f4cbf807ead451c047b6b0ad",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "26acf5346ca57056d1070a63519775d726725eebb66e4db8c154d24230bdce28",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockRing.qml": {
+      "blob": "7675d581f0b9d980e9c612cd4de0373568fc56ef",
+      "path": "apps/music/chrome/MusicDockRing.qml",
+      "sha256": "fc5ea4ab4b52e569034d95019bb49d6f75a1fbd98eefe6f9abac4445bed1b4b8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f733eb3014597294116c4fc2600e271be6460e596900d12ff45248cd7b08edf4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockSplit.qml": {
+      "blob": "7df28619b3b821916c0505de8ad67b8ad99e7c4f",
+      "path": "apps/music/chrome/MusicDockSplit.qml",
+      "sha256": "225a36ec5617522a9bccd6f3f7532c062c6a816052d68a56049b05f6f6122846",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "68b5567801a33a29e9e6a1264b9dca2694ef3ca6658aa5e38b95571a93414d57",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockSurface.qml": {
+      "blob": "a7b36dd1a4f55197ac3e26967b1af0276a77412d",
+      "path": "apps/music/chrome/MusicDockSurface.qml",
+      "sha256": "f081f63507776fe7451206b6436c87731fa8b4026d208b144706086f7e753d05",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "92fbeae8f3cc77a4c038458f09f4d478c27b87016ab7327d24c993f1aa7c59df",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockTabs.qml": {
+      "blob": "651de1ca39879d8228993cdcf78a20a3e0ab9a90",
+      "path": "apps/music/chrome/MusicDockTabs.qml",
+      "sha256": "7feddd49a7ecbdc33102cdeed1d301bf4f0e0f5fb1bb30855ea14d94d3a9e101",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f57828164e1eef3410f8e6e1e07827f4457a55f36dd1526cb0f0ca5503aeebb8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockTrackText.qml": {
+      "blob": "ff5031db85ee1f86dc5c2a8a7993599048f01e38",
+      "path": "apps/music/chrome/MusicDockTrackText.qml",
+      "sha256": "afb13e54f992ec4ad1112740082c6eb9b65296e203d6d0a0c6a0f2e4add08b83",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9f46ea4363e8a9a0cb15a1ee9c1581b9f52c1e6d4679529b3b5f2470a2fdd190",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicDockWidget.qml": {
+      "blob": "d6fd19fea34ddadf9e4868d0d32409c23c32d007",
+      "path": "apps/music/chrome/MusicDockWidget.qml",
+      "sha256": "f99893a5ef95439ddf51081c71b50d7602339c1a546073bc17763656924b0a7a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "aa826eb0e29029ecc66d80c958f540811043d876ec7f161de89b8935e333eb9c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicEdgeBlur.qml": {
+      "blob": "953f5518c4712a7bc74e01c12f5a7443add32a73",
+      "path": "apps/music/chrome/MusicEdgeBlur.qml",
+      "sha256": "ebb2857c292d712e2d4b0233c042894a62e95095e0168e9b8986cad207ab4c53",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a3991d1b16f3c5a9c9f099d14900baa157654da064210496324e30e5f50302a2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicMiniPlayer.qml": {
+      "blob": "4d9001e39afd3b2f3159baec62cc4c295f9922a4",
+      "path": "apps/music/chrome/MusicMiniPlayer.qml",
+      "sha256": "44502d1e40c8836dc7cfcc5059e7672659c4b795c10852006d02e9814cf099b7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "788da9b403040392e376beda772aefe71fa0bc2a037e7a4f2dcffb0d98e1806c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicPlayerBar.qml": {
+      "blob": "24a8d5841cb90a0cffeef0ef0c287404bf043609",
+      "path": "apps/music/chrome/MusicPlayerBar.qml",
+      "sha256": "277d07aadaacbe445c82f177d2438cd27cda40dde69c976d7072ed27f88da6b5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0bb2c97f60462e7ece915ca6360c2cc812f99cea8f3588b85cba2cec4fec65b8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicPlayerBarCompact.qml": {
+      "blob": "32049b8e2a0536dd45ed23dd3409cddc5f223d3f",
+      "path": "apps/music/chrome/MusicPlayerBarCompact.qml",
+      "sha256": "9c275b402a8d89d5372c77b876b240f6b13262f7cd4ea5e80d26ca5695679e3e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "85f00dd4f8aea6386a862184429c7613b760d36694224aa9babeffa92f24b2d9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicPlayerOverflowMenu.qml": {
+      "blob": "9d700c11a22c08a256d3936071a93362bf927f9f",
+      "path": "apps/music/chrome/MusicPlayerOverflowMenu.qml",
+      "sha256": "7cf2623f800bbfebafdcb5d1aadc303f69c01405e57ca170d67836c7b381a77d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3f7080abe58e903dc345bb77cad42e65ea304cb490250ba4599f5e0e8ec6f72f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicRail.qml": {
+      "blob": "dbc496adb78ddd9572852376dd79e56c392bda78",
+      "path": "apps/music/chrome/MusicRail.qml",
+      "sha256": "2556da5e3c58266fa366de429a34f7ffd69016a53498bd7e11ff5c4e34932521",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "825e98ce03c10e6632a138e45d6cc3dbce129ae9f9fbf50eb462bd084cc61756",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicRailCompact.qml": {
+      "blob": "d717e4d141d3daf36fb7e9fb858ff02b3b912ff8",
+      "path": "apps/music/chrome/MusicRailCompact.qml",
+      "sha256": "fc258296f11eefbbb624716da7378305cb46408098bc6293cc10f9b5723d6d27",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c0d874ad94471f552a971377df9488b211771250f592f2c1b652035f9ca69049",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicShell.qml": {
+      "blob": "88f481b8fe8cb39cb26787e05935d4b10c085048",
+      "path": "apps/music/chrome/MusicShell.qml",
+      "sha256": "b827306e69eedf3c31c8333c3833114d6399b6a5ed2a053bc7b9af54c73272cd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8d86365a1744b90a56056bba6cac98abc2ab256d0b18646007bcfa7876d2bfb4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicTopBar.qml": {
+      "blob": "c964cd420ddc70183fd116e17632d69c2d4e6987",
+      "path": "apps/music/chrome/MusicTopBar.qml",
+      "sha256": "6b6ccf48438f54d882e6db16387dd2beb98ac4e0083a5d9f795c7372575ab398",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3650d7d7f95e668950077168a794d596a1e3e3cf0c9658a424bb7930419bf196",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicTopBarImmersive.qml": {
+      "blob": "7b2646208fed5b445a29daee1b77dd5ee63ba760",
+      "path": "apps/music/chrome/MusicTopBarImmersive.qml",
+      "sha256": "e45315d43780b0c41adb760828cf8f55aa7586ea2a9df2269c5b22271895dea8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c0be2aea5a9d2c9a09de89df3b914557fcbb3656b75acaa0bcd8cd392d595606",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicTopBarNarrow.qml": {
+      "blob": "27cce9c3d9f9bc590e77d300b8107d4f9d344b3e",
+      "path": "apps/music/chrome/MusicTopBarNarrow.qml",
+      "sha256": "f03e1a6718635114153a502a2d943970c9ba5117bf38598590403e9f291d1bc2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6dad5e3daa8b2bd7a1fe2eba64732cfa8148e336f86aa6b31265aafcaceef3d5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicTray.qml": {
+      "blob": "eaac12801d723edcacfd40b0643e0ba8713ebc50",
+      "path": "apps/music/chrome/MusicTray.qml",
+      "sha256": "1db596ea063174da264f7ffb447029e9cd142dccefab33ebe3532dfdc5c835a3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d01c25cb7877a84628597cc3254f95a9e315854d643693367a6619ad79a26a88",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/MusicWindow.qml": {
+      "blob": "b550e3977a4106236d8253898e061badd590c0e7",
+      "path": "apps/music/chrome/MusicWindow.qml",
+      "sha256": "635831f443fdc784bd9e3f3869a8b7cee46e9207e85033c8e3771f9d13ece2e1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "43d356c22e2eceab6857e6e171af1ed55ee87ec09866936c0c48596a476b121d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/shaders/edgeFadeMask.frag": {
+      "blob": "9e18cba0d0d8698304ebd38e0edf9e41b5239c8f",
+      "path": "apps/music/chrome/shaders/edgeFadeMask.frag",
+      "sha256": "cfa96a01db2d2268530b8c4040e0cc824a54ad5b85eae389ce9e5ce794ea0fe2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cfa96a01db2d2268530b8c4040e0cc824a54ad5b85eae389ce9e5ce794ea0fe2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/chrome/shaders/edgeFadeMask.frag.qsb": {
+      "blob": "0d85696a99ad6b853a22fbdbb4dfd3ea48d821f1",
+      "path": "apps/music/chrome/shaders/edgeFadeMask.frag.qsb",
+      "sha256": "8f2d854b3ab56fe2ea94d454897ed3d8385e2df6137a2fce520b1bbded4ce447",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8f2d854b3ab56fe2ea94d454897ed3d8385e2df6137a2fce520b1bbded4ce447",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicArtistLinks.qml": {
+      "blob": "88405e2ddd6a82a4e3be6c6c50d35cc3d296b1c5",
+      "path": "apps/music/controls/MusicArtistLinks.qml",
+      "sha256": "a229342fa50f1a4ea186c88b9a9614b355c6c2cb4af6e0f7b34278a0be4d86bc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "36ece09e4bc10d788d8e62c198604f64bb7dd23a0258146436098b56cef01392",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicBadge.qml": {
+      "blob": "955b53e207aaf182605a9e3aad01a4b3422782f0",
+      "path": "apps/music/controls/MusicBadge.qml",
+      "sha256": "476cd823ffcd73b43695139fcf1934626e7c3479347384f44b7deaf2f4ca8731",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "10a781804ade1837e4260ebc26edcdd903f43be5da84bcebd3ba35327d050634",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicButton.qml": {
+      "blob": "299055a709b6bb789a4a45460454f8f56ceb696e",
+      "path": "apps/music/controls/MusicButton.qml",
+      "sha256": "07c67443ff2565befceae5e32ae754a92adaeec2edeadd30ab08bef98c6655ca",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bec427a038188ffe358016e87f0976554be56bb2826436f242e3bb3e7a5e6dca",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicChip.qml": {
+      "blob": "4600721a4ffe8ac1b38d888329cd7532e79d362f",
+      "path": "apps/music/controls/MusicChip.qml",
+      "sha256": "e329595552c728ab810eec7bcc89e8d803594db089de5245711027fc98ca1bd5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "976d65b16f57fdbe43e00c9a88456a0db9ea04fc832467db5bb6c9bd054d46cb",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicChipRow.qml": {
+      "blob": "f5b7d3e6ff92b62d29b276d4a068c30cd61dd582",
+      "path": "apps/music/controls/MusicChipRow.qml",
+      "sha256": "09cac28774a4797ee3a3c974886a6b13b3ec75555fd71beda87f0c50383722f4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fa877a5a125bffe7c9741510b596b943082a1d50e1702bea6344620d1a994a4d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicDashedButton.qml": {
+      "blob": "750690772acd34431cab58b581c6ae3c1e909772",
+      "path": "apps/music/controls/MusicDashedButton.qml",
+      "sha256": "8d44a132feb18c7afc86c6214fdf341f2ff2ebc645e2462df313fe229612c6cb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "023d727b90501c53a509d92d16cec166f27f8e58c518f9fb143757969dfc32fb",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicDropZone.qml": {
+      "blob": "7398e5049f896d3070ac999a3a93474f3bdf2ea0",
+      "path": "apps/music/controls/MusicDropZone.qml",
+      "sha256": "b64e84a0d3b096af2d32723dbe9aec581072b5463cd7d93f2ccac743478ac858",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c81fff21ed2a19cddc39dbb046d302da6489b2e63c0cddb13c2531d7fb5c14c6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicField.qml": {
+      "blob": "08f0ba783a79cbcb23a2bb7d38ddce7e9165b773",
+      "path": "apps/music/controls/MusicField.qml",
+      "sha256": "859dfdf51a29f9a5f4b54b439d7aa1c5a873a2a18ccccf995aedb777810c3dc1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e082a344de4e7e13345a3803a153033490c462153de1aac102a235818c70d20c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicFocusRing.qml": {
+      "blob": "af8619011a3a7174280133f6d034a701e2f2ec55",
+      "path": "apps/music/controls/MusicFocusRing.qml",
+      "sha256": "22f90d8e20cd5d1844c35c58af030129b28a070d2f9c8a81fd68f8b3e92d27cb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "744dad8b97c5300f5fef64b4855fce9d6719405e52420833a39d6ffa70ef5f87",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicIcon.qml": {
+      "blob": "09d29945599a034b4dc4a7c49112326198d9cf8f",
+      "path": "apps/music/controls/MusicIcon.qml",
+      "sha256": "b5d5f881fb87ae7eaea654f62c5473a6db44bd8cdb06556cd4433dbca764be8c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "58f30fdfef723fd95714276ce2fab7a26cf035770ad829ced017fdfbf8a72bc1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicIconButton.qml": {
+      "blob": "e1bf96a0c28ba42769b66bdfdaed46fe2b20465e",
+      "path": "apps/music/controls/MusicIconButton.qml",
+      "sha256": "c5322e6fe0e5b76228007d1607cc321a1f1654934d07ede3218707d4fa459950",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0caa8bb537ba01e714635dce1950bcafda25a03e105f7810fd39b301adeefbe2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicKeycap.qml": {
+      "blob": "9ef01e9c6d59b777c1aa8e42957f434fe7e903b2",
+      "path": "apps/music/controls/MusicKeycap.qml",
+      "sha256": "d7a1a53a3f353bbbb0191950636cb37146de8a63caa55b50c6e60c79f172a929",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "52e89c354e89742fe74fefb23518765fc7724b6989dcd005c7025e8adadbad7d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicLinkUnderline.qml": {
+      "blob": "c449b82ea0d35684d1ef7f05b7e11d5d477fc9a1",
+      "path": "apps/music/controls/MusicLinkUnderline.qml",
+      "sha256": "49e99d17cfe2613808cc971a47234fcad2fdf587d4414fe026c749d8e24a8ddc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0747b405331531b8bc788a015ea534cad5e2b0adaf7f4b26264e41c2326888e5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicSegmented.qml": {
+      "blob": "48810f37c9f6db46c221ab2e24fa95a0f41dac19",
+      "path": "apps/music/controls/MusicSegmented.qml",
+      "sha256": "414d437130a113a7a198810586f67cf66cc4e0c9480b0a68bccc81797a173bc5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "82da9afde3111f08c2895d535a9503798e519e532655ee6d74711989e3ece116",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicSpeedButton.qml": {
+      "blob": "84ca2670179cf18e8578689893f7e62edd06d0d2",
+      "path": "apps/music/controls/MusicSpeedButton.qml",
+      "sha256": "1e499447f43cbace38f4db72eccdf1040c43879842407f7388485a06fc7b7567",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c133da5dfde1212615429087a7bb3c1254074413c149ca075306599e1314cc34",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicTapTarget.qml": {
+      "blob": "e38068f77a0661127c0b48d5185e706c8273325d",
+      "path": "apps/music/controls/MusicTapTarget.qml",
+      "sha256": "a9a1e4027260578e7dff36afdfab5d626c8bc5eb8a364b0807240ec1e21f2b80",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6ec26e04a2089098363e65361257fecf9d7d30982af28357e2b7548185820b14",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicText.qml": {
+      "blob": "705c912a27416c6efb8648d8842ae729be8afb38",
+      "path": "apps/music/controls/MusicText.qml",
+      "sha256": "b90bc831d1ca2a7ff5f748e095673cc3d6f068e82df1fa75b41573e92df32490",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d1058687015b27cc08046406b29a17fbd114a2c055df7b4fc46449953a688817",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/controls/MusicToolTip.qml": {
+      "blob": "36df91b9f910c4d20e772c844b2663002e02e3e6",
+      "path": "apps/music/controls/MusicToolTip.qml",
+      "sha256": "d93e17b275869bbd49cf376ca381bd853dd1afc157b18b05033e2850d691f54c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "40ccf789ed63e7d73ff8a2bc0968cfa01ca2699c68f5c563d961cde7bf525a9d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicEndNote.qml": {
+      "blob": "c82fd08c9e5861ed710a48bb5afb85443d4e3d7c",
+      "path": "apps/music/lists/MusicEndNote.qml",
+      "sha256": "b4b3e589092a654cb294ba1a5653186c7b1960f17601aa8af42ad018d44ea7d5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d7a5b0d798d22a2d476f4d0cff9c5e98c4123abe45fe1733059f2bae73ede98d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicListFooter.qml": {
+      "blob": "d0cf3be36b4369b45af9f21c360d12f7fa8f1d24",
+      "path": "apps/music/lists/MusicListFooter.qml",
+      "sha256": "fc2449be2e0577bef02c02a2ef6af91d97aa692ca5480842162832e69c725f96",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bb5b54e25182e0be75952da6869019349a4f42c09f6e2f6c88cb14ec44c148f1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicListTools.qml": {
+      "blob": "356b255fe171a7ec94a4bb63a63952ff2ee3668c",
+      "path": "apps/music/lists/MusicListTools.qml",
+      "sha256": "3a7cdeec687b4fc764ef0bbe70771fc9746d152aee70e5bf9c3667c0ad8e0ccc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "949583482915e1cfa2cc25e0a672ea1c0487dfa6c2837fca4029db8e7975d7e0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicLoadAll.qml": {
+      "blob": "29b68b63ffdd8644d48a34c032f980b8ae058abd",
+      "path": "apps/music/lists/MusicLoadAll.qml",
+      "sha256": "b910568b6aedcb605326dc02ef5017a245973cf56f60cedaedf318d980ae16a5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "249895ffa674caba150c605bdb98659c4d10b46e7e38b24c8a5a363fc6051b1c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicPlaylistSuggestions.qml": {
+      "blob": "a4ae611432c6aa38cddd0b60758ccf9f23c12f91",
+      "path": "apps/music/lists/MusicPlaylistSuggestions.qml",
+      "sha256": "b3e35f5fc75258ae73e9c36515b22f7b0a18ecbcada6d49dc8a2ed43c91a0bcd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "33793bf625807e605692ced513d75c0436d0a03eb7325ebf669c407722dae360",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicRankRow.qml": {
+      "blob": "8d19c8f010e5855ee4415ad3cb392a85b3794198",
+      "path": "apps/music/lists/MusicRankRow.qml",
+      "sha256": "e3a4320cf2e89d8e6c83acde985b885e903a59e19f248b229e2b863803921c18",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c4f2602e0ac0f0487f3ca8e62928843001fc6992e5d13695b401821bfa9bbdd6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/lists/MusicTrackRow.qml": {
+      "blob": "2f9f29e36e905a61e8cf9393e27820dfb8bc8fd5",
+      "path": "apps/music/lists/MusicTrackRow.qml",
+      "sha256": "e0492b481f161866b91022dade79717305067f78ee750219e17c1c3147a335ee",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8d6894ad343828aeef5a9bca6e275684d6aeb0d434fabe5559456e960070dc3a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/media/MusicCover.qml": {
+      "blob": "be3768cc4232a5e03317c511521dce93d2c7a107",
+      "path": "apps/music/media/MusicCover.qml",
+      "sha256": "c409fbfb704d37747ca44c71ebaf737a60ea0225f9b3b78cc35dd6af01b673db",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1a3cb7215c3095f51ab0000e27e966ac850e4bd4e2e4661c8efd8770076d6952",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/media/MusicCoverComposite.qml": {
+      "blob": "c492a5e4f4cda09cf6690a530cf09366cd748cc6",
+      "path": "apps/music/media/MusicCoverComposite.qml",
+      "sha256": "005f086fe83146fb2a218b36a72650f723dace772dffcc8d77cbc296d9b226a7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a132a307ea406074ece61b4be4582c6aa2a805b0b7981e01c086660fcfca6f52",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/media/MusicSeekBar.qml": {
+      "blob": "605db94c78c48c490e5316f82a2bb5f4f52c2b86",
+      "path": "apps/music/media/MusicSeekBar.qml",
+      "sha256": "9eed9aeb1ea80709547960973f29835eeb5c4776a12032b4218bd9f18b549d36",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "34a17dd02ee7b6a4b966a035c1ec4e442f4aa1f44123341ec72ffd4213733027",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/media/MusicShapeIcon.qml": {
+      "blob": "2a75f8eb910254a9f5462ad6c6fc0af5622aa9d4",
+      "path": "apps/music/media/MusicShapeIcon.qml",
+      "sha256": "84b5716f63b65128ad896f91fea482d46cd11d39d1d5f2e30b3fa8e2770ad544",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6eaadf4ad0eb2bac5ebe2243503e13f6620395f739b692b84dc009bc0f437199",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/CurtainBars.qml": {
+      "blob": "a70f9b471fddc7a465be0cb6df8ddf46f72a554c",
+      "path": "apps/music/nowplaying/CurtainBars.qml",
+      "sha256": "cc5d4268fd5243dad68ff30213de8d89f5f49c5fb979bf8e3ccbe219c822a115",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "524eb4539b12825f94ff56ff586375fc55198010e41e20bbfe934f0b96619d54",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MarqueeLayout.js": {
+      "blob": "72fce13f5f2b3fdce37951398d68987ae3bdcff5",
+      "path": "apps/music/nowplaying/MarqueeLayout.js",
+      "sha256": "6a7e8dd511bae3f94a05a552a42e8f1af11da7eeda4df78e6f50f58f067eae02",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6a7e8dd511bae3f94a05a552a42e8f1af11da7eeda4df78e6f50f58f067eae02",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MarqueeLyrics.qml": {
+      "blob": "9ea70025d1073f6827efdf6a2ad8b2cd53387f1d",
+      "path": "apps/music/nowplaying/MarqueeLyrics.qml",
+      "sha256": "17977129e59507aad7b2132747bcee2254054a824dd838b63f25b46eaab2e856",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7d40af3d1a015f785236dd71f05d69701f732ea8d4d3328c2bd938124fbf693d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MarqueeRelated.qml": {
+      "blob": "cb7a99ca74e233a5c705ce96455356b70c9579ee",
+      "path": "apps/music/nowplaying/MarqueeRelated.qml",
+      "sha256": "5e5a30c5785d47fa31924827f312a658434e3ffc82d123e1182636a98c0185ca",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b33871cbcd397fb6ed1c6e1499511690f66b4889f326a1253513462bc7fcf0e9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MarqueeText.qml": {
+      "blob": "dc1603540fe0e9db26c2ac3b780fb845a50351c7",
+      "path": "apps/music/nowplaying/MarqueeText.qml",
+      "sha256": "523ed40e27863c9dac6312632f5f6dcf43bb8ae5b60d9e9179b14f6c5bd0763d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "316a2cf75944dada0bba9b71abaefaafa9673078877d0374b7ad9a4bac25643e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MusicAmbient.qml": {
+      "blob": "0fc6b8846a7d85db3225de15cd27b5f38a417e72",
+      "path": "apps/music/nowplaying/MusicAmbient.qml",
+      "sha256": "7607cd2ac1d1eab37c0e5db49a4e309389b4cd8c781a15f63997a75daa12d471",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e856d9d81de62db0a701e21482e0132a7a1d8d4082769ca82ac0a4970b969140",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/MusicNowPlaying.qml": {
+      "blob": "abba30f91643aa4685621353cc30d6f0054ffada",
+      "path": "apps/music/nowplaying/MusicNowPlaying.qml",
+      "sha256": "18a46712f9e94a2f8c8729327ed33c0aae1bae081b68f3f8753407d3289d8cc0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "777347e6e77769cbcbb041bac7e3761b52fa46a3185d27b94ee18cb93f9899a5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingBackdrop.qml": {
+      "blob": "3f761ed458afed879a5b422697117ae1f9d33417",
+      "path": "apps/music/nowplaying/NowPlayingBackdrop.qml",
+      "sha256": "58c725c2dd0d9483790336c9a517afcd7de23296cfb28e858ef25b8d85ada7c4",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "406ac1989b214555d277a9034fb86da5a30aef01de4550e8473285af57900840",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCleanStage.qml": {
+      "blob": "9c7318616e3cfebf6478404cc2fa340137e187f3",
+      "path": "apps/music/nowplaying/NowPlayingCleanStage.qml",
+      "sha256": "fff758b1a134cb19933eb5e27a2693f9c6777dae88418207ccd7b4c9c7343af6",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "364314d7aee1c505bae60e0395b0a9e9212d37fc6db867f09632d8baf4062aed",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingClock.qml": {
+      "blob": "d7e005a3ecd35a9aad7ebd426f00ac9ed07425c4",
+      "path": "apps/music/nowplaying/NowPlayingClock.qml",
+      "sha256": "0ad1a712f6658240276bb1000287f1e8cc7db40bed8e415bc12bf83044930d98",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8f383d858432645eff1b39e45cd632c244d6e6a8c55e7ae54303c4b88b1c8cd6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCookieRing.qml": {
+      "blob": "2e3669f1c4d9b0eab13e490ca9953366bb828b49",
+      "path": "apps/music/nowplaying/NowPlayingCookieRing.qml",
+      "sha256": "548d18a804906ae0fd72b6aa98df44b58f1f15dadab9d4c3ef090dbadc0fb89e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3445ac9e5004145f6b06a42ef77f5386b185c8dea28e07bc49ff06dba1f54ce2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCoverButton.qml": {
+      "blob": "949625df9f1ccc40c9916ce301283baf64490e0d",
+      "path": "apps/music/nowplaying/NowPlayingCoverButton.qml",
+      "sha256": "7c715a02f204f6e0d6b86aa0b455befeb24f52a124ba5825ff20c39a497b2c3b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "94bbfa5ccb8d2978d68a33a0fe9c88436d30cdd3dfabdf62356ed958e43042e9",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCoverGlass.qml": {
+      "blob": "5e431561f0358d86a34f36f82c10e23531a8b365",
+      "path": "apps/music/nowplaying/NowPlayingCoverGlass.qml",
+      "sha256": "0123159b299a2d519f097929b3f734130a3eea9cd25223524f33de0cdda86114",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cda16cb70a98cb36a74c64c5d67edf7b7a52e03a95140faa3d799834d1913dc4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCoverSegment.qml": {
+      "blob": "ba71dd37f53e6af6396723658d94dd0e58d2083d",
+      "path": "apps/music/nowplaying/NowPlayingCoverSegment.qml",
+      "sha256": "3e61826575b984453201c73a49a89b20adc5fe23ed2a6de0ceb4e68c58ad35f1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4bee059ea1f160c635273d3e20572b26603e3a7e3bfefad8ad01459c88e42ee5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCoverStage.qml": {
+      "blob": "853591f31aa9a7b452ab1dcb4fc6d3b911cf7219",
+      "path": "apps/music/nowplaying/NowPlayingCoverStage.qml",
+      "sha256": "287ab6132d00acc39b483ad0f95b8cc1cc24441f125fe2980e0beb675ec1024e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4c5a5e6dea1cba80dc453049045bb9d7c329e0d4a3005b118dcccee56ae6784a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingCurtain.qml": {
+      "blob": "3d4d58db42f87e21736f98ac7beef3d623f7ccdb",
+      "path": "apps/music/nowplaying/NowPlayingCurtain.qml",
+      "sha256": "43e324749c513462dad744776d971642436cb5f30a419858521b28abf87769a5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "73dca47661ba3fb7f188e3f877e3d8da25166f577c17eda9c7b65c2633bbad7c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingErrorBar.qml": {
+      "blob": "23ab106f4009c9d54e7b0c057102cc4b905ad34b",
+      "path": "apps/music/nowplaying/NowPlayingErrorBar.qml",
+      "sha256": "8610e65a8ee6a13a2bd1b6c6209ad7d80e06ff0ac74e08f7a88046e3c1e1c905",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d57a64d6a1b8bf38c92698c21f71f381a4aa2cc0af2fb181bf41e53055a1b6bd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingLyrics.qml": {
+      "blob": "bce71df466ad83ad0550f804be8a8794a09fdb13",
+      "path": "apps/music/nowplaying/NowPlayingLyrics.qml",
+      "sha256": "f328ab4168c006f12807407c5d5a705f454eaa3117ce9a7a7adc3d7872f622fe",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ca1f1d890c13c88462c639528dc1b273927b6e6372613ac27fbbe785cfea89ce",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingMarquee.qml": {
+      "blob": "78c6cfaaf1ce84f7bb83827f8fe17a61876e771f",
+      "path": "apps/music/nowplaying/NowPlayingMarquee.qml",
+      "sha256": "3f4381a76dfd602cd1c2b21972c71be05aa8edeb1fa53e2234095f4e542b1e98",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "150072a55baf3b467bff17e9a568fb608dc984ac386b02d1fd1197c4eb97a909",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingMore.qml": {
+      "blob": "6e5f9e5d050cfafec28bf6d57a88ed4a1078f288",
+      "path": "apps/music/nowplaying/NowPlayingMore.qml",
+      "sha256": "335d20bdf2ca1553a2dd664d4a6352f83e9263d59be59c6dda5a65a504bad29b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5329b3b4bc373a2ae59630925d22c5771d1e543465128b9f3e096c658fa43f7e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingPalette.qml": {
+      "blob": "6d4a93f3fcac2ad2eeab075f0a199c4163b3cfc5",
+      "path": "apps/music/nowplaying/NowPlayingPalette.qml",
+      "sha256": "71e487f85349bc71b3787c61114bd252db3ee31f5a48212ea0483499b56ec403",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "40f6f137fbc95825bc9420b2fbf819bbe714c42293d3fc2fe5813c649c03c63e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingQueue.qml": {
+      "blob": "04dd5988490142e5dfc4bb15f51ea7dcc7c147d8",
+      "path": "apps/music/nowplaying/NowPlayingQueue.qml",
+      "sha256": "d21530b47bda2cb6133667665aa79a330984da4686bed5ea70a3d8d63af6ba39",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "00d724ed6fb3db10e19a3a6d6aaff96ab75c36ee59944745799c64f7f20247ae",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingQueueRow.qml": {
+      "blob": "0799c959436b3125dc9bede770bae27b55512fed",
+      "path": "apps/music/nowplaying/NowPlayingQueueRow.qml",
+      "sha256": "bde1b21436c569b85dd01f70a17a74b1a06d3b33585906e61ac3ebd3639306aa",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1e3c70065cde4678beb73b9b62c9e031754f7ef9cf63f072024f79772915c780",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingRelated.qml": {
+      "blob": "7f7b0b3ae65deb57a4560378ccb2391864bc7578",
+      "path": "apps/music/nowplaying/NowPlayingRelated.qml",
+      "sha256": "8083bd61c93f6385a0cb6f07f5910b87c4faf6f5c5a50da15dac1538a27b3084",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c4b065daa58e14f5056790ab885cdb230d1b632b7be496c3feb39333beb5fafa",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingSheetTabs.qml": {
+      "blob": "78d240952a3fa128fc687b338a7fba238af3b89c",
+      "path": "apps/music/nowplaying/NowPlayingSheetTabs.qml",
+      "sha256": "a839441188aa35f5323cb1c266906422f3d92bf63ac246b8e076219aa2178284",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8985e16800db9f35430654b1710a15fba219ca4e108ff2ce23bea8bd97dd8322",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingStageButton.qml": {
+      "blob": "1e7a928004f60fe81d10afc0ad9cf9c78711a82c",
+      "path": "apps/music/nowplaying/NowPlayingStageButton.qml",
+      "sha256": "396acd6884fadb053d3a66e883f1275211439aff0721ae7a4a5806abceed4f06",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fccea24131daeb85f067113227b32bc1d70fe6173bc1a35b0ca8acfdf14360d0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingSuggestions.qml": {
+      "blob": "f0d7d4307179b5aa0e397849dcd04b0976aa0b13",
+      "path": "apps/music/nowplaying/NowPlayingSuggestions.qml",
+      "sha256": "fcddab4130579b4b949424c418191b11a7473ce2b5d1e6c203943083c0b58611",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "41c5c0f3c400420c9274256c645dbd4ddaab9faab51493983d925e9526546118",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingUpNext.qml": {
+      "blob": "3bba381b5e2507b2e4509fc58a4a5cf63221b205",
+      "path": "apps/music/nowplaying/NowPlayingUpNext.qml",
+      "sha256": "3d0b0f6a50b56a80c1584a1df080fbd0fd3818e72cdf1dabc3be77106a18101e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9e23fe640d08fa6116745bcbbe1b03e1b525b8dab3028e56e1a9c4fce90119c8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/NowPlayingUpNextRow.qml": {
+      "blob": "e60f673f92eb97b06d566b50f04271ea5641d2c4",
+      "path": "apps/music/nowplaying/NowPlayingUpNextRow.qml",
+      "sha256": "d4dc0193c5256914b3d2a98d37a8c79c5ec508f104d9527c00f7638f90219eb3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "eb0235033c5ff012cb2c0c28076f990c79636ad42f516300fe31e6abdaa5185b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/shaders/curtainBar.frag": {
+      "blob": "90abb6b54247f1f251847a5e9502093aa2664d22",
+      "path": "apps/music/nowplaying/shaders/curtainBar.frag",
+      "sha256": "aee9ccc2ad3a2b406159343dcfb7dff4d09a3d313bce4fb2d12f5907fb0b9f47",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "aee9ccc2ad3a2b406159343dcfb7dff4d09a3d313bce4fb2d12f5907fb0b9f47",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/nowplaying/shaders/curtainBar.frag.qsb": {
+      "blob": "c9c39cfbf1ae81f69245114967f123f11a032027",
+      "path": "apps/music/nowplaying/shaders/curtainBar.frag.qsb",
+      "sha256": "b1618a7abbe0464648ba86da7136020228b11db0841bd3ac3202a5ab4690b636",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b1618a7abbe0464648ba86da7136020228b11db0841bd3ac3202a5ab4690b636",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicDialog.qml": {
+      "blob": "959678cf2dbca1b9e13cf8b57a34ad9b3392ca38",
+      "path": "apps/music/overlays/MusicDialog.qml",
+      "sha256": "d516ff1e6800dd32375c1d59f35c7cca9e9654e67c830bf5be0616410913ad28",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "585eabf7cb7e8ced04715b42110dd6a3d27ce28dd11a11409fbfa564d48bebbc",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicDragGhost.qml": {
+      "blob": "639c48800085e7ef893bdabfcb8764793f6e1465",
+      "path": "apps/music/overlays/MusicDragGhost.qml",
+      "sha256": "f612e8272fea81a54bc03f01351ccb466159fcbe844c422e719d7120d9cc5a5e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cdc0e53852550bfc6c17d39b013251f2d1ec857457a358d6fe498d67a597f5bd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicMenu.qml": {
+      "blob": "66b23157fca6d128ea9ef5936c481d5661b4a660",
+      "path": "apps/music/overlays/MusicMenu.qml",
+      "sha256": "3e1adfee9d4ec5f432019d1bc34ef3f815d7b2910ed311396e744cfb5fb90b1f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1266ea88698cb5f79420ff9cce5a28b48ed0a196160048037a329918e7822137",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicSelectionBar.qml": {
+      "blob": "1f18ee5e837b3d348cc07d9025d26ccfc6dd59ba",
+      "path": "apps/music/overlays/MusicSelectionBar.qml",
+      "sha256": "4fbb26a5f748a524b90923e5b8997260fef3a46897d4edb76da03e46fb378006",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "693a93d80d024bba6e1552cb372b1d4b950642cdace871a9c424816c1901c428",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicSheetHost.qml": {
+      "blob": "b5a94da8fc5b4c1469b66e8a4c8c2e20d4422ada",
+      "path": "apps/music/overlays/MusicSheetHost.qml",
+      "sha256": "2038ec5a000da5ac6084d81593744e85efb13dc88e0d4baf304ff09a37b39d36",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4c3514f062c9637223c052cf1812d6cbd1f562262cdf41a52eaf89413a9f3ac1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicSideSheet.qml": {
+      "blob": "70e85874de52e9b9b21336f67881a0cd034ae85c",
+      "path": "apps/music/overlays/MusicSideSheet.qml",
+      "sha256": "2d3244ea4520389240dc16824db4cf27765c1296abb31dfe250a4c761f7add0d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8bb54931c90d53cf91dd48ffb12315e7d836314831b5e19c372abf762cb318ed",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicSuggestions.qml": {
+      "blob": "b5392a04633d4dfbad282f9aec1fe14d46c1e450",
+      "path": "apps/music/overlays/MusicSuggestions.qml",
+      "sha256": "82b4401f5781c29784c5252083f1b6a05fd06149efc51a4a6b6acf081403e419",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2f523c5bf1491db806e359e7b38935b793af2726ecc03b3cd55355226e4da294",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/overlays/MusicToasts.qml": {
+      "blob": "997ebe84549126df7595129dc555cda126c23b51",
+      "path": "apps/music/overlays/MusicToasts.qml",
+      "sha256": "da919380cc6598a4b1d359020445dedf6b1fab3a474563743c36b2b38d12aa70",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ac28cdee35b65e03c4191a2326d516a07df57cd76c54e4e4a2417a78e2652762",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/AccountPage.qml": {
+      "blob": "0ba4eb6f951dab41f99091da1f94b6a75615e642",
+      "path": "apps/music/pages/AccountPage.qml",
+      "sha256": "f6e7426bb0355ac089f2ee504755174cb86de5bd29b9ef5eee2347069145a261",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8ac29faa5a9385d0d14a31285cfca889a8ec15c791551a44d0b7009dfa9fe369",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/AlbumPage.qml": {
+      "blob": "4beb538dc79bdad899aa8ef0f10b413cb32de050",
+      "path": "apps/music/pages/AlbumPage.qml",
+      "sha256": "63c82ca6fb043e1b311d2ea34d0d233dff1b767725c4356a9477381eaf04fd76",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0e49a210cb9c33cb8adc678341e5e99795e0141f1e315ecf032879d00d6c450e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/ArtistPage.qml": {
+      "blob": "0d8e4361ebe107875f742179beb53158762a464e",
+      "path": "apps/music/pages/ArtistPage.qml",
+      "sha256": "4bb6c1d48ef72d54a2fb3b317cd97b5f408fcdc105707dd618d826360b7191c5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f959294c9e832dd9f9ca389c7ee2846ec7cd2d25b9290355e325190f9c495f7e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/ChartsPage.qml": {
+      "blob": "50679068953bcdd57074c318f9e2e6292495b815",
+      "path": "apps/music/pages/ChartsPage.qml",
+      "sha256": "fad1a2e4d09c9480264c85bba715601f90f42ea8a21dd8c30d75fec74af97703",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "17b4096b6200e0ba679a536ba74d12adafa40ad9c1865b863ae08f2855dfb41e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/EpisodePage.qml": {
+      "blob": "8e084f0defe271bb95781cc2260abd03dd523ca7",
+      "path": "apps/music/pages/EpisodePage.qml",
+      "sha256": "9239edc3c6f6a76837af5811701e3b4c835f5816f28056a17f79d71db2db6e19",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "81b4f07e707e9c43e27122c6dbb53ca2fafae76d3aee27f2cf5a500d5a8dae28",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/ExplorePage.qml": {
+      "blob": "5a3055223f2869c6cdedc1de8e79952598499ff6",
+      "path": "apps/music/pages/ExplorePage.qml",
+      "sha256": "6a11ed19330400a19c2853787db1ce3e475c762ed8c109e7617b5c9ef8d6187b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4b1bc28d606a2b885ac781384ea82f5e0c530d8fd4447559b2451e81eb43d0a7",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/HistoryPage.qml": {
+      "blob": "0d309f3e60107551a266540915dbbc4f936d0af7",
+      "path": "apps/music/pages/HistoryPage.qml",
+      "sha256": "6540e09251de581a1101b8472fd7b1281a5c2f1a067ba51a1f00f10ef5cbf1bc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cdfcac4833c14623213a952c3cd3e946568bf875e67151ca6c6e0ca221b53d87",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/HomeDockPage.qml": {
+      "blob": "c1dd1caa30df4cd28c16fe2552fb983fd6f816ca",
+      "path": "apps/music/pages/HomeDockPage.qml",
+      "sha256": "81cad5030ae6972e8f8fbe41bcd7e55cc022016059e1d148c09246f19b355839",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f1f561742b3edf94dacef94edd6c694e461b98b9831d67c09dc22499cfaf716e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/HomeImmersivePage.qml": {
+      "blob": "bb3b311e22d8b11d960c1939b2b553d148a9f80b",
+      "path": "apps/music/pages/HomeImmersivePage.qml",
+      "sha256": "1be22a83870c1faad502942fd84a8518d84d272f1b23f9b73b89e815568a6e25",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0db84925245dcd0faf7632c00ca597816a613733e8d98aa8fb3658200ffb2a86",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/HomeRailPage.qml": {
+      "blob": "3b1420ac410a9be77cfb30676ec6f597ac908204",
+      "path": "apps/music/pages/HomeRailPage.qml",
+      "sha256": "05f1814daac90d7279c51431efe7b4bf6078e2cfa4a8476be84375790de0950b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6e1dae5bbf2ff27868c77b5d187c1ce4dc69972cda7c4cfcd1fc144197ad1f40",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/LastFmPane.qml": {
+      "blob": "68855835f58d32f318d7e77f6f6e7dfba74ba2bb",
+      "path": "apps/music/pages/LastFmPane.qml",
+      "sha256": "0a3005bb304472c55390fdbdd91c281049cce6077ad9af7677d7a5c0039599b8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "830015974712252800f67387ccfcb38a1a21819e172b2fd0db6594a8f97c3a7d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/LibraryPage.qml": {
+      "blob": "7567e8d9b22feec3f7bac2404490ab74658ac59c",
+      "path": "apps/music/pages/LibraryPage.qml",
+      "sha256": "1eccc952a0d0faf4e53f12673c1cc46eccdffef4ceb07439f37243a32eb6710d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "551f9eee190ffb17c11ca473167e7a5e04da66412aeb2a551f2547314ad2720e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/LikedPage.qml": {
+      "blob": "914e07f849fd2a19985ce560912fa89399059d51",
+      "path": "apps/music/pages/LikedPage.qml",
+      "sha256": "cc425cdc55b1709612683abed410ef758f40227a7165825ad9597cff29d310d1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b37d2a647aec8a1ab194533a2601c6acbc7b897424bc8370c1da14e46be30f4b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/ListLogic.js": {
+      "blob": "512f5d20d1da22fdccbcef41df7e432c6b3afca8",
+      "path": "apps/music/pages/ListLogic.js",
+      "sha256": "01b62764a43f0f7745bb6622a7e0f949133c83194f406be3d2d7ef206f08e172",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "01b62764a43f0f7745bb6622a7e0f949133c83194f406be3d2d7ef206f08e172",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MoodCategoryPage.qml": {
+      "blob": "8f2add47baf5bf17d20b286d27b3090c1b3670ee",
+      "path": "apps/music/pages/MoodCategoryPage.qml",
+      "sha256": "179e7dd001d74d431921efb3be912d659ced3ef999fc617c9800aee4969fe35c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "08c65d222a4df83805b052d2d87de4e0f4db15f67e2e9b43a9b938edd457de55",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MoodsPage.qml": {
+      "blob": "67f7fa06a2f57b8855e90aecc47a10cf90538f56",
+      "path": "apps/music/pages/MoodsPage.qml",
+      "sha256": "06dcc5dc3f79c57886febc097e90e2e263de3880560e017cf20c1eda131aee3d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d975b5f1159adfb00c636f0464513f67606429d4602d2cab1987503f756e70b5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MusicCatalog.qml": {
+      "blob": "05db3d2d4ea6171d2ad34878916bca77888469c6",
+      "path": "apps/music/pages/MusicCatalog.qml",
+      "sha256": "1efb8ad0d528dbaef92e77bbe73743830c4e89f364b14997b3fa4e4a07f8bc4b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d673edd18434ed0f3f7de40c7019eda8b75c9051d84f3af6f4ccffbfdefcdcc3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MusicHomeList.qml": {
+      "blob": "182db45d5f9105257aa9726642a1f2585859a906",
+      "path": "apps/music/pages/MusicHomeList.qml",
+      "sha256": "99bd695033c030b9ba649611641a48068a979e53f6fa01c2c201555088c278ae",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "11443ff48277f1fc4ebc7982c8a6a4cc9107542beb072ec49dd73a871af9e4a1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MusicPage.qml": {
+      "blob": "df25aa924144c3d0b52e983dec582058c4965ec6",
+      "path": "apps/music/pages/MusicPage.qml",
+      "sha256": "e95587755613a6523bed590f2a6f918769d093b50a147d87300e3b12fcbb9d00",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e05c14df16c30e4578184174587917f13bbe4c99cf0a1523abe0462f539e5bf3",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/MusicShelf.qml": {
+      "blob": "97643e9418665a764783499d4c9c0499c659d45d",
+      "path": "apps/music/pages/MusicShelf.qml",
+      "sha256": "b704e04adb2e0c268b4ff2e9dc6f2d79b79c684fb2d5d54fc1346df342f1ccb7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a8dde17e21956f11532d8738b7d4b490a6d57f6d450a668de4bc67a3f68282cf",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/NewReleasesPage.qml": {
+      "blob": "d3f0f0a3a1528aae18ff1db119d21a668cdd0a32",
+      "path": "apps/music/pages/NewReleasesPage.qml",
+      "sha256": "1d23a85d680aa2b43df2945cccb868fb99e3f309311d882ad7f5009d0c632458",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c0cba4aad9cbfaf2e8d14514d7b23c90c0573745f5f816939059990a0b9cbe02",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/PlaylistPage.qml": {
+      "blob": "8c4575391ec76f5328f850a442983e9176016ee6",
+      "path": "apps/music/pages/PlaylistPage.qml",
+      "sha256": "ede6c8c7e531b941bd72e5b9c380fb08d7e12549a700680617dd54f5aee19768",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3e0ade6b5078712448b0f746c44efd2b5dd55fe7050cb468709fdbce6df3263f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/PodcastPage.qml": {
+      "blob": "005211f114589a855be482d353223ef1d72f5482",
+      "path": "apps/music/pages/PodcastPage.qml",
+      "sha256": "3b9073c325c9cdcac2d765f98ea52fb8c3d8d9587749b43d0e87b6bd05679c79",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bca1ae563dd5ca7e4ca84d38737116a0cc2e6be381d39420216ef8feb6eefd04",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/PreferencesPage.qml": {
+      "blob": "bc796a24f4a5f4d174073f5d1124616b90e09187",
+      "path": "apps/music/pages/PreferencesPage.qml",
+      "sha256": "94e983862c5fea6c184f013b807c29d11336ae046b42957850865b6582519813",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "658533da1d4b46fbd611a060079fe63bea30a48005ebe8a1d09b007c011ea976",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/RadioPage.qml": {
+      "blob": "bbc924bfdc505f54342e79bd328161522642f19c",
+      "path": "apps/music/pages/RadioPage.qml",
+      "sha256": "f710f356314a20b21757a2874928982f08de4f425a176d5af3e0bb732498ea45",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7b25fabcbdafc16f981b94f87c5171a37032d5e2f261028cf5be8cf2fbe3435f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/RecapPage.qml": {
+      "blob": "84e4ee3ec844dcffe44a2e50287ede4efe534245",
+      "path": "apps/music/pages/RecapPage.qml",
+      "sha256": "b68c78925007d4971ff9e56c21d244aea655432c2c93ad93fcab2f5d957e9791",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "67f7b954ea3b7fdca340402bbd1473998b1ce5e16b5fed9747f6438366e5b163",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SearchPage.qml": {
+      "blob": "61588acb7c5d2cb5003c3eaa1de2fa7b1a0491ad",
+      "path": "apps/music/pages/SearchPage.qml",
+      "sha256": "bdb8d6c128ff9ffc98c8a7d8483c93d86373f218792ac08659e8dd4c8d52cd0a",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "742b4b58d4c03c36dd215ce59cdf75a9d91d44959da4f6d0b9ec21f21777689f",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SignInPage.qml": {
+      "blob": "334644d0c05a679eafaa281eb73f51d9c066a13a",
+      "path": "apps/music/pages/SignInPage.qml",
+      "sha256": "c7729eeeeeff82f9fd760fcb1dda2a172b0dc9ae821b9369de9d9e1405c9fe74",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4c311ca641180997f6f4b0d9ff3800d4e84169c50a8be3f048fc3d0b4d407597",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceArtistView.qml": {
+      "blob": "734036aab73e455529c64231918337b4f700c05b",
+      "path": "apps/music/pages/SourceArtistView.qml",
+      "sha256": "76edfe66a94aba6e0dbab960b6cae7c599fb02710a75867dd039c8f7b2644513",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "dcd34e80e45451042c5e6c9a3d085195afe287464b7ec62415cb12885cc3d22a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceCollectionView.qml": {
+      "blob": "527e55295b407817f4ba0351906b728faca3a9eb",
+      "path": "apps/music/pages/SourceCollectionView.qml",
+      "sha256": "1c52b744e3efd670a2333295eeffc75611039139dbe9e31f53c043a8d17c855c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "700a5008a3fba261a337819371cf1ab4252a4af5ba1ef00345d9eb6eabf9ba0b",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceHelpers.js": {
+      "blob": "3c477dc6d8781f159a1ef48139a5c2fcdebedcab",
+      "path": "apps/music/pages/SourceHelpers.js",
+      "sha256": "a64bcc76f48a3efcd3c0dc54556557e7253318aa00b55b9eaeaa93c1ab8ab6ca",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "79498f63f3a67a660db75d132a90faad60bf26b9865008bfd08321fc2a31d661",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceHomeLocal.qml": {
+      "blob": "ff913f46eb7baabe7f4d0adf7cfde2e8e5519e6f",
+      "path": "apps/music/pages/SourceHomeLocal.qml",
+      "sha256": "4c7ac0255efaa8cf275192083971b6c73998b0499b60ca3efc1bbf91b942497b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "810f4a45d4197309707d4902ff62ae09c127f907dc026cf35fb5ca1ae82bbe44",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceHomeServer.qml": {
+      "blob": "0d1a025f5121ed1944591f736211beef03786eba",
+      "path": "apps/music/pages/SourceHomeServer.qml",
+      "sha256": "24c7fb00948ad4fb7d2a15e5aa61808b52bcd9d14a042bc2acb625f76ef22851",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ffd5edc036373ccac9ce3d676b6ee930404a8c149975959b5aeb27dec4fa4a59",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceLibraryView.qml": {
+      "blob": "9e435ef39b38da832a4cd6cde23cbfe7f334db58",
+      "path": "apps/music/pages/SourceLibraryView.qml",
+      "sha256": "27a4070c3cda08522211e872b51c4cc0eb4be5c7d57685fb4e15232ee57f685b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "176bdf47fb48640ba56c583bfbb4c299c69ea24500f8653cf5bedda519357ce5",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceSettingsPage.qml": {
+      "blob": "fb57cf8afdd1bc472c17311c2cefa3433ee196a8",
+      "path": "apps/music/pages/SourceSettingsPage.qml",
+      "sha256": "39103eacff2071bf9ebb59d6c6b9520637ebceabdbadb2798c17cc29c9ec5fc2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "147cb4f15bf61b2fe874cfd34bda0cf01ffda01e5b0aa0b29e7637d7ca5347f0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/SourceStateBanner.qml": {
+      "blob": "53d1a4f592df5bf405a1a98f52dfa4352ebe02b6",
+      "path": "apps/music/pages/SourceStateBanner.qml",
+      "sha256": "288172aca277357efda477a2c88f9f5c0f4f3cb2d16f0d905e7d66c5614d6471",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "bddba5116f468f66792d67ed29be68e840e9d03c557c026af5140971532a53c6",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/StatsPage.qml": {
+      "blob": "7ff1eb88571f79599fbe951b92e885dcc5b6780b",
+      "path": "apps/music/pages/StatsPage.qml",
+      "sha256": "5c98d407bbe78c0235e65de5f0a9cfb928faa3341432ee78d596a048ca70d5b0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fd8deafc2ec2cdbbdfd673aa781d5b1ee734b2bc15ddcd5bc2bfad0a9d4242c4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/pages/UploadsPage.qml": {
+      "blob": "188946679966fee278496b5dc335e452bc0f7c84",
+      "path": "apps/music/pages/UploadsPage.qml",
+      "sha256": "d948b66b319796e0515ceea9f980d9228193f5f23dedfe5740c901d10147f862",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ff5cba8223104cc6366394c9d18818908e27daa502f073d1ab033d9d8c3a9e6a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/sheets/AddSongsSheet.qml": {
+      "blob": "67e0dd82e45040bc99c2ef386f3980c982a35034",
+      "path": "apps/music/sheets/AddSongsSheet.qml",
+      "sha256": "d3ddfbc1047fa5a13eb6267bc7c4f4abb10d7bc5c05967ad88f32dc081e74d54",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "aab74f1f995186cb40c2ca09df27d5b9e54abdafaf188f5172b095597e80b699",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/sheets/AddToPlaylistSheet.qml": {
+      "blob": "d03e8a684ac8bb8b19fcc15666928a06d0ea2ce5",
+      "path": "apps/music/sheets/AddToPlaylistSheet.qml",
+      "sha256": "0ad05dd111160d1215b8b9fb5724472cee165546afb816daa4bdd58c90363121",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c9a3fe845ff888cf0bab8ce936f5aca1c7d391cceeac0cc20687b9781a793d31",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/sheets/PlaylistEditSheet.qml": {
+      "blob": "7a5a1d7f1d373ccfea1e7709b642fde969773171",
+      "path": "apps/music/sheets/PlaylistEditSheet.qml",
+      "sha256": "4e12b7203c594a91c391b95f5f2302ed7574ecfe5876865715c87f463cdb9b99",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "720b1a2d75f6b6cfd3aa4d62f4c0745ee9a6b6b60276648ae49d9009263fe89d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/sheets/SaveQueueSheet.qml": {
+      "blob": "3b8168b3ab4df2067af8b897c2a49d6fbf6c4400",
+      "path": "apps/music/sheets/SaveQueueSheet.qml",
+      "sha256": "bdcf8e9f13bd8b6de2b0679a19702d08bba67aa960f02bfab5b669f2fd0a9228",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "26132614ea87652bf0798692a48b49f3ca12ef65c996279421147fdbca8431b0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/sheets/SourceServerSheet.qml": {
+      "blob": "39bea701f14e9c89e87afbf2b35ac3414f1c5b54",
+      "path": "apps/music/sheets/SourceServerSheet.qml",
+      "sha256": "2df7fb6198da394de8537672eaf90e89b628c20b71a47c4f01d1147b5a4b707b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8c1ab87c0201c60da69ddc17b3d9ac2805f7a00f3ce8ddebc13b822975384c3a",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/states/MusicEmptyState.qml": {
+      "blob": "207b01fcb3657400d70013987ba2bdca9c04e2f0",
+      "path": "apps/music/states/MusicEmptyState.qml",
+      "sha256": "5341dcd7a2e4bec455f2854aebd8f3a1261aa5d0eeb0e543640703b775de8f74",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "dea6a2d8aea179ff6e125e5a99e3ac9981bed519ba6b208602a6ca180a803cfd",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/states/MusicHomeState.qml": {
+      "blob": "3136ab116ad7e65135e2b2ec4a981f75269265ea",
+      "path": "apps/music/states/MusicHomeState.qml",
+      "sha256": "adbf0bfc6e5b5ad944a0c557b4aa33a9b18b65c9e4794852e48f7e5b994d9df0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6489e9edc3c86f03c6794406aa17e81d945f8c5280d16a147fb320367aeecdc1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/states/MusicQueryState.qml": {
+      "blob": "c5116030aa7cd311f4b1909e1821c5da40aa61a6",
+      "path": "apps/music/states/MusicQueryState.qml",
+      "sha256": "4afd9de1c9ecaa4259a5df4257a50b34d7fe10acca46257429e5c0426115b4e0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0cf8fb42089995de014f106285d1c7288c5a15293d9eabfcd8dabcc2637c7853",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/states/MusicSkeleton.qml": {
+      "blob": "1952877d2cb3d1cecd1071a8742c08e4b9a20b72",
+      "path": "apps/music/states/MusicSkeleton.qml",
+      "sha256": "efd780b17df0613bc385c6848a8b54da664e369c2ee351891d8131b54ce9d6f1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7f833fc0a4e0062b5ab0a4d8bd8838ba5f10ecf3ef2eac56ffa3436568c00c3d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/states/MusicStatusRow.qml": {
+      "blob": "6564feb1fb366e175666a3b2b6bd07e5ca5b386a",
+      "path": "apps/music/states/MusicStatusRow.qml",
+      "sha256": "b83d9864e57d3772c291ed12f58afaa9092061c1d0b966fa553275bfd999fa2d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "54d5362cf0e2d3d167b26ff3b1c41dc99d201490cb3cb2f25f389cecdfa37bd8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/gallery.qml": {
+      "blob": "a34fc5b6da4b1b2f49beac7561d23db1207d0a78",
+      "path": "apps/music/tests/gallery.qml",
+      "sha256": "9773254876a22f1e8e28a8d2dee9f67d6ccb488251f43f3058cfa63f58a76d47",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "7e1e38b048b02daeac29bfdf2462001c9aa33bb6f90eb1cff4048d2418a7f837",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/mini.qml": {
+      "blob": "2c71bb6fa6ee047f3ace512e1bd87754e157b76d",
+      "path": "apps/music/tests/mini.qml",
+      "sha256": "e03fa2edc26a1de01d55b9555ae966cf055dc007a44619b494a30ce27e5b5bb1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a23115ef503cc4458043b49347d346ad27d333f9b4ac16675d3f55ecb37a58e1",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/queue_recommendations.qml": {
+      "blob": "7d7d696b8955b4b64dde27ef9da1956bc6c863b9",
+      "path": "apps/music/tests/queue_recommendations.qml",
+      "sha256": "8dc22cc16e6a8f2dc85acfb6f0238eaacca8538c163f9d594b47519214c38ed5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0adfe67c3621c78af01f20fe7ee76b58f5954a35cd7129176da6cff96dd31677",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/run_test.py": {
+      "blob": "21aeba6fe36f964529390192f7e5be5c3cb9c96b",
+      "path": "apps/music/tests/run_test.py",
+      "sha256": "a000b5857ec135d32faaa07c38e763e73a0e53608013e6441e3c38e2187897e0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a000b5857ec135d32faaa07c38e763e73a0e53608013e6441e3c38e2187897e0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/selection.qml": {
+      "blob": "8a13c9749fba7e386cee939694e5de4ccf1fcdc5",
+      "path": "apps/music/tests/selection.qml",
+      "sha256": "ebea2ebd9634f94f7da40eb9c44788ed746d9e7638a1760262b7cd19eea8e942",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3b16aee5e634008fa46e6a858cb37a697a872c1e3ff3a6b287129936d453fb33",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_base.py": {
+      "blob": "c96dbc2c9034f6decc7e17f95b39ae74d4bcdf70",
+      "path": "apps/music/tests/test_base.py",
+      "sha256": "9993d8c31b62557745006bda9f2c4ea40f705665ddc66af05ae86e4ceadcf9b0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9993d8c31b62557745006bda9f2c4ea40f705665ddc66af05ae86e4ceadcf9b0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_home_feed.py": {
+      "blob": "452e36af8fac3b4d1b64455789afd6571e1bf69d",
+      "path": "apps/music/tests/test_home_feed.py",
+      "sha256": "88b631ab0b3faea33e3c52e9f37d0144ff2aa0ebb344f4c913240418369b92b0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "88b631ab0b3faea33e3c52e9f37d0144ff2aa0ebb344f4c913240418369b92b0",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_mini.py": {
+      "blob": "57a7c787307bed406d2e6d565c7603f04ebccbe1",
+      "path": "apps/music/tests/test_mini.py",
+      "sha256": "b9c6cf0ba97d1d3d3f669cd8bd902d0a621ad5d57e1f5ea30d4eaba020a5711c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b9c6cf0ba97d1d3d3f669cd8bd902d0a621ad5d57e1f5ea30d4eaba020a5711c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_refresh.py": {
+      "blob": "70d5619c6787f35a94a9c167d6b1134ab88bd06a",
+      "path": "apps/music/tests/test_refresh.py",
+      "sha256": "1ac4aeb3b8574eb4202c524b460a20e54c49e74849f52b743e473053f34627d8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1ac4aeb3b8574eb4202c524b460a20e54c49e74849f52b743e473053f34627d8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_selection.py": {
+      "blob": "26c0d70fa2848d350f0bea87eb1a3b1c8fc00e60",
+      "path": "apps/music/tests/test_selection.py",
+      "sha256": "43917906b177c1bfbb83a49182c0c348fbb0a9b1df1690ee289a436d8b89a7a2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "43917906b177c1bfbb83a49182c0c348fbb0a9b1df1690ee289a436d8b89a7a2",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_stale_home.py": {
+      "blob": "a4aaa04d3e323cb0cb6abbc758e3652d41047646",
+      "path": "apps/music/tests/test_stale_home.py",
+      "sha256": "e857f252d33c67e3c52b902c606e8fa26485142aaccb9ff8ff7dac698c304bcf",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e857f252d33c67e3c52b902c606e8fa26485142aaccb9ff8ff7dac698c304bcf",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_stats.py": {
+      "blob": "a0c0c1b8899bf992ada93f10f69eb95736b4e2d7",
+      "path": "apps/music/tests/test_stats.py",
+      "sha256": "2d0c4600968562bd17c4a1abdb506299641abd5b1f4b128295628d2021db5fa8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2d0c4600968562bd17c4a1abdb506299641abd5b1f4b128295628d2021db5fa8",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/apps/music/tests/test_toasts.py": {
+      "blob": "c44581b68bd64167b9872f4f618685ec1c28a312",
+      "path": "apps/music/tests/test_toasts.py",
+      "sha256": "4b4654334068ec594c66d6e9f276ca166f2eddc30fa0d02eb841745e19456c7b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4b4654334068ec594c66d6e9f276ca166f2eddc30fa0d02eb841745e19456c7b",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/notes/NotesAiCompareSheet.qml": {
@@ -4167,6 +6615,14 @@
       "transformed": "dd938bbcc8b06b1c8f81e98da6b4fc1df6cc8e23ea547c0eb7f4c851b13780b5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/apps/services/LyricsService.qml": {
+      "blob": "1f4b50d33a152419dcefe81733ad85dd37babbcc",
+      "path": "apps/services/LyricsService.qml",
+      "sha256": "36c5990e706165a79ab5299253c66ee21c394cc4c0b23b5c1c4e773c9b0aab30",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f404b8c1ef1ed066d99f553a98cb39970af09fc34c1f2e8a5aafcb377f4ba583",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/apps/services/NotesService.qml": {
       "blob": "1f86a93f8aa95cb525b62250e083d6bc8f161b36",
       "path": "apps/services/NotesService.qml",
@@ -4247,11 +6703,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/settingsApp/GlobalStates.qml": {
-      "blob": "5859beedde51a9e6714ce5708bfbe48b509f960a",
+      "blob": "27f7ce090fd1dd8034741118a77db604fc5fb1d1",
       "path": "apps/settingsApp/GlobalStates.qml",
-      "sha256": "72fa0549a5803076afbb819ff77ac5850568baa9fe0e003dfcec88f26d0ee6d4",
-      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
-      "transformed": "ccc106cfeb0f567730c4ac21372206a73f1832c026561c6a8fde4089e7990b4c",
+      "sha256": "d703c4ab5169bc24bc5960b0582ae1027602aeb524cf103ca3a4e821c625d364",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c1352bb2c30ee8c1448331ae73d0cdec5dc37ddeb05bcd30a2f421d561ad4112",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/apps/settingsApp/settings.qml": {
@@ -5068,6 +7524,14 @@
       "sha256": "316befbe4aaddb38a04667a46ee3e53ed5f6894308010ddcc246d2a2f16a0994",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "316befbe4aaddb38a04667a46ee3e53ed5f6894308010ddcc246d2a2f16a0994",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/assets/banners/music-launch-banner.png": {
+      "blob": "d8dc1878895bc265672fdaebf72d4eb94e6a29b9",
+      "path": "assets/banners/music-launch-banner.png",
+      "sha256": "25da3659053b3ca86227d4e99477c9e337a1a4a28e276507b28817a12e5855ed",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "25da3659053b3ca86227d4e99477c9e337a1a4a28e276507b28817a12e5855ed",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/assets/calculator-click.wav": {
@@ -6172,6 +8636,22 @@
       "sha256": "9dca479e366dfbb4148f67e9ced0efd84d7b40107e60044cc8b40fccdc107e3d",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "9dca479e366dfbb4148f67e9ced0efd84d7b40107e60044cc8b40fccdc107e3d",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/assets/icons/ii-music-symbolic.svg": {
+      "blob": "6e19621b1c92ae92d28ce0969bdce673799aa0a6",
+      "path": "assets/icons/ii-music-symbolic.svg",
+      "sha256": "3aac450622c7455f4d427278489df20b1e4bf7eb5b1e56190779aab63c51769c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "3aac450622c7455f4d427278489df20b1e4bf7eb5b1e56190779aab63c51769c",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/assets/icons/ii-music.svg": {
+      "blob": "6acb4e53ac1826cb31d54c9033ff8ccfd68490de",
+      "path": "assets/icons/ii-music.svg",
+      "sha256": "96874a032d44e386a8c6c6b898d5a615be5d22e6a792eba86cf849631344f24d",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "96874a032d44e386a8c6c6b898d5a615be5d22e6a792eba86cf849631344f24d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/assets/icons/ii-notes-symbolic.svg": {
@@ -8383,11 +10863,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/Config.qml": {
-      "blob": "e942b5b49b3159002a5c0dbb2184ae882c57b273",
+      "blob": "a17556a902a63a86a5027be56824ac9669ba02b5",
       "path": "modules/common/Config.qml",
-      "sha256": "322dffd89e52b583ad41ffc91cea25f37b53ac58b5df2253a025205391002085",
-      "since": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "transformed": "442ba4e3ff150b6e8f24e44c2aced43ee8677ad350282764ca3f01d910e9ec57",
+      "sha256": "7339afbeed8fdd67a4c70af4e9744fa46e8774665f31934dd5ed2c62af42aa88",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "35a8181ad2d692bcf4e55346de4ea6eb27a8e0ae918fec4cd7cb68eed1c94dcb",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/DevToolsEngineHost.qml": {
@@ -8511,11 +10991,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/ShellActionRegistry.qml": {
-      "blob": "421ef0f6f30de31bb4de165e40bc0e7baca37ff9",
+      "blob": "40aa0d4089558ce16662cf3d96a9f8ed7c4b18c4",
       "path": "modules/common/ShellActionRegistry.qml",
-      "sha256": "6535a4858248ef4f86dc22fc32e5ea10ba2a1747785c0021a9200522510e2d85",
-      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
-      "transformed": "635100e526a1972337baff47b59e73ba0d3b83152e3683839e993b554050a6a3",
+      "sha256": "37e7f102a068f78b8a1ca27e9f6199841b123a650868600de3000b767af47c2c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "81b5c7a7e5a06d65359047efeee19ac747943350dd68aad5ee2f308429c744ed",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/ShellModePolicy.qml": {
@@ -8719,11 +11199,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/dashboardWidgets/todo/TodoWidget.qml": {
-      "blob": "6b812cb5579857594fb9380ca1475544fc93d83f",
+      "blob": "191084d3a2ab42525c18a08fae7f3a33b2bcd62c",
       "path": "modules/common/dashboardWidgets/todo/TodoWidget.qml",
-      "sha256": "f6a73f1a6eb434f4a85f04082535ebc44dc68c9911254226519efa9e53d7e979",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "0084b9448a39a96fe0d10baf9c733e95ae94dfbe1b504dcda762c81fd52fa98a",
+      "sha256": "35f196b8df97f6085e257ca68b6b69009d3cc7fb0946b7d5fd4764ede8998b9f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "95ac13b11a6d1723e76f22e066534f025d258dbc3c1e885310cfa8a302317c7d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/dock/AppNotificationBadge.qml": {
@@ -8959,11 +11439,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/functions/Session.qml": {
-      "blob": "5ac849e30ec892b9c6ba670ac076c253120a2704",
+      "blob": "7ec88f7c9e05c5378dff671a5bf8933798daa857",
       "path": "modules/common/functions/Session.qml",
-      "sha256": "b7da5466a98c3921ca4a557c2b1b5fa4d604139a50544e32c63cf37e492d7141",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "2a9e4c045d0265668334e7c66335a054ba26df5edbc457dfdd13cd79b843cedd",
+      "sha256": "8b6341f1a19d4d4b710121140976daed3b0c5eed48b7d90b2f7449fca334d410",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f86a76036301282f4b9cf742884c78e170b8ec737625f58f7f4c90ed2b215041",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/functions/SpaceArbitration.js": {
@@ -10654,6 +13134,14 @@
       "transformed": "7f879aca5d8dfdee614dc3277f7894f7eaa1b0b0ded51b2e54c5bef4555e4a4a",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/common/quickToggles/androidStyle/battery/AndroidLaptopBatteryToggle.qml": {
+      "blob": "db401ad82675d37d2f90e7f3e8545b56f179c25c",
+      "path": "modules/common/quickToggles/androidStyle/battery/AndroidLaptopBatteryToggle.qml",
+      "sha256": "f651110a1372db20d6ef09775be8ab6d297ceae35f26738f7bead2ccb37dc099",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b8c61fdc9e9cbf2a35cfc6ed4d9c22a6f6cd975a6244dc91a1a8aa968d727f84",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/common/quickToggles/androidStyle/resources/ResourceFillCard.qml": {
       "blob": "18c0a7f6f09e4f7549c10bc52691321bb1cf115b",
       "path": "modules/common/quickToggles/androidStyle/resources/ResourceFillCard.qml",
@@ -10679,11 +13167,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/quickToggles/classicStyle/ClassicToggleDelegateChooser.qml": {
-      "blob": "7a9b448a829d6dd5f6c2615cb7f036f99d0b47d4",
+      "blob": "ff6dcd4a73016ee8234f27d117ef88758a81ecb5",
       "path": "modules/common/quickToggles/classicStyle/ClassicToggleDelegateChooser.qml",
-      "sha256": "e56878e831055ea82a668412933a1c430b5ad94762745d86eb00abc33af0db7a",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "3870db28098678ad6b9051ff8a26205fdd4067a797f6055c96c326c5e541a070",
+      "sha256": "7c626a087a46283d7108c9d21e0997894fe7c6ecc25a4bd0227ab54043be82ac",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "15751375afa3708defa5d1c63ea9d51cd3a06df9981fe7935c2c9b5e6dca71cd",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/quickToggles/classicStyle/CloudflareWarp.qml": {
@@ -11919,11 +14407,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/MaterialMusicControls.qml": {
-      "blob": "b80a4d3664dd4837e82b8d19a152f7cf0e78d78b",
+      "blob": "4e4b2b019b6fa0b8d7835b0a8eb5500ad7fd9c91",
       "path": "modules/common/widgets/MaterialMusicControls.qml",
-      "sha256": "e96cf83f74f29ef941087dd0529af9acbe8693d68b2610a634744eb2c4d274f2",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "c8681fdd049594063e17337a7cde7c347727a27df617ad10c26b86c1a447f3c7",
+      "sha256": "667241a7fd8f822f7932cdc0e6ec6ea2ea1cd45a30882066e406eb2eaf9fa59e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "ec48f0cca691fba545025ce1df24c0949e1a0466eb59a4ff211ffef2aedb3cee",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/MaterialShape.qml": {
@@ -12020,6 +14508,14 @@
       "sha256": "5206e3611c90fac25fa051f75b14901c2dc1544c445257f20f693c99667a671e",
       "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
       "transformed": "5206e3611c90fac25fa051f75b14901c2dc1544c445257f20f693c99667a671e",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/common/widgets/MusicLaunchBanner.qml": {
+      "blob": "37b7887ffd00790aec123f5e49adc19f6318f89a",
+      "path": "modules/common/widgets/MusicLaunchBanner.qml",
+      "sha256": "659942a1d70e5e8f6f044fac87aa2827d9fece0b45d09f649d52791eb5e0b4ff",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "b209bb5cb9e009abc7ddca094366be57d2261cdf717c3af79bb54b694606ec92",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/NavigationRail.qml": {
@@ -12239,11 +14735,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/RemoteNotificationItem.qml": {
-      "blob": "c8162c50874e2567b63d44eee7e79188814db61e",
+      "blob": "8a246fed08fdb5d45b44c8bc25400ac12f64f280",
       "path": "modules/common/widgets/RemoteNotificationItem.qml",
-      "sha256": "cfaa03187cb9dd48d4eb46e5cda7646bd19a083fecdd07ccd60180c97c83560a",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "5b1f34d8717e8aec4494f35830845ae2d4d33a1e0557d3c5d5d5d17fbcbce32a",
+      "sha256": "03fa1732ef5df3930bdfb238785bc669db59b0779e4fb155aed6ad8c34abce84",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1c54186f80477c0772596f96f25be7c108d154ef8bc0540c19d122d8bef3e496",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/common/widgets/RemoteNotificationListView.qml": {
@@ -14582,11 +17078,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/clock/minuteMarks/MinuteMarks.qml": {
-      "blob": "ddaffed62d900c57c0add87420a7844b6e328748",
+      "blob": "16fe5986b642e838dae9c49b43af48035a6d47f6",
       "path": "modules/ii/background/widgets/clock/minuteMarks/MinuteMarks.qml",
-      "sha256": "6030414b828c1081405e0bf88a69c3ae5fcac5aa5903f061309afbfffa3e689a",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "69ecbdca29fac6d4aa9ba365eb8d2680f64549c90dc23ef21da1fe56512776f8",
+      "sha256": "f78cfc351b40d3441aa996bb4016a4d9f4963f008c9c9f72199cf6ce4d47a842",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "39a5cdce3a232a578b2c4dc9649a690b8716f7dbf993f23d153789b3e8136893",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/clock/minuteMarks/Shapes.qml": {
@@ -14646,11 +17142,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/media/ExpressiveMediaWidget.qml": {
-      "blob": "2c4d61d4a41a169cde2a54d2d335c386ae325828",
+      "blob": "5c2650719a3b7d7e5e3df979f3ce2caa56228097",
       "path": "modules/ii/background/widgets/media/ExpressiveMediaWidget.qml",
-      "sha256": "7e4b00723009ae03f50e56c2f69a4e0c57ae784fd8b221a0e60a7b770357bac5",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "0e54d3c8950c5ed08f50bae1b12e40e77320fb8c177304a0a14ed50d9dfbf1fa",
+      "sha256": "0d8bc46c6cfa0c06a56c5e016a18032462c8227f686f2c5c070e2d4b1128a690",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2c60228615fdf0cfc101e76869cce7a7528de5a5e0d5a2b3327f7f6712febf4f",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/background/widgets/media/HaloMediaWidget.qml": {
@@ -15718,11 +18214,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/popups/battery/BatteryPopup.qml": {
-      "blob": "aef96d18fec062f1ab740eef0e8caf859b9d5bfb",
+      "blob": "e19cbaca60aa82a06d3cc4c8b2cd84885bf2aedb",
       "path": "modules/ii/bar/popups/battery/BatteryPopup.qml",
-      "sha256": "199a49dad6252306f16e67da10259c2e1f9addf7d00839e6c2f97fc972833b83",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "fd1980fd2cc2893ffcb44b574458957ef0f091aa1adb0c05c9d2a91661e69565",
+      "sha256": "4aa92176fa9fb747395284f955cb56128d66f18e4825d04ad842eb7e3a1e643c",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1478ae94201e428e48c8ac94890ec92af3c1e140dc8c2651cce5a7841ab15ed1",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/popups/bluetooth/BluetoothDevicesPopup.qml": {
@@ -15734,11 +18230,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/popups/bluetooth/ExpressiveBluetoothDevicesPopup.qml": {
-      "blob": "22e61a6c60bfc4a14ad26b2ae03fce95dbc003fc",
+      "blob": "a02148ff9f33932404a539ca200f524e64f34a74",
       "path": "modules/ii/bar/popups/bluetooth/ExpressiveBluetoothDevicesPopup.qml",
-      "sha256": "108f9523d8edddc719087c0d814e310fb814d31599a7ac62f16634fa4eca21c5",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "4152a3fed6a92a958608f477a36a5ad90c7096dd31fa2fca50cfe472064b1ec7",
+      "sha256": "ca420fab9bd55f0c10fafd0033f94a0508ffa0d20db500ed7572b7818078403f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "aa666dccd598973d42ad3183ad935d14c8a71559e98bf3a3fbb11421e8bd6961",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/popups/clock/ClockWidgetPopup.qml": {
@@ -15982,11 +18478,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/shared/cards/LocalSendSendCard.qml": {
-      "blob": "a04e61af4864eab5948833e8b893dcc12a321c91",
+      "blob": "6a3537f93562a2ba792f93409bfc6080c5246923",
       "path": "modules/ii/bar/shared/cards/LocalSendSendCard.qml",
-      "sha256": "8ddeb3a175bc2dd115993eabf759d80f3e9c60fee31bb0e56e155c34e3a0a366",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "567c8d212f50dda454d83d0fe82fe0b9994433e8c183cc1b79eeb2e6f9fb5708",
+      "sha256": "1210b88884944d1e2c4a134fd04b1a1d6d211a3db109c63d80a3d7be828bb44e",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "08abe0f31257224d82b19e5c18485e859469b91950c96de290dba4046400b56d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/shared/cards/LocalSendTransferCard.qml": {
@@ -16758,11 +19254,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/media/ExpressiveMediaCard.qml": {
-      "blob": "b634e0a780499c426ccc1accefcd6c88811def88",
+      "blob": "7ef48cac183298cd46c3607c8a1573ad1276c750",
       "path": "modules/ii/bar/widgets/media/ExpressiveMediaCard.qml",
-      "sha256": "e587f0b26df1a49e27fcbc68cf7c439729d422a7bc6192916e57c60393e5d733",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "d2b97a4c46a4b96a1e5767bd1bf7bd8dcb706621c837089fa5050a4071a59821",
+      "sha256": "627e86e723e37634a57b9b7b8c5d7a182a6e1df8fdfc53d5efd8e6c6762f8097",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "a381594d6bc9e08b1354ae0adaf66ccc174aaa38e04d791c9b2faee6d4b6d723",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/media/Media.qml": {
@@ -16998,11 +19494,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/resources/DockerSection.qml": {
-      "blob": "ce9b4bb450c8ed9625316c17d8ba25f965631bfc",
+      "blob": "f60289da03bd6b8b19c74c58e47a55d76ab19b7f",
       "path": "modules/ii/bar/widgets/resources/DockerSection.qml",
-      "sha256": "119dcd67668277b74dd58106c74998d81caaf488b928844611853e6424b2424d",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "0baeb0939d18b8dc87e0bf37f3506bd1702db225d6202d4bc07557cf994ed908",
+      "sha256": "ad63dcf5ed6152b280e0e9e0fc22c7326524b53de61f5d60b78e0cfc8de64ada",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1c5199afec9bdeaf48a6459118a72b6eae71964b93d6a022cdcd1f347a38ed06",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/bar/widgets/resources/ExpressiveResources.qml": {
@@ -18094,11 +20590,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/cheatsheet/timetable/EventSidebar.qml": {
-      "blob": "e3814959e9ceb4a86121b0a6a672f1f9b9d8c3da",
+      "blob": "265fb717b323a2353d944b139e9ebd314a5a3f04",
       "path": "modules/ii/cheatsheet/timetable/EventSidebar.qml",
-      "sha256": "807dba61d889da91d45681b8aa54d7b3c2d429554ddb06ea5a5e4a21ec872581",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "f20a0208d43cdaf4a42fea68259e07fbaa224d594e5b4d08e9b235b14d37eac2",
+      "sha256": "5af293cbfcdcb3475edbf8642d1cd7628378767edc477278873002f0453d4beb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "54682be485329e82030f2c3f4c81d346e52f7616fe7d90162e3afccaf1715f1c",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/cheatsheet/timetable/MonthDayCell.qml": {
@@ -18822,11 +21318,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dock/utilities/BatteryTile.qml": {
-      "blob": "39c33c8285ca8b3333dc8d8cd99e5724908e310c",
+      "blob": "6f0f13f86f0d2c339390b63eb006dcc7d07c3b9f",
       "path": "modules/ii/dock/utilities/BatteryTile.qml",
-      "sha256": "9015c1a7c94fae886cd989f48e6f44035c89764cd7f896468dc9a5510da87b0c",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "cae2226871bf8dcbd58b56ef04909fe5329754bec3d8853b73ebb1e4f83198da",
+      "sha256": "7606fd5833eb95daaa8527861b1c61ec919bd6ced51508c8e23f7351747e7f54",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "47fb4a9007742bf3cfa3b87534382cb8f74dfe2eb11f4bd7f7d90646bf839d43",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dock/utilities/CalendarAgenda.js": {
@@ -20422,11 +22918,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dynamicIsland/widgets/FloatingNotchBattery.qml": {
-      "blob": "3488980dc61adc481cb5f28bcc6d51b823152d13",
+      "blob": "9f6807c4270b9658d7f6e4b77e5f7c571fc933aa",
       "path": "modules/ii/dynamicIsland/widgets/FloatingNotchBattery.qml",
-      "sha256": "8fb19685cb5e848cf70c5d3a3e97a6456c295e43e474814491c5db61c4f395e6",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "05433967b4c38dc02a7c1e7660b16847dc280d51afeb11b4826a7590519e2a51",
+      "sha256": "715f1355d18003d925e9b77dff659f22031db13c09bba918b4658f0d4ab30a99",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "47379060efa0cd61740f2a7e17abdd2e0a5a2c2d57779e25160ff4ad4a460ef1",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/dynamicIsland/widgets/FloatingNotchBluetooth.qml": {
@@ -21996,11 +24492,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/onScreenDisplay/components/OsdTopButton.qml": {
-      "blob": "b3b43cf52aae43ad826a35264f05d865e27bb2d0",
+      "blob": "9dcf3ef4ef75029709d29c328164d357a02d5e91",
       "path": "modules/ii/onScreenDisplay/components/OsdTopButton.qml",
-      "sha256": "f4a8cac35e8b3e8700082ace98dc6a3778296077c33c1157d0d9c6284772f24c",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "d271074be7513962d93146864ef8adfe686703cccab3149f6550071f890d4103",
+      "sha256": "6b5af217c845468786c5d7995b2065210b8650234eb463bd8177f84384bac436",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "387e3ca92829ef6ca4cd6f227870619dcb3ded8c0d6eff08fc11ffa9772529cb",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/onScreenDisplay/indicators/BrightnessIndicator.qml": {
@@ -22052,11 +24548,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/onScreenDisplay/popups/OsdDeviceOutputItem.qml": {
-      "blob": "883f75bd563eda5bf57bc4f321d2bd1843bf179f",
+      "blob": "0e762a0912fdfd1bbf06fce49e91abbee074504e",
       "path": "modules/ii/onScreenDisplay/popups/OsdDeviceOutputItem.qml",
-      "sha256": "d62c040a30a27af7ca4fbdaa01af52087d822c4e7b545e0f5dacfc426da7e4df",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "9d5bd548bd3e7d36e189464a22d87a844dc1564fce7fd19026078a31a6f0f098",
+      "sha256": "87496dff8fbad5e693e9e4bc139cdfc18505493603c85c52222a9e1c0c4683e2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "5a2de643efe57181ba14eb73e07f39d9e4fb9b011d5e8e076f63cd1d0046d889",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/onScreenDisplay/popups/OsdDeviceOutputPopup.qml": {
@@ -22404,11 +24900,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/overview/AppGridWidget.qml": {
-      "blob": "cd7b52df5151dba180f1b2ae91f4f140c80c335d",
+      "blob": "b76b80d896d5140a84af16127351060df0a665b4",
       "path": "modules/ii/overview/AppGridWidget.qml",
-      "sha256": "0afd044335de272bbd9e27b1094cf0b0add283d126c885e2df67ed06a1d8719a",
-      "since": "0ec24cd08c8c399a5e411c76e58cdaf8dbc10f18",
-      "transformed": "43655a81e5885c4e1f0a674011f8ddd63a0b17324a2ef015f9f5de3f3b290983",
+      "sha256": "c891f998b91e9da3271cd0a56579ce9e02c8b479be3569099bc1a46d1823b293",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "31681dfe68280e2ade526fd33790c812ea196ed5a487a0e60baa9b947e825b69",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/overview/BluetoothPanel.qml": {
@@ -22492,11 +24988,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/overview/GmailPanel.qml": {
-      "blob": "656c3fba8c938fa335fac4ff27902d10cca0ed97",
+      "blob": "9bec3a787de3b9cec625004a697d97c3b4cb752e",
       "path": "modules/ii/overview/GmailPanel.qml",
-      "sha256": "c3751dd4e6d07ed1fdcdc83e6d762e3cdbbe12fdf10d8cc7d912c543b68bae50",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "3e1935f511811ac510207ffc5ab84735c3a9abea348599865993ee07675cd406",
+      "sha256": "824ed4baf6e6f555a941006e7b6bceec95bc4b461da1aa498470283a31302b61",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e9c87c74b1f10078bb7d17a87cc459e9b327f70ccffc62648bdf001cc13b0f6d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/overview/GrammarPanel.qml": {
@@ -23057,6 +25553,14 @@
       "sha256": "514314381bd2ff2f9bb0b7c09035483cb0dbe73728cfd6f03333c4a1fa42665d",
       "since": "9de3d259a005e35610138c2304914a444b2af400",
       "transformed": "da3c6ccb0a49eeab44e1f42fcff1827e1e27b9ba3a6b5b304e6ca3d81fd3cfd4",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
+    "qml/modules/ii/phoneFilePopup/PhoneFilePopupContent.qml": {
+      "blob": "dd38e36dde0b56b9bf30a86ee1d0bd5e30a806fe",
+      "path": "modules/ii/phoneFilePopup/PhoneFilePopupContent.qml",
+      "sha256": "444fe095d8edec4f09ff7092aee6b857fac8f3d0c8351a1a32fe991045c3bef3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c9a776f7e888ebbcb05a53087fd7d024d5080c751bbd16263069d925e1e9a824",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/polkit/Polkit.qml": {
@@ -23851,11 +26355,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/topLayer/osd/OsdProgramSlider.qml": {
-      "blob": "c4bf46698268b692b88aefb5ef10b5f606ccabe9",
+      "blob": "ae59ca1773d8e85bc45c704f9801688be7a6fa05",
       "path": "modules/ii/topLayer/osd/OsdProgramSlider.qml",
-      "sha256": "772ab15718a0e36fd69773500cd49813bfc40243c6a6a767d39e3aa9644145bb",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "081e8aba19c7fe15cd653ca6778fa939237be45252fe96692731361eb6e28a2c",
+      "sha256": "880fcff209f7e0b0f21b70f0a86b7e3e8853b62c7de09098cce0263d91738b86",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "95bb85e49c3d60a066ad5767c6f07d6caf7eb29d4ca3db5c8e80e10413c7bd0d",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/topLayer/osd/indicators/BrightnessIndicator.qml": {
@@ -23962,11 +26466,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/usage/UsageBatteryPage.qml": {
-      "blob": "d76a9a0c08e6fad07f2fd9dff4aa63cae4a921ae",
+      "blob": "38c428c4d1a410b19962fabdc6143f85189b4585",
       "path": "modules/ii/usage/UsageBatteryPage.qml",
-      "sha256": "849b9cbfc055152d319286ee0de5daa8be2f475dc0b23cb68001b4e1b13a5e19",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "5b5ed5c2dcc83dc72e0942eae7d112483fb3e4cb7b9d74598a53231b8feff808",
+      "sha256": "304687c43433cb9c42f2f1b5e6ac3c81edb60c0dd9c4ebaec14322fee53d25a2",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "829ea4c9c41871643ede60fa2e9c868f36c4bab554350b17701d6bd8a3a8e88f",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/ii/usage/UsageCodeSnippet.qml": {
@@ -24369,11 +26873,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/AboutConfig.qml": {
-      "blob": "aaddd3473c4f8c48f168c0a4bb609425bf925b57",
+      "blob": "209a903d065b01aed91ef07208e39a68c85abf8b",
       "path": "modules/settings/configs/AboutConfig.qml",
-      "sha256": "d546d33d18e12d08ddd07392b25e5a872b589e43e097efe164b11b6966a35ac9",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "631ed4917556747cc0e673ac34ea7d43294602a9178f795c583f09f631fe25e2",
+      "sha256": "f06914fc5aaa2d4469f7e7202e179a6ee532d9c7656f5e278575c0236da1971b",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "6746a25ad09d4f9d028bbafa747527365d8f9f08947b0074c9baa27bb4d55e88",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/AiAssistantConfig.qml": {
@@ -25953,11 +28457,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/hyprland/ShortcutsTab.qml": {
-      "blob": "01cf8b95f13f1061583236ecb5b607f33730f8e8",
+      "blob": "05fabc91b96dc3c632e53eaa62bb786e2cd1b461",
       "path": "modules/settings/configs/hyprland/ShortcutsTab.qml",
-      "sha256": "dafa07ee65a257d73cb7cdae3eb162ae033719b3f5fa7a0ec4fbe977626d21b7",
-      "since": "fc176245bf67ef5cccdd0db9c01247c1c8f875a3",
-      "transformed": "7c0dd994207ed6b206cadc949008b68934d81d86c6d139158f33f05719733219",
+      "sha256": "73e4d244f7052f5504127533ecc81927ff16b4a0eba71259087c35cde5072851",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f0e9e964e3eef7cbf7a4844cc5b9f95ff3fff4d3a2bb0b72fa7b2341ae2236b5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/hyprland/ZscrollPluginCard.qml": {
@@ -26369,11 +28873,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/power/BatteryHero.qml": {
-      "blob": "a934bc31a3c53af24b3ec5f0d3932dfacc74842f",
+      "blob": "4bdc865872e481a6ccc474b642ad776ce3193f66",
       "path": "modules/settings/configs/power/BatteryHero.qml",
-      "sha256": "1f2d96226619116275d334c03fd168848fc5693bebd5be525a1156b07de448f7",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "8cfbc194ecd5659c1b468709bb7aed352ebbf5e2893e3ca13c10b20fab1efe8f",
+      "sha256": "b90f76928a7fb0454c3be53c0eb78fb1400789d7bace0e7c73a659220edfd516",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d38dda8a620179912bc5a80d70a5f213eb79fc9960522608535cf3497a129f6c",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/power/BatteryTodayCard.qml": {
@@ -27073,11 +29577,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/BatteryChargingSection.qml": {
-      "blob": "087bb0cc26fc8c2fb50391c4c28e645f7e1fe5c0",
+      "blob": "1c255378d949d5ed4d6c98c6d06d25f13680bcbd",
       "path": "modules/settings/configs/widgets/BatteryChargingSection.qml",
-      "sha256": "0e5e60c104112f880199acf3f23e5d09773fed86fda33b85c84336b887313b4a",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "f2da7b4be438dc340ff000b686a864c90e64ab9fefc91f91d93536bf32e4d5ea",
+      "sha256": "e42d3507f5847305a76d1492b001775440f077624dc033dff81ad9aa3802aa3f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "1dd3f2859a9fa07c175c26b5a110cd5a41d8f894aa1adb5bef16ddba998eee16",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/BatteryConfig.qml": {
@@ -27113,11 +29617,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/ConfigBannerSelector.qml": {
-      "blob": "3a4cb627a661e2d3f510aad8292be92bd5aaec02",
+      "blob": "42844398c67b436c9d3d2b7bafa88750b0891d2d",
       "path": "modules/settings/configs/widgets/ConfigBannerSelector.qml",
-      "sha256": "7abccdab7f2d6a07c3fe0d5ccba2d56903d769e4cf3ffd2f057f30108e0c6eb0",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "1e4b08ca8e30430e5cc61a14313b5cd9463f398d2c1d4e925fb1448878d2f0a2",
+      "sha256": "9c0b4ddd927b49db3c2b3575b11e14f2f269bcd8168734c573186310e78473d5",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4f4fd033a123b3bea1549ce09af57b575757299c822ef021a8638801c9c7eda6",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/ContextMenusConfig.qml": {
@@ -28449,11 +30953,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/OsdPositionPicker.qml": {
-      "blob": "885a850b1cf372e5055e65c3f453e9b1000626fa",
+      "blob": "a8936728c79f2a9bf39ce94aaf3556e8f67dc014",
       "path": "modules/settings/configs/widgets/OsdPositionPicker.qml",
-      "sha256": "7491bddeae973d9505d3d3a8309530fad728650b3c39c879187c2c54d21dfc9d",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "1facb1f67683cedad35465fc624175169a3f9ba3ee29c9431beb68d53c671267",
+      "sha256": "22027a9bcfa213583b1aa0f361e4947e3d882d6cedad7b3fb83cb0683f24ebb1",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "0b6558427011dec114516b22e23e227ae5794ab750811053eae1b1df233e69b5",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/settings/configs/widgets/OsdPreviewCard.qml": {
@@ -29544,11 +32048,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/waffle/bar/SystemButton.qml": {
-      "blob": "475cab5053da8fd38574cd75d32c232fa4b334a1",
+      "blob": "4fedc12fdcd5fcca69a5773c90b13382ff322bb9",
       "path": "modules/waffle/bar/SystemButton.qml",
-      "sha256": "cd5f4642eedc29bf966a9779ea7160078eacb86046fa26be1d5a5482415e4849",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "67408a596342bad4c64cb72cd80d942baa3eb133306908f8471f72794b0244de",
+      "sha256": "cdc16ded0a1a25b194c888a49d6b602e68ab9c0b005141bcc83cbc7208b5b424",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "37581ba2e3fafd889ef3009f2e824d9af695a501c0558120e751c2c7b18af954",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/waffle/bar/TaskViewButton.qml": {
@@ -30039,6 +32543,14 @@
       "transformed": "0b7e90b49a53219ef4e5bed8b0fc876960b320f26f7b66672f4bd819956adc13",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
+    "qml/modules/waffle/notificationCenter/WSingleNotification.qml": {
+      "blob": "6ece4519c95323ccbebdfb16334939f6764ec0bf",
+      "path": "modules/waffle/notificationCenter/WSingleNotification.qml",
+      "sha256": "0f37f7dbac47e04545afa43f5950887683f8065e603af62cc1e4baa60590609f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "39bd5f8bf428f42e5ff669c8b064c563f1e8769e0970d5d7ec26f9b9cb242260",
+      "upstream": "P3DROVFX/ii-p3drovfx"
+    },
     "qml/modules/welcome/WelcomeColorPreviewGrid.qml": {
       "blob": "bdc639598b9348fbe1006dbf98b73980fe9470af",
       "path": "modules/welcome/WelcomeColorPreviewGrid.qml",
@@ -30056,11 +32568,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/modules/welcome/WelcomeShellAppsPage.qml": {
-      "blob": "9537d6f866be6f7c18c2c83a3a033213334efe41",
+      "blob": "395f2b42ae6f81c57137ca4bbddc79bd40dcc177",
       "path": "modules/welcome/WelcomeShellAppsPage.qml",
-      "sha256": "b4e8a4a1f8274cbfccb9e118bf78b9102213e31983b444c6910b3484c2da9800",
-      "since": "03ade66922f6a0144de472cf92e91a7e0951706d",
-      "transformed": "2404af41d5c36332aab88ff713a1b480439a8aa764d670d0e81ed390f2939280",
+      "sha256": "be870c00cf9687fd82175daee26e86570bbb3cb843561bfe0ca1d27dd7b223b7",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d177677f649930599f0b01d626efeae367ed3e8b8471e431c91f97ade81afbae",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/Ai.qml": {
@@ -30200,11 +32712,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/Battery.qml": {
-      "blob": "95aae5c03b5ca09cb57fe9ab0bfffc8e33725220",
+      "blob": "fc46726abb5a88713065ed4dfe8f8d154de93ba3",
       "path": "services/Battery.qml",
-      "sha256": "116fe0291395a149e932795de2a22b2397180583da93bf0bff835ecc5ce01528",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "59748043d72c6f795173c346b2cc7f4c3545c42220e0efb75e97ed0ef55261d2",
+      "sha256": "133bb95d46b62d3739d875895dd676ad3c147d270e2c6be25473d10e247e37a8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "f2f542af35be36c0f8107da40a0bc3dbdbb0c722756233312bffea3601d48358",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/BedtimeService.qml": {
@@ -30288,11 +32800,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/CalendarNotifier.qml": {
-      "blob": "a9edabea47fe79ecbb550815ffdbd758b11131e6",
+      "blob": "5ef9ff6b30c678717cd0a5ca18ae882406027e37",
       "path": "services/CalendarNotifier.qml",
-      "sha256": "06c13bcdd9028134ad8c7f60d4e5d233336525ab09b3eb9e4e02f98eb805dede",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "187b4bf1b287d631d71f96098efd7957505ad08f805ef170a3f7219ae34971cb",
+      "sha256": "8708ee16cf9bf300112d3b72cf5e2c87df572c257264011d9df4a1073958a2fc",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "e601c40c052d08f9da67931015be5d76a248a16fb0c74bf694aa90049947a959",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/CalendarService.qml": {
@@ -30472,11 +32984,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/EasyEffects.qml": {
-      "blob": "bb1647db6c92b32f9d325a8916e503ae14846363",
+      "blob": "f6950b89c74190ab6f8971aaf95e47789348f010",
       "path": "services/EasyEffects.qml",
-      "sha256": "0aab1c6f7f0105d3b41f6efdd12bf2849b5fb681306fbfdb6037ae1c989a8684",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "794e6eb9b845bf81657259ce200ee4a34049e0d5e8274a7788998e2f8efcfd4a",
+      "sha256": "546a965dde3712752535afef1f6e7e994a06b2d42512c202efcbcc10b6e9dcde",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "cf286dca41452f4227ef4743818ba1e1036d3bfe3eaaeb5d6ac87ce43d177066",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/EmailService.qml": {
@@ -31431,11 +33943,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/StudyAutomations.qml": {
-      "blob": "b559563b6588c45ed70d5007892edff592730226",
+      "blob": "e2b1d47fc62bfa01b96a0e297f0d158baa29f10a",
       "path": "services/StudyAutomations.qml",
-      "sha256": "b5e6a718f027024fe9120720199b0290b5d1fc4aff6535aff50bc382d130604b",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "586f56cb0d530d0f1a8a15edbabb65160f9af28738be287e403a5cdb0d7adc0b",
+      "sha256": "fa7943fb4ff9c2dd95f9bf4251ca5a81def0f1898ae05a6591498d9b54b4d8b3",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "4f60e1b795aca0f223f4c4ec163090bb6a46681473fa669947b24038e7e19ff8",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/SystemInfo.qml": {
@@ -31855,11 +34367,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/AiRagService.qml": {
-      "blob": "290af299dd17b6416584ee85cdf02faaca70cd8a",
+      "blob": "8810e0b72149dc379fae8a2aa1b1adb0d1f52576",
       "path": "services/ai/AiRagService.qml",
-      "sha256": "c3acb03c8110590722907f700d292c8e0340bcba86422b5656bf755dcbbf3a63",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "bc466a784ca113b94034da0435b7af9e114a85cfba18feb05e95629437beaa73",
+      "sha256": "b4c3894868a64bade117005494fe7019fba6e2606d56eab547c731507630afe0",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "8b5823be40af737d43c3ae705d936c274efc6953ff06592db39c240dba2eb4b4",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/AiRequest.qml": {
@@ -31999,11 +34511,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/LlamaCppCatalog.qml": {
-      "blob": "e422f19d099e3e68d7c84ac23183e63d1beb3aec",
+      "blob": "c9ce0efb97fed07ebd33a3a645566e9495002ff3",
       "path": "services/ai/LlamaCppCatalog.qml",
-      "sha256": "ba24e52c19bb242c58bcc45b450a04dbd70d307b22c1b215edf2b18a882eb121",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "ba24e52c19bb242c58bcc45b450a04dbd70d307b22c1b215edf2b18a882eb121",
+      "sha256": "7f88f6577c385c1cd6ff53fdb4fb11a06de53eb35f4f99c1607025a9ac90e581",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "33bedae01e12bc2b1af645fc7a75695100ec424e429d47cb9474f463e4646bcd",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/ModelCatalog.qml": {
@@ -32095,11 +34607,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiImagePreview.qml": {
-      "blob": "080cef6936628443ff0e14234877d1a9a5033e5b",
+      "blob": "3eb7aa197b2a000b568dcd151ec3b7f0a5889e51",
       "path": "services/ai/blocks/AiImagePreview.qml",
-      "sha256": "6e5723961b3460f4684057a5c3b19f5215cb4d196c0c5625d2909d86c815bad4",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "0c7eccb9a09fb1c1d870d379a1a2e453bc1f310939d170bea239eeee70b84af8",
+      "sha256": "e99c104fa31a8746198616f8cf5fbc411ce33f5f53249fa4fdf60bae228e81e9",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "2ae223ad7690baccbb92b14a6468c41ff51abc123a6fce2b6439b96f5b0b1f60",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiLlamaCppModelsPage.qml": {
@@ -32135,11 +34647,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiMessageTableBlock.qml": {
-      "blob": "0c213af0aeaa965931618da1b86fceaa3475da83",
+      "blob": "fe6a30af05b3c870edb0b259738b79b5513d0273",
       "path": "services/ai/blocks/AiMessageTableBlock.qml",
-      "sha256": "baa54a9dc99652d3bf5d0d9e54b893e7ee63fbbe1ce9626f463f3b686f2c0136",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "6e4d65f788ce53972062c5c87a0448e3f351bf21566fb00dab6643edc46bf60a",
+      "sha256": "b3128b0217f3b227f8bd9277124ce160f465df79571b8aecce06dc9e49ae333f",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c878db0ee647b6aae4dcafb12991eaee7751a275411bcf335a46d3457a6423b2",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiMessageTextBlock.qml": {
@@ -32159,11 +34671,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiModelPickerPopover.qml": {
-      "blob": "8df41fde4ed5d1febcf06f54b53de65b890b2b04",
+      "blob": "a9aa951b978fd7bda120ce1e772bb8073d139a35",
       "path": "services/ai/blocks/AiModelPickerPopover.qml",
-      "sha256": "9ac6e8c94c48ad44e9d0253e12c72cfce4e60051009de24ee13378b44fb995c8",
-      "since": "9de3d259a005e35610138c2304914a444b2af400",
-      "transformed": "8718451a923c5c467e2d6c766ce6070b8d8fdd142bba33bda6f976e4f13ab2ed",
+      "sha256": "c0c23e005dda0b1bcd7b30721276de13b67f6f21134f859c196835eeccda07cd",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "9d5c198008bec1d6edc4b69f86d13968c95d4cf66c4af768cc88b7b88dc200b1",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiModesDeleteCard.qml": {
@@ -32279,11 +34791,11 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiTaskResultCard.qml": {
-      "blob": "c297ed5ecec59504724f9b39e9a73baa9e5d8b12",
+      "blob": "ca1e80d13883c0def51f7a7bd053dab77b10f7a0",
       "path": "services/ai/blocks/AiTaskResultCard.qml",
-      "sha256": "52cd68259fce0c42e2d989a8417f4e921b6bd1074ee6714dd9b9f8df8b537d15",
-      "since": "3086c28f452bd8f0328343898c115bb0f0c81cd6",
-      "transformed": "42c59c52ae8f4b1be70df647502aa78ac4a3c2ea9b35cd0c883638ea7d0893cc",
+      "sha256": "da7d92d71e4bc6def9e2e8e21a1fc7ebe994d630fb89739cb601727f9f052b40",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "fcef64b7dcf87e4db179f4ba45ef67a05d26efa604ff567e7e0bc0ddf6b6e256",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/services/ai/blocks/AiTimerCard.qml": {
@@ -33135,19 +35647,19 @@
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/en_US.json": {
-      "blob": "1f35f0f9158f006054ff3a8b9bfe5be08c73d989",
+      "blob": "ce956a5c52563a842598854e7ee93c09344ebf53",
       "path": "translations/en_US.json",
-      "sha256": "52006c0c95c3c61c56e017faf9712829b9eb3d49274c9ebf61abaf840598e97f",
-      "since": "5272b25eab915afa00b784141c96f902244b195f",
-      "transformed": "52006c0c95c3c61c56e017faf9712829b9eb3d49274c9ebf61abaf840598e97f",
+      "sha256": "c09f2f286e2db1fc777341607244ffc027598dfda594dfdeb2f5bf27701b9de8",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "c09f2f286e2db1fc777341607244ffc027598dfda594dfdeb2f5bf27701b9de8",
       "upstream": "P3DROVFX/ii-p3drovfx"
     },
     "qml/translations/pt_BR.json": {
-      "blob": "a95539746f32b520fa5af16e933173cb4c50be13",
+      "blob": "93c92c6997e8b90a10688329eb5bdf5a0f67c704",
       "path": "translations/pt_BR.json",
-      "sha256": "8c782a4ebbad867fd90ba8300216c80d06d6d8bc1494cb82235ee78cfac5288e",
-      "since": "5272b25eab915afa00b784141c96f902244b195f",
-      "transformed": "8c782a4ebbad867fd90ba8300216c80d06d6d8bc1494cb82235ee78cfac5288e",
+      "sha256": "d4949061410a6ea2e556886937ddff34e8037e45e093739812d5dde5ed95c4bb",
+      "since": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "transformed": "d4949061410a6ea2e556886937ddff34e8037e45e093739812d5dde5ed95c4bb",
       "upstream": "P3DROVFX/ii-p3drovfx"
     }
   },

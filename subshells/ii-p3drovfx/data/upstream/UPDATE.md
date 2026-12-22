@@ -1,6 +1,6 @@
 ## Upstream update: ii-p3drovfx
 
-- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [117c2cca1db1 → 5272b25eab91](https://github.com/P3DROVFX/ii-p3drovfx/compare/117c2cca1db143bfbccdaf6ec2e98c3ffb316761...5272b25eab915afa00b784141c96f902244b195f)
+- [P3DROVFX/ii-p3drovfx](https://github.com/P3DROVFX/ii-p3drovfx): [5272b25eab91 → 82c06d77ab2e](https://github.com/P3DROVFX/ii-p3drovfx/compare/5272b25eab915afa00b784141c96f902244b195f...82c06d77ab2eff703375b4a2f4e5a044f2729386)
 - [end-4/rounded-polygon-qmljs](https://github.com/end-4/rounded-polygon-qmljs): [e31ec4cb4ebf → e31ec4cb4ebf](https://github.com/end-4/rounded-polygon-qmljs/compare/e31ec4cb4ebf6a46b267f5c42eabf6874916fa16...e31ec4cb4ebf6a46b267f5c42eabf6874916fa16)
 
 Upstream is merged per file after the item's import transforms. A conflicting file keeps its previous local content and is listed below; the pin advances regardless. `build.py --check` fails until every conflict is resolved. No automatic merge or installation is enabled.
@@ -69,7 +69,7 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 - [ ] qml/modules/common/Appearance.qml (modules/common/Appearance.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/DevToolsRegistry.qml (modules/common/DevToolsRegistry.qml): overlapping upstream and local edits
 - [ ] qml/modules/common/PanelSchedule.qml (modules/common/PanelSchedule.qml): not allowed by the store&#x27;s checks: repeating 8 ms Timer whose running (!root.hold &amp;&amp; root.canGrant) is not bound to visibility or activity; gate it on visibility or activity, or list {&quot;item&quot;: &quot;subshells/ii-p3drovfx&quot;, &quot;check&quot;: &quot;timer&quot;, &quot;file&quot;: &quot;qml/modules/common/PanelSchedule.qml&quot;, &quot;key&quot;: &quot;Timer@​3&quot;} with a reason in tools/behaviour-allowlist.json (Timer Timer@​3)
-- All 156 conflicts are retained in `data/upstream/report.json`.
+- All 189 conflicts are retained in `data/upstream/report.json`.
 
 ### To fix before this can merge
 
@@ -77,12 +77,53 @@ Resolve each file by hand, then run `tools/upstream.py resolve ii-p3drovfx <file
 
 - [ ] subshells/ii-p3drovfx/data/scripts/ai/settings_source_index.json: source files changed; regenerate with python3 data/scripts/ai/ai_settings_index.py compile
 
+### Warnings
+
+- Upstream changed the source of Ryoku adapter qml/modules/common/functions/Session.qml: modules/common/functions/Session.qml (Session actions go through Ryoku&#x27;s SessionActions instead of systemctl, loginctl, hyprlock and pkill.)
+
 ### Adopted upstream files
 
-- qml/modules/settings/configs/network/NetworkInfoGrid.qml
-- qml/modules/settings/configs/network/NetworkListPane.qml
-- qml/modules/settings/configs/network/NetworkMainPane.qml
-- qml/modules/settings/configs/sections/NetworkTogglesSection.qml
+- qml/apps/modules/common/PanelSchedule.qml
+- qml/apps/music/INVENTORY.md
+- qml/apps/music/MusicBackend.qml
+- qml/apps/music/MusicCatalogIndex.qml
+- qml/apps/music/MusicHandoff.qml
+- qml/apps/music/MusicHomeFeed.qml
+- qml/apps/music/MusicIntegrations.qml
+- qml/apps/music/MusicLyricsTranslation.qml
+- qml/apps/music/MusicMpris.qml
+- qml/apps/music/MusicNav.qml
+- qml/apps/music/MusicPlayer.qml
+- qml/apps/music/MusicQuery.qml
+- qml/apps/music/MusicQueueLogic.js
+- qml/apps/music/MusicSelection.qml
+- qml/apps/music/MusicSessionHelpers.js
+- qml/apps/music/MusicSources.qml
+- qml/apps/music/MusicSpectrum.qml
+- qml/apps/music/MusicStats.qml
+- qml/apps/music/MusicStatsLogic.js
+- qml/apps/music/MusicStore.qml
+- qml/apps/music/MusicStyle.qml
+- qml/apps/music/MusicSwap.qml
+- qml/apps/music/blocks/HomeArtistCard.qml
+- qml/apps/music/blocks/HomeArtistShapes.qml
+- qml/apps/music/blocks/HomeBecause.qml
+- qml/apps/music/blocks/HomeBento.qml
+- qml/apps/music/blocks/HomeCarousel.qml
+- qml/apps/music/blocks/HomeChart.qml
+- qml/apps/music/blocks/HomeCoverCard.qml
+- qml/apps/music/blocks/HomeFeedBlock.qml
+- qml/apps/music/blocks/HomeGenreBand.qml
+- qml/apps/music/blocks/HomeHead.qml
+- qml/apps/music/blocks/HomePosters.qml
+- qml/apps/music/blocks/HomeScenePhoto.qml
+- qml/apps/music/blocks/HomeStrip.qml
+- qml/apps/music/blocks/HomeWideShelf.qml
+- qml/apps/music/blocks/ImmersiveContinueRow.qml
+- qml/apps/music/blocks/ImmersiveHero.qml
+- qml/apps/music/blocks/ImmersiveMixRow.qml
+- qml/apps/music/blocks/ImmersiveRecapStatsRow.qml
+- All 311 adopted files are retained in `data/upstream/report.json`.
 
 ### Review and acceptance
 
@@ -114,47 +155,62 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 | Source | Port | Components | Result |
 | --- | --- | --- | --- |
-| SettingsWindow.qml | qml/SettingsWindow.qml | settings | conflict |
-| modules/common/SettingsPageRegistry.qml | qml/modules/common/SettingsPageRegistry.qml | settings | conflict |
-| modules/settings/configs/NetworkConfig.qml | qml/modules/settings/configs/NetworkConfig.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/BluetoothDeviceActions.qml | qml/modules/settings/configs/network/BluetoothDeviceActions.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/BluetoothTab.qml | qml/modules/settings/configs/network/BluetoothTab.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/HotspotTab.qml | qml/modules/settings/configs/network/HotspotTab.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/NetworkInfoGrid.qml | qml/modules/settings/configs/network/NetworkInfoGrid.qml | settings | adopted |
-| modules/settings/configs/network/NetworkListPane.qml | qml/modules/settings/configs/network/NetworkListPane.qml | settings | adopted |
-| modules/settings/configs/network/NetworkMainPane.qml | qml/modules/settings/configs/network/NetworkMainPane.qml | settings | adopted |
-| modules/settings/configs/network/SavedNetworkRow.qml | qml/modules/settings/configs/network/SavedNetworkRow.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/WifiNetworkRow.qml | qml/modules/settings/configs/network/WifiNetworkRow.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/WifiProfileEditor.qml | qml/modules/settings/configs/network/WifiProfileEditor.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/WifiTab.qml | qml/modules/settings/configs/network/WifiTab.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/WiredProfileEditor.qml | qml/modules/settings/configs/network/WiredProfileEditor.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/WiredTab.qml | qml/modules/settings/configs/network/WiredTab.qml | settings | merged; local changes preserved |
-| modules/settings/configs/network/qmldir | outside port | settings | excluded: Upstream&#x27;s qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir). |
-| modules/settings/configs/sections/NetworkTogglesSection.qml | qml/modules/settings/configs/sections/NetworkTogglesSection.qml | settings | adopted |
-| modules/settings/configs/sounds/SoundPaneAction.qml | qml/modules/settings/configs/sounds/SoundPaneAction.qml | settings | merged; local changes preserved |
-| services/NetworkProfiles.qml | qml/services/NetworkProfiles.qml | services | merged; local changes preserved |
-| translations/en_US.json | qml/translations/en_US.json | shared | merged; local changes preserved |
-| translations/pt_BR.json | qml/translations/pt_BR.json | shared | merged; local changes preserved |
-| apps/calculator.qml | qml/apps/calculator.qml | shared | conflict |
-| apps/calendar/TimetableGrid.qml | qml/apps/calendar/TimetableGrid.qml | shared | conflict |
-| apps/camera.qml | qml/apps/camera.qml | shared | conflict |
-| apps/camera/CameraStore.qml | qml/apps/camera/CameraStore.qml | shared | conflict |
-| apps/notes.qml | qml/apps/notes.qml | shared | conflict |
-| apps/services/CalculatorService.qml | qml/apps/services/CalculatorService.qml | services | conflict |
-| apps/services/SpacesService.qml | qml/apps/services/SpacesService.qml | services | conflict |
-| apps/settingsApp/SettingsSession.qml | qml/apps/settingsApp/SettingsSession.qml | settings | conflict |
-| apps/texteditor.qml | qml/apps/texteditor.qml | shared | conflict |
-| apps/texteditor/editor/TeHighlighterBridge.qml | qml/apps/texteditor/editor/TeHighlighterBridge.qml | shared | conflict |
-| apps/vitals.qml | qml/apps/vitals.qml | shared | conflict |
-| apps/weather.qml | qml/apps/weather.qml | shared | conflict |
-| modules/ii/cheatsheet/CheatsheetController.qml | qml/modules/ii/cheatsheet/CheatsheetController.qml | shared | conflict |
-| modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | qml/modules/ii/dynamicIsland/styles/notch/resting/RestingPhoneCallSlot.qml | shared | conflict |
-| services/SpaceSessions.qml | qml/services/SpaceSessions.qml | services | conflict |
-| services/WorkspaceHomes.qml | qml/services/WorkspaceHomes.qml | services | conflict |
-| services/maintenance/QuickshellRebuild.qml | qml/services/maintenance/QuickshellRebuild.qml | services | conflict |
+| GlobalStates.qml | qml/GlobalStates.qml | shared | shortcut review |
+| apps/calendar/EventSidebar.qml | qml/apps/calendar/EventSidebar.qml | bar | merged; local changes preserved |
+| apps/modules/common/Config.qml | qml/apps/modules/common/Config.qml | shared | merged; local changes preserved |
+| apps/modules/common/Directories.qml | qml/apps/modules/common/Directories.qml | shared | merged; local changes preserved |
+| apps/modules/common/PanelSchedule.qml | qml/apps/modules/common/PanelSchedule.qml | shared | adopted |
+| apps/modules/common/utils | qml/apps/modules/common/utils | shared | manual review |
+| apps/music.qml | qml/apps/music.qml | shared | shortcut review |
+| apps/music/INVENTORY.md | qml/apps/music/INVENTORY.md | shared | adopted |
+| apps/music/MusicBackend.qml | qml/apps/music/MusicBackend.qml | shared | adopted |
+| apps/music/MusicCatalogIndex.qml | qml/apps/music/MusicCatalogIndex.qml | shared | adopted |
+| apps/music/MusicHandoff.qml | qml/apps/music/MusicHandoff.qml | shared | adopted |
+| apps/music/MusicHomeFeed.qml | qml/apps/music/MusicHomeFeed.qml | shared | adopted |
+| apps/music/MusicIntegrations.qml | qml/apps/music/MusicIntegrations.qml | shared | adopted |
+| apps/music/MusicLyricsTranslation.qml | qml/apps/music/MusicLyricsTranslation.qml | shared | adopted |
+| apps/music/MusicMpris.qml | qml/apps/music/MusicMpris.qml | shared | adopted |
+| apps/music/MusicNav.qml | qml/apps/music/MusicNav.qml | shared | adopted |
+| apps/music/MusicPlayer.qml | qml/apps/music/MusicPlayer.qml | shared | adopted |
+| apps/music/MusicQuery.qml | qml/apps/music/MusicQuery.qml | shared | adopted |
+| apps/music/MusicQueueLogic.js | qml/apps/music/MusicQueueLogic.js | shared | adopted |
+| apps/music/MusicSelection.qml | qml/apps/music/MusicSelection.qml | shared | adopted |
+| apps/music/MusicSessionHelpers.js | qml/apps/music/MusicSessionHelpers.js | shared | adopted |
+| apps/music/MusicSources.qml | qml/apps/music/MusicSources.qml | shared | adopted |
+| apps/music/MusicSpectrum.qml | qml/apps/music/MusicSpectrum.qml | shared | adopted |
+| apps/music/MusicStats.qml | qml/apps/music/MusicStats.qml | shared | adopted |
+| apps/music/MusicStatsLogic.js | qml/apps/music/MusicStatsLogic.js | shared | adopted |
+| apps/music/MusicStore.qml | qml/apps/music/MusicStore.qml | shared | adopted |
+| apps/music/MusicStyle.qml | qml/apps/music/MusicStyle.qml | shared | adopted |
+| apps/music/MusicSwap.qml | qml/apps/music/MusicSwap.qml | shared | adopted |
+| apps/music/blocks/HomeArtistCard.qml | qml/apps/music/blocks/HomeArtistCard.qml | shared | adopted |
+| apps/music/blocks/HomeArtistShapes.qml | qml/apps/music/blocks/HomeArtistShapes.qml | shared | adopted |
+| apps/music/blocks/HomeBecause.qml | qml/apps/music/blocks/HomeBecause.qml | shared | adopted |
+| apps/music/blocks/HomeBento.qml | qml/apps/music/blocks/HomeBento.qml | shared | adopted |
+| apps/music/blocks/HomeCarousel.qml | qml/apps/music/blocks/HomeCarousel.qml | shared | adopted |
+| apps/music/blocks/HomeChart.qml | qml/apps/music/blocks/HomeChart.qml | shared | adopted |
+| apps/music/blocks/HomeCoverCard.qml | qml/apps/music/blocks/HomeCoverCard.qml | shared | adopted |
+| apps/music/blocks/HomeFeedBlock.qml | qml/apps/music/blocks/HomeFeedBlock.qml | shared | adopted |
+| apps/music/blocks/HomeGenreBand.qml | qml/apps/music/blocks/HomeGenreBand.qml | shared | adopted |
+| apps/music/blocks/HomeHead.qml | qml/apps/music/blocks/HomeHead.qml | shared | adopted |
+| apps/music/blocks/HomePosters.qml | qml/apps/music/blocks/HomePosters.qml | shared | adopted |
+| apps/music/blocks/HomeScenePhoto.qml | qml/apps/music/blocks/HomeScenePhoto.qml | shared | adopted |
+| apps/music/blocks/HomeStrip.qml | qml/apps/music/blocks/HomeStrip.qml | shared | adopted |
+| apps/music/blocks/HomeWideShelf.qml | qml/apps/music/blocks/HomeWideShelf.qml | shared | adopted |
+| apps/music/blocks/ImmersiveContinueRow.qml | qml/apps/music/blocks/ImmersiveContinueRow.qml | shared | adopted |
+| apps/music/blocks/ImmersiveHero.qml | qml/apps/music/blocks/ImmersiveHero.qml | shared | adopted |
+| apps/music/blocks/ImmersiveMixRow.qml | qml/apps/music/blocks/ImmersiveMixRow.qml | shared | adopted |
+
+All 438 file changes are retained in `data/upstream/report.json`.
 
 ### Changed shortcut definitions
 
+- GlobalStates.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- apps/music.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
+- apps/music/chrome/MusicShell.qml: 21 added/changed, 0 removed/changed definitions, listed in the report.
+- modules/ii/cheatsheet/CheatsheetWorkspaces.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
+- services/AppSearch.qml: 9 added/changed, 0 removed/changed definitions, listed in the report.
+- services/EasyEffects.qml: 0 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/calculator.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/camera.qml: 18 added/changed, 0 removed/changed definitions, listed in the report.
 - apps/notes.qml: 1 added/changed, 0 removed/changed definitions, listed in the report.
@@ -171,14 +227,21 @@ The item’s `data/KEYBINDINGS.md` records each port, remap, exclusion and outst
 
 Upstream commits (original authors and links):
 
-- [a11ca4a9273e](https://github.com/P3DROVFX/ii-p3drovfx/commit/a11ca4a9273e62d13908ba24d241bd1d5d7a1696) — Scrimas: feat(settings): redesign Network in Material 3 Expressive
-- [d75df6e24a6d](https://github.com/P3DROVFX/ii-p3drovfx/commit/d75df6e24a6d3ce70bf6acd89e12b6c02ada7467) — Scrimas: feat(settings): M3E profile editors and searchable network toggles
-- [b4edd33e8c9e](https://github.com/P3DROVFX/ii-p3drovfx/commit/b4edd33e8c9ef74cb88fc14b5681f5aa02b48857) — Scrimas: feat(network): Save only when a profile changed; Forget in the editors
-- [9342f022441e](https://github.com/P3DROVFX/ii-p3drovfx/commit/9342f022441e29e51cf57d55cfe3a61af2f24e93) — Scrimas: fix(settings): keep deep-linked items in view while the page fills in
-- [f964b5d222da](https://github.com/P3DROVFX/ii-p3drovfx/commit/f964b5d222da72a6f4013c1a02c046357feaa82e) — Scrimas: fix(bluetooth): stop the Settings scan after 30 seconds
-- [a514dde5850e](https://github.com/P3DROVFX/ii-p3drovfx/commit/a514dde5850e07855dbaba982d7dd297b1bd0b80) — Scrimas: i18n(network): add missing Hotspot and Wi-Fi row strings
-- [879d4125a622](https://github.com/P3DROVFX/ii-p3drovfx/commit/879d4125a6224c434472c92e6dc8c841ed3ef4c1) — Scrimas: fix(network): hero lost its details for good after a brief gap
-- [5272b25eab91](https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f) — Scrimas: fix(network): singular for one network or device in range
+- [d50b54073b9c](https://github.com/P3DROVFX/ii-p3drovfx/commit/d50b54073b9c83e1242915a2bbfaf6b0bf2d05e7) — P3DROVFX: feat(apps): add music app to the shell, first part
+- [fbb092883d6f](https://github.com/P3DROVFX/ii-p3drovfx/commit/fbb092883d6fdea4214f1c5b7fbb9604d7ab782b) — P3DROVFX: feat(music): integrate Discord Rich Presence, Last.fm and MPRIS
+- [886b22a663f7](https://github.com/P3DROVFX/ii-p3drovfx/commit/886b22a663f76ae437588eac9272139b4e77f541) — P3DROVFX: Merge origin/dev into codex/ii-music
+- [2ff34ad3c060](https://github.com/P3DROVFX/ii-p3drovfx/commit/2ff34ad3c06060e8848bdf54124beb32825d2cbc) — P3DROVFX: feat(ii-music): phase 3 of ii music
+- [985ac79d36f0](https://github.com/P3DROVFX/ii-p3drovfx/commit/985ac79d36f0b51009139e41b523a9a79ff05737) — Gishankrishka: Add tests for list_user_widgets, portal_pick and image_picker
+- [92a89a132388](https://github.com/P3DROVFX/ii-p3drovfx/commit/92a89a132388494e0658a90d3bbffc0dcd200c18) — P3DROVFX: feat(ii-music): phase 4 of ii music
+- [f7a98c14d1ed](https://github.com/P3DROVFX/ii-p3drovfx/commit/f7a98c14d1ed98d0e5648f66f2f8c5797242f2ca) — Scrimas: fix(battery): tell a held charge limit by charge power, not the state label
+- [896a6d10b1cf](https://github.com/P3DROVFX/ii-p3drovfx/commit/896a6d10b1cfcf4dcf5bbd79781de88e682e9657) — Scrimas: i18n(battery): add charging-on-hold strings
+- [d230721a204e](https://github.com/P3DROVFX/ii-p3drovfx/commit/d230721a204ec9e7031ad1f5ceae41644285a130) — Pedro Lucas: Merge pull request #224 from Gishankrishka/test/helper-script-coverage
+- [b8e9d8b562af](https://github.com/P3DROVFX/ii-p3drovfx/commit/b8e9d8b562af641c256df0661b75abed93781eab) — Berupor: fix: import the modules of singletons used without one
+- [7afb4e2bb5cf](https://github.com/P3DROVFX/ii-p3drovfx/commit/7afb4e2bb5cf78894789376ef79f02ecaa89e21a) — Pedro Lucas: Merge pull request #227 from Berupor/fix/missing-qs-imports
+- [614aa512b558](https://github.com/P3DROVFX/ii-p3drovfx/commit/614aa512b558883116d0ac7fb74c44f96c703735) — P3DROVFX: feat(ii-music): phase 5 of ii music
+- [cbf9cc9b571d](https://github.com/P3DROVFX/ii-p3drovfx/commit/cbf9cc9b571d0cc81e41df51969f0fab0228557d) — P3DROVFX: Merge branch &#x27;codex/ii-music&#x27; into dev
+- [7e91a11ce35e](https://github.com/P3DROVFX/ii-p3drovfx/commit/7e91a11ce35e4c62af9e9c0cd82f166e86db5ddb) — P3DROVFX: fix(ii-music): fix some bugs and polish to release
+- [82c06d77ab2e](https://github.com/P3DROVFX/ii-p3drovfx/commit/82c06d77ab2eff703375b4a2f4e5a044f2729386) — Scrimas: fix(search): launcher stayed blank until a shell restart
 
 Local port contributors: carlos.
 Original licences and notices are retained. Credit is recorded without attribution trailers.

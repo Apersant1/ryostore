@@ -2290,7 +2290,7 @@
       "downloadPaused": true,
       "id": "ii-p3drovfx",
       "manifest": "manifest.json",
-      "manifestSha256": "435f79bbb6d7cf5640aad7bb0b883011058f6821d2169dfff0d3de7dcff6b213",
+      "manifestSha256": "f41c4df2e4ba5b9584c27d93e5adfdeb7a95607b3710ec16392a9fd66aa2a0c7",
       "metadata": {
         "standaloneBar": true
       },
@@ -2298,18 +2298,18 @@
       "official": true,
       "parts": {
         "bar": {
-          "bytes": 70397414,
-          "files": 4257,
+          "bytes": 72926370,
+          "files": 4339,
           "name": "ii-p3drovfx"
         },
         "cheatsheet/ii-p3drovfx-cheatsheet": {
-          "bytes": 33844152,
-          "files": 1934,
+          "bytes": 36263860,
+          "files": 2015,
           "name": "ii cheatsheet"
         },
         "clipboard/ii-p3drovfx-clipboard": {
-          "bytes": 49746356,
-          "files": 1992,
+          "bytes": 52268229,
+          "files": 2073,
           "name": "ii clipboard"
         },
         "colorscheme/ii-p3drovfx-amber-crt": {
@@ -2648,102 +2648,102 @@
           "name": "Zen Garden"
         },
         "desktop": {
-          "bytes": 88416962,
-          "files": 6078,
+          "bytes": 93474575,
+          "files": 6389,
           "name": "ii-p3drovfx"
         },
         "desktopWidgets/ii-p3drovfx-widgets": {
-          "bytes": 35913045,
-          "files": 2311,
+          "bytes": 38332813,
+          "files": 2392,
           "name": "ii widgets"
         },
         "dock/ii-p3drovfx-dock": {
-          "bytes": 31505715,
-          "files": 1852,
+          "bytes": 33925481,
+          "files": 1933,
           "name": "ii dock"
         },
         "dock/ii-p3drovfx-tdock": {
-          "bytes": 21479060,
+          "bytes": 21583450,
           "files": 624,
           "name": "Tablet taskbar"
         },
         "launcher/ii-p3drovfx-search": {
-          "bytes": 49746101,
-          "files": 1992,
+          "bytes": 52267974,
+          "files": 2073,
           "name": "ii search"
         },
         "launcher/ii-p3drovfx-tdrawer": {
-          "bytes": 29837049,
+          "bytes": 29941511,
           "files": 1014,
           "name": "Tablet app drawer"
         },
         "launcher/ii-p3drovfx-wstart": {
-          "bytes": 24854711,
+          "bytes": 24959101,
           "files": 831,
           "name": "Waffle Start menu"
         },
         "lockscreen/ii-p3drovfx-lock": {
-          "bytes": 30560096,
-          "files": 1776,
+          "bytes": 32979792,
+          "files": 1857,
           "name": "ii lock screen"
         },
         "lockscreen/ii-p3drovfx-wlock": {
-          "bytes": 21342747,
+          "bytes": 21447137,
           "files": 623,
           "name": "Waffle lock screen"
         },
         "notification/ii-p3drovfx-notification": {
-          "bytes": 30106982,
-          "files": 1669,
+          "bytes": 32526678,
+          "files": 1750,
           "name": "ii notification"
         },
         "notification/ii-p3drovfx-wnotification": {
-          "bytes": 21354591,
+          "bytes": 21458999,
           "files": 625,
           "name": "Waffle notification"
         },
         "osd/ii-p3drovfx-osd": {
-          "bytes": 30035066,
-          "files": 1660,
+          "bytes": 32454762,
+          "files": 1741,
           "name": "ii OSD"
         },
         "osd/ii-p3drovfx-wosd": {
-          "bytes": 21291245,
+          "bytes": 21395635,
           "files": 610,
           "name": "Waffle OSD"
         },
         "overview/ii-p3drovfx-overview": {
-          "bytes": 49746083,
-          "files": 1992,
+          "bytes": 52267956,
+          "files": 2073,
           "name": "ii overview"
         },
         "overview/ii-p3drovfx-trecents": {
-          "bytes": 21474518,
+          "bytes": 21578908,
           "files": 620,
           "name": "Tablet recents"
         },
         "overview/ii-p3drovfx-wtaskview": {
-          "bytes": 21335828,
+          "bytes": 21440218,
           "files": 625,
           "name": "Waffle Task View"
         },
         "polkit/ii-p3drovfx-polkit": {
-          "bytes": 30048019,
-          "files": 1666,
+          "bytes": 32467715,
+          "files": 1747,
           "name": "ii authentication"
         },
         "polkit/ii-p3drovfx-wpolkit": {
-          "bytes": 21313604,
+          "bytes": 21417994,
           "files": 623,
           "name": "Waffle authentication"
         },
         "powerMenu/ii-p3drovfx-session": {
-          "bytes": 30047702,
-          "files": 1661,
+          "bytes": 32467398,
+          "files": 1742,
           "name": "ii session screen"
         },
         "powerMenu/ii-p3drovfx-wsession": {
-          "bytes": 21322643,
+          "bytes": 21427033,
           "files": 621,
           "name": "Waffle session screen"
         },
@@ -3088,8 +3088,8 @@
           "name": "Zen Garden"
         },
         "recording/ii-p3drovfx-recording": {
-          "bytes": 30037028,
-          "files": 1659,
+          "bytes": 32456724,
+          "files": 1740,
           "name": "ii recording card"
         },
         "settings/ii-p3drovfx-set-appearance": {
@@ -3168,28 +3168,28 @@
           "name": "ii · Wallpaper selector"
         },
         "sidebar/ii-p3drovfx-dashboard": {
-          "bytes": 33496400,
-          "files": 2115,
+          "bytes": 35916206,
+          "files": 2196,
           "name": "ii dashboard"
         },
         "sidebar/ii-p3drovfx-tshade": {
-          "bytes": 28164093,
+          "bytes": 28268593,
           "files": 1023,
           "name": "Tablet shade"
         },
         "sidebar/ii-p3drovfx-waction": {
-          "bytes": 21428224,
+          "bytes": 21532614,
           "files": 693,
           "name": "Waffle Action Center"
         },
         "sidebar/ii-p3drovfx-wnotifications": {
-          "bytes": 21352413,
+          "bytes": 21456821,
           "files": 637,
           "name": "Waffle notification centre"
         },
         "wallpaperPicker/ii-p3drovfx-wallpapers": {
-          "bytes": 30336203,
-          "files": 1687,
+          "bytes": 32755899,
+          "files": 1768,
           "name": "ii wallpaper selector"
         }
       },

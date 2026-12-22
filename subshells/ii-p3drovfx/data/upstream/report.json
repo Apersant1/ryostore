@@ -4,85 +4,2412 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "5272b25eab915afa00b784141c96f902244b195f",
+  "acceptedRevision": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
   "adopted": [
-    "qml/modules/settings/configs/network/NetworkInfoGrid.qml",
-    "qml/modules/settings/configs/network/NetworkListPane.qml",
-    "qml/modules/settings/configs/network/NetworkMainPane.qml",
-    "qml/modules/settings/configs/sections/NetworkTogglesSection.qml"
+    "qml/apps/modules/common/PanelSchedule.qml",
+    "qml/apps/music/INVENTORY.md",
+    "qml/apps/music/MusicBackend.qml",
+    "qml/apps/music/MusicCatalogIndex.qml",
+    "qml/apps/music/MusicHandoff.qml",
+    "qml/apps/music/MusicHomeFeed.qml",
+    "qml/apps/music/MusicIntegrations.qml",
+    "qml/apps/music/MusicLyricsTranslation.qml",
+    "qml/apps/music/MusicMpris.qml",
+    "qml/apps/music/MusicNav.qml",
+    "qml/apps/music/MusicPlayer.qml",
+    "qml/apps/music/MusicQuery.qml",
+    "qml/apps/music/MusicQueueLogic.js",
+    "qml/apps/music/MusicSelection.qml",
+    "qml/apps/music/MusicSessionHelpers.js",
+    "qml/apps/music/MusicSources.qml",
+    "qml/apps/music/MusicSpectrum.qml",
+    "qml/apps/music/MusicStats.qml",
+    "qml/apps/music/MusicStatsLogic.js",
+    "qml/apps/music/MusicStore.qml",
+    "qml/apps/music/MusicStyle.qml",
+    "qml/apps/music/MusicSwap.qml",
+    "qml/apps/music/blocks/HomeArtistCard.qml",
+    "qml/apps/music/blocks/HomeArtistShapes.qml",
+    "qml/apps/music/blocks/HomeBecause.qml",
+    "qml/apps/music/blocks/HomeBento.qml",
+    "qml/apps/music/blocks/HomeCarousel.qml",
+    "qml/apps/music/blocks/HomeChart.qml",
+    "qml/apps/music/blocks/HomeCoverCard.qml",
+    "qml/apps/music/blocks/HomeFeedBlock.qml",
+    "qml/apps/music/blocks/HomeGenreBand.qml",
+    "qml/apps/music/blocks/HomeHead.qml",
+    "qml/apps/music/blocks/HomePosters.qml",
+    "qml/apps/music/blocks/HomeScenePhoto.qml",
+    "qml/apps/music/blocks/HomeStrip.qml",
+    "qml/apps/music/blocks/HomeWideShelf.qml",
+    "qml/apps/music/blocks/ImmersiveContinueRow.qml",
+    "qml/apps/music/blocks/ImmersiveHero.qml",
+    "qml/apps/music/blocks/ImmersiveMixRow.qml",
+    "qml/apps/music/blocks/ImmersiveRecapStatsRow.qml",
+    "qml/apps/music/blocks/ImmersiveReleaseBanner.qml",
+    "qml/apps/music/blocks/ImmersiveTopArtistsRow.qml",
+    "qml/apps/music/blocks/MusicArtistHero.qml",
+    "qml/apps/music/blocks/MusicBanner.qml",
+    "qml/apps/music/blocks/MusicCard.qml",
+    "qml/apps/music/blocks/MusicCardRow.qml",
+    "qml/apps/music/blocks/MusicDockCaption.qml",
+    "qml/apps/music/blocks/MusicDockCard.qml",
+    "qml/apps/music/blocks/MusicDockHistory.qml",
+    "qml/apps/music/blocks/MusicDockOption.qml",
+    "qml/apps/music/blocks/MusicDockRow4.qml",
+    "qml/apps/music/blocks/MusicDockRow5.qml",
+    "qml/apps/music/blocks/MusicEpisodeCard.qml",
+    "qml/apps/music/blocks/MusicEpisodeGrid.qml",
+    "qml/apps/music/blocks/MusicEpisodeRow.qml",
+    "qml/apps/music/blocks/MusicFeatureCard.qml",
+    "qml/apps/music/blocks/MusicFormRow.qml",
+    "qml/apps/music/blocks/MusicGenreTile.qml",
+    "qml/apps/music/blocks/MusicGrid.qml",
+    "qml/apps/music/blocks/MusicHero.qml",
+    "qml/apps/music/blocks/MusicLikeButton.qml",
+    "qml/apps/music/blocks/MusicMoodGrid.qml",
+    "qml/apps/music/blocks/MusicMoodTile.qml",
+    "qml/apps/music/blocks/MusicNewPlaylistTile.qml",
+    "qml/apps/music/blocks/MusicPane.qml",
+    "qml/apps/music/blocks/MusicQuickRow.qml",
+    "qml/apps/music/blocks/MusicSectionHead.qml",
+    "qml/apps/music/blocks/MusicShortcutCard.qml",
+    "qml/apps/music/blocks/MusicStyleOption.qml",
+    "qml/apps/music/blocks/MusicSwitchRow.qml",
+    "qml/apps/music/blocks/MusicTasteHero.qml",
+    "qml/apps/music/blocks/MusicTile.qml",
+    "qml/apps/music/blocks/MusicYoursRow.qml",
+    "qml/apps/music/chrome/MusicDock.qml",
+    "qml/apps/music/chrome/MusicDockArt.qml",
+    "qml/apps/music/chrome/MusicDockCover.qml",
+    "qml/apps/music/chrome/MusicDockHost.qml",
+    "qml/apps/music/chrome/MusicDockNav.qml",
+    "qml/apps/music/chrome/MusicDockRing.qml",
+    "qml/apps/music/chrome/MusicDockSplit.qml",
+    "qml/apps/music/chrome/MusicDockSurface.qml",
+    "qml/apps/music/chrome/MusicDockTabs.qml",
+    "qml/apps/music/chrome/MusicDockTrackText.qml",
+    "qml/apps/music/chrome/MusicDockWidget.qml",
+    "qml/apps/music/chrome/MusicEdgeBlur.qml",
+    "qml/apps/music/chrome/MusicMiniPlayer.qml",
+    "qml/apps/music/chrome/MusicPlayerBar.qml",
+    "qml/apps/music/chrome/MusicPlayerBarCompact.qml",
+    "qml/apps/music/chrome/MusicPlayerOverflowMenu.qml",
+    "qml/apps/music/chrome/MusicRail.qml",
+    "qml/apps/music/chrome/MusicRailCompact.qml",
+    "qml/apps/music/chrome/MusicShell.qml",
+    "qml/apps/music/chrome/MusicTopBar.qml",
+    "qml/apps/music/chrome/MusicTopBarImmersive.qml",
+    "qml/apps/music/chrome/MusicTopBarNarrow.qml",
+    "qml/apps/music/chrome/MusicTray.qml",
+    "qml/apps/music/chrome/MusicWindow.qml",
+    "qml/apps/music/chrome/shaders/edgeFadeMask.frag",
+    "qml/apps/music/chrome/shaders/edgeFadeMask.frag.qsb",
+    "qml/apps/music/controls/MusicArtistLinks.qml",
+    "qml/apps/music/controls/MusicBadge.qml",
+    "qml/apps/music/controls/MusicButton.qml",
+    "qml/apps/music/controls/MusicChip.qml",
+    "qml/apps/music/controls/MusicChipRow.qml",
+    "qml/apps/music/controls/MusicDashedButton.qml",
+    "qml/apps/music/controls/MusicDropZone.qml",
+    "qml/apps/music/controls/MusicField.qml",
+    "qml/apps/music/controls/MusicFocusRing.qml",
+    "qml/apps/music/controls/MusicIcon.qml",
+    "qml/apps/music/controls/MusicIconButton.qml",
+    "qml/apps/music/controls/MusicKeycap.qml",
+    "qml/apps/music/controls/MusicLinkUnderline.qml",
+    "qml/apps/music/controls/MusicSegmented.qml",
+    "qml/apps/music/controls/MusicSpeedButton.qml",
+    "qml/apps/music/controls/MusicTapTarget.qml",
+    "qml/apps/music/controls/MusicText.qml",
+    "qml/apps/music/controls/MusicToolTip.qml",
+    "qml/apps/music/lists/MusicEndNote.qml",
+    "qml/apps/music/lists/MusicListFooter.qml",
+    "qml/apps/music/lists/MusicListTools.qml",
+    "qml/apps/music/lists/MusicLoadAll.qml",
+    "qml/apps/music/lists/MusicPlaylistSuggestions.qml",
+    "qml/apps/music/lists/MusicRankRow.qml",
+    "qml/apps/music/lists/MusicTrackRow.qml",
+    "qml/apps/music/media/MusicCover.qml",
+    "qml/apps/music/media/MusicCoverComposite.qml",
+    "qml/apps/music/media/MusicSeekBar.qml",
+    "qml/apps/music/media/MusicShapeIcon.qml",
+    "qml/apps/music/nowplaying/CurtainBars.qml",
+    "qml/apps/music/nowplaying/MarqueeLayout.js",
+    "qml/apps/music/nowplaying/MarqueeLyrics.qml",
+    "qml/apps/music/nowplaying/MarqueeRelated.qml",
+    "qml/apps/music/nowplaying/MarqueeText.qml",
+    "qml/apps/music/nowplaying/MusicAmbient.qml",
+    "qml/apps/music/nowplaying/MusicNowPlaying.qml",
+    "qml/apps/music/nowplaying/NowPlayingBackdrop.qml",
+    "qml/apps/music/nowplaying/NowPlayingCleanStage.qml",
+    "qml/apps/music/nowplaying/NowPlayingClock.qml",
+    "qml/apps/music/nowplaying/NowPlayingCookieRing.qml",
+    "qml/apps/music/nowplaying/NowPlayingCoverButton.qml",
+    "qml/apps/music/nowplaying/NowPlayingCoverGlass.qml",
+    "qml/apps/music/nowplaying/NowPlayingCoverSegment.qml",
+    "qml/apps/music/nowplaying/NowPlayingCoverStage.qml",
+    "qml/apps/music/nowplaying/NowPlayingCurtain.qml",
+    "qml/apps/music/nowplaying/NowPlayingErrorBar.qml",
+    "qml/apps/music/nowplaying/NowPlayingLyrics.qml",
+    "qml/apps/music/nowplaying/NowPlayingMarquee.qml",
+    "qml/apps/music/nowplaying/NowPlayingMore.qml",
+    "qml/apps/music/nowplaying/NowPlayingPalette.qml",
+    "qml/apps/music/nowplaying/NowPlayingQueue.qml",
+    "qml/apps/music/nowplaying/NowPlayingQueueRow.qml",
+    "qml/apps/music/nowplaying/NowPlayingRelated.qml",
+    "qml/apps/music/nowplaying/NowPlayingSheetTabs.qml",
+    "qml/apps/music/nowplaying/NowPlayingStageButton.qml",
+    "qml/apps/music/nowplaying/NowPlayingSuggestions.qml",
+    "qml/apps/music/nowplaying/NowPlayingUpNext.qml",
+    "qml/apps/music/nowplaying/NowPlayingUpNextRow.qml",
+    "qml/apps/music/nowplaying/shaders/curtainBar.frag",
+    "qml/apps/music/nowplaying/shaders/curtainBar.frag.qsb",
+    "qml/apps/music/overlays/MusicDialog.qml",
+    "qml/apps/music/overlays/MusicDragGhost.qml",
+    "qml/apps/music/overlays/MusicMenu.qml",
+    "qml/apps/music/overlays/MusicSelectionBar.qml",
+    "qml/apps/music/overlays/MusicSheetHost.qml",
+    "qml/apps/music/overlays/MusicSideSheet.qml",
+    "qml/apps/music/overlays/MusicSuggestions.qml",
+    "qml/apps/music/overlays/MusicToasts.qml",
+    "qml/apps/music/pages/AccountPage.qml",
+    "qml/apps/music/pages/AlbumPage.qml",
+    "qml/apps/music/pages/ArtistPage.qml",
+    "qml/apps/music/pages/ChartsPage.qml",
+    "qml/apps/music/pages/EpisodePage.qml",
+    "qml/apps/music/pages/ExplorePage.qml",
+    "qml/apps/music/pages/HistoryPage.qml",
+    "qml/apps/music/pages/HomeDockPage.qml",
+    "qml/apps/music/pages/HomeImmersivePage.qml",
+    "qml/apps/music/pages/HomeRailPage.qml",
+    "qml/apps/music/pages/LastFmPane.qml",
+    "qml/apps/music/pages/LibraryPage.qml",
+    "qml/apps/music/pages/LikedPage.qml",
+    "qml/apps/music/pages/ListLogic.js",
+    "qml/apps/music/pages/MoodCategoryPage.qml",
+    "qml/apps/music/pages/MoodsPage.qml",
+    "qml/apps/music/pages/MusicCatalog.qml",
+    "qml/apps/music/pages/MusicHomeList.qml",
+    "qml/apps/music/pages/MusicPage.qml",
+    "qml/apps/music/pages/MusicShelf.qml",
+    "qml/apps/music/pages/NewReleasesPage.qml",
+    "qml/apps/music/pages/PlaylistPage.qml",
+    "qml/apps/music/pages/PodcastPage.qml",
+    "qml/apps/music/pages/PreferencesPage.qml",
+    "qml/apps/music/pages/RadioPage.qml",
+    "qml/apps/music/pages/RecapPage.qml",
+    "qml/apps/music/pages/SearchPage.qml",
+    "qml/apps/music/pages/SignInPage.qml",
+    "qml/apps/music/pages/SourceArtistView.qml",
+    "qml/apps/music/pages/SourceCollectionView.qml",
+    "qml/apps/music/pages/SourceHelpers.js",
+    "qml/apps/music/pages/SourceHomeLocal.qml",
+    "qml/apps/music/pages/SourceHomeServer.qml",
+    "qml/apps/music/pages/SourceLibraryView.qml",
+    "qml/apps/music/pages/SourceSettingsPage.qml",
+    "qml/apps/music/pages/SourceStateBanner.qml",
+    "qml/apps/music/pages/StatsPage.qml",
+    "qml/apps/music/pages/UploadsPage.qml",
+    "qml/apps/music/sheets/AddSongsSheet.qml",
+    "qml/apps/music/sheets/AddToPlaylistSheet.qml",
+    "qml/apps/music/sheets/PlaylistEditSheet.qml",
+    "qml/apps/music/sheets/SaveQueueSheet.qml",
+    "qml/apps/music/sheets/SourceServerSheet.qml",
+    "qml/apps/music/states/MusicEmptyState.qml",
+    "qml/apps/music/states/MusicHomeState.qml",
+    "qml/apps/music/states/MusicQueryState.qml",
+    "qml/apps/music/states/MusicSkeleton.qml",
+    "qml/apps/music/states/MusicStatusRow.qml",
+    "qml/apps/music/tests/gallery.qml",
+    "qml/apps/music/tests/mini.qml",
+    "qml/apps/music/tests/queue_recommendations.qml",
+    "qml/apps/music/tests/run_test.py",
+    "qml/apps/music/tests/selection.qml",
+    "qml/apps/music/tests/test_base.py",
+    "qml/apps/music/tests/test_home_feed.py",
+    "qml/apps/music/tests/test_mini.py",
+    "qml/apps/music/tests/test_refresh.py",
+    "qml/apps/music/tests/test_selection.py",
+    "qml/apps/music/tests/test_stale_home.py",
+    "qml/apps/music/tests/test_stats.py",
+    "qml/apps/music/tests/test_toasts.py",
+    "qml/apps/services/LyricsService.qml",
+    "qml/assets/banners/music-launch-banner.png",
+    "qml/assets/icons/ii-music-symbolic.svg",
+    "qml/assets/icons/ii-music.svg",
+    "qml/modules/common/widgets/MusicLaunchBanner.qml",
+    "data/scripts/apps/render_music_banner.py",
+    "data/scripts/cava/app_spectrum.sh",
+    "data/scripts/colors/music_cover_palette.py",
+    "data/scripts/ytmusic/DESEMPENHO.md",
+    "data/scripts/ytmusic/INTEGRACOES.md",
+    "data/scripts/ytmusic/PENDENCIAS.md",
+    "data/scripts/ytmusic/PROTOTIPO.md",
+    "data/scripts/ytmusic/SOURCES.md",
+    "data/scripts/ytmusic/WebLogin.qml",
+    "data/scripts/ytmusic/account.py",
+    "data/scripts/ytmusic/backend-bundle.sh",
+    "data/scripts/ytmusic/backend.py",
+    "data/scripts/ytmusic/benchmark.py",
+    "data/scripts/ytmusic/catalog.py",
+    "data/scripts/ytmusic/env.sh",
+    "data/scripts/ytmusic/ii-music.desktop",
+    "data/scripts/ytmusic/install-desktop.sh",
+    "data/scripts/ytmusic/integrations",
+    "data/scripts/ytmusic/kotlin/build.gradle.kts",
+    "data/scripts/ytmusic/kotlin/gradle.properties",
+    "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar",
+    "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties",
+    "data/scripts/ytmusic/kotlin/gradlew",
+    "data/scripts/ytmusic/kotlin/gradlew.bat",
+    "data/scripts/ytmusic/kotlin/native-build",
+    "data/scripts/ytmusic/kotlin/settings.gradle.kts",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/History.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Main.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Player.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Service.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt",
+    "data/scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt",
+    "data/scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt",
+    "data/scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt",
+    "data/scripts/ytmusic/launch.sh",
+    "data/scripts/ytmusic/login.py",
+    "data/scripts/ytmusic/mpris.py",
+    "data/scripts/ytmusic/music",
+    "data/scripts/ytmusic/music_tv.py",
+    "data/scripts/ytmusic/music_web.py",
+    "data/scripts/ytmusic/perf.py",
+    "data/scripts/ytmusic/region.py",
+    "data/scripts/ytmusic/scrobbler.py",
+    "data/scripts/ytmusic/sources.py",
+    "data/scripts/ytmusic/subsonic.py",
+    "data/scripts/ytmusic/test_backend.py",
+    "data/scripts/ytmusic/test_music_web.py",
+    "data/scripts/ytmusic/test_source_scan.py",
+    "data/scripts/ytmusic/test_sources.py",
+    "data/scripts/ytmusic/web-login.py",
+    "data/scripts/ytmusic/window-place.sh",
+    "data/scripts/ytmusic/worker",
+    "data/scripts/ytmusic/youtube.py"
   ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "5272b25eab915afa00b784141c96f902244b195f",
+  "candidate": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
   "changes": [
     {
       "components": [
-        "settings"
+        "shared"
       ],
-      "disposition": "conflict",
-      "local": "qml/SettingsWindow.qml",
-      "new": "SettingsWindow.qml",
-      "old": "SettingsWindow.qml",
+      "disposition": "shortcut review",
+      "local": "qml/GlobalStates.qml",
+      "new": "GlobalStates.qml",
+      "old": "GlobalStates.qml",
       "status": "M"
     },
     {
       "components": [
-        "settings"
-      ],
-      "disposition": "conflict",
-      "local": "qml/modules/common/SettingsPageRegistry.qml",
-      "new": "modules/common/SettingsPageRegistry.qml",
-      "old": "modules/common/SettingsPageRegistry.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
+        "bar"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/NetworkConfig.qml",
-      "new": "modules/settings/configs/NetworkConfig.qml",
-      "old": "modules/settings/configs/NetworkConfig.qml",
+      "local": "qml/apps/calendar/EventSidebar.qml",
+      "new": "apps/calendar/EventSidebar.qml",
+      "old": "apps/calendar/EventSidebar.qml",
       "status": "M"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/BluetoothDeviceActions.qml",
-      "new": "modules/settings/configs/network/BluetoothDeviceActions.qml",
-      "old": "modules/settings/configs/network/BluetoothDeviceActions.qml",
+      "local": "qml/apps/modules/common/Config.qml",
+      "new": "apps/modules/common/Config.qml",
+      "old": "apps/modules/common/Config.qml",
       "status": "M"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/BluetoothTab.qml",
-      "new": "modules/settings/configs/network/BluetoothTab.qml",
-      "old": "modules/settings/configs/network/BluetoothTab.qml",
+      "local": "qml/apps/modules/common/Directories.qml",
+      "new": "apps/modules/common/Directories.qml",
+      "old": "apps/modules/common/Directories.qml",
       "status": "M"
     },
     {
       "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/HotspotTab.qml",
-      "new": "modules/settings/configs/network/HotspotTab.qml",
-      "old": "modules/settings/configs/network/HotspotTab.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/network/NetworkInfoGrid.qml",
-      "new": "modules/settings/configs/network/NetworkInfoGrid.qml",
-      "old": "modules/settings/configs/network/NetworkInfoGrid.qml",
+      "local": "qml/apps/modules/common/PanelSchedule.qml",
+      "new": "apps/modules/common/PanelSchedule.qml",
+      "old": "apps/modules/common/PanelSchedule.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "manual review",
+      "local": "qml/apps/modules/common/utils",
+      "new": "apps/modules/common/utils",
+      "old": "apps/modules/common/utils",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/apps/music.qml",
+      "new": "apps/music.qml",
+      "old": "apps/music.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/INVENTORY.md",
+      "new": "apps/music/INVENTORY.md",
+      "old": "apps/music/INVENTORY.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicBackend.qml",
+      "new": "apps/music/MusicBackend.qml",
+      "old": "apps/music/MusicBackend.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicCatalogIndex.qml",
+      "new": "apps/music/MusicCatalogIndex.qml",
+      "old": "apps/music/MusicCatalogIndex.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicHandoff.qml",
+      "new": "apps/music/MusicHandoff.qml",
+      "old": "apps/music/MusicHandoff.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicHomeFeed.qml",
+      "new": "apps/music/MusicHomeFeed.qml",
+      "old": "apps/music/MusicHomeFeed.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicIntegrations.qml",
+      "new": "apps/music/MusicIntegrations.qml",
+      "old": "apps/music/MusicIntegrations.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicLyricsTranslation.qml",
+      "new": "apps/music/MusicLyricsTranslation.qml",
+      "old": "apps/music/MusicLyricsTranslation.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicMpris.qml",
+      "new": "apps/music/MusicMpris.qml",
+      "old": "apps/music/MusicMpris.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicNav.qml",
+      "new": "apps/music/MusicNav.qml",
+      "old": "apps/music/MusicNav.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicPlayer.qml",
+      "new": "apps/music/MusicPlayer.qml",
+      "old": "apps/music/MusicPlayer.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicQuery.qml",
+      "new": "apps/music/MusicQuery.qml",
+      "old": "apps/music/MusicQuery.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicQueueLogic.js",
+      "new": "apps/music/MusicQueueLogic.js",
+      "old": "apps/music/MusicQueueLogic.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicSelection.qml",
+      "new": "apps/music/MusicSelection.qml",
+      "old": "apps/music/MusicSelection.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicSessionHelpers.js",
+      "new": "apps/music/MusicSessionHelpers.js",
+      "old": "apps/music/MusicSessionHelpers.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicSources.qml",
+      "new": "apps/music/MusicSources.qml",
+      "old": "apps/music/MusicSources.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicSpectrum.qml",
+      "new": "apps/music/MusicSpectrum.qml",
+      "old": "apps/music/MusicSpectrum.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicStats.qml",
+      "new": "apps/music/MusicStats.qml",
+      "old": "apps/music/MusicStats.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicStatsLogic.js",
+      "new": "apps/music/MusicStatsLogic.js",
+      "old": "apps/music/MusicStatsLogic.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicStore.qml",
+      "new": "apps/music/MusicStore.qml",
+      "old": "apps/music/MusicStore.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicStyle.qml",
+      "new": "apps/music/MusicStyle.qml",
+      "old": "apps/music/MusicStyle.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/MusicSwap.qml",
+      "new": "apps/music/MusicSwap.qml",
+      "old": "apps/music/MusicSwap.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeArtistCard.qml",
+      "new": "apps/music/blocks/HomeArtistCard.qml",
+      "old": "apps/music/blocks/HomeArtistCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeArtistShapes.qml",
+      "new": "apps/music/blocks/HomeArtistShapes.qml",
+      "old": "apps/music/blocks/HomeArtistShapes.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeBecause.qml",
+      "new": "apps/music/blocks/HomeBecause.qml",
+      "old": "apps/music/blocks/HomeBecause.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeBento.qml",
+      "new": "apps/music/blocks/HomeBento.qml",
+      "old": "apps/music/blocks/HomeBento.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeCarousel.qml",
+      "new": "apps/music/blocks/HomeCarousel.qml",
+      "old": "apps/music/blocks/HomeCarousel.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeChart.qml",
+      "new": "apps/music/blocks/HomeChart.qml",
+      "old": "apps/music/blocks/HomeChart.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeCoverCard.qml",
+      "new": "apps/music/blocks/HomeCoverCard.qml",
+      "old": "apps/music/blocks/HomeCoverCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeFeedBlock.qml",
+      "new": "apps/music/blocks/HomeFeedBlock.qml",
+      "old": "apps/music/blocks/HomeFeedBlock.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeGenreBand.qml",
+      "new": "apps/music/blocks/HomeGenreBand.qml",
+      "old": "apps/music/blocks/HomeGenreBand.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeHead.qml",
+      "new": "apps/music/blocks/HomeHead.qml",
+      "old": "apps/music/blocks/HomeHead.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomePosters.qml",
+      "new": "apps/music/blocks/HomePosters.qml",
+      "old": "apps/music/blocks/HomePosters.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeScenePhoto.qml",
+      "new": "apps/music/blocks/HomeScenePhoto.qml",
+      "old": "apps/music/blocks/HomeScenePhoto.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeStrip.qml",
+      "new": "apps/music/blocks/HomeStrip.qml",
+      "old": "apps/music/blocks/HomeStrip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/HomeWideShelf.qml",
+      "new": "apps/music/blocks/HomeWideShelf.qml",
+      "old": "apps/music/blocks/HomeWideShelf.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveContinueRow.qml",
+      "new": "apps/music/blocks/ImmersiveContinueRow.qml",
+      "old": "apps/music/blocks/ImmersiveContinueRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveHero.qml",
+      "new": "apps/music/blocks/ImmersiveHero.qml",
+      "old": "apps/music/blocks/ImmersiveHero.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveMixRow.qml",
+      "new": "apps/music/blocks/ImmersiveMixRow.qml",
+      "old": "apps/music/blocks/ImmersiveMixRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveRecapStatsRow.qml",
+      "new": "apps/music/blocks/ImmersiveRecapStatsRow.qml",
+      "old": "apps/music/blocks/ImmersiveRecapStatsRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveReleaseBanner.qml",
+      "new": "apps/music/blocks/ImmersiveReleaseBanner.qml",
+      "old": "apps/music/blocks/ImmersiveReleaseBanner.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/ImmersiveTopArtistsRow.qml",
+      "new": "apps/music/blocks/ImmersiveTopArtistsRow.qml",
+      "old": "apps/music/blocks/ImmersiveTopArtistsRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicArtistHero.qml",
+      "new": "apps/music/blocks/MusicArtistHero.qml",
+      "old": "apps/music/blocks/MusicArtistHero.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicBanner.qml",
+      "new": "apps/music/blocks/MusicBanner.qml",
+      "old": "apps/music/blocks/MusicBanner.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicCard.qml",
+      "new": "apps/music/blocks/MusicCard.qml",
+      "old": "apps/music/blocks/MusicCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicCardRow.qml",
+      "new": "apps/music/blocks/MusicCardRow.qml",
+      "old": "apps/music/blocks/MusicCardRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockCaption.qml",
+      "new": "apps/music/blocks/MusicDockCaption.qml",
+      "old": "apps/music/blocks/MusicDockCaption.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockCard.qml",
+      "new": "apps/music/blocks/MusicDockCard.qml",
+      "old": "apps/music/blocks/MusicDockCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockHistory.qml",
+      "new": "apps/music/blocks/MusicDockHistory.qml",
+      "old": "apps/music/blocks/MusicDockHistory.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockOption.qml",
+      "new": "apps/music/blocks/MusicDockOption.qml",
+      "old": "apps/music/blocks/MusicDockOption.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockRow4.qml",
+      "new": "apps/music/blocks/MusicDockRow4.qml",
+      "old": "apps/music/blocks/MusicDockRow4.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicDockRow5.qml",
+      "new": "apps/music/blocks/MusicDockRow5.qml",
+      "old": "apps/music/blocks/MusicDockRow5.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicEpisodeCard.qml",
+      "new": "apps/music/blocks/MusicEpisodeCard.qml",
+      "old": "apps/music/blocks/MusicEpisodeCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicEpisodeGrid.qml",
+      "new": "apps/music/blocks/MusicEpisodeGrid.qml",
+      "old": "apps/music/blocks/MusicEpisodeGrid.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicEpisodeRow.qml",
+      "new": "apps/music/blocks/MusicEpisodeRow.qml",
+      "old": "apps/music/blocks/MusicEpisodeRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicFeatureCard.qml",
+      "new": "apps/music/blocks/MusicFeatureCard.qml",
+      "old": "apps/music/blocks/MusicFeatureCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicFormRow.qml",
+      "new": "apps/music/blocks/MusicFormRow.qml",
+      "old": "apps/music/blocks/MusicFormRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicGenreTile.qml",
+      "new": "apps/music/blocks/MusicGenreTile.qml",
+      "old": "apps/music/blocks/MusicGenreTile.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicGrid.qml",
+      "new": "apps/music/blocks/MusicGrid.qml",
+      "old": "apps/music/blocks/MusicGrid.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicHero.qml",
+      "new": "apps/music/blocks/MusicHero.qml",
+      "old": "apps/music/blocks/MusicHero.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicLikeButton.qml",
+      "new": "apps/music/blocks/MusicLikeButton.qml",
+      "old": "apps/music/blocks/MusicLikeButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicMoodGrid.qml",
+      "new": "apps/music/blocks/MusicMoodGrid.qml",
+      "old": "apps/music/blocks/MusicMoodGrid.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicMoodTile.qml",
+      "new": "apps/music/blocks/MusicMoodTile.qml",
+      "old": "apps/music/blocks/MusicMoodTile.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicNewPlaylistTile.qml",
+      "new": "apps/music/blocks/MusicNewPlaylistTile.qml",
+      "old": "apps/music/blocks/MusicNewPlaylistTile.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicPane.qml",
+      "new": "apps/music/blocks/MusicPane.qml",
+      "old": "apps/music/blocks/MusicPane.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicQuickRow.qml",
+      "new": "apps/music/blocks/MusicQuickRow.qml",
+      "old": "apps/music/blocks/MusicQuickRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicSectionHead.qml",
+      "new": "apps/music/blocks/MusicSectionHead.qml",
+      "old": "apps/music/blocks/MusicSectionHead.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicShortcutCard.qml",
+      "new": "apps/music/blocks/MusicShortcutCard.qml",
+      "old": "apps/music/blocks/MusicShortcutCard.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicStyleOption.qml",
+      "new": "apps/music/blocks/MusicStyleOption.qml",
+      "old": "apps/music/blocks/MusicStyleOption.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicSwitchRow.qml",
+      "new": "apps/music/blocks/MusicSwitchRow.qml",
+      "old": "apps/music/blocks/MusicSwitchRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicTasteHero.qml",
+      "new": "apps/music/blocks/MusicTasteHero.qml",
+      "old": "apps/music/blocks/MusicTasteHero.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicTile.qml",
+      "new": "apps/music/blocks/MusicTile.qml",
+      "old": "apps/music/blocks/MusicTile.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/blocks/MusicYoursRow.qml",
+      "new": "apps/music/blocks/MusicYoursRow.qml",
+      "old": "apps/music/blocks/MusicYoursRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDock.qml",
+      "new": "apps/music/chrome/MusicDock.qml",
+      "old": "apps/music/chrome/MusicDock.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockArt.qml",
+      "new": "apps/music/chrome/MusicDockArt.qml",
+      "old": "apps/music/chrome/MusicDockArt.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockCover.qml",
+      "new": "apps/music/chrome/MusicDockCover.qml",
+      "old": "apps/music/chrome/MusicDockCover.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockHost.qml",
+      "new": "apps/music/chrome/MusicDockHost.qml",
+      "old": "apps/music/chrome/MusicDockHost.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockNav.qml",
+      "new": "apps/music/chrome/MusicDockNav.qml",
+      "old": "apps/music/chrome/MusicDockNav.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockRing.qml",
+      "new": "apps/music/chrome/MusicDockRing.qml",
+      "old": "apps/music/chrome/MusicDockRing.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockSplit.qml",
+      "new": "apps/music/chrome/MusicDockSplit.qml",
+      "old": "apps/music/chrome/MusicDockSplit.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockSurface.qml",
+      "new": "apps/music/chrome/MusicDockSurface.qml",
+      "old": "apps/music/chrome/MusicDockSurface.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockTabs.qml",
+      "new": "apps/music/chrome/MusicDockTabs.qml",
+      "old": "apps/music/chrome/MusicDockTabs.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockTrackText.qml",
+      "new": "apps/music/chrome/MusicDockTrackText.qml",
+      "old": "apps/music/chrome/MusicDockTrackText.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicDockWidget.qml",
+      "new": "apps/music/chrome/MusicDockWidget.qml",
+      "old": "apps/music/chrome/MusicDockWidget.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicEdgeBlur.qml",
+      "new": "apps/music/chrome/MusicEdgeBlur.qml",
+      "old": "apps/music/chrome/MusicEdgeBlur.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicMiniPlayer.qml",
+      "new": "apps/music/chrome/MusicMiniPlayer.qml",
+      "old": "apps/music/chrome/MusicMiniPlayer.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicPlayerBar.qml",
+      "new": "apps/music/chrome/MusicPlayerBar.qml",
+      "old": "apps/music/chrome/MusicPlayerBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicPlayerBarCompact.qml",
+      "new": "apps/music/chrome/MusicPlayerBarCompact.qml",
+      "old": "apps/music/chrome/MusicPlayerBarCompact.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicPlayerOverflowMenu.qml",
+      "new": "apps/music/chrome/MusicPlayerOverflowMenu.qml",
+      "old": "apps/music/chrome/MusicPlayerOverflowMenu.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicRail.qml",
+      "new": "apps/music/chrome/MusicRail.qml",
+      "old": "apps/music/chrome/MusicRail.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicRailCompact.qml",
+      "new": "apps/music/chrome/MusicRailCompact.qml",
+      "old": "apps/music/chrome/MusicRailCompact.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicShell.qml",
+      "new": "apps/music/chrome/MusicShell.qml",
+      "old": "apps/music/chrome/MusicShell.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicTopBar.qml",
+      "new": "apps/music/chrome/MusicTopBar.qml",
+      "old": "apps/music/chrome/MusicTopBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicTopBarImmersive.qml",
+      "new": "apps/music/chrome/MusicTopBarImmersive.qml",
+      "old": "apps/music/chrome/MusicTopBarImmersive.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicTopBarNarrow.qml",
+      "new": "apps/music/chrome/MusicTopBarNarrow.qml",
+      "old": "apps/music/chrome/MusicTopBarNarrow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicTray.qml",
+      "new": "apps/music/chrome/MusicTray.qml",
+      "old": "apps/music/chrome/MusicTray.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicWindow.qml",
+      "new": "apps/music/chrome/MusicWindow.qml",
+      "old": "apps/music/chrome/MusicWindow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/shaders/edgeFadeMask.frag",
+      "new": "apps/music/chrome/shaders/edgeFadeMask.frag",
+      "old": "apps/music/chrome/shaders/edgeFadeMask.frag",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/shaders/edgeFadeMask.frag.qsb",
+      "new": "apps/music/chrome/shaders/edgeFadeMask.frag.qsb",
+      "old": "apps/music/chrome/shaders/edgeFadeMask.frag.qsb",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicArtistLinks.qml",
+      "new": "apps/music/controls/MusicArtistLinks.qml",
+      "old": "apps/music/controls/MusicArtistLinks.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicBadge.qml",
+      "new": "apps/music/controls/MusicBadge.qml",
+      "old": "apps/music/controls/MusicBadge.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicButton.qml",
+      "new": "apps/music/controls/MusicButton.qml",
+      "old": "apps/music/controls/MusicButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicChip.qml",
+      "new": "apps/music/controls/MusicChip.qml",
+      "old": "apps/music/controls/MusicChip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicChipRow.qml",
+      "new": "apps/music/controls/MusicChipRow.qml",
+      "old": "apps/music/controls/MusicChipRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicDashedButton.qml",
+      "new": "apps/music/controls/MusicDashedButton.qml",
+      "old": "apps/music/controls/MusicDashedButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicDropZone.qml",
+      "new": "apps/music/controls/MusicDropZone.qml",
+      "old": "apps/music/controls/MusicDropZone.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicField.qml",
+      "new": "apps/music/controls/MusicField.qml",
+      "old": "apps/music/controls/MusicField.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicFocusRing.qml",
+      "new": "apps/music/controls/MusicFocusRing.qml",
+      "old": "apps/music/controls/MusicFocusRing.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicIcon.qml",
+      "new": "apps/music/controls/MusicIcon.qml",
+      "old": "apps/music/controls/MusicIcon.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicIconButton.qml",
+      "new": "apps/music/controls/MusicIconButton.qml",
+      "old": "apps/music/controls/MusicIconButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicKeycap.qml",
+      "new": "apps/music/controls/MusicKeycap.qml",
+      "old": "apps/music/controls/MusicKeycap.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicLinkUnderline.qml",
+      "new": "apps/music/controls/MusicLinkUnderline.qml",
+      "old": "apps/music/controls/MusicLinkUnderline.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicSegmented.qml",
+      "new": "apps/music/controls/MusicSegmented.qml",
+      "old": "apps/music/controls/MusicSegmented.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicSpeedButton.qml",
+      "new": "apps/music/controls/MusicSpeedButton.qml",
+      "old": "apps/music/controls/MusicSpeedButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicTapTarget.qml",
+      "new": "apps/music/controls/MusicTapTarget.qml",
+      "old": "apps/music/controls/MusicTapTarget.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicText.qml",
+      "new": "apps/music/controls/MusicText.qml",
+      "old": "apps/music/controls/MusicText.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/controls/MusicToolTip.qml",
+      "new": "apps/music/controls/MusicToolTip.qml",
+      "old": "apps/music/controls/MusicToolTip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicEndNote.qml",
+      "new": "apps/music/lists/MusicEndNote.qml",
+      "old": "apps/music/lists/MusicEndNote.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicListFooter.qml",
+      "new": "apps/music/lists/MusicListFooter.qml",
+      "old": "apps/music/lists/MusicListFooter.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicListTools.qml",
+      "new": "apps/music/lists/MusicListTools.qml",
+      "old": "apps/music/lists/MusicListTools.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicLoadAll.qml",
+      "new": "apps/music/lists/MusicLoadAll.qml",
+      "old": "apps/music/lists/MusicLoadAll.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicPlaylistSuggestions.qml",
+      "new": "apps/music/lists/MusicPlaylistSuggestions.qml",
+      "old": "apps/music/lists/MusicPlaylistSuggestions.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicRankRow.qml",
+      "new": "apps/music/lists/MusicRankRow.qml",
+      "old": "apps/music/lists/MusicRankRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/lists/MusicTrackRow.qml",
+      "new": "apps/music/lists/MusicTrackRow.qml",
+      "old": "apps/music/lists/MusicTrackRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/media/MusicCover.qml",
+      "new": "apps/music/media/MusicCover.qml",
+      "old": "apps/music/media/MusicCover.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/media/MusicCoverComposite.qml",
+      "new": "apps/music/media/MusicCoverComposite.qml",
+      "old": "apps/music/media/MusicCoverComposite.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/media/MusicSeekBar.qml",
+      "new": "apps/music/media/MusicSeekBar.qml",
+      "old": "apps/music/media/MusicSeekBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/media/MusicShapeIcon.qml",
+      "new": "apps/music/media/MusicShapeIcon.qml",
+      "old": "apps/music/media/MusicShapeIcon.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/CurtainBars.qml",
+      "new": "apps/music/nowplaying/CurtainBars.qml",
+      "old": "apps/music/nowplaying/CurtainBars.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MarqueeLayout.js",
+      "new": "apps/music/nowplaying/MarqueeLayout.js",
+      "old": "apps/music/nowplaying/MarqueeLayout.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MarqueeLyrics.qml",
+      "new": "apps/music/nowplaying/MarqueeLyrics.qml",
+      "old": "apps/music/nowplaying/MarqueeLyrics.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MarqueeRelated.qml",
+      "new": "apps/music/nowplaying/MarqueeRelated.qml",
+      "old": "apps/music/nowplaying/MarqueeRelated.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MarqueeText.qml",
+      "new": "apps/music/nowplaying/MarqueeText.qml",
+      "old": "apps/music/nowplaying/MarqueeText.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "manual review",
+      "local": "qml/apps/music/nowplaying/MediaModeLyrics.qml",
+      "new": "apps/music/nowplaying/MediaModeLyrics.qml",
+      "old": "apps/music/nowplaying/MediaModeLyrics.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MusicAmbient.qml",
+      "new": "apps/music/nowplaying/MusicAmbient.qml",
+      "old": "apps/music/nowplaying/MusicAmbient.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/MusicNowPlaying.qml",
+      "new": "apps/music/nowplaying/MusicNowPlaying.qml",
+      "old": "apps/music/nowplaying/MusicNowPlaying.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingBackdrop.qml",
+      "new": "apps/music/nowplaying/NowPlayingBackdrop.qml",
+      "old": "apps/music/nowplaying/NowPlayingBackdrop.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCleanStage.qml",
+      "new": "apps/music/nowplaying/NowPlayingCleanStage.qml",
+      "old": "apps/music/nowplaying/NowPlayingCleanStage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingClock.qml",
+      "new": "apps/music/nowplaying/NowPlayingClock.qml",
+      "old": "apps/music/nowplaying/NowPlayingClock.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCookieRing.qml",
+      "new": "apps/music/nowplaying/NowPlayingCookieRing.qml",
+      "old": "apps/music/nowplaying/NowPlayingCookieRing.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCoverButton.qml",
+      "new": "apps/music/nowplaying/NowPlayingCoverButton.qml",
+      "old": "apps/music/nowplaying/NowPlayingCoverButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCoverGlass.qml",
+      "new": "apps/music/nowplaying/NowPlayingCoverGlass.qml",
+      "old": "apps/music/nowplaying/NowPlayingCoverGlass.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCoverSegment.qml",
+      "new": "apps/music/nowplaying/NowPlayingCoverSegment.qml",
+      "old": "apps/music/nowplaying/NowPlayingCoverSegment.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCoverStage.qml",
+      "new": "apps/music/nowplaying/NowPlayingCoverStage.qml",
+      "old": "apps/music/nowplaying/NowPlayingCoverStage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingCurtain.qml",
+      "new": "apps/music/nowplaying/NowPlayingCurtain.qml",
+      "old": "apps/music/nowplaying/NowPlayingCurtain.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingErrorBar.qml",
+      "new": "apps/music/nowplaying/NowPlayingErrorBar.qml",
+      "old": "apps/music/nowplaying/NowPlayingErrorBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingLyrics.qml",
+      "new": "apps/music/nowplaying/NowPlayingLyrics.qml",
+      "old": "apps/music/nowplaying/NowPlayingLyrics.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingMarquee.qml",
+      "new": "apps/music/nowplaying/NowPlayingMarquee.qml",
+      "old": "apps/music/nowplaying/NowPlayingMarquee.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingMore.qml",
+      "new": "apps/music/nowplaying/NowPlayingMore.qml",
+      "old": "apps/music/nowplaying/NowPlayingMore.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingPalette.qml",
+      "new": "apps/music/nowplaying/NowPlayingPalette.qml",
+      "old": "apps/music/nowplaying/NowPlayingPalette.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingQueue.qml",
+      "new": "apps/music/nowplaying/NowPlayingQueue.qml",
+      "old": "apps/music/nowplaying/NowPlayingQueue.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingQueueRow.qml",
+      "new": "apps/music/nowplaying/NowPlayingQueueRow.qml",
+      "old": "apps/music/nowplaying/NowPlayingQueueRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingRelated.qml",
+      "new": "apps/music/nowplaying/NowPlayingRelated.qml",
+      "old": "apps/music/nowplaying/NowPlayingRelated.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingSheetTabs.qml",
+      "new": "apps/music/nowplaying/NowPlayingSheetTabs.qml",
+      "old": "apps/music/nowplaying/NowPlayingSheetTabs.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingStageButton.qml",
+      "new": "apps/music/nowplaying/NowPlayingStageButton.qml",
+      "old": "apps/music/nowplaying/NowPlayingStageButton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingSuggestions.qml",
+      "new": "apps/music/nowplaying/NowPlayingSuggestions.qml",
+      "old": "apps/music/nowplaying/NowPlayingSuggestions.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingUpNext.qml",
+      "new": "apps/music/nowplaying/NowPlayingUpNext.qml",
+      "old": "apps/music/nowplaying/NowPlayingUpNext.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/NowPlayingUpNextRow.qml",
+      "new": "apps/music/nowplaying/NowPlayingUpNextRow.qml",
+      "old": "apps/music/nowplaying/NowPlayingUpNextRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/shaders/curtainBar.frag",
+      "new": "apps/music/nowplaying/shaders/curtainBar.frag",
+      "old": "apps/music/nowplaying/shaders/curtainBar.frag",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/nowplaying/shaders/curtainBar.frag.qsb",
+      "new": "apps/music/nowplaying/shaders/curtainBar.frag.qsb",
+      "old": "apps/music/nowplaying/shaders/curtainBar.frag.qsb",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "manual review",
+      "local": "qml/apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "new": "apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "old": "apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicDialog.qml",
+      "new": "apps/music/overlays/MusicDialog.qml",
+      "old": "apps/music/overlays/MusicDialog.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicDragGhost.qml",
+      "new": "apps/music/overlays/MusicDragGhost.qml",
+      "old": "apps/music/overlays/MusicDragGhost.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicMenu.qml",
+      "new": "apps/music/overlays/MusicMenu.qml",
+      "old": "apps/music/overlays/MusicMenu.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicSelectionBar.qml",
+      "new": "apps/music/overlays/MusicSelectionBar.qml",
+      "old": "apps/music/overlays/MusicSelectionBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicSheetHost.qml",
+      "new": "apps/music/overlays/MusicSheetHost.qml",
+      "old": "apps/music/overlays/MusicSheetHost.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicSideSheet.qml",
+      "new": "apps/music/overlays/MusicSideSheet.qml",
+      "old": "apps/music/overlays/MusicSideSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicSuggestions.qml",
+      "new": "apps/music/overlays/MusicSuggestions.qml",
+      "old": "apps/music/overlays/MusicSuggestions.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/overlays/MusicToasts.qml",
+      "new": "apps/music/overlays/MusicToasts.qml",
+      "old": "apps/music/overlays/MusicToasts.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/AccountPage.qml",
+      "new": "apps/music/pages/AccountPage.qml",
+      "old": "apps/music/pages/AccountPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/AlbumPage.qml",
+      "new": "apps/music/pages/AlbumPage.qml",
+      "old": "apps/music/pages/AlbumPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/ArtistPage.qml",
+      "new": "apps/music/pages/ArtistPage.qml",
+      "old": "apps/music/pages/ArtistPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/ChartsPage.qml",
+      "new": "apps/music/pages/ChartsPage.qml",
+      "old": "apps/music/pages/ChartsPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/EpisodePage.qml",
+      "new": "apps/music/pages/EpisodePage.qml",
+      "old": "apps/music/pages/EpisodePage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/ExplorePage.qml",
+      "new": "apps/music/pages/ExplorePage.qml",
+      "old": "apps/music/pages/ExplorePage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/HistoryPage.qml",
+      "new": "apps/music/pages/HistoryPage.qml",
+      "old": "apps/music/pages/HistoryPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/HomeDockPage.qml",
+      "new": "apps/music/pages/HomeDockPage.qml",
+      "old": "apps/music/pages/HomeDockPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/HomeImmersivePage.qml",
+      "new": "apps/music/pages/HomeImmersivePage.qml",
+      "old": "apps/music/pages/HomeImmersivePage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/HomeRailPage.qml",
+      "new": "apps/music/pages/HomeRailPage.qml",
+      "old": "apps/music/pages/HomeRailPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/LastFmPane.qml",
+      "new": "apps/music/pages/LastFmPane.qml",
+      "old": "apps/music/pages/LastFmPane.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/LibraryPage.qml",
+      "new": "apps/music/pages/LibraryPage.qml",
+      "old": "apps/music/pages/LibraryPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/LikedPage.qml",
+      "new": "apps/music/pages/LikedPage.qml",
+      "old": "apps/music/pages/LikedPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/ListLogic.js",
+      "new": "apps/music/pages/ListLogic.js",
+      "old": "apps/music/pages/ListLogic.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MoodCategoryPage.qml",
+      "new": "apps/music/pages/MoodCategoryPage.qml",
+      "old": "apps/music/pages/MoodCategoryPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MoodsPage.qml",
+      "new": "apps/music/pages/MoodsPage.qml",
+      "old": "apps/music/pages/MoodsPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MusicCatalog.qml",
+      "new": "apps/music/pages/MusicCatalog.qml",
+      "old": "apps/music/pages/MusicCatalog.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MusicHomeList.qml",
+      "new": "apps/music/pages/MusicHomeList.qml",
+      "old": "apps/music/pages/MusicHomeList.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MusicPage.qml",
+      "new": "apps/music/pages/MusicPage.qml",
+      "old": "apps/music/pages/MusicPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/MusicShelf.qml",
+      "new": "apps/music/pages/MusicShelf.qml",
+      "old": "apps/music/pages/MusicShelf.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/NewReleasesPage.qml",
+      "new": "apps/music/pages/NewReleasesPage.qml",
+      "old": "apps/music/pages/NewReleasesPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/PlaylistPage.qml",
+      "new": "apps/music/pages/PlaylistPage.qml",
+      "old": "apps/music/pages/PlaylistPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/PodcastPage.qml",
+      "new": "apps/music/pages/PodcastPage.qml",
+      "old": "apps/music/pages/PodcastPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/PreferencesPage.qml",
+      "new": "apps/music/pages/PreferencesPage.qml",
+      "old": "apps/music/pages/PreferencesPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/RadioPage.qml",
+      "new": "apps/music/pages/RadioPage.qml",
+      "old": "apps/music/pages/RadioPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/RecapPage.qml",
+      "new": "apps/music/pages/RecapPage.qml",
+      "old": "apps/music/pages/RecapPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SearchPage.qml",
+      "new": "apps/music/pages/SearchPage.qml",
+      "old": "apps/music/pages/SearchPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SignInPage.qml",
+      "new": "apps/music/pages/SignInPage.qml",
+      "old": "apps/music/pages/SignInPage.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceArtistView.qml",
+      "new": "apps/music/pages/SourceArtistView.qml",
+      "old": "apps/music/pages/SourceArtistView.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceCollectionView.qml",
+      "new": "apps/music/pages/SourceCollectionView.qml",
+      "old": "apps/music/pages/SourceCollectionView.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceHelpers.js",
+      "new": "apps/music/pages/SourceHelpers.js",
+      "old": "apps/music/pages/SourceHelpers.js",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceHomeLocal.qml",
+      "new": "apps/music/pages/SourceHomeLocal.qml",
+      "old": "apps/music/pages/SourceHomeLocal.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceHomeServer.qml",
+      "new": "apps/music/pages/SourceHomeServer.qml",
+      "old": "apps/music/pages/SourceHomeServer.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/SourceLibraryView.qml",
+      "new": "apps/music/pages/SourceLibraryView.qml",
+      "old": "apps/music/pages/SourceLibraryView.qml",
       "status": "A"
     },
     {
@@ -90,99 +2417,579 @@
         "settings"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/network/NetworkListPane.qml",
-      "new": "modules/settings/configs/network/NetworkListPane.qml",
-      "old": "modules/settings/configs/network/NetworkListPane.qml",
+      "local": "qml/apps/music/pages/SourceSettingsPage.qml",
+      "new": "apps/music/pages/SourceSettingsPage.qml",
+      "old": "apps/music/pages/SourceSettingsPage.qml",
       "status": "A"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/network/NetworkMainPane.qml",
-      "new": "modules/settings/configs/network/NetworkMainPane.qml",
-      "old": "modules/settings/configs/network/NetworkMainPane.qml",
+      "local": "qml/apps/music/pages/SourceStateBanner.qml",
+      "new": "apps/music/pages/SourceStateBanner.qml",
+      "old": "apps/music/pages/SourceStateBanner.qml",
       "status": "A"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/SavedNetworkRow.qml",
-      "new": "modules/settings/configs/network/SavedNetworkRow.qml",
-      "old": "modules/settings/configs/network/SavedNetworkRow.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/StatsPage.qml",
+      "new": "apps/music/pages/StatsPage.qml",
+      "old": "apps/music/pages/StatsPage.qml",
+      "status": "A"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/WifiNetworkRow.qml",
-      "new": "modules/settings/configs/network/WifiNetworkRow.qml",
-      "old": "modules/settings/configs/network/WifiNetworkRow.qml",
-      "status": "M"
+      "disposition": "adopted",
+      "local": "qml/apps/music/pages/UploadsPage.qml",
+      "new": "apps/music/pages/UploadsPage.qml",
+      "old": "apps/music/pages/UploadsPage.qml",
+      "status": "A"
     },
     {
       "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/WifiProfileEditor.qml",
-      "new": "modules/settings/configs/network/WifiProfileEditor.qml",
-      "old": "modules/settings/configs/network/WifiProfileEditor.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/WifiTab.qml",
-      "new": "modules/settings/configs/network/WifiTab.qml",
-      "old": "modules/settings/configs/network/WifiTab.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/WiredProfileEditor.qml",
-      "new": "modules/settings/configs/network/WiredProfileEditor.qml",
-      "old": "modules/settings/configs/network/WiredProfileEditor.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/network/WiredTab.qml",
-      "new": "modules/settings/configs/network/WiredTab.qml",
-      "old": "modules/settings/configs/network/WiredTab.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "excluded: Upstream's qmldir files name qs.* modules; the item writes its own (adapters qml/**/qmldir).",
       "local": null,
-      "new": "modules/settings/configs/network/qmldir",
-      "old": "modules/settings/configs/network/qmldir",
-      "status": "M"
+      "new": "apps/music/qmldir",
+      "old": "apps/music/qmldir",
+      "status": "A"
     },
     {
       "components": [
-        "settings"
+        "shared"
       ],
       "disposition": "adopted",
-      "local": "qml/modules/settings/configs/sections/NetworkTogglesSection.qml",
-      "new": "modules/settings/configs/sections/NetworkTogglesSection.qml",
-      "old": "modules/settings/configs/sections/NetworkTogglesSection.qml",
+      "local": "qml/apps/music/sheets/AddSongsSheet.qml",
+      "new": "apps/music/sheets/AddSongsSheet.qml",
+      "old": "apps/music/sheets/AddSongsSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/sheets/AddToPlaylistSheet.qml",
+      "new": "apps/music/sheets/AddToPlaylistSheet.qml",
+      "old": "apps/music/sheets/AddToPlaylistSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/sheets/PlaylistEditSheet.qml",
+      "new": "apps/music/sheets/PlaylistEditSheet.qml",
+      "old": "apps/music/sheets/PlaylistEditSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/sheets/SaveQueueSheet.qml",
+      "new": "apps/music/sheets/SaveQueueSheet.qml",
+      "old": "apps/music/sheets/SaveQueueSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/sheets/SourceServerSheet.qml",
+      "new": "apps/music/sheets/SourceServerSheet.qml",
+      "old": "apps/music/sheets/SourceServerSheet.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/states/MusicEmptyState.qml",
+      "new": "apps/music/states/MusicEmptyState.qml",
+      "old": "apps/music/states/MusicEmptyState.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/states/MusicHomeState.qml",
+      "new": "apps/music/states/MusicHomeState.qml",
+      "old": "apps/music/states/MusicHomeState.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/states/MusicQueryState.qml",
+      "new": "apps/music/states/MusicQueryState.qml",
+      "old": "apps/music/states/MusicQueryState.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/states/MusicSkeleton.qml",
+      "new": "apps/music/states/MusicSkeleton.qml",
+      "old": "apps/music/states/MusicSkeleton.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/states/MusicStatusRow.qml",
+      "new": "apps/music/states/MusicStatusRow.qml",
+      "old": "apps/music/states/MusicStatusRow.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/base.qml",
+      "new": "apps/music/tests/base.qml",
+      "old": "apps/music/tests/base.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/catalog_index.qml",
+      "new": "apps/music/tests/catalog_index.qml",
+      "old": "apps/music/tests/catalog_index.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/centering.qml",
+      "new": "apps/music/tests/centering.qml",
+      "old": "apps/music/tests/centering.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/cover_motion.qml",
+      "new": "apps/music/tests/cover_motion.qml",
+      "old": "apps/music/tests/cover_motion.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/gallery.qml",
+      "new": "apps/music/tests/gallery.qml",
+      "old": "apps/music/tests/gallery.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/home_feed.qml",
+      "new": "apps/music/tests/home_feed.qml",
+      "old": "apps/music/tests/home_feed.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/integrations.qml",
+      "new": "apps/music/tests/integrations.qml",
+      "old": "apps/music/tests/integrations.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/mini.qml",
+      "new": "apps/music/tests/mini.qml",
+      "old": "apps/music/tests/mini.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/np_queue.qml",
+      "new": "apps/music/tests/np_queue.qml",
+      "old": "apps/music/tests/np_queue.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/np_stages.qml",
+      "new": "apps/music/tests/np_stages.qml",
+      "old": "apps/music/tests/np_stages.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/persistence.qml",
+      "new": "apps/music/tests/persistence.qml",
+      "old": "apps/music/tests/persistence.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/queue_recommendations.qml",
+      "new": "apps/music/tests/queue_recommendations.qml",
+      "old": "apps/music/tests/queue_recommendations.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/queue_session.qml",
+      "new": "apps/music/tests/queue_session.qml",
+      "old": "apps/music/tests/queue_session.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/refresh.qml",
+      "new": "apps/music/tests/refresh.qml",
+      "old": "apps/music/tests/refresh.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/run_test.py",
+      "new": "apps/music/tests/run_test.py",
+      "old": "apps/music/tests/run_test.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/selection.qml",
+      "new": "apps/music/tests/selection.qml",
+      "old": "apps/music/tests/selection.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/shell_check.qml",
+      "new": "apps/music/tests/shell_check.qml",
+      "old": "apps/music/tests/shell_check.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/shot.qml",
+      "new": "apps/music/tests/shot.qml",
+      "old": "apps/music/tests/shot.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/sources.qml",
+      "new": "apps/music/tests/sources.qml",
+      "old": "apps/music/tests/sources.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/stale_home.qml",
+      "new": "apps/music/tests/stale_home.qml",
+      "old": "apps/music/tests/stale_home.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/stats.qml",
+      "new": "apps/music/tests/stats.qml",
+      "old": "apps/music/tests/stats.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_base.py",
+      "new": "apps/music/tests/test_base.py",
+      "old": "apps/music/tests/test_base.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_catalog_index.py",
+      "new": "apps/music/tests/test_catalog_index.py",
+      "old": "apps/music/tests/test_catalog_index.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_cover_motion.py",
+      "new": "apps/music/tests/test_cover_motion.py",
+      "old": "apps/music/tests/test_cover_motion.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_decades.py",
+      "new": "apps/music/tests/test_decades.py",
+      "old": "apps/music/tests/test_decades.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_home_feed.py",
+      "new": "apps/music/tests/test_home_feed.py",
+      "old": "apps/music/tests/test_home_feed.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_integrations.py",
+      "new": "apps/music/tests/test_integrations.py",
+      "old": "apps/music/tests/test_integrations.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_mini.py",
+      "new": "apps/music/tests/test_mini.py",
+      "old": "apps/music/tests/test_mini.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_mpris.py",
+      "new": "apps/music/tests/test_mpris.py",
+      "old": "apps/music/tests/test_mpris.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_np_queue.py",
+      "new": "apps/music/tests/test_np_queue.py",
+      "old": "apps/music/tests/test_np_queue.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_persistence.py",
+      "new": "apps/music/tests/test_persistence.py",
+      "old": "apps/music/tests/test_persistence.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_queue_recommendations.py",
+      "new": "apps/music/tests/test_queue_recommendations.py",
+      "old": "apps/music/tests/test_queue_recommendations.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_queue_session.py",
+      "new": "apps/music/tests/test_queue_session.py",
+      "old": "apps/music/tests/test_queue_session.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_refresh.py",
+      "new": "apps/music/tests/test_refresh.py",
+      "old": "apps/music/tests/test_refresh.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_selection.py",
+      "new": "apps/music/tests/test_selection.py",
+      "old": "apps/music/tests/test_selection.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_sources.py",
+      "new": "apps/music/tests/test_sources.py",
+      "old": "apps/music/tests/test_sources.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_stale_home.py",
+      "new": "apps/music/tests/test_stale_home.py",
+      "old": "apps/music/tests/test_stale_home.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_stats.py",
+      "new": "apps/music/tests/test_stats.py",
+      "old": "apps/music/tests/test_stats.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/tests/test_toasts.py",
+      "new": "apps/music/tests/test_toasts.py",
+      "old": "apps/music/tests/test_toasts.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/test_ux_integration.py",
+      "new": "apps/music/tests/test_ux_integration.py",
+      "old": "apps/music/tests/test_ux_integration.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/toasts.qml",
+      "new": "apps/music/tests/toasts.qml",
+      "old": "apps/music/tests/toasts.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/apps/music/tests/ux_integration.qml",
+      "new": "apps/music/tests/ux_integration.qml",
+      "old": "apps/music/tests/ux_integration.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/services/LyricsService.qml",
+      "new": "apps/services/LyricsService.qml",
+      "old": "apps/services/LyricsService.qml",
       "status": "A"
     },
     {
@@ -190,9 +2997,1420 @@
         "settings"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/modules/settings/configs/sounds/SoundPaneAction.qml",
-      "new": "modules/settings/configs/sounds/SoundPaneAction.qml",
-      "old": "modules/settings/configs/sounds/SoundPaneAction.qml",
+      "local": "qml/apps/settingsApp/GlobalStates.qml",
+      "new": "apps/settingsApp/GlobalStates.qml",
+      "old": "apps/settingsApp/GlobalStates.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/assets/banners/music-launch-banner.png",
+      "new": "assets/banners/music-launch-banner.png",
+      "old": "assets/banners/music-launch-banner.png",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/assets/icons/ii-music-symbolic.svg",
+      "new": "assets/icons/ii-music-symbolic.svg",
+      "old": "assets/icons/ii-music-symbolic.svg",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/assets/icons/ii-music.svg",
+      "new": "assets/icons/ii-music.svg",
+      "old": "assets/icons/ii-music.svg",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "data/defaults/dependencies.json",
+      "new": "defaults/dependencies.json",
+      "old": "defaults/dependencies.json",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/Config.qml",
+      "new": "modules/common/Config.qml",
+      "old": "modules/common/Config.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/ShellActionRegistry.qml",
+      "new": "modules/common/ShellActionRegistry.qml",
+      "old": "modules/common/ShellActionRegistry.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/dashboardWidgets/todo/TodoWidget.qml",
+      "new": "modules/common/dashboardWidgets/todo/TodoWidget.qml",
+      "old": "modules/common/dashboardWidgets/todo/TodoWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/modules/common/functions/Session.qml",
+      "new": "modules/common/functions/Session.qml",
+      "old": "modules/common/functions/Session.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/quickToggles/androidStyle/battery/AndroidLaptopBatteryToggle.qml",
+      "new": "modules/common/quickToggles/androidStyle/battery/AndroidLaptopBatteryToggle.qml",
+      "old": "modules/common/quickToggles/androidStyle/battery/AndroidLaptopBatteryToggle.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/quickToggles/classicStyle/ClassicToggleDelegateChooser.qml",
+      "new": "modules/common/quickToggles/classicStyle/ClassicToggleDelegateChooser.qml",
+      "old": "modules/common/quickToggles/classicStyle/ClassicToggleDelegateChooser.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/widgets/MaterialMusicControls.qml",
+      "new": "modules/common/widgets/MaterialMusicControls.qml",
+      "old": "modules/common/widgets/MaterialMusicControls.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/modules/common/widgets/MusicLaunchBanner.qml",
+      "new": "modules/common/widgets/MusicLaunchBanner.qml",
+      "old": "modules/common/widgets/MusicLaunchBanner.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/common/widgets/RemoteNotificationItem.qml",
+      "new": "modules/common/widgets/RemoteNotificationItem.qml",
+      "old": "modules/common/widgets/RemoteNotificationItem.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/background/widgets/clock/minuteMarks/MinuteMarks.qml",
+      "new": "modules/ii/background/widgets/clock/minuteMarks/MinuteMarks.qml",
+      "old": "modules/ii/background/widgets/clock/minuteMarks/MinuteMarks.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/background/widgets/media/ExpressiveMediaWidget.qml",
+      "new": "modules/ii/background/widgets/media/ExpressiveMediaWidget.qml",
+      "old": "modules/ii/background/widgets/media/ExpressiveMediaWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/popups/battery/BatteryPopup.qml",
+      "new": "modules/ii/bar/popups/battery/BatteryPopup.qml",
+      "old": "modules/ii/bar/popups/battery/BatteryPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/popups/bluetooth/ExpressiveBluetoothDevicesPopup.qml",
+      "new": "modules/ii/bar/popups/bluetooth/ExpressiveBluetoothDevicesPopup.qml",
+      "old": "modules/ii/bar/popups/bluetooth/ExpressiveBluetoothDevicesPopup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/shared/cards/LocalSendSendCard.qml",
+      "new": "modules/ii/bar/shared/cards/LocalSendSendCard.qml",
+      "old": "modules/ii/bar/shared/cards/LocalSendSendCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/widgets/media/ExpressiveMediaCard.qml",
+      "new": "modules/ii/bar/widgets/media/ExpressiveMediaCard.qml",
+      "old": "modules/ii/bar/widgets/media/ExpressiveMediaCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/bar/widgets/resources/DockerSection.qml",
+      "new": "modules/ii/bar/widgets/resources/DockerSection.qml",
+      "old": "modules/ii/bar/widgets/resources/DockerSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "new": "modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "old": "modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/cheatsheet/timetable/EventSidebar.qml",
+      "new": "modules/ii/cheatsheet/timetable/EventSidebar.qml",
+      "old": "modules/ii/cheatsheet/timetable/EventSidebar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "dock"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/dock/utilities/BatteryTile.qml",
+      "new": "modules/ii/dock/utilities/BatteryTile.qml",
+      "old": "modules/ii/dock/utilities/BatteryTile.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/dynamicIsland/widgets/FloatingNotchBattery.qml",
+      "new": "modules/ii/dynamicIsland/widgets/FloatingNotchBattery.qml",
+      "old": "modules/ii/dynamicIsland/widgets/FloatingNotchBattery.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/onScreenDisplay/components/OsdTopButton.qml",
+      "new": "modules/ii/onScreenDisplay/components/OsdTopButton.qml",
+      "old": "modules/ii/onScreenDisplay/components/OsdTopButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/onScreenDisplay/popups/OsdDeviceOutputItem.qml",
+      "new": "modules/ii/onScreenDisplay/popups/OsdDeviceOutputItem.qml",
+      "old": "modules/ii/onScreenDisplay/popups/OsdDeviceOutputItem.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/overview/AppGridWidget.qml",
+      "new": "modules/ii/overview/AppGridWidget.qml",
+      "old": "modules/ii/overview/AppGridWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/overview/GmailPanel.qml",
+      "new": "modules/ii/overview/GmailPanel.qml",
+      "old": "modules/ii/overview/GmailPanel.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/ii/overview/SearchWidget.qml",
+      "new": "modules/ii/overview/SearchWidget.qml",
+      "old": "modules/ii/overview/SearchWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/phoneFilePopup/PhoneFilePopupContent.qml",
+      "new": "modules/ii/phoneFilePopup/PhoneFilePopupContent.qml",
+      "old": "modules/ii/phoneFilePopup/PhoneFilePopupContent.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/topLayer/osd/OsdProgramSlider.qml",
+      "new": "modules/ii/topLayer/osd/OsdProgramSlider.qml",
+      "old": "modules/ii/topLayer/osd/OsdProgramSlider.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/ii/usage/UsageBatteryPage.qml",
+      "new": "modules/ii/usage/UsageBatteryPage.qml",
+      "old": "modules/ii/usage/UsageBatteryPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/AboutConfig.qml",
+      "new": "modules/settings/configs/AboutConfig.qml",
+      "old": "modules/settings/configs/AboutConfig.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/settings/configs/OverlaysConfig.qml",
+      "new": "modules/settings/configs/OverlaysConfig.qml",
+      "old": "modules/settings/configs/OverlaysConfig.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/hyprland/ShortcutsTab.qml",
+      "new": "modules/settings/configs/hyprland/ShortcutsTab.qml",
+      "old": "modules/settings/configs/hyprland/ShortcutsTab.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/power/BatteryHero.qml",
+      "new": "modules/settings/configs/power/BatteryHero.qml",
+      "old": "modules/settings/configs/power/BatteryHero.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/widgets/BatteryChargingSection.qml",
+      "new": "modules/settings/configs/widgets/BatteryChargingSection.qml",
+      "old": "modules/settings/configs/widgets/BatteryChargingSection.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/widgets/ConfigBannerSelector.qml",
+      "new": "modules/settings/configs/widgets/ConfigBannerSelector.qml",
+      "old": "modules/settings/configs/widgets/ConfigBannerSelector.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/settings/configs/widgets/OnScreenKeyboardConfig.qml",
+      "new": "modules/settings/configs/widgets/OnScreenKeyboardConfig.qml",
+      "old": "modules/settings/configs/widgets/OnScreenKeyboardConfig.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/settings/configs/widgets/OsdPositionPicker.qml",
+      "new": "modules/settings/configs/widgets/OsdPositionPicker.qml",
+      "old": "modules/settings/configs/widgets/OsdPositionPicker.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/waffle/bar/SystemButton.qml",
+      "new": "modules/waffle/bar/SystemButton.qml",
+      "old": "modules/waffle/bar/SystemButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/waffle/notificationCenter/WSingleNotification.qml",
+      "new": "modules/waffle/notificationCenter/WSingleNotification.qml",
+      "old": "modules/waffle/notificationCenter/WSingleNotification.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/modules/welcome/WelcomeShellAppsPage.qml",
+      "new": "modules/welcome/WelcomeShellAppsPage.qml",
+      "old": "modules/welcome/WelcomeShellAppsPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "data/scripts/apps/render_app_icons.py",
+      "new": "scripts/apps/render_app_icons.py",
+      "old": "scripts/apps/render_app_icons.py",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/apps/render_music_banner.py",
+      "new": "scripts/apps/render_music_banner.py",
+      "old": "scripts/apps/render_music_banner.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/cava/app_spectrum.sh",
+      "new": "scripts/cava/app_spectrum.sh",
+      "old": "scripts/cava/app_spectrum.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/colors/music_cover_palette.py",
+      "new": "scripts/colors/music_cover_palette.py",
+      "old": "scripts/colors/music_cover_palette.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream developer previews and profilers, not part of the shell.",
+      "local": null,
+      "new": "scripts/dev/check_singleton_imports.py",
+      "old": "scripts/dev/check_singleton_imports.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/tests/test_image_picker.py",
+      "old": "scripts/tests/test_image_picker.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/tests/test_list_user_widgets.py",
+      "old": "scripts/tests/test_list_user_widgets.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/tests/test_portal_pick.py",
+      "old": "scripts/tests/test_portal_pick.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/DESEMPENHO.md",
+      "new": "scripts/ytmusic/DESEMPENHO.md",
+      "old": "scripts/ytmusic/DESEMPENHO.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/INTEGRACOES.md",
+      "new": "scripts/ytmusic/INTEGRACOES.md",
+      "old": "scripts/ytmusic/INTEGRACOES.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/PENDENCIAS.md",
+      "new": "scripts/ytmusic/PENDENCIAS.md",
+      "old": "scripts/ytmusic/PENDENCIAS.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/PROTOTIPO.md",
+      "new": "scripts/ytmusic/PROTOTIPO.md",
+      "old": "scripts/ytmusic/PROTOTIPO.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream documentation, not part of the payload.",
+      "local": null,
+      "new": "scripts/ytmusic/README.md",
+      "old": "scripts/ytmusic/README.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/SOURCES.md",
+      "new": "scripts/ytmusic/SOURCES.md",
+      "old": "scripts/ytmusic/SOURCES.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/WebLogin.qml",
+      "new": "scripts/ytmusic/WebLogin.qml",
+      "old": "scripts/ytmusic/WebLogin.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/account.py",
+      "new": "scripts/ytmusic/account.py",
+      "old": "scripts/ytmusic/account.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/backend-bundle.sh",
+      "new": "scripts/ytmusic/backend-bundle.sh",
+      "old": "scripts/ytmusic/backend-bundle.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/backend.py",
+      "new": "scripts/ytmusic/backend.py",
+      "old": "scripts/ytmusic/backend.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/benchmark.py",
+      "new": "scripts/ytmusic/benchmark.py",
+      "old": "scripts/ytmusic/benchmark.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/catalog.py",
+      "new": "scripts/ytmusic/catalog.py",
+      "old": "scripts/ytmusic/catalog.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/env.sh",
+      "new": "scripts/ytmusic/env.sh",
+      "old": "scripts/ytmusic/env.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "desktop"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/ii-music.desktop",
+      "new": "scripts/ytmusic/ii-music.desktop",
+      "old": "scripts/ytmusic/ii-music.desktop",
+      "status": "A"
+    },
+    {
+      "components": [
+        "desktop"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/install-desktop.sh",
+      "new": "scripts/ytmusic/install-desktop.sh",
+      "old": "scripts/ytmusic/install-desktop.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/integrations",
+      "new": "scripts/ytmusic/integrations",
+      "old": "scripts/ytmusic/integrations",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Repository housekeeping.",
+      "local": null,
+      "new": "scripts/ytmusic/kotlin/.gitignore",
+      "old": "scripts/ytmusic/kotlin/.gitignore",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/build.gradle.kts",
+      "new": "scripts/ytmusic/kotlin/build.gradle.kts",
+      "old": "scripts/ytmusic/kotlin/build.gradle.kts",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/gradle.properties",
+      "new": "scripts/ytmusic/kotlin/gradle.properties",
+      "old": "scripts/ytmusic/kotlin/gradle.properties",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar",
+      "new": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar",
+      "old": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.jar",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties",
+      "new": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties",
+      "old": "scripts/ytmusic/kotlin/gradle/wrapper/gradle-wrapper.properties",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/gradlew",
+      "new": "scripts/ytmusic/kotlin/gradlew",
+      "old": "scripts/ytmusic/kotlin/gradlew",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/gradlew.bat",
+      "new": "scripts/ytmusic/kotlin/gradlew.bat",
+      "old": "scripts/ytmusic/kotlin/gradlew.bat",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/native-build",
+      "new": "scripts/ytmusic/kotlin/native-build",
+      "old": "scripts/ytmusic/kotlin/native-build",
+      "status": "A"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/settings.gradle.kts",
+      "new": "scripts/ytmusic/kotlin/settings.gradle.kts",
+      "old": "scripts/ytmusic/kotlin/settings.gradle.kts",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Bridge.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Catalog.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/DiscordPresence.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Discovery.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Feed.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Handover.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/History.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/History.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/History.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/HomeActions.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Integrations.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/LastFm.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Main.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Main.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Main.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Pages.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/PlaybackTracker.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Player.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Player.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Player.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Queue.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Radio.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Resolver.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Service.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Service.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Service.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Sources.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Streams.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/Tracks.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt",
+      "new": "scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt",
+      "old": "scripts/ytmusic/kotlin/src/main/kotlin/WebSession.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json",
+      "new": "scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json",
+      "old": "scripts/ytmusic/kotlin/src/main/resources/META-INF/native-image/ii/music/reachability-metadata.json",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/AccountTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/DiscordTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/DiscoveryTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/FeaturesTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/FeedTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/IntegrationsTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/PerformanceTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/PlayerTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/QueueContractTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt",
+      "new": "scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt",
+      "old": "scripts/ytmusic/kotlin/src/test/kotlin/RadioTest.kt",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/launch.sh",
+      "new": "scripts/ytmusic/launch.sh",
+      "old": "scripts/ytmusic/launch.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/login.py",
+      "new": "scripts/ytmusic/login.py",
+      "old": "scripts/ytmusic/login.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/mpris.py",
+      "new": "scripts/ytmusic/mpris.py",
+      "old": "scripts/ytmusic/mpris.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/music",
+      "new": "scripts/ytmusic/music",
+      "old": "scripts/ytmusic/music",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/music_tv.py",
+      "new": "scripts/ytmusic/music_tv.py",
+      "old": "scripts/ytmusic/music_tv.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/music_web.py",
+      "new": "scripts/ytmusic/music_web.py",
+      "old": "scripts/ytmusic/music_web.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/perf.py",
+      "new": "scripts/ytmusic/perf.py",
+      "old": "scripts/ytmusic/perf.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/region.py",
+      "new": "scripts/ytmusic/region.py",
+      "old": "scripts/ytmusic/region.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/scrobbler.py",
+      "new": "scripts/ytmusic/scrobbler.py",
+      "old": "scripts/ytmusic/scrobbler.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/sources.py",
+      "new": "scripts/ytmusic/sources.py",
+      "old": "scripts/ytmusic/sources.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/subsonic.py",
+      "new": "scripts/ytmusic/subsonic.py",
+      "old": "scripts/ytmusic/subsonic.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/test_backend.py",
+      "new": "scripts/ytmusic/test_backend.py",
+      "old": "scripts/ytmusic/test_backend.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/test_music_web.py",
+      "new": "scripts/ytmusic/test_music_web.py",
+      "old": "scripts/ytmusic/test_music_web.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/test_source_scan.py",
+      "new": "scripts/ytmusic/test_source_scan.py",
+      "old": "scripts/ytmusic/test_source_scan.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/test_sources.py",
+      "new": "scripts/ytmusic/test_sources.py",
+      "old": "scripts/ytmusic/test_sources.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/MemoryProbe.qml",
+      "old": "scripts/ytmusic/tests/MemoryProbe.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/discovery.py",
+      "old": "scripts/ytmusic/tests/discovery.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/features.py",
+      "old": "scripts/ytmusic/tests/features.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/gapless_e2e.py",
+      "old": "scripts/ytmusic/tests/gapless_e2e.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/handover_e2e.py",
+      "old": "scripts/ytmusic/tests/handover_e2e.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/performance.py",
+      "old": "scripts/ytmusic/tests/performance.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/sources_e2e.py",
+      "old": "scripts/ytmusic/tests/sources_e2e.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/test_jellyfin_perf_and_offline.py",
+      "old": "scripts/ytmusic/tests/test_jellyfin_perf_and_offline.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/test_source_paging.py",
+      "old": "scripts/ytmusic/tests/test_source_paging.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/test_source_playlist_batch_create.py",
+      "old": "scripts/ytmusic/tests/test_source_playlist_batch_create.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/test_sources_audit_fixes.py",
+      "old": "scripts/ytmusic/tests/test_sources_audit_fixes.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Upstream's test suite for its own development; Ryoku's lab proves the port.",
+      "local": null,
+      "new": "scripts/ytmusic/tests/test_subsonic.py",
+      "old": "scripts/ytmusic/tests/test_subsonic.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/web-login.py",
+      "new": "scripts/ytmusic/web-login.py",
+      "old": "scripts/ytmusic/web-login.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/window-place.sh",
+      "new": "scripts/ytmusic/window-place.sh",
+      "old": "scripts/ytmusic/window-place.sh",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/worker",
+      "new": "scripts/ytmusic/worker",
+      "old": "scripts/ytmusic/worker",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "data/scripts/ytmusic/youtube.py",
+      "new": "scripts/ytmusic/youtube.py",
+      "old": "scripts/ytmusic/youtube.py",
+      "status": "A"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/AppSearch.qml",
+      "new": "services/AppSearch.qml",
+      "old": "services/AppSearch.qml",
       "status": "M"
     },
     {
@@ -200,9 +4418,99 @@
         "services"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/services/NetworkProfiles.qml",
-      "new": "services/NetworkProfiles.qml",
-      "old": "services/NetworkProfiles.qml",
+      "local": "qml/services/Battery.qml",
+      "new": "services/Battery.qml",
+      "old": "services/Battery.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/CalendarNotifier.qml",
+      "new": "services/CalendarNotifier.qml",
+      "old": "services/CalendarNotifier.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/EasyEffects.qml",
+      "new": "services/EasyEffects.qml",
+      "old": "services/EasyEffects.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/StudyAutomations.qml",
+      "new": "services/StudyAutomations.qml",
+      "old": "services/StudyAutomations.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/AiRagService.qml",
+      "new": "services/ai/AiRagService.qml",
+      "old": "services/ai/AiRagService.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/LlamaCppCatalog.qml",
+      "new": "services/ai/LlamaCppCatalog.qml",
+      "old": "services/ai/LlamaCppCatalog.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/blocks/AiImagePreview.qml",
+      "new": "services/ai/blocks/AiImagePreview.qml",
+      "old": "services/ai/blocks/AiImagePreview.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/blocks/AiMessageTableBlock.qml",
+      "new": "services/ai/blocks/AiMessageTableBlock.qml",
+      "old": "services/ai/blocks/AiMessageTableBlock.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/blocks/AiModelPickerPopover.qml",
+      "new": "services/ai/blocks/AiModelPickerPopover.qml",
+      "old": "services/ai/blocks/AiModelPickerPopover.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/ai/blocks/AiTaskResultCard.qml",
+      "new": "services/ai/blocks/AiTaskResultCard.qml",
+      "old": "services/ai/blocks/AiTaskResultCard.qml",
       "status": "M"
     },
     {
@@ -1176,10 +5484,624 @@
       "path": "services/KdeConnectService.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/KdeConnectService.qml"
+    },
+    {
+      "path": "apps/modules/common/utils",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/modules/common/utils",
+      "target": "qml/apps/modules/common/utils"
+    },
+    {
+      "path": "apps/music.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/apps/music.qml"
+    },
+    {
+      "path": "apps/music/nowplaying/MediaModeLyrics.qml",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/music/nowplaying/MediaModeLyrics.qml",
+      "target": "qml/apps/music/nowplaying/MediaModeLyrics.qml"
+    },
+    {
+      "path": "apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "target": "qml/apps/music/nowplaying/shaders/lyricsBlur.frag.qsb"
+    },
+    {
+      "path": "apps/music/tests/base.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/base.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/base.qml"
+    },
+    {
+      "path": "apps/music/tests/catalog_index.qml",
+      "reason": "not allowed by the store's checks: repeating 20 ms Timer whose running (!win.done) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/catalog_index.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/catalog_index.qml"
+    },
+    {
+      "path": "apps/music/tests/centering.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/centering.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/centering.qml"
+    },
+    {
+      "path": "apps/music/tests/cover_motion.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/cover_motion.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/cover_motion.qml"
+    },
+    {
+      "path": "apps/music/tests/home_feed.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/home_feed.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/home_feed.qml"
+    },
+    {
+      "path": "apps/music/tests/integrations.qml",
+      "reason": "not allowed by the store's checks: repeating 50 ms Timer whose running (!win.finished) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/integrations.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/integrations.qml"
+    },
+    {
+      "path": "apps/music/tests/np_queue.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/np_queue.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/np_queue.qml"
+    },
+    {
+      "path": "apps/music/tests/np_stages.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/np_stages.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/np_stages.qml"
+    },
+    {
+      "path": "apps/music/tests/persistence.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/persistence.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/persistence.qml"
+    },
+    {
+      "path": "apps/music/tests/queue_session.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/queue_session.qml\", \"key\": \"stepper\"} with a reason in tools/behaviour-allowlist.json (Timer stepper)",
+      "target": "qml/apps/music/tests/queue_session.qml"
+    },
+    {
+      "path": "apps/music/tests/refresh.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/refresh.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/refresh.qml"
+    },
+    {
+      "path": "apps/music/tests/shell_check.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/shell_check.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/shell_check.qml"
+    },
+    {
+      "path": "apps/music/tests/shot.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/shot.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/shot.qml"
+    },
+    {
+      "path": "apps/music/tests/sources.qml",
+      "reason": "not allowed by the store's checks: repeating 120 ms Timer whose running (!win.done && !win.failed) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/sources.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/sources.qml"
+    },
+    {
+      "path": "apps/music/tests/stale_home.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/stale_home.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/stale_home.qml"
+    },
+    {
+      "path": "apps/music/tests/stats.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/stats.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/stats.qml"
+    },
+    {
+      "path": "apps/music/tests/test_catalog_index.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_catalog_index.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_catalog_index.py"
+    },
+    {
+      "path": "apps/music/tests/test_cover_motion.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_cover_motion.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_cover_motion.py"
+    },
+    {
+      "path": "apps/music/tests/test_decades.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_decades.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_decades.py"
+    },
+    {
+      "path": "apps/music/tests/test_integrations.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_integrations.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_integrations.py"
+    },
+    {
+      "path": "apps/music/tests/test_mpris.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_mpris.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_mpris.py"
+    },
+    {
+      "path": "apps/music/tests/test_np_queue.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_np_queue.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_np_queue.py"
+    },
+    {
+      "path": "apps/music/tests/test_persistence.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_persistence.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_persistence.py"
+    },
+    {
+      "path": "apps/music/tests/test_queue_recommendations.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_queue_recommendations.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_queue_recommendations.py"
+    },
+    {
+      "path": "apps/music/tests/test_queue_session.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_queue_session.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_queue_session.py"
+    },
+    {
+      "path": "apps/music/tests/test_sources.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_sources.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_sources.py"
+    },
+    {
+      "path": "apps/music/tests/test_ux_integration.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_ux_integration.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_ux_integration.py"
+    },
+    {
+      "path": "apps/music/tests/toasts.qml",
+      "reason": "not allowed by the store's checks: repeating 50 ms Timer whose running (!!test.after) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/toasts.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/toasts.qml"
+    },
+    {
+      "path": "apps/music/tests/ux_integration.qml",
+      "reason": "not allowed by the store's checks: repeating 140 ms Timer whose running (!win.done && !win.failed) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/ux_integration.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/ux_integration.qml"
     }
   ],
   "disabled": false,
   "keybindingChanges": [
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/GlobalStates.qml",
+      "new": "GlobalStates.qml",
+      "old": "GlobalStates.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "e2197b52fa3c5e5e",
+          "line": 176,
+          "source": "apps/music.qml",
+          "target": "music"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/apps/music.qml",
+      "new": "apps/music.qml",
+      "old": "apps/music.qml",
+      "removed": [],
+      "status": "A"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "46fe86c51476fd94",
+          "line": 156,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+F",
+          "definition": "sequence: \"Ctrl+F\"",
+          "id": "9c17a71ebeaa2c2d",
+          "line": 157,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "99662020a788bf5e",
+          "line": 160,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "F5",
+          "chords": [
+            "F5",
+            "CTRL+R"
+          ],
+          "definition": "sequences: [\"F5\", \"Ctrl+R\"]",
+          "id": "2c8c167346c854c4",
+          "line": 161,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "59156a5ffbf140cc",
+          "line": 166,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "ALT+LEFT",
+          "definition": "sequence: \"Alt+Left\"",
+          "id": "f6e7b60f6b3f21f0",
+          "line": 167,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "9696262ef0070077",
+          "line": 170,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "ALT+RIGHT",
+          "definition": "sequence: \"Alt+Right\"",
+          "id": "839c171b203b176c",
+          "line": 171,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "b4967279ea36a168",
+          "line": 174,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "SPACE",
+          "definition": "sequence: \"Space\"",
+          "id": "4c58e6f2b187971a",
+          "line": 175,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "622c0791de16db78",
+          "line": 179,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+RIGHT",
+          "definition": "sequence: \"Ctrl+Right\"",
+          "id": "944568bedc0a3a26",
+          "line": 180,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "c4b7de6bfb402c39",
+          "line": 183,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+LEFT",
+          "definition": "sequence: \"Ctrl+Left\"",
+          "id": "249f6c2c42b1b8f4",
+          "line": 184,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "54363fb21f83b7cf",
+          "line": 187,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+UP",
+          "definition": "sequence: \"Ctrl+Up\"",
+          "id": "dceaec934adab406",
+          "line": 188,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "2015dd7f48c209a7",
+          "line": 191,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+DOWN",
+          "definition": "sequence: \"Ctrl+Down\"",
+          "id": "e2e3165066aed479",
+          "line": 192,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "b2c787baa38fd98e",
+          "line": 195,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+P",
+          "definition": "sequence: \"Ctrl+P\"",
+          "id": "d9caa8f8dbb44cd4",
+          "line": 196,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "b7166cc812e2854a",
+          "line": 199,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "M",
+          "definition": "sequence: \"M\"",
+          "id": "e85b0b0832bd6a0b",
+          "line": 200,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "159a4cb5b16217f8",
+          "line": 205,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+A",
+          "definition": "sequence: \"Ctrl+A\"",
+          "id": "cccfb3741bb9bcfc",
+          "line": 206,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "06ddd296960914b0",
+          "line": 213,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "349fa19bcc8221e5",
+          "line": 214,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "669ab46a73da4e5f",
+          "line": 218,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "F11",
+          "chords": [
+            "F11",
+            "F"
+          ],
+          "definition": "sequences: [\"F11\", \"F\"]",
+          "id": "c32a4ab3ea70a02c",
+          "line": 219,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "3f7f68a3e0bb4649",
+          "line": 223,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "ESCAPE",
+          "definition": "sequence: \"Escape\"",
+          "id": "c5a9285b92b050e4",
+          "line": 224,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "2c1f0ec328149c75",
+          "line": 228,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+B",
+          "definition": "sequence: \"Ctrl+B\"",
+          "id": "8a568ea23520b937",
+          "line": 229,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "4da502f712159b92",
+          "line": 232,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "CTRL+M",
+          "definition": "sequence: \"Ctrl+M\"",
+          "id": "802261ef3770ee16",
+          "line": 233,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "9fb410076866f933",
+          "line": 236,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "L",
+          "definition": "sequence: \"L\"",
+          "id": "7ed1a465d6fc9a25",
+          "line": 237,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "98d2f80c64630507",
+          "line": 241,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "S",
+          "definition": "sequence: \"S\"",
+          "id": "5f5d7de7d4a82baa",
+          "line": 242,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "310a481f9fa2f71b",
+          "line": 246,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "R",
+          "definition": "sequence: \"R\"",
+          "id": "f892bcc847187720",
+          "line": 247,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "badb76591831e76b",
+          "line": 251,
+          "source": "apps/music/chrome/MusicShell.qml"
+        },
+        {
+          "chord": "Q",
+          "definition": "sequence: \"Q\"",
+          "id": "9ef28088259cb53b",
+          "line": 252,
+          "source": "apps/music/chrome/MusicShell.qml"
+        }
+      ],
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/apps/music/chrome/MusicShell.qml",
+      "new": "apps/music/chrome/MusicShell.qml",
+      "old": "apps/music/chrome/MusicShell.qml",
+      "removed": [],
+      "status": "A"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "new": "modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "old": "modules/ii/cheatsheet/CheatsheetWorkspaces.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [
+        {
+          "chord": "",
+          "definition": "+ ` bootSettled=${PanelSchedule.bootSettled} idle=${PanelSchedule.idle} hold=${PanelSchedule.hold}`",
+          "id": "c89f0c122fed3696",
+          "line": 30,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` waiting=${PanelSchedule.waiting.length} incubating=${PanelSchedule.incubatingCount}`",
+          "id": "eb9e8bc7caa6459b",
+          "line": 31,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` frameOwner=${PanelSchedule.frameOwner?.startupSurface ?? \"none\"} configReady=${Config.ready}`;",
+          "id": "1d9aa0f493b031bf",
+          "line": 32,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` XDG_DATA_DIRS=${JSON.stringify(Quickshell.env(\"XDG_DATA_DIRS\") ?? \"\")} HOME=${JSON.stringify(Quickshell.env(\"HOME\") ?? \"\")}`;",
+          "id": "61d0e6ef56e26cd4",
+          "line": 130,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "IpcHandler {",
+          "id": "99fed632451e6eb3",
+          "line": 154,
+          "source": "services/AppSearch.qml",
+          "target": "appSearch"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` loadRequested=${root._loadRequested} frecency=${root.frecencySearch} sloppy=${root.sloppySearch}`",
+          "id": "4b370f68ee806f70",
+          "line": 162,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` fuzzyThreshold=${root.fuzzyThreshold} relativeCutoff=${root.fuzzyRelativeCutoff} ${root._panelState()}`;",
+          "id": "729862dd2239df7e",
+          "line": 163,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` best=${rawFuzzy.length > 0 ? rawFuzzy[0].score.toFixed(3) : \"-\"}`);",
+          "id": "de3a4c6d85a7098e",
+          "line": 217,
+          "source": "services/AppSearch.qml"
+        },
+        {
+          "chord": "",
+          "definition": "+ ` list=${root.list.length} hits=${results.length} top=${JSON.stringify(results.slice(0, 5).map(e => e.name))}`);",
+          "id": "9f9f2ca07cfd9110",
+          "line": 301,
+          "source": "services/AppSearch.qml"
+        }
+      ],
+      "components": [
+        "services"
+      ],
+      "disposition": "shortcut review",
+      "local": "qml/services/AppSearch.qml",
+      "new": "services/AppSearch.qml",
+      "old": "services/AppSearch.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "services"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/services/EasyEffects.qml",
+      "new": "services/EasyEffects.qml",
+      "old": "services/EasyEffects.qml",
+      "removed": [],
+      "status": "M"
+    },
     {
       "added": [
         {
@@ -1866,7 +6788,7 @@
     }
   ],
   "new": [],
-  "previous": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+  "previous": "5272b25eab915afa00b784141c96f902244b195f",
   "repository": "P3DROVFX/ii-p3drovfx",
   "schema": 2,
   "todo": [
@@ -1874,59 +6796,101 @@
   ],
   "upstreamCommits": [
     {
-      "author": "Scrimas",
-      "sha": "a11ca4a9273e62d13908ba24d241bd1d5d7a1696",
-      "subject": "feat(settings): redesign Network in Material 3 Expressive",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a11ca4a9273e62d13908ba24d241bd1d5d7a1696"
+      "author": "P3DROVFX",
+      "sha": "d50b54073b9c83e1242915a2bbfaf6b0bf2d05e7",
+      "subject": "feat(apps): add music app to the shell, first part",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d50b54073b9c83e1242915a2bbfaf6b0bf2d05e7"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "fbb092883d6fdea4214f1c5b7fbb9604d7ab782b",
+      "subject": "feat(music): integrate Discord Rich Presence, Last.fm and MPRIS",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fbb092883d6fdea4214f1c5b7fbb9604d7ab782b"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "886b22a663f76ae437588eac9272139b4e77f541",
+      "subject": "Merge origin/dev into codex/ii-music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/886b22a663f76ae437588eac9272139b4e77f541"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "2ff34ad3c06060e8848bdf54124beb32825d2cbc",
+      "subject": "feat(ii-music): phase 3 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2ff34ad3c06060e8848bdf54124beb32825d2cbc"
+    },
+    {
+      "author": "Gishankrishka",
+      "sha": "985ac79d36f0b51009139e41b523a9a79ff05737",
+      "subject": "Add tests for list_user_widgets, portal_pick and image_picker",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/985ac79d36f0b51009139e41b523a9a79ff05737"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "92a89a132388494e0658a90d3bbffc0dcd200c18",
+      "subject": "feat(ii-music): phase 4 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/92a89a132388494e0658a90d3bbffc0dcd200c18"
     },
     {
       "author": "Scrimas",
-      "sha": "d75df6e24a6d3ce70bf6acd89e12b6c02ada7467",
-      "subject": "feat(settings): M3E profile editors and searchable network toggles",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d75df6e24a6d3ce70bf6acd89e12b6c02ada7467"
+      "sha": "f7a98c14d1ed98d0e5648f66f2f8c5797242f2ca",
+      "subject": "fix(battery): tell a held charge limit by charge power, not the state label",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f7a98c14d1ed98d0e5648f66f2f8c5797242f2ca"
     },
     {
       "author": "Scrimas",
-      "sha": "b4edd33e8c9ef74cb88fc14b5681f5aa02b48857",
-      "subject": "feat(network): Save only when a profile changed; Forget in the editors",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b4edd33e8c9ef74cb88fc14b5681f5aa02b48857"
+      "sha": "896a6d10b1cfcf4dcf5bbd79781de88e682e9657",
+      "subject": "i18n(battery): add charging-on-hold strings",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/896a6d10b1cfcf4dcf5bbd79781de88e682e9657"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "d230721a204ec9e7031ad1f5ceae41644285a130",
+      "subject": "Merge pull request #224 from Gishankrishka/test/helper-script-coverage",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d230721a204ec9e7031ad1f5ceae41644285a130"
+    },
+    {
+      "author": "Berupor",
+      "sha": "b8e9d8b562af641c256df0661b75abed93781eab",
+      "subject": "fix: import the modules of singletons used without one",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b8e9d8b562af641c256df0661b75abed93781eab"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "7afb4e2bb5cf78894789376ef79f02ecaa89e21a",
+      "subject": "Merge pull request #227 from Berupor/fix/missing-qs-imports",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/7afb4e2bb5cf78894789376ef79f02ecaa89e21a"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "614aa512b558883116d0ac7fb74c44f96c703735",
+      "subject": "feat(ii-music): phase 5 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/614aa512b558883116d0ac7fb74c44f96c703735"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "cbf9cc9b571d0cc81e41df51969f0fab0228557d",
+      "subject": "Merge branch 'codex/ii-music' into dev",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cbf9cc9b571d0cc81e41df51969f0fab0228557d"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "7e91a11ce35e4c62af9e9c0cd82f166e86db5ddb",
+      "subject": "fix(ii-music): fix some bugs and polish to release",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/7e91a11ce35e4c62af9e9c0cd82f166e86db5ddb"
     },
     {
       "author": "Scrimas",
-      "sha": "9342f022441e29e51cf57d55cfe3a61af2f24e93",
-      "subject": "fix(settings): keep deep-linked items in view while the page fills in",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/9342f022441e29e51cf57d55cfe3a61af2f24e93"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "f964b5d222da72a6f4013c1a02c046357feaa82e",
-      "subject": "fix(bluetooth): stop the Settings scan after 30 seconds",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f964b5d222da72a6f4013c1a02c046357feaa82e"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "a514dde5850e07855dbaba982d7dd297b1bd0b80",
-      "subject": "i18n(network): add missing Hotspot and Wi-Fi row strings",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/a514dde5850e07855dbaba982d7dd297b1bd0b80"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "879d4125a6224c434472c92e6dc8c841ed3ef4c1",
-      "subject": "fix(network): hero lost its details for good after a brief gap",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/879d4125a6224c434472c92e6dc8c841ed3ef4c1"
-    },
-    {
-      "author": "Scrimas",
-      "sha": "5272b25eab915afa00b784141c96f902244b195f",
-      "subject": "fix(network): singular for one network or device in range",
-      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f"
+      "sha": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "subject": "fix(search): launcher stayed blank until a shell restart",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/82c06d77ab2eff703375b4a2f4e5a044f2729386"
     }
   ],
   "upstreams": [
     {
-      "accepted": "5272b25eab915afa00b784141c96f902244b195f",
-      "candidate": "5272b25eab915afa00b784141c96f902244b195f",
-      "previous": "117c2cca1db143bfbccdaf6ec2e98c3ffb316761",
+      "accepted": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "candidate": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "previous": "5272b25eab915afa00b784141c96f902244b195f",
       "repo": "P3DROVFX/ii-p3drovfx"
     },
     {
@@ -1936,5 +6900,7 @@
       "repo": "end-4/rounded-polygon-qmljs"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Upstream changed the source of Ryoku adapter qml/modules/common/functions/Session.qml: modules/common/functions/Session.qml (Session actions go through Ryoku's SessionActions instead of systemctl, loginctl, hyprlock and pkill.)"
+  ]
 }

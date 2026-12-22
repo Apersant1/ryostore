@@ -1864,6 +1864,96 @@
       "sha": "5272b25eab915afa00b784141c96f902244b195f",
       "subject": "fix(network): singular for one network or device in range",
       "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/5272b25eab915afa00b784141c96f902244b195f"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "d50b54073b9c83e1242915a2bbfaf6b0bf2d05e7",
+      "subject": "feat(apps): add music app to the shell, first part",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d50b54073b9c83e1242915a2bbfaf6b0bf2d05e7"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "fbb092883d6fdea4214f1c5b7fbb9604d7ab782b",
+      "subject": "feat(music): integrate Discord Rich Presence, Last.fm and MPRIS",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/fbb092883d6fdea4214f1c5b7fbb9604d7ab782b"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "886b22a663f76ae437588eac9272139b4e77f541",
+      "subject": "Merge origin/dev into codex/ii-music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/886b22a663f76ae437588eac9272139b4e77f541"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "2ff34ad3c06060e8848bdf54124beb32825d2cbc",
+      "subject": "feat(ii-music): phase 3 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/2ff34ad3c06060e8848bdf54124beb32825d2cbc"
+    },
+    {
+      "author": "Gishankrishka",
+      "sha": "985ac79d36f0b51009139e41b523a9a79ff05737",
+      "subject": "Add tests for list_user_widgets, portal_pick and image_picker",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/985ac79d36f0b51009139e41b523a9a79ff05737"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "92a89a132388494e0658a90d3bbffc0dcd200c18",
+      "subject": "feat(ii-music): phase 4 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/92a89a132388494e0658a90d3bbffc0dcd200c18"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "f7a98c14d1ed98d0e5648f66f2f8c5797242f2ca",
+      "subject": "fix(battery): tell a held charge limit by charge power, not the state label",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/f7a98c14d1ed98d0e5648f66f2f8c5797242f2ca"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "896a6d10b1cfcf4dcf5bbd79781de88e682e9657",
+      "subject": "i18n(battery): add charging-on-hold strings",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/896a6d10b1cfcf4dcf5bbd79781de88e682e9657"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "d230721a204ec9e7031ad1f5ceae41644285a130",
+      "subject": "Merge pull request #224 from Gishankrishka/test/helper-script-coverage",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/d230721a204ec9e7031ad1f5ceae41644285a130"
+    },
+    {
+      "author": "Berupor",
+      "sha": "b8e9d8b562af641c256df0661b75abed93781eab",
+      "subject": "fix: import the modules of singletons used without one",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/b8e9d8b562af641c256df0661b75abed93781eab"
+    },
+    {
+      "author": "Pedro Lucas",
+      "sha": "7afb4e2bb5cf78894789376ef79f02ecaa89e21a",
+      "subject": "Merge pull request #227 from Berupor/fix/missing-qs-imports",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/7afb4e2bb5cf78894789376ef79f02ecaa89e21a"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "614aa512b558883116d0ac7fb74c44f96c703735",
+      "subject": "feat(ii-music): phase 5 of ii music",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/614aa512b558883116d0ac7fb74c44f96c703735"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "cbf9cc9b571d0cc81e41df51969f0fab0228557d",
+      "subject": "Merge branch 'codex/ii-music' into dev",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/cbf9cc9b571d0cc81e41df51969f0fab0228557d"
+    },
+    {
+      "author": "P3DROVFX",
+      "sha": "7e91a11ce35e4c62af9e9c0cd82f166e86db5ddb",
+      "subject": "fix(ii-music): fix some bugs and polish to release",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/7e91a11ce35e4c62af9e9c0cd82f166e86db5ddb"
+    },
+    {
+      "author": "Scrimas",
+      "sha": "82c06d77ab2eff703375b4a2f4e5a044f2729386",
+      "subject": "fix(search): launcher stayed blank until a shell restart",
+      "url": "https://github.com/P3DROVFX/ii-p3drovfx/commit/82c06d77ab2eff703375b4a2f4e5a044f2729386"
     }
   ]
 }

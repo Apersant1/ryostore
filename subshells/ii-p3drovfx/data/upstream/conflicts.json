@@ -779,6 +779,171 @@
       "path": "services/KdeConnectService.qml",
       "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
       "target": "qml/services/KdeConnectService.qml"
+    },
+    {
+      "path": "apps/modules/common/utils",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/modules/common/utils",
+      "target": "qml/apps/modules/common/utils"
+    },
+    {
+      "path": "apps/music.qml",
+      "reason": "1 global shortcut/IPC definition(s) need a ported or excluded decision in data/keybindings.json",
+      "target": "qml/apps/music.qml"
+    },
+    {
+      "path": "apps/music/nowplaying/MediaModeLyrics.qml",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/music/nowplaying/MediaModeLyrics.qml",
+      "target": "qml/apps/music/nowplaying/MediaModeLyrics.qml"
+    },
+    {
+      "path": "apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "reason": "Mapped upstream symlink/submodule refused: dots/.config/quickshell/ii/apps/music/nowplaying/shaders/lyricsBlur.frag.qsb",
+      "target": "qml/apps/music/nowplaying/shaders/lyricsBlur.frag.qsb"
+    },
+    {
+      "path": "apps/music/tests/base.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/base.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/base.qml"
+    },
+    {
+      "path": "apps/music/tests/catalog_index.qml",
+      "reason": "not allowed by the store's checks: repeating 20 ms Timer whose running (!win.done) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/catalog_index.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/catalog_index.qml"
+    },
+    {
+      "path": "apps/music/tests/centering.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/centering.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/centering.qml"
+    },
+    {
+      "path": "apps/music/tests/cover_motion.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/cover_motion.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/cover_motion.qml"
+    },
+    {
+      "path": "apps/music/tests/home_feed.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/home_feed.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/home_feed.qml"
+    },
+    {
+      "path": "apps/music/tests/integrations.qml",
+      "reason": "not allowed by the store's checks: repeating 50 ms Timer whose running (!win.finished) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/integrations.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/integrations.qml"
+    },
+    {
+      "path": "apps/music/tests/np_queue.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/np_queue.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/np_queue.qml"
+    },
+    {
+      "path": "apps/music/tests/np_stages.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/np_stages.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/np_stages.qml"
+    },
+    {
+      "path": "apps/music/tests/persistence.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/persistence.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/persistence.qml"
+    },
+    {
+      "path": "apps/music/tests/queue_session.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/queue_session.qml\", \"key\": \"stepper\"} with a reason in tools/behaviour-allowlist.json (Timer stepper)",
+      "target": "qml/apps/music/tests/queue_session.qml"
+    },
+    {
+      "path": "apps/music/tests/refresh.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/refresh.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/refresh.qml"
+    },
+    {
+      "path": "apps/music/tests/shell_check.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/shell_check.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/shell_check.qml"
+    },
+    {
+      "path": "apps/music/tests/shot.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/shot.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/shot.qml"
+    },
+    {
+      "path": "apps/music/tests/sources.qml",
+      "reason": "not allowed by the store's checks: repeating 120 ms Timer whose running (!win.done && !win.failed) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/sources.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/sources.qml"
+    },
+    {
+      "path": "apps/music/tests/stale_home.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/stale_home.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/stale_home.qml"
+    },
+    {
+      "path": "apps/music/tests/stats.qml",
+      "reason": "not allowed by the store's checks: repeating Timer with running: true; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/stats.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/stats.qml"
+    },
+    {
+      "path": "apps/music/tests/test_catalog_index.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_catalog_index.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_catalog_index.py"
+    },
+    {
+      "path": "apps/music/tests/test_cover_motion.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_cover_motion.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_cover_motion.py"
+    },
+    {
+      "path": "apps/music/tests/test_decades.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_decades.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_decades.py"
+    },
+    {
+      "path": "apps/music/tests/test_integrations.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_integrations.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_integrations.py"
+    },
+    {
+      "path": "apps/music/tests/test_mpris.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_mpris.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_mpris.py"
+    },
+    {
+      "path": "apps/music/tests/test_np_queue.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_np_queue.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_np_queue.py"
+    },
+    {
+      "path": "apps/music/tests/test_persistence.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_persistence.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_persistence.py"
+    },
+    {
+      "path": "apps/music/tests/test_queue_recommendations.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_queue_recommendations.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_queue_recommendations.py"
+    },
+    {
+      "path": "apps/music/tests/test_queue_session.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_queue_session.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_queue_session.py"
+    },
+    {
+      "path": "apps/music/tests/test_sources.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_sources.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_sources.py"
+    },
+    {
+      "path": "apps/music/tests/test_ux_integration.py",
+      "reason": "not allowed by the store's checks: calls hyprland directly (HYPRLAND_INSTANCE_SIGNATURE); declare requires.windowManager = \"hyprland\", gate the part that reaches it on hyprland and list the file in its paths, use the Wm facade, or gate the call on the running compositor and list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"compositor\", \"file\": \"qml/apps/music/tests/test_ux_integration.py\", \"key\": \"hyprland\"} with a reason in tools/behaviour-allowlist.json",
+      "target": "qml/apps/music/tests/test_ux_integration.py"
+    },
+    {
+      "path": "apps/music/tests/toasts.qml",
+      "reason": "not allowed by the store's checks: repeating 50 ms Timer whose running (!!test.after) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/toasts.qml\", \"key\": \"Timer@1\"} with a reason in tools/behaviour-allowlist.json (Timer Timer@1)",
+      "target": "qml/apps/music/tests/toasts.qml"
+    },
+    {
+      "path": "apps/music/tests/ux_integration.qml",
+      "reason": "not allowed by the store's checks: repeating 140 ms Timer whose running (!win.done && !win.failed) is not bound to visibility or activity; gate it on visibility or activity, or list {\"item\": \"subshells/ii-p3drovfx\", \"check\": \"timer\", \"file\": \"qml/apps/music/tests/ux_integration.qml\", \"key\": \"driver\"} with a reason in tools/behaviour-allowlist.json (Timer driver)",
+      "target": "qml/apps/music/tests/ux_integration.qml"
     }
   ],
   "schema": 1
