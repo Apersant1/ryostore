@@ -4,13 +4,26 @@
     "native": "not run by updater",
     "owner": "required"
   },
-  "acceptedRevision": "35f827950532ccc6108affde7b711b20e27f9fc5",
+  "acceptedRevision": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
   "adopted": [
-    "qml/hakuspace/services/agent-repo.sh"
+    "qml/hakuspace/components/ui/Badge.qml",
+    "qml/hakuspace/components/ui/Banner.qml",
+    "qml/hakuspace/components/ui/Button.qml",
+    "qml/hakuspace/components/ui/Card.qml",
+    "qml/hakuspace/components/ui/Dropdown.qml",
+    "qml/hakuspace/components/ui/README.md",
+    "qml/hakuspace/components/ui/ScrollBar.qml",
+    "qml/hakuspace/components/ui/SearchField.qml",
+    "qml/hakuspace/components/ui/SegmentedControl.qml",
+    "qml/hakuspace/components/ui/Slider.qml",
+    "qml/hakuspace/components/ui/Switch.qml",
+    "qml/hakuspace/components/ui/TextField.qml",
+    "qml/hakuspace/components/ui/Tooltip.qml",
+    "qml/hakuspace/components/ui/qmldir"
   ],
   "automaticMerge": false,
   "blockers": [],
-  "candidate": "35f827950532ccc6108affde7b711b20e27f9fc5",
+  "candidate": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
   "changes": [
     {
       "components": [
@@ -20,126 +33,6 @@
       "local": null,
       "new": "README.md",
       "old": "README.md",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Installer, updater and packaging; the Ryoku store installs the item.",
-      "local": null,
-      "new": "scripts/core_metadata.py",
-      "old": "scripts/core_metadata.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/.hakuspace-core.json",
-      "old": "src/core/.hakuspace-core.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/.hakuspace-settings-owner.json",
-      "old": "src/core/.hakuspace-settings-owner.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/.hakuspace-settings-providers.json",
-      "old": "src/core/.hakuspace-settings-providers.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/.hakuspace-settings.json",
-      "old": "src/core/.hakuspace-settings.json",
-      "status": "M"
-    },
-    {
-      "components": [
-        "bar"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/classic/appbar_layer.py",
-      "old": "src/core/classic/appbar_layer.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/hikai/dock_icon_watch.py",
-      "old": "src/core/hikai/dock_icon_watch.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/hikai/hikai_agent_ctl.py",
-      "old": "src/core/hikai/hikai_agent_ctl.py",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/hikai/hikai_agent_settings_ctl.py",
-      "old": "src/core/hikai/hikai_agent_settings_ctl.py",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/hikai/hikai_settings_ctl.py",
-      "old": "src/core/hikai/hikai_settings_ctl.py",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "excluded: Headless backend scripts behind upstream's QML. Ryoku's daemon and shell services supply the data, and the adapters under adapters/ call them; the item ships no scripts.",
-      "local": null,
-      "new": "src/core/hikai/sysstats_snapshot.sh",
-      "old": "src/core/hikai/sysstats_snapshot.sh",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/AgentPanel.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/AgentPanel.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/AgentPanel.qml",
       "status": "M"
     },
     {
@@ -157,20 +50,180 @@
         "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/agent/AgentBackground.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/agent/AgentBackground.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/agent/AgentBackground.qml",
+      "local": "qml/hakuspace/components/TopModule.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/TopModule.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/TopModule.qml",
       "status": "M"
     },
     {
       "components": [
         "shared"
       ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/ActionMenuButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/ActionMenuPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
       "disposition": "deleted upstream",
-      "local": "qml/hakuspace/components/agent/AgentOutcomeDetails.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/agent/AgentOutcomeDetails.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/agent/AgentOutcomeDetails.qml",
+      "local": "qml/hakuspace/components/actionmenu/ActionMenuScrollBar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuScrollBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuScrollBar.qml",
       "status": "D"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/ActionMenuSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/ActionMenuSurface.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/BackendPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/BackendPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/pages/ClipboardPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ClipboardPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ClipboardPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Reached only through upstream's IPC (emoji_menu.sh) and reads rofi-emoji's database; Ryoku's clipboard history covers copying.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/EmojiPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/EmojiPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/pages/ExitPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ExitPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ExitPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/NiriAnimationOptionPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/NiriAnimationOptionPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/pages/PowerPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/PowerPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/PowerPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/RecordSourcePage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/RecordSourcePage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ShellPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ShellPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/components/actionmenu/pages/ThemeFontPage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "Ryoku adapter",
+      "local": "qml/hakuspace/components/actionmenu/pages/ThemeFontSizePage.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontSizePage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontSizePage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeWaybarPage.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeWaybarPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/actionmenu/qmldir",
+      "new": "src/home/.config/quickshell/hakuspace/components/actionmenu/qmldir",
+      "old": "src/home/.config/quickshell/hakuspace/components/actionmenu/qmldir",
+      "status": "M"
     },
     {
       "components": [
@@ -186,40 +239,260 @@
       "components": [
         "shared"
       ],
+      "disposition": "deleted upstream",
+      "local": "qml/hakuspace/components/base/HButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/base/HButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/base/HButton.qml",
+      "status": "D"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "deleted upstream",
+      "local": "qml/hakuspace/components/base/HPanel.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/base/HPanel.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/base/HPanel.qml",
+      "status": "D"
+    },
+    {
+      "components": [
+        "shared"
+      ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/agent/ChatText.js",
-      "new": "src/home/.config/quickshell/hakuspace/components/agent/ChatText.js",
-      "old": "src/home/.config/quickshell/hakuspace/components/agent/ChatText.js",
+      "local": "qml/hakuspace/components/dashboard/DashboardAgendaCard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardAgendaCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardAgendaCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardBioWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardClockCard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardClockCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardClockCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardDeviceHubWidget.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardDeviceHubWidget.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardDeviceHubWidget.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardMediaCard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardMediaCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardMediaCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/dashboard/DashboardProfileRail.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardProfileRail.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/dashboard/DashboardProfileRail.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/ControlCenter.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlCenter.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/ControlSlider.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlSlider.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/ControlSlider.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/GeneralDivider.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralDivider.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralDivider.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/GeneralItemEditor.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralItemEditor.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralItemEditor.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/GeneralList.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralList.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/GeneralList.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/HakuMenuReturnControl.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuReturnControl.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuReturnControl.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/ThemeList.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/ThemeList.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/ThemeList.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: The image editor needs upstream's ImageMagick backend (image_edit_ctl.py); Ryoku's screenshot tools (Ryoshot) edit captures.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/imageeditor/AvatarEditorOverlay.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/imageeditor/AvatarEditorOverlay.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: The image editor needs upstream's ImageMagick backend (image_edit_ctl.py); Ryoku's screenshot tools (Ryoshot) edit captures.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorInspector.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorInspector.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: The image editor needs upstream's ImageMagick backend (image_edit_ctl.py); Ryoku's screenshot tools (Ryoshot) edit captures.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorOverlay.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorOverlay.qml",
       "status": "M"
     },
     {
       "components": [
         "bar"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/appbar/AppBarMenuContent.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarMenuContent.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarMenuContent.qml",
+      "disposition": "excluded: The image editor needs upstream's ImageMagick backend (image_edit_ctl.py); Ryoku's screenshot tools (Ryoshot) edit captures.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorToolbar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/imageeditor/ImageEditorToolbar.qml",
       "status": "M"
     },
     {
       "components": [
-        "bar"
+        "shared"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/appbar/AppBarWindowCard.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarWindowCard.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/appbar/AppBarWindowCard.qml",
+      "disposition": "excluded: The image editor needs upstream's ImageMagick backend (image_edit_ctl.py); Ryoku's screenshot tools (Ryoshot) edit captures.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/imageeditor/WallpaperEditorOverlay.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/imageeditor/WallpaperEditorOverlay.qml",
       "status": "M"
     },
     {
       "components": [
-        "dock"
+        "shared"
+      ],
+      "disposition": "conflict",
+      "local": "qml/hakuspace/components/lock/LockSurface.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/lock/LockSurface.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/lock/LockSurface.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
       ],
       "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/dock/DockItem.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/dock/DockItem.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/dock/DockItem.qml",
+      "local": "qml/hakuspace/components/motion/MorphButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/motion/MorphButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/motion/MorphButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "deleted upstream",
+      "local": "qml/hakuspace/components/motion/MorphIconButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/motion/MorphIconButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/motion/MorphIconButton.qml",
+      "status": "D"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/notification/NotificationCard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/notification/NotificationCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/notification/NotificationCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/notification/NotificationCenterContent.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/notification/NotificationCenterContent.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/notification/NotificationCenterContent.qml",
       "status": "M"
     },
     {
@@ -246,10 +519,81 @@
       "components": [
         "settings"
       ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/settings/SettingsActionButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsActionButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsActionButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
       "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
       "local": null,
       "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsCategoryPage.qml",
       "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsCategoryPage.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsConfigBrowser.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsConfigBrowser.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsDurationField.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsDurationField.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSearchField.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSearchField.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSectionCard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSectionCard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSegmentedControl.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSegmentedControl.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "settings"
+      ],
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSidebar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSidebar.qml",
       "status": "M"
     },
     {
@@ -264,52 +608,373 @@
     },
     {
       "components": [
-        "shared"
+        "settings"
       ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/windownav/QuickSwitcher.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/windownav/QuickSwitcher.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/windownav/QuickSwitcher.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/windownav/WindowCard.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/windownav/WindowCard.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/windownav/WindowCard.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/components/windownav/WindowPreview.qml",
-      "new": "src/home/.config/quickshell/hakuspace/components/windownav/WindowPreview.qml",
-      "old": "src/home/.config/quickshell/hakuspace/components/windownav/WindowPreview.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "shared"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/config/Defaults.js",
-      "new": "src/home/.config/quickshell/hakuspace/config/Defaults.js",
-      "old": "src/home/.config/quickshell/hakuspace/config/Defaults.js",
+      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSwitch.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsSwitch.qml",
       "status": "M"
     },
     {
       "components": [
         "settings"
       ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/settings/SettingsTooltip.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTooltip.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTooltip.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar",
+        "settings"
+      ],
       "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
       "local": null,
-      "new": "src/home/.config/quickshell/hakuspace/config/SettingsCatalog.js",
-      "old": "src/home/.config/quickshell/hakuspace/config/SettingsCatalog.js",
+      "new": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTopBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/settings/SettingsTopBar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "excluded: Action layer pages that drive upstream-only scripts: Classic/Hikai backend switching, login-shell switching, Waybar themes, niri animation config, accent/font/size theming, desktop shortcuts and recorder source listing. Ryoku's Settings › Appearance › Style owns colours, light/dark and fonts; Ryoku owns compositor config.",
+      "local": null,
+      "new": "src/home/.config/quickshell/hakuspace/components/shortcut/ShortcutPickerView.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/shortcut/ShortcutPickerView.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarClipboard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarClipboard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarClipboard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarMorphButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarMorphButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarMorphButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarRailButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/sidebar/SidebarToolLayer.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarToolLayer.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/sidebar/SidebarToolLayer.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/TaskManagerMetricPill.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerMetricPill.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerMetricPill.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/TaskManagerMiniDashboard.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerMiniDashboard.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerMiniDashboard.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/TaskManagerSummary.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerSummary.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/TaskManagerSummary.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/glassgrid/TaskDropdown.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskDropdown.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskDropdown.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "settings"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/top/SettingsGroup.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/top/SettingsGroup.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/top/SettingsGroup.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Badge.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Badge.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Badge.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Banner.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Banner.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Banner.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Button.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Button.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Button.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Card.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Card.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Card.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Dropdown.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Dropdown.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Dropdown.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/README.md",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/README.md",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/README.md",
+      "status": "A"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/ScrollBar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/ScrollBar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/ScrollBar.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/SearchField.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/SearchField.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/SearchField.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/SegmentedControl.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/SegmentedControl.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/SegmentedControl.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Slider.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Slider.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Slider.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Switch.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Switch.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Switch.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/TextField.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/TextField.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/TextField.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/Tooltip.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/Tooltip.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/Tooltip.qml",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "adopted",
+      "local": "qml/hakuspace/components/ui/qmldir",
+      "new": "src/home/.config/quickshell/hakuspace/components/ui/qmldir",
+      "old": "src/home/.config/quickshell/hakuspace/components/ui/qmldir",
+      "status": "A"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperActionButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperActionButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperActionButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperCarousel.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperCarousel.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperCarousel.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperLayerPill.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperLayerPill.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperLayerPill.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperToolbarButton.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperToolbarButton.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperToolbarButton.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "bar"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WorkspaceToolbar.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WorkspaceToolbar.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WorkspaceToolbar.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/config/Design.qml",
+      "new": "src/home/.config/quickshell/hakuspace/config/Design.qml",
+      "old": "src/home/.config/quickshell/hakuspace/config/Design.qml",
+      "status": "M"
+    },
+    {
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/config/README.md",
+      "new": "src/home/.config/quickshell/hakuspace/config/README.md",
+      "old": "src/home/.config/quickshell/hakuspace/config/README.md",
       "status": "M"
     },
     {
@@ -324,88 +989,23 @@
     },
     {
       "components": [
-        "settings",
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/services/AgentSettingsStore.qml",
-      "new": "src/home/.config/quickshell/hakuspace/services/AgentSettingsStore.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/AgentSettingsStore.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/services/DockAppModel.js",
-      "new": "src/home/.config/quickshell/hakuspace/services/DockAppModel.js",
-      "old": "src/home/.config/quickshell/hakuspace/services/DockAppModel.js",
-      "status": "M"
-    },
-    {
-      "components": [
-        "dock",
         "services"
       ],
       "disposition": "Ryoku adapter",
-      "local": "qml/hakuspace/services/DockApps.qml",
-      "new": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
+      "local": "qml/hakuspace/services/Theme.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/Theme.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/Theme.qml",
       "status": "M"
     },
     {
       "components": [
-        "settings",
-        "services"
-      ],
-      "disposition": "excluded: Upstream's Settings panel and its script-backed stores. Ryoku Hub renders data/settings/hakuspace-settings.json, written from SettingsCatalog.js's shell preferences.",
-      "local": null,
-      "new": "src/home/.config/quickshell/hakuspace/services/SettingsCoordinator.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/SettingsCoordinator.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "settings",
         "services"
       ],
       "disposition": "Ryoku adapter",
-      "local": "qml/hakuspace/services/ShellSettingsStore.qml",
-      "new": "src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml",
+      "local": "qml/hakuspace/services/UserIdentity.qml",
+      "new": "src/home/.config/quickshell/hakuspace/services/UserIdentity.qml",
+      "old": "src/home/.config/quickshell/hakuspace/services/UserIdentity.qml",
       "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "conflict",
-      "local": "qml/hakuspace/services/UiState.qml",
-      "new": "src/home/.config/quickshell/hakuspace/services/UiState.qml",
-      "old": "src/home/.config/quickshell/hakuspace/services/UiState.qml",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "merged; local changes preserved",
-      "local": "qml/hakuspace/services/WindowNavigatorModel.js",
-      "new": "src/home/.config/quickshell/hakuspace/services/WindowNavigatorModel.js",
-      "old": "src/home/.config/quickshell/hakuspace/services/WindowNavigatorModel.js",
-      "status": "M"
-    },
-    {
-      "components": [
-        "services"
-      ],
-      "disposition": "adopted",
-      "local": "qml/hakuspace/services/agent-repo.sh",
-      "new": "src/home/.config/quickshell/hakuspace/services/agent-repo.sh",
-      "old": "src/home/.config/quickshell/hakuspace/services/agent-repo.sh",
-      "status": "A"
     },
     {
       "components": [
@@ -415,36 +1015,6 @@
       "local": null,
       "new": "tests/agent_fixture.qml",
       "old": "tests/agent_fixture.qml",
-      "status": "A"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "tests/test_agent_settings_confirmation.py",
-      "old": "tests/test_agent_settings_confirmation.py",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "tests/test_settings_agent.py",
-      "old": "tests/test_settings_agent.py",
-      "status": "D"
-    },
-    {
-      "components": [
-        "settings"
-      ],
-      "disposition": "outside port",
-      "local": null,
-      "new": "tests/test_settings_protocol.py",
-      "old": "tests/test_settings_protocol.py",
       "status": "M"
     },
     {
@@ -455,7 +1025,7 @@
       "local": null,
       "new": "tests/test_tensey_agent.py",
       "old": "tests/test_tensey_agent.py",
-      "status": "A"
+      "status": "M"
     },
     {
       "components": [
@@ -529,10 +1099,45 @@
       "path": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: activateWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); activeWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); canMinimize (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml, qml/hakuspace/components/appbar/AppBarWindowCard.qml); captureSource (used by qml/hakuspace/components/appbar/AppBarWindowCard.qml); closeWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); cycleWindow (used by qml/hakuspace/components/appbar/AppBarContent.qml); identity (used by qml/hakuspace/components/appbar/AppBarPreviewStrip.qml, qml/hakuspace/services/AppBarPreviewService.qml); launchNewInstance (used by qml/hakuspace/components/appbar/AppBarContent.qml, qml/hakuspace/components/appbar/AppBarMenuContent.qml); minimizeWindow (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml); restoreWindow (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml); toggleMinimizeWindow (used by qml/hakuspace/components/appbar/AppBarWindowCard.qml)",
       "target": "qml/hakuspace/services/DockApps.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/lock/LockSurface.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/lock/LockSurface.qml"
     }
   ],
   "disabled": false,
-  "keybindingChanges": [],
+  "keybindingChanges": [
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
+      "removed": [],
+      "status": "M"
+    },
+    {
+      "added": [],
+      "components": [
+        "shared"
+      ],
+      "disposition": "merged; local changes preserved",
+      "local": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "new": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "old": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "removed": [],
+      "status": "M"
+    }
+  ],
   "localCommits": [
     {
       "author": "carlos",
@@ -581,52 +1186,66 @@
     }
   ],
   "new": [],
-  "previous": "ed1f5271d21405351087d6c6fa3538f814a2daa7",
+  "previous": "35f827950532ccc6108affde7b711b20e27f9fc5",
   "repository": "hakuimaku/hakuspace",
   "schema": 2,
   "todo": [],
   "upstreamCommits": [
     {
       "author": "hakuimaku",
-      "sha": "1eb9f896493c3eeccc464fe9588fcca4013b5255",
-      "subject": "hikai(dock): improve app desktop entry and icon fallback resolution",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/1eb9f896493c3eeccc464fe9588fcca4013b5255"
+      "sha": "b3c0eb1be985586ccf5c53a93b21caa93555815d",
+      "subject": "feat(hikai): show shared memory capacity and request usage",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/b3c0eb1be985586ccf5c53a93b21caa93555815d"
     },
     {
       "author": "hakuimaku",
-      "sha": "e79aee4ae47a6365e3e94673e1f10d30b363be86",
-      "subject": "classic(appbar): improve desktop entry and icon fallback resolution",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/e79aee4ae47a6365e3e94673e1f10d30b363be86"
+      "sha": "461634c8612eeb2e397a5bd694c598c14945040a",
+      "subject": "feat(settings): add safety temperature warning seconds to settings",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/461634c8612eeb2e397a5bd694c598c14945040a"
     },
     {
       "author": "hakuimaku",
-      "sha": "8b2b6fab62f69a6487def78c650609c7549d4299",
-      "subject": "feat(hikai): integrate optional Tensey Agent from a user-managed checkout",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/8b2b6fab62f69a6487def78c650609c7549d4299"
+      "sha": "9d6c20f9a97c0b7a4459c419f60fde0d34206b69",
+      "subject": "Show CPU thermal warnings and stop the Tensey model (#45)",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/9d6c20f9a97c0b7a4459c419f60fde0d34206b69"
     },
     {
       "author": "hakuimaku",
-      "sha": "5eda7d16165bf5fa866f8e54110830647cc54da4",
-      "subject": "feat(hikai): refine Agent controls and add runtime telemetry",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/5eda7d16165bf5fa866f8e54110830647cc54da4"
+      "sha": "711421e31972c5fe481d278e8b3bc5d7292e3baf",
+      "subject": "feat(hikai): integrate shared memory review and agent controls",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/711421e31972c5fe481d278e8b3bc5d7292e3baf"
     },
     {
       "author": "hakuimaku",
-      "sha": "35f827950532ccc6108affde7b711b20e27f9fc5",
-      "subject": "feat(hikai): refine Agent chat and conversation workflows",
-      "url": "https://github.com/hakuimaku/hakuspace/commit/35f827950532ccc6108affde7b711b20e27f9fc5"
+      "sha": "d03bb05ea949dace0019dceb738ed5444cbdb70e",
+      "subject": "hikai: consolidate shared UI kit and semantic theme tokens",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/d03bb05ea949dace0019dceb738ed5444cbdb70e"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "74995d32964ae39c8c1f86239244fc1efc5b2034",
+      "subject": "hikai: polish ink visual tokens, spacing, and live UI bugs",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/74995d32964ae39c8c1f86239244fc1efc5b2034"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
+      "subject": "hikai: standardize slider dimensions and icon font tokens",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/562cdae4c45d918fa57276db0070256f5f1bc7ff"
     }
   ],
   "upstreams": [
     {
-      "accepted": "35f827950532ccc6108affde7b711b20e27f9fc5",
-      "candidate": "35f827950532ccc6108affde7b711b20e27f9fc5",
-      "previous": "ed1f5271d21405351087d6c6fa3538f814a2daa7",
+      "accepted": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
+      "candidate": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
+      "previous": "35f827950532ccc6108affde7b711b20e27f9fc5",
       "repo": "hakuimaku/hakuspace"
     }
   ],
   "warnings": [
-    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/DockApps.qml: src/home/.config/quickshell/hakuspace/services/DockApps.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
-    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/ShellSettingsStore.qml: src/home/.config/quickshell/hakuspace/services/ShellSettingsStore.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)"
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/components/actionmenu/pages/ThemeFontPage.qml: src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontPage.qml (Ryoku seam: HakuSpace's font family and size are the item's own settings, so the Theme page's font rows open them in Hub instead of listing fc-list's fonts.)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/components/actionmenu/pages/ThemeFontSizePage.qml: src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeFontSizePage.qml (Ryoku seam: HakuSpace's font family and size are the item's own settings, so the Theme page's font rows open them in Hub instead of listing fc-list's fonts.)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/Theme.qml: src/home/.config/quickshell/hakuspace/services/Theme.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)",
+    "Upstream changed the source of Ryoku adapter qml/hakuspace/services/UserIdentity.qml: src/home/.config/quickshell/hakuspace/services/UserIdentity.qml (Ryoku seam: replaces the upstream file with Ryoku services (see its header comment).)"
   ]
 }

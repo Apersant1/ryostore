@@ -695,6 +695,48 @@
       "sha": "35f827950532ccc6108affde7b711b20e27f9fc5",
       "subject": "feat(hikai): refine Agent chat and conversation workflows",
       "url": "https://github.com/hakuimaku/hakuspace/commit/35f827950532ccc6108affde7b711b20e27f9fc5"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "b3c0eb1be985586ccf5c53a93b21caa93555815d",
+      "subject": "feat(hikai): show shared memory capacity and request usage",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/b3c0eb1be985586ccf5c53a93b21caa93555815d"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "461634c8612eeb2e397a5bd694c598c14945040a",
+      "subject": "feat(settings): add safety temperature warning seconds to settings",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/461634c8612eeb2e397a5bd694c598c14945040a"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "9d6c20f9a97c0b7a4459c419f60fde0d34206b69",
+      "subject": "Show CPU thermal warnings and stop the Tensey model (#45)",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/9d6c20f9a97c0b7a4459c419f60fde0d34206b69"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "711421e31972c5fe481d278e8b3bc5d7292e3baf",
+      "subject": "feat(hikai): integrate shared memory review and agent controls",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/711421e31972c5fe481d278e8b3bc5d7292e3baf"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "d03bb05ea949dace0019dceb738ed5444cbdb70e",
+      "subject": "hikai: consolidate shared UI kit and semantic theme tokens",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/d03bb05ea949dace0019dceb738ed5444cbdb70e"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "74995d32964ae39c8c1f86239244fc1efc5b2034",
+      "subject": "hikai: polish ink visual tokens, spacing, and live UI bugs",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/74995d32964ae39c8c1f86239244fc1efc5b2034"
+    },
+    {
+      "author": "hakuimaku",
+      "sha": "562cdae4c45d918fa57276db0070256f5f1bc7ff",
+      "subject": "hikai: standardize slider dimensions and icon font tokens",
+      "url": "https://github.com/hakuimaku/hakuspace/commit/562cdae4c45d918fa57276db0070256f5f1bc7ff"
     }
   ]
 }

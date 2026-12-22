@@ -3849,26 +3849,6 @@
       "inventory": [
         {
           "chord": "",
-          "definition": "Shortcut {",
-          "id": "75b4f4bf4812bb27",
-          "line": 239,
-          "source": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml"
-        },
-        {
-          "chord": "TAB",
-          "definition": "sequence: \"Tab\"",
-          "id": "cb0c09329b709c2a",
-          "line": 240,
-          "source": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml"
-        }
-      ],
-      "path": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
-      "sha256": "d35096ac8731197c046a86feb8ad85587341a61c8917a2dda49b2da90d3d568c"
-    },
-    {
-      "inventory": [
-        {
-          "chord": "",
           "definition": "GlobalShortcut {",
           "id": "3b433c6a2fe80108",
           "line": 49,
@@ -4459,7 +4439,27 @@
         }
       ],
       "path": "src/home/.config/quickshell/hakuspace/components/hakumenu/HakuMenuRoot.qml",
-      "sha256": "cf208ed1212b34f793bfa010af854e4061af875706675287d8f83d856aff1557"
+      "sha256": "b89548ceec1b78992321f5d4d30f2b1e9656b00ce0991785f14d8cf202ae53ca"
+    },
+    {
+      "inventory": [
+        {
+          "chord": "",
+          "definition": "Shortcut {",
+          "id": "75b4f4bf4812bb27",
+          "line": 239,
+          "source": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml"
+        },
+        {
+          "chord": "TAB",
+          "definition": "sequence: \"Tab\"",
+          "id": "cb0c09329b709c2a",
+          "line": 240,
+          "source": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml"
+        }
+      ],
+      "path": "src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml",
+      "sha256": "e7bfdbe22fba23f78d597be1a5690864d9ee33ea8e61e837de188d87a05d244d"
     }
   ]
 }

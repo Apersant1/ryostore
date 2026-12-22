@@ -49,6 +49,16 @@
       "path": "src/home/.config/quickshell/hakuspace/services/DockApps.qml",
       "reason": "the Ryoku adapter lacks what merged files now use: activateWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); activeWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); canMinimize (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml, qml/hakuspace/components/appbar/AppBarWindowCard.qml); captureSource (used by qml/hakuspace/components/appbar/AppBarWindowCard.qml); closeWindow (used by qml/hakuspace/services/AppBarPreviewService.qml); cycleWindow (used by qml/hakuspace/components/appbar/AppBarContent.qml); identity (used by qml/hakuspace/components/appbar/AppBarPreviewStrip.qml, qml/hakuspace/services/AppBarPreviewService.qml); launchNewInstance (used by qml/hakuspace/components/appbar/AppBarContent.qml, qml/hakuspace/components/appbar/AppBarMenuContent.qml); minimizeWindow (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml); restoreWindow (used by qml/hakuspace/components/appbar/AppBarMenuContent.qml); toggleMinimizeWindow (used by qml/hakuspace/components/appbar/AppBarWindowCard.qml)",
       "target": "qml/hakuspace/services/DockApps.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml"
+    },
+    {
+      "path": "src/home/.config/quickshell/hakuspace/components/lock/LockSurface.qml",
+      "reason": "overlapping upstream and local edits",
+      "target": "qml/hakuspace/components/lock/LockSurface.qml"
     }
   ],
   "schema": 1

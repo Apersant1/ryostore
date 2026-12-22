@@ -6,7 +6,7 @@ import "../../services"
 import "../../config/UiCatalog.js" as UiCatalog
 import "../base" as Base
 import "../motion" as Motion
-import "../settings" as Settings
+import "../ui" as UI
 import "../flare" as Flare
 import "WorkspaceGeometry.js" as WorkspaceGeometry
 
@@ -525,7 +525,7 @@ FocusScope {
                     radius: root.workspaceVertical ? Math.max(0, typeLane.radius - mediaChoices.x) : 0
                     expandedVisual: !root.workspace
                     hoverXScaleDelta: root.workspace ? 0 : 0.08
-                    hoverScaleDelta: root.workspace ? 0 : 0.012
+                    hoverScaleDelta: root.workspace ? 0 : Theme.controlHoverScaleDelta
                     pressXScaleDelta: root.workspaceVertical ? 0 : 0.13
                     pressScaleDelta: root.workspaceVertical ? 0 : 0.045
                     fontSize: root.workspaceVertical ? Theme.fontSize : root.workspace ? Theme.fontSize + 1 : Theme.fontSize - 1
@@ -601,12 +601,12 @@ FocusScope {
             hoverForegroundColor: Theme.fg
             disabledForegroundColor: Theme.fg
             disabledOpacity: 1
-            hoverScaleDelta: 0.1
+            hoverScaleDelta: Theme.controlHoverScaleDeltaStrong
             pressScaleDelta: 0.04
             onClicked: UiState.enterWallpaperWorkspace()
             Keys.priority: Keys.BeforeItem
             Keys.onPressed: event => root.handleShortcut(event)
-            Settings.SettingsTooltip {
+            UI.Tooltip {
                 objectName: "wallpaper-open-workspace-tooltip"
                 target: openWorkspaceButton
                 text: openWorkspaceButton.description
@@ -717,11 +717,11 @@ FocusScope {
                         width: root.workspaceVertical ? categoryScroll.width : Math.min(220, Math.max(64, categoryLabel.implicitWidth + 24))
                         height: root.workspaceVertical ? root.sideGeometry.categoryRowHeight : root.categoryTabHeight
                         radius: Math.min(height, root.categoryTabHeight) / 2
-                        border.width: root.workspaceVertical && activeFocus ? 1 : 0
+                        border.width: root.workspaceVertical && activeFocus ? Theme.controlBorderWidth : 0
                         border.color: Theme.accent
                         selectedForegroundColor: Theme.onAccentColor
                         // The moving pill owns selection; buttons retain text, focus and input.
-                        hoverScaleDelta: 0.05
+                        hoverScaleDelta: Theme.controlHoverScaleDelta
                         hoverXScaleDelta: 0
                         idleColor: "transparent"
                         selectedColor: "transparent"

@@ -527,11 +527,6 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L1348 `Shortcut {`; keys: dynamic (f09d6ff1e7fc748c)
 - L1349 `sequence: StandardKey.Cancel`; keys: dynamic (de56a75620d71ed4)
 
-### src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml
-
-- L239 `Shortcut {`; keys: dynamic (75b4f4bf4812bb27)
-- L240 `sequence: &quot;Tab&quot;`; keys: TAB (cb0c09329b709c2a)
-
 ### src/home/.config/quickshell/hakuspace/services/WindowNavigator.qml
 
 - L49 `GlobalShortcut {`; keys: dynamic (3b433c6a2fe80108)
@@ -621,3 +616,8 @@ Unported definitions below are audit findings, not working shortcut claims.
 - L114 `sequences: [&quot;Ctrl+Left&quot;, &quot;Alt+Left&quot;]`; keys: CTRL+LEFT / ALT+LEFT (fb3323a339c72c42)
 - L122 `Shortcut {`; keys: dynamic (f4f4dad475fc2c92)
 - L123 `sequences: [&quot;Ctrl+Right&quot;, &quot;Alt+Right&quot;]`; keys: CTRL+RIGHT / ALT+RIGHT (d1696a37adecd892)
+
+### src/home/.config/quickshell/hakuspace/components/wallpaper/WallpaperBrowser.qml
+
+- L239 `Shortcut {`; keys: dynamic (75b4f4bf4812bb27)
+- L240 `sequence: &quot;Tab&quot;`; keys: TAB (cb0c09329b709c2a)

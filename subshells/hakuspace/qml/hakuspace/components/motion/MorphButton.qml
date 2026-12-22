@@ -5,6 +5,7 @@ Rectangle {
     id: root
 
     property string text: ""
+    property string fontFamily: Theme.fontFamily
     property int fontSize: 0
     property bool selected: false
     property bool focused: false
@@ -13,6 +14,7 @@ Rectangle {
     property bool externalPressed: false
     property bool selectedOverridesHover: false
     property bool hoverScaleOnly: false
+    property bool customContent: false
     property string clickSound: "ui.click"
     property string hoverSound: "ui.hover"
 
@@ -41,6 +43,8 @@ Rectangle {
     property real hoverXScaleDelta: 0.0
     property real pressXScaleDelta: 0.0
     property bool expandedVisual: false
+    property int expandedBorderWidth: 0
+    property color expandedBorderColor: "transparent"
     property real hoverFadeAmount: 0.0
     readonly property real horizontalScale: 1
         + motion.hoverProgress * (hoverScaleOnly ? 0 : hoverXScaleDelta)
@@ -115,6 +119,8 @@ Rectangle {
         height: root.height
         radius: root.radius
         color: root.targetBackground
+        border.width: root.expandedBorderWidth
+        border.color: root.expandedBorderColor
         opacity: Math.max(0, Math.min(1,
             root.hoverScaleOnly ? 1 : 1 - root.hoverFadeAmount + motion.hoverProgress * root.hoverFadeAmount))
 
@@ -171,10 +177,10 @@ Rectangle {
         id: label
         z: 1
         anchors.centerIn: parent
-        visible: root.text.length > 0
+        visible: !root.customContent && root.text.length > 0
         text: root.text
         color: root.foreground
-        font.family: Theme.fontFamily
+        font.family: root.fontFamily
         font.pixelSize: root.fontSize > 0 ? root.fontSize : Theme.fontSize
     }
 

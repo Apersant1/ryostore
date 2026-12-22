@@ -278,7 +278,7 @@
       "destination": "data/KEYBINDINGS.md",
       "install": true,
       "mode": "0644",
-      "sha256": "0914ead2641c4f4ae5daab5dc49833c84b4dfb602a511aae84b19db43f9cbc03",
+      "sha256": "fbf58d5625afa5fedd18150425c8e42be2731ab690d37594270a87ce478ad880",
       "size": 78913,
       "source": "data/KEYBINDINGS.md"
     },
@@ -342,7 +342,7 @@
       "destination": "data/keybindings.json",
       "install": true,
       "mode": "0644",
-      "sha256": "65fcdaee6038ede8382193e2c5468cc0f5b8ddd35a32b8c8c310daeeb987f1aa",
+      "sha256": "d1568140018c341a68d44d019fd5292de5145fd1f4b618553bc45834d9dfd70e",
       "size": 163629,
       "source": "data/keybindings.json"
     },
@@ -478,16 +478,16 @@
       "destination": "data/upstream/UPDATE.md",
       "install": true,
       "mode": "0644",
-      "sha256": "82434bfad5c03031a9e241e86d5f8af68795a4f5f3b8180aaec84b1508c13414",
-      "size": 16564,
+      "sha256": "073fc741f63806c10b5bf3ad33b5ebc9344331543b037a339739ad328fd2dc09",
+      "size": 20291,
       "source": "data/upstream/UPDATE.md"
     },
     {
       "destination": "data/upstream/conflicts.json",
       "install": true,
       "mode": "0644",
-      "sha256": "638b4e34059f85d27ea165cffa80a8970d069899b35285db20404f3a5d086719",
-      "size": 5646,
+      "sha256": "87bc2a1b32bd310057170a9cea3b75239e0a856d56c7d414eb65db4e6003f57a",
+      "size": 6118,
       "source": "data/upstream/conflicts.json"
     },
     {
@@ -502,8 +502,8 @@
       "destination": "data/upstream/credits.json",
       "install": true,
       "mode": "0644",
-      "sha256": "1e834aafcfc85f092a8901941316ce703d25b04b8587db04381a0d5fdec482ff",
-      "size": 32358,
+      "sha256": "aeb0c335bf82331291d10dfd3f468dd7ee9dcf83d89c44c0df7b514b10213a4b",
+      "size": 34328,
       "source": "data/upstream/credits.json"
     },
     {
@@ -518,7 +518,7 @@
       "destination": "data/upstream/integration.json",
       "install": true,
       "mode": "0644",
-      "sha256": "42abaf789243dd79b8fb53892cc9876122d8c6eb227bd58ec6651c998e655320",
+      "sha256": "ac144cdab3b9795bcd425bd0fa31e5c0bf78a8c3c57504de6fba1baf4c6aabe2",
       "size": 40190,
       "source": "data/upstream/integration.json"
     },
@@ -526,16 +526,16 @@
       "destination": "data/upstream/lock.json",
       "install": true,
       "mode": "0644",
-      "sha256": "9adc93bae2b8bbd47e1a91b5c8c2f4b81318a81678a9b2ab577337c04c2b4ced",
-      "size": 145247,
+      "sha256": "53775d834258c045a3aac3822fac62741fef10fb84bbde6e7ce95ae8aae1aad5",
+      "size": 151340,
       "source": "data/upstream/lock.json"
     },
     {
       "destination": "data/upstream/report.json",
       "install": true,
       "mode": "0644",
-      "sha256": "d6460c1cf6a292619bba92592081452d0f814d128a763a11d864430a9bcaab0d",
-      "size": 27296,
+      "sha256": "82c2816229be29380d935d36bdff97a167fad02c688f309fd7ade2f7f46bb0c9",
+      "size": 55311,
       "source": "data/upstream/report.json"
     },
     {
@@ -1142,8 +1142,8 @@
       "destination": "qml/hakuspace/components/TopModule.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "9dd89b2b43680825c2eb9d735a72e24790246ba6a17f9cb28c8e9562f8647a6b",
-      "size": 6057,
+      "sha256": "01d33bc352506fb80d422cc33f836e311c5c92e95adfa02e0910e8e84de8330c",
+      "size": 6059,
       "source": "qml/hakuspace/components/TopModule.qml"
     },
     {
@@ -1190,8 +1190,8 @@
       "destination": "qml/hakuspace/components/actionmenu/ActionMenuButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "5e0e22c0eff9cb27de4f36b99b9a7bc099bfd77591faf5dc46c8e85d424dd035",
-      "size": 7428,
+      "sha256": "4f1da1490e7ce2ff829524806bc23762af85ae49f4fa34527c401d85ef97fc88",
+      "size": 7566,
       "source": "qml/hakuspace/components/actionmenu/ActionMenuButton.qml"
     },
     {
@@ -1206,17 +1206,9 @@
       "destination": "qml/hakuspace/components/actionmenu/ActionMenuPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d84638d94bcc0df4b117f529b2bcfa7f79965ea14981034a781a924379e11ca6",
-      "size": 6117,
+      "sha256": "e61f93cf80d0406c48484147cd49811919fef64873564b11fc60d7171105cccc",
+      "size": 6121,
       "source": "qml/hakuspace/components/actionmenu/ActionMenuPage.qml"
-    },
-    {
-      "destination": "qml/hakuspace/components/actionmenu/ActionMenuScrollBar.qml",
-      "install": true,
-      "mode": "0644",
-      "sha256": "2ddd6e53a9319f5afb4b6f17c4485e6d50912474ee5f8b3b650c268712cdae1a",
-      "size": 80,
-      "source": "qml/hakuspace/components/actionmenu/ActionMenuScrollBar.qml"
     },
     {
       "destination": "qml/hakuspace/components/actionmenu/ActionMenuSelectionPill.qml",
@@ -1230,16 +1222,16 @@
       "destination": "qml/hakuspace/components/actionmenu/ActionMenuSurface.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "fc748d83b5135363acdb749b58f3a63629560ab1cf4b4b2093eb4926c1143d76",
-      "size": 39578,
+      "sha256": "3c118245e3e5ab5b2d8592a31b6def52cffe1817d01a1f3481a14695d42760d0",
+      "size": 38976,
       "source": "qml/hakuspace/components/actionmenu/ActionMenuSurface.qml"
     },
     {
       "destination": "qml/hakuspace/components/actionmenu/pages/ClipboardPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4cb909c92eae6a3d573a06c3cb5d90a508d2eff15cd62bca99196af067ff5af3",
-      "size": 19317,
+      "sha256": "8b1f639713cdf61a897fd0d7f9b103e7f846c7fa79e719590810e40d769b26ff",
+      "size": 19260,
       "source": "qml/hakuspace/components/actionmenu/pages/ClipboardPage.qml"
     },
     {
@@ -1254,16 +1246,16 @@
       "destination": "qml/hakuspace/components/actionmenu/pages/ExitPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "0b2ea36007e3ad0ee1196d9e10d6cb9457ecc993d8ed8214aabc8dbc715f6797",
-      "size": 14193,
+      "sha256": "c9154326f11bdeed5f2f58796c759d54e6dc9d913c7a06093643b84ff1d1a63d",
+      "size": 14267,
       "source": "qml/hakuspace/components/actionmenu/pages/ExitPage.qml"
     },
     {
       "destination": "qml/hakuspace/components/actionmenu/pages/PowerPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f251a851997568752217d4daf6117da69a84a98514d0ce08e1f6d7e65244c34f",
-      "size": 6962,
+      "sha256": "c4b98fa7a2fe23d3c705ee03d53ff127565138bfac7ce585a00f64dd9f39fe1b",
+      "size": 6982,
       "source": "qml/hakuspace/components/actionmenu/pages/PowerPage.qml"
     },
     {
@@ -1310,8 +1302,8 @@
       "destination": "qml/hakuspace/components/actionmenu/qmldir",
       "install": true,
       "mode": "0644",
-      "sha256": "fa0a36ba897723494f0ba0770552ae02d243593952fcaa8e707a1ac3815d0175",
-      "size": 296,
+      "sha256": "1d4f9d26040493bae5b3e75efb2f239e3e15c27d4037620f4cf6130debf48bb2",
+      "size": 248,
       "source": "qml/hakuspace/components/actionmenu/qmldir"
     },
     {
@@ -1326,8 +1318,8 @@
       "destination": "qml/hakuspace/components/agent/AgentSurface.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "c293cf2946a2f311da66bd92b588b648d44947b76ff339bfec03600d8ae1b002",
-      "size": 69230,
+      "sha256": "eef7c54c82ecab8fe34ec7ec4f201ea1f9dd3627a42d3de7c93c046f202e80e7",
+      "size": 87698,
       "source": "qml/hakuspace/components/agent/AgentSurface.qml"
     },
     {
@@ -1579,28 +1571,12 @@
       "source": "qml/hakuspace/components/base/FloatingTooltip.qml"
     },
     {
-      "destination": "qml/hakuspace/components/base/HButton.qml",
-      "install": true,
-      "mode": "0644",
-      "sha256": "55ad27d08366a05d5176b7cec5003d146977ca78f3ee7f72a427296125292e4d",
-      "size": 522,
-      "source": "qml/hakuspace/components/base/HButton.qml"
-    },
-    {
       "destination": "qml/hakuspace/components/base/HDrawer.qml",
       "install": true,
       "mode": "0644",
       "sha256": "698e9ecbce34b057b6baf5e3d2f50783cd7e80b9510cca532b4b3ad3c9bf6788",
       "size": 3307,
       "source": "qml/hakuspace/components/base/HDrawer.qml"
-    },
-    {
-      "destination": "qml/hakuspace/components/base/HPanel.qml",
-      "install": true,
-      "mode": "0644",
-      "sha256": "e276beee4e95174927a27d54b16b566abe40ed6657b37e83a7fd582b722936ba",
-      "size": 207,
-      "source": "qml/hakuspace/components/base/HPanel.qml"
     },
     {
       "destination": "qml/hakuspace/components/base/HTooltip.qml",
@@ -1678,8 +1654,8 @@
       "destination": "qml/hakuspace/components/dashboard/DashboardAgendaCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "dedad4b18329e452c46ea733ae5fdf7beb6173347738895bd1413f31c851d77b",
-      "size": 25123,
+      "sha256": "59c10e62e5aaa30bafbcefefc166a371f71ef8e7934a4ff736cfe64a5e109dbb",
+      "size": 21573,
       "source": "qml/hakuspace/components/dashboard/DashboardAgendaCard.qml"
     },
     {
@@ -1694,8 +1670,8 @@
       "destination": "qml/hakuspace/components/dashboard/DashboardBioWidget.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "37863b4339b61d99c191674f887a66ecf0828dce35f4cf68b0fd12dbbcdac6c7",
-      "size": 4507,
+      "sha256": "16b58aece13539647ccb6fd06a51b6237ba7bad9fb4e0e3bbfd20bdf06013196",
+      "size": 3178,
       "source": "qml/hakuspace/components/dashboard/DashboardBioWidget.qml"
     },
     {
@@ -1718,16 +1694,16 @@
       "destination": "qml/hakuspace/components/dashboard/DashboardClockCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f7b7f28cd5f665c8ab992ef2758c254cb7e330b425e81bdbe77c3c3bdd146331",
-      "size": 14115,
+      "sha256": "72f7c9af436c63564fbecc5cdd3974b4c0ef38139e14763f6097beb5f717b4d1",
+      "size": 12473,
       "source": "qml/hakuspace/components/dashboard/DashboardClockCard.qml"
     },
     {
       "destination": "qml/hakuspace/components/dashboard/DashboardDeviceHubWidget.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "d1e312e16307a72e8c93f04036dffe22f7eff327630c132a08e5df7c9a39547a",
-      "size": 63748,
+      "sha256": "c71efb081fa0db24371b5c4b9b6ab22d89351f812ababef368ccac8e6cc93d00",
+      "size": 60742,
       "source": "qml/hakuspace/components/dashboard/DashboardDeviceHubWidget.qml"
     },
     {
@@ -1742,16 +1718,16 @@
       "destination": "qml/hakuspace/components/dashboard/DashboardMediaCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "dfa4b4ce9d529b9718f47b4f9bbcb0775c11e5ed46a2ffa5219d635232d9bbc0",
-      "size": 18496,
+      "sha256": "eb95649d7b6e5b015568b9ec48d1a4a1eeca8a25cbff93c9170e4b783499b965",
+      "size": 15861,
       "source": "qml/hakuspace/components/dashboard/DashboardMediaCard.qml"
     },
     {
       "destination": "qml/hakuspace/components/dashboard/DashboardProfileRail.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e921affa15d8bfc1a3ae3756422891865db6b7508f8119a89454448f83e2836a",
-      "size": 3738,
+      "sha256": "c40c63bcbd229ce0acd12f615201109001e4d7a937a5c45a650629718ec234a3",
+      "size": 2893,
       "source": "qml/hakuspace/components/dashboard/DashboardProfileRail.qml"
     },
     {
@@ -1894,16 +1870,16 @@
       "destination": "qml/hakuspace/components/hakumenu/ControlCenter.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e429505bd93dd80b984ed31c7414920c47422a83424c19c67099e953bac51e36",
-      "size": 26544,
+      "sha256": "d9ca785f783e1a34f954164882842accf896bda2f85cd5582d546d075c64c73f",
+      "size": 27898,
       "source": "qml/hakuspace/components/hakumenu/ControlCenter.qml"
     },
     {
       "destination": "qml/hakuspace/components/hakumenu/ControlSlider.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7451a6f5c1a678e88db3b834303b3686f30982280fff930e8221aa86f988a6d1",
-      "size": 5372,
+      "sha256": "2606cb9242e38c1c58974ab7c7e42d458f91361b5ead444507492a6a06365392",
+      "size": 5337,
       "source": "qml/hakuspace/components/hakumenu/ControlSlider.qml"
     },
     {
@@ -1926,24 +1902,24 @@
       "destination": "qml/hakuspace/components/hakumenu/GeneralDivider.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "6163dd22462f35000dde6a1683992b8980ea6b4deb4f0453fd39ebdd9412fd6c",
-      "size": 1410,
+      "sha256": "6781881bc7a71341b0f2f35fb557301a2943475ab6664bc62481d1e3b1477e5f",
+      "size": 1202,
       "source": "qml/hakuspace/components/hakumenu/GeneralDivider.qml"
     },
     {
       "destination": "qml/hakuspace/components/hakumenu/GeneralItemEditor.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4ab155f065c0580f1794bc50a34f5e171643ac9b3f647171dc7fd4c77b088c8f",
-      "size": 10218,
+      "sha256": "c6501e04e8d5f701a0be01833c45354024a9c92fcc64b69b82ce347a7c04f4b9",
+      "size": 9676,
       "source": "qml/hakuspace/components/hakumenu/GeneralItemEditor.qml"
     },
     {
       "destination": "qml/hakuspace/components/hakumenu/GeneralList.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "e146c28b6f09b3ba918cc3485f958fa2905e3284b3d67d80a90e1cc4f1b4cb40",
-      "size": 21286,
+      "sha256": "6abf3620b30a8704e69a570fc0327ac6b5b8bc5b8452908a527a297eac12275c",
+      "size": 21653,
       "source": "qml/hakuspace/components/hakumenu/GeneralList.qml"
     },
     {
@@ -1982,16 +1958,16 @@
       "destination": "qml/hakuspace/components/hakumenu/HakuMenuReturnControl.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "9069f796ed3c98697576aa33ed4cc711173d018744f70c1983f1d3117710b4fb",
-      "size": 4067,
+      "sha256": "c35d8491958e0e80f4ddb521511e2b05edae69007ac75040f43c02f9675d4c02",
+      "size": 4107,
       "source": "qml/hakuspace/components/hakumenu/HakuMenuReturnControl.qml"
     },
     {
       "destination": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "cf208ed1212b34f793bfa010af854e4061af875706675287d8f83d856aff1557",
-      "size": 16856,
+      "sha256": "b89548ceec1b78992321f5d4d30f2b1e9656b00ce0991785f14d8cf202ae53ca",
+      "size": 16815,
       "source": "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml"
     },
     {
@@ -2014,8 +1990,8 @@
       "destination": "qml/hakuspace/components/hakumenu/ThemeList.qml",
       "install": true,
       "mode": "0755",
-      "sha256": "6005be97496bdea0dba17580df100211db38ace01558dd8ce51e031d9f5dc3ac",
-      "size": 35650,
+      "sha256": "d14240d1c38d4f8848579abfaa853f1c4a8987a880e5ca223c030dc0f0698ed7",
+      "size": 37699,
       "source": "qml/hakuspace/components/hakumenu/ThemeList.qml"
     },
     {
@@ -2102,17 +2078,9 @@
       "destination": "qml/hakuspace/components/motion/MorphButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "080093d4eff25ce2b3784445d5ac8a9e783c53fa5ff4927a88ccfd2e80b7390f",
-      "size": 7229,
+      "sha256": "ac8f2c14d75fd5cf6569e9bd8413cc236ee41bc2cba68fd73b341c884be1b55b",
+      "size": 7527,
       "source": "qml/hakuspace/components/motion/MorphButton.qml"
-    },
-    {
-      "destination": "qml/hakuspace/components/motion/MorphIconButton.qml",
-      "install": true,
-      "mode": "0644",
-      "sha256": "3a4c4f9af29faad7078cfa60e8d7474376ed1e4111c7d49d105e6092c8cf35cb",
-      "size": 698,
-      "source": "qml/hakuspace/components/motion/MorphIconButton.qml"
     },
     {
       "destination": "qml/hakuspace/components/motion/PanelRevealGeometry.js",
@@ -2134,16 +2102,16 @@
       "destination": "qml/hakuspace/components/notification/NotificationCard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7e19c265cfcabb96ed833321405c221104bc0ec6a5c8819f2932290ffbe4dee7",
-      "size": 5081,
+      "sha256": "ab1109cb9e179b5475bfca65330499d5b6ea97393ecf2892ad2b7a993ccbcf02",
+      "size": 5042,
       "source": "qml/hakuspace/components/notification/NotificationCard.qml"
     },
     {
       "destination": "qml/hakuspace/components/notification/NotificationCenterContent.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1cb73cb56ff66f84ffa9c103f818fe27fc0718701ddc514c5d166f3bd248cd98",
-      "size": 4840,
+      "sha256": "97c29972d10cf5e737deb584e4506686d0b6c447ca73d912e72389fe29f47975",
+      "size": 4472,
       "source": "qml/hakuspace/components/notification/NotificationCenterContent.qml"
     },
     {
@@ -2158,8 +2126,8 @@
       "destination": "qml/hakuspace/components/settings/AgentSettingsPage.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "fb54cead65fe6619f041326ba4cd3ffa4201d8329c3f15e5904f6cad7ff5d2bf",
-      "size": 24521,
+      "sha256": "cebb945b67a5afad3c6c10c950422f52b6eddffc5d9476fe341a80e2a0bdb1a9",
+      "size": 24572,
       "source": "qml/hakuspace/components/settings/AgentSettingsPage.qml"
     },
     {
@@ -2198,16 +2166,16 @@
       "destination": "qml/hakuspace/components/settings/SettingsActionButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "57eef808d17ad55a6fa50b2b7e59e2e54274efa788246e9b79c64baa62752cfe",
-      "size": 1911,
+      "sha256": "bab9b39b901f28721e6802c6d0475abd8e5c93987c41f43d458e356ba0207c4f",
+      "size": 1832,
       "source": "qml/hakuspace/components/settings/SettingsActionButton.qml"
     },
     {
       "destination": "qml/hakuspace/components/settings/SettingsTooltip.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "1f431f20fe32b5fec785ca2fbb1a53d11d5ecfbd66fbc2c113a8f8e8cc8e44bf",
-      "size": 125,
+      "sha256": "51e57e4d539a3e09d59c63515454e1e52393ffb669bb45ec6be5d084df918433",
+      "size": 111,
       "source": "qml/hakuspace/components/settings/SettingsTooltip.qml"
     },
     {
@@ -2254,8 +2222,8 @@
       "destination": "qml/hakuspace/components/sidebar/SidebarClipboard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "87d08e1aad05b505a379a51ae1ccc1ea1c0c6e88869ec562ee0b56338d209947",
-      "size": 7106,
+      "sha256": "b813e899ba70eae66b0a3147752b70d21b631460e5111fc3f4bf5301bf998e1b",
+      "size": 7130,
       "source": "qml/hakuspace/components/sidebar/SidebarClipboard.qml"
     },
     {
@@ -2278,16 +2246,16 @@
       "destination": "qml/hakuspace/components/sidebar/SidebarMorphButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "12efee53dc9a28e04c491243fd4467feef1b24b16bef2b71e73f0975cd382217",
-      "size": 592,
+      "sha256": "052f35683607c72e39dad12260297c58129a1927a1f17de6047b85a17b85bb1f",
+      "size": 638,
       "source": "qml/hakuspace/components/sidebar/SidebarMorphButton.qml"
     },
     {
       "destination": "qml/hakuspace/components/sidebar/SidebarRailButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "877611fa20833764c844ce6db710e40fbd9f460db10625ff923ac8c12ddb8de1",
-      "size": 520,
+      "sha256": "29114286ea0d9dd716869558c7d10e8ff58ca055f0fd044fbf944a995fe68cff",
+      "size": 580,
       "source": "qml/hakuspace/components/sidebar/SidebarRailButton.qml"
     },
     {
@@ -2310,8 +2278,8 @@
       "destination": "qml/hakuspace/components/sidebar/SidebarToolLayer.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "11db44c9a0833b7917e80bf7782df8a8daafded16fd9c00f6f71d18294018383",
-      "size": 5938,
+      "sha256": "68700bbcd95241678aa347a01812242f68598f30f558d1c2fc610ec893b33b76",
+      "size": 5926,
       "source": "qml/hakuspace/components/sidebar/SidebarToolLayer.qml"
     },
     {
@@ -2342,8 +2310,8 @@
       "destination": "qml/hakuspace/components/taskmanager/TaskManagerMetricPill.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4645f2867da93ee1c865b3e04a4b428b4a9033d606ac9b0a037af37c48f1fdc2",
-      "size": 15179,
+      "sha256": "2153b932e7d3be918862acdfebfdc33bb69ef9f4a6915b1d3b2aeb32fde80a01",
+      "size": 15173,
       "source": "qml/hakuspace/components/taskmanager/TaskManagerMetricPill.qml"
     },
     {
@@ -2358,8 +2326,8 @@
       "destination": "qml/hakuspace/components/taskmanager/TaskManagerMiniDashboard.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "f06318445a5d3a3a0467acab5799cd4d3635395f0a8174fd3692908b1c151836",
-      "size": 60596,
+      "sha256": "6bb68c3d94c30d2b596a88dfdcf3f0324c694841155d3dff7ba01afc1751bbaa",
+      "size": 60739,
       "source": "qml/hakuspace/components/taskmanager/TaskManagerMiniDashboard.qml"
     },
     {
@@ -2382,16 +2350,16 @@
       "destination": "qml/hakuspace/components/taskmanager/TaskManagerSummary.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "4fdceeae839303d5609fc4cfe36c5f1509b4c4ce9fd9567dd0f19c152b2f8415",
-      "size": 5589,
+      "sha256": "1561f11e3e5da177670e3a174d053c90c5d53eca8074980c409771b48d35c456",
+      "size": 5700,
       "source": "qml/hakuspace/components/taskmanager/TaskManagerSummary.qml"
     },
     {
       "destination": "qml/hakuspace/components/taskmanager/glassgrid/TaskDropdown.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "7b315d50af161162d3029f81b1335c18886ec8fbbbb849b55d3b9cd6c18a1ea3",
-      "size": 8786,
+      "sha256": "ba4e1cc90a121b7b1c75f208fb511c8ea6617deb81e4befcb5e8af953a35c320",
+      "size": 8780,
       "source": "qml/hakuspace/components/taskmanager/glassgrid/TaskDropdown.qml"
     },
     {
@@ -2414,16 +2382,16 @@
       "destination": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "61a0c71d1a9f88094e2c0aa150da36b8b2d7ab71654bcdfa8b19fadb991afb41",
-      "size": 36926,
+      "sha256": "80100371706afa079f7449c706c4df42eb4ba82fa309ea80bf955df2370bb187",
+      "size": 37058,
       "source": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml"
     },
     {
       "destination": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "084a9de637ff1a97759e84660b4669e805813b62d959cde805691c4486474b89",
-      "size": 4707,
+      "sha256": "5f7b8eccab6df2b03cf27293c15c27538900af9badf771fb49842fbb50a70958",
+      "size": 4797,
       "source": "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml"
     },
     {
@@ -2534,8 +2502,8 @@
       "destination": "qml/hakuspace/components/top/SettingsGroup.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "b6bdd4018044ed21e74ee1161d610be981e09de61f612c8e4f85ccd3895ee745",
-      "size": 9298,
+      "sha256": "6f2cc97c946780f6feeeb65fa935a857655cd20e009400c65df9e1120178121b",
+      "size": 9292,
       "source": "qml/hakuspace/components/top/SettingsGroup.qml"
     },
     {
@@ -2587,19 +2555,131 @@
       "source": "qml/hakuspace/components/top/qmldir"
     },
     {
+      "destination": "qml/hakuspace/components/ui/Badge.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "52edaed8a65d809e21e364d035fc0d51ab4b2b345598e7c8bb45714f45f9cd1c",
+      "size": 2716,
+      "source": "qml/hakuspace/components/ui/Badge.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Banner.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "04e7b0d6427ef7cf174c306e190ff1a5167c3e144bd3c983ffcb8ebee2c40a2c",
+      "size": 8948,
+      "source": "qml/hakuspace/components/ui/Banner.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Button.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "75e7a4f4d0f925841a9f4fd9fce41673e87b35b0f50ae5134ae2a491068a43e7",
+      "size": 4527,
+      "source": "qml/hakuspace/components/ui/Button.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Card.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "8e0613d59874a263ce69b325bb9e8fa43fada76f4b250d5ad1f58744e2520209",
+      "size": 2054,
+      "source": "qml/hakuspace/components/ui/Card.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Dropdown.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "09536de0834b9d98f920b9e72dfd3bff37d808144c660ab59861173cb5751732",
+      "size": 23034,
+      "source": "qml/hakuspace/components/ui/Dropdown.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/README.md",
+      "install": true,
+      "mode": "0644",
+      "sha256": "ea94d489e3e93bb054831f3b9261e65d0fd4c6236decf1fa7f2b484625a90daf",
+      "size": 6296,
+      "source": "qml/hakuspace/components/ui/README.md"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/ScrollBar.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "01608299a5b659e0f07ce94fe713924c2c18f647b21b967c84bfe27234c25955",
+      "size": 51,
+      "source": "qml/hakuspace/components/ui/ScrollBar.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/SearchField.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "2d67af3f50fee55c36a37791f77b718bc33747e253f396b24aa0d4d5a74af206",
+      "size": 318,
+      "source": "qml/hakuspace/components/ui/SearchField.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/SegmentedControl.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "97f1151d75e68d715a17a1441901d70238294c08dde2de7005d999cfafbccbc0",
+      "size": 5669,
+      "source": "qml/hakuspace/components/ui/SegmentedControl.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Slider.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "9d39712eb9796cc03010eb54045863b712a9e04ac7f20c4091d5467a2f7efecc",
+      "size": 2759,
+      "source": "qml/hakuspace/components/ui/Slider.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Switch.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "317fe2b202f1c0596c1b8ce69849ae202b1db16422bc7271e84673419e5888ae",
+      "size": 3069,
+      "source": "qml/hakuspace/components/ui/Switch.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/TextField.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "74819dde8c25617b27620cf0cf6acb5a34998d23bec521b7555e6a280bb59c8e",
+      "size": 4125,
+      "source": "qml/hakuspace/components/ui/TextField.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/Tooltip.qml",
+      "install": true,
+      "mode": "0644",
+      "sha256": "6ccb93d1c32d5205a4d77b522f9b8b7dac57ed90441252f24d95ea039b575265",
+      "size": 50,
+      "source": "qml/hakuspace/components/ui/Tooltip.qml"
+    },
+    {
+      "destination": "qml/hakuspace/components/ui/qmldir",
+      "install": true,
+      "mode": "0644",
+      "sha256": "80dcab69b1b47f15da8e7dadf88cbbeeefa872b7e8fdabfcb7649f44e64a6d45",
+      "size": 316,
+      "source": "qml/hakuspace/components/ui/qmldir"
+    },
+    {
       "destination": "qml/hakuspace/components/wallpaper/WallpaperActionButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "3783f7f71d8a4c7396cd69f0155bb0ef084ffc072fd3ff2300580a2477f92dcd",
-      "size": 1024,
+      "sha256": "25f55004fdabec23e28e57422ae85fa9a2f02fa24b653fc427e8c6f770d18b62",
+      "size": 1188,
       "source": "qml/hakuspace/components/wallpaper/WallpaperActionButton.qml"
     },
     {
       "destination": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "26be4de3da839535bb8ad921f8053bec4bb4e68475ade4336883fa6b4f472611",
-      "size": 50116,
+      "sha256": "a630366ab56c08c64bd0da3444c51ad9c06d9d07df01f52fc265ab43e8ee9276",
+      "size": 50191,
       "source": "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml"
     },
     {
@@ -2614,16 +2694,16 @@
       "destination": "qml/hakuspace/components/wallpaper/WallpaperCarousel.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "df0e06653645277a0ea20ad9fa89a8900bb9557e5c518e85beb124b6343da926",
-      "size": 40893,
+      "sha256": "520cc2a09b700a79f3e545dc6f5f50766b75fa079b00c852dc559b67ae9123c4",
+      "size": 40911,
       "source": "qml/hakuspace/components/wallpaper/WallpaperCarousel.qml"
     },
     {
       "destination": "qml/hakuspace/components/wallpaper/WallpaperLayerPill.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "ba614a9744f3f311248445d9ef7628674126eb22f2471f8099596f2103ac565e",
-      "size": 3821,
+      "sha256": "008a8ca8da626998a45c9dfd24838f666d98e6b6708b01f0c8ca5d3f0da54f9c",
+      "size": 3869,
       "source": "qml/hakuspace/components/wallpaper/WallpaperLayerPill.qml"
     },
     {
@@ -2638,8 +2718,8 @@
       "destination": "qml/hakuspace/components/wallpaper/WallpaperToolbarButton.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "40f4f606673e149de1c5169b8504f2ad0c1e68b6dc85bf6e3b2ce7e0000ef4f0",
-      "size": 2314,
+      "sha256": "dc697b962d13bfce2a2b1a697d2aa9e6d02fc185add117c20778279e5b3df981",
+      "size": 3133,
       "source": "qml/hakuspace/components/wallpaper/WallpaperToolbarButton.qml"
     },
     {
@@ -2670,8 +2750,8 @@
       "destination": "qml/hakuspace/components/wallpaper/WorkspaceToolbar.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "442da8df5866d1ad425429adae38c4b4c0a4497979fe65ea5fa8031bf1b926e0",
-      "size": 18446,
+      "sha256": "9e943cf9c9b38dd4adab2a1c6d8ebad7900bcba475cbaf61273bbcc30e7d840b",
+      "size": 18607,
       "source": "qml/hakuspace/components/wallpaper/WorkspaceToolbar.qml"
     },
     {
@@ -2726,8 +2806,8 @@
       "destination": "qml/hakuspace/config/Design.qml",
       "install": true,
       "mode": "0644",
-      "sha256": "bf6699fced8d44c59c7cb1608ddcad1c603e7d3a7df06a5c829821f471fcbe48",
-      "size": 13243,
+      "sha256": "1a7808c7e552b8dc3775ea55845777f9c0a1fdd597711295110acf7c38a954ee",
+      "size": 15199,
       "source": "qml/hakuspace/config/Design.qml"
     },
     {
@@ -2742,8 +2822,8 @@
       "destination": "qml/hakuspace/config/README.md",
       "install": true,
       "mode": "0644",
-      "sha256": "50a461246a5f60459ec4e9e4dc090695c4e5b5209c7b26345518f9585b1e18ac",
-      "size": 2117,
+      "sha256": "117351c252bf2c5b9aaa49429e04f2b5cc4854747fa8eb15b6f9889a848b9a71",
+      "size": 2213,
       "source": "qml/hakuspace/config/README.md"
     },
     {
@@ -3278,7 +3358,7 @@
   "id": "hakuspace",
   "parts": {
     "bar": {
-      "bytes": 1362111,
+      "bytes": 1364094,
       "files": [
         "qml/components/bar/hakuspace/Main.qml",
         "qml/components/shared/Utilities.qml",
@@ -3312,7 +3392,6 @@
         "qml/hakuspace/components/bar/TrayMenuController.qml",
         "qml/hakuspace/components/base/FlarePanelWindow.qml",
         "qml/hakuspace/components/base/FloatingTooltip.qml",
-        "qml/hakuspace/components/base/HButton.qml",
         "qml/hakuspace/components/base/HDrawer.qml",
         "qml/hakuspace/components/base/HTooltip.qml",
         "qml/hakuspace/components/base/LifecycleLoader.qml",
@@ -3345,6 +3424,7 @@
         "qml/hakuspace/components/flare/FlareHost.qml",
         "qml/hakuspace/components/flare/FlareMorph.qml",
         "qml/hakuspace/components/flare/FlareSurface.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/PanelRevealGeometry.js",
         "qml/hakuspace/components/notification/NotificationCard.qml",
         "qml/hakuspace/components/notification/NotificationCenterContent.qml",
@@ -3385,13 +3465,18 @@
         "qml/hakuspace/components/top/WindowTitle.qml",
         "qml/hakuspace/components/top/Workspaces.qml",
         "qml/hakuspace/components/top/qmldir",
+        "qml/hakuspace/components/ui/Banner.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/ScrollBar.qml",
+        "qml/hakuspace/components/ui/Tooltip.qml",
+        "qml/hakuspace/components/ui/qmldir",
         "qml/hakuspace/services/AppBarPreviewService.qml",
         "qml/hakuspace/services/ChromeSettingsState.qml",
         "qml/hakuspace/services/GeometrySettingsState.qml"
       ]
     },
     "clipboard/hakuspace-clipboard": {
-      "bytes": 815785,
+      "bytes": 833806,
       "files": [
         "qml/components/clipboard/hakuspace-clipboard/Main.qml",
         "qml/components/shared/Utilities.qml",
@@ -3411,7 +3496,7 @@
         "qml/hakuspace/components/actionmenu/pages/RecordPage.qml",
         "qml/hakuspace/components/appbar/AppBarMenuContent.qml",
         "qml/hakuspace/components/base/FlarePanelWindow.qml",
-        "qml/hakuspace/components/base/HButton.qml",
+        "qml/hakuspace/components/base/FloatingTooltip.qml",
         "qml/hakuspace/components/base/LifecycleLoader.qml",
         "qml/hakuspace/components/base/MenuContent.qml",
         "qml/hakuspace/components/base/MenuPage.qml",
@@ -3425,6 +3510,7 @@
         "qml/hakuspace/components/flare/FlareHost.qml",
         "qml/hakuspace/components/flare/FlareMorph.qml",
         "qml/hakuspace/components/flare/FlareSurface.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/PanelRevealGeometry.js",
         "qml/hakuspace/components/notification/NotificationCard.qml",
         "qml/hakuspace/components/notification/NotificationCenterContent.qml",
@@ -3439,53 +3525,57 @@
         "qml/hakuspace/components/taskmanager/glassgrid/TaskManagerMotion.js",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
-        "qml/hakuspace/components/taskmanager/glassgrid/TaskWaterGauge.qml"
+        "qml/hakuspace/components/taskmanager/glassgrid/TaskWaterGauge.qml",
+        "qml/hakuspace/components/ui/Banner.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/ScrollBar.qml",
+        "qml/hakuspace/components/ui/qmldir"
       ]
     },
     "colorscheme/hakuspace-green": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-green.json"
       ]
     },
     "colorscheme/hakuspace-grey": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-grey.json"
       ]
     },
     "colorscheme/hakuspace-peach": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-peach.json"
       ]
     },
     "colorscheme/hakuspace-pink": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-pink.json"
       ]
     },
     "colorscheme/hakuspace-slate-blue": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-slate-blue.json"
       ]
     },
     "colorscheme/hakuspace-white": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-white.json"
       ]
     },
     "colorscheme/hakuspace-yellow": {
-      "bytes": 421866,
+      "bytes": 423147,
       "files": [
         "data/colorschemes/hakuspace-yellow.json"
       ]
     },
     "core": {
-      "bytes": 421020,
+      "bytes": 422301,
       "files": [
         "LICENSE",
         "NOTICE",
@@ -3493,7 +3583,6 @@
         "item.toml",
         "qml/hakuspace/components/actionmenu/ActionMenuButton.qml",
         "qml/hakuspace/components/actionmenu/ActionMenuPage.qml",
-        "qml/hakuspace/components/actionmenu/ActionMenuScrollBar.qml",
         "qml/hakuspace/components/actionmenu/ActionMenuSelectionPill.qml",
         "qml/hakuspace/components/actionmenu/pages/ThemeAccentPage.qml",
         "qml/hakuspace/components/actionmenu/pages/ThemeFontPage.qml",
@@ -3501,7 +3590,6 @@
         "qml/hakuspace/components/actionmenu/pages/ThemePage.qml",
         "qml/hakuspace/components/actionmenu/qmldir",
         "qml/hakuspace/components/motion/ButtonMotion.qml",
-        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/MorphButton.qml",
         "qml/hakuspace/components/motion/SelectionPill.qml",
         "qml/hakuspace/components/taskmanager/TaskManagerGridGeometry.js",
@@ -3567,7 +3655,7 @@
       ]
     },
     "desktop": {
-      "bytes": 4126117,
+      "bytes": 4240557,
       "files": [
         "adapters/qml/hakuspace/services/AgendaStore.qml",
         "adapters/qml/hakuspace/services/AppState.qml",
@@ -3753,9 +3841,7 @@
         "qml/hakuspace/components/bar/TrayMenuController.qml",
         "qml/hakuspace/components/base/FlarePanelWindow.qml",
         "qml/hakuspace/components/base/FloatingTooltip.qml",
-        "qml/hakuspace/components/base/HButton.qml",
         "qml/hakuspace/components/base/HDrawer.qml",
-        "qml/hakuspace/components/base/HPanel.qml",
         "qml/hakuspace/components/base/HTooltip.qml",
         "qml/hakuspace/components/base/LifecycleLoader.qml",
         "qml/hakuspace/components/base/MarqueeText.qml",
@@ -3816,7 +3902,7 @@
         "qml/hakuspace/components/lock/LockMotion.js",
         "qml/hakuspace/components/lock/LockMotionController.qml",
         "qml/hakuspace/components/lock/LockSurface.qml",
-        "qml/hakuspace/components/motion/MorphIconButton.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/PanelRevealGeometry.js",
         "qml/hakuspace/components/notification/NotificationCard.qml",
         "qml/hakuspace/components/notification/NotificationCenterContent.qml",
@@ -3874,6 +3960,20 @@
         "qml/hakuspace/components/top/WindowTitle.qml",
         "qml/hakuspace/components/top/Workspaces.qml",
         "qml/hakuspace/components/top/qmldir",
+        "qml/hakuspace/components/ui/Badge.qml",
+        "qml/hakuspace/components/ui/Banner.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/Card.qml",
+        "qml/hakuspace/components/ui/Dropdown.qml",
+        "qml/hakuspace/components/ui/README.md",
+        "qml/hakuspace/components/ui/ScrollBar.qml",
+        "qml/hakuspace/components/ui/SearchField.qml",
+        "qml/hakuspace/components/ui/SegmentedControl.qml",
+        "qml/hakuspace/components/ui/Slider.qml",
+        "qml/hakuspace/components/ui/Switch.qml",
+        "qml/hakuspace/components/ui/TextField.qml",
+        "qml/hakuspace/components/ui/Tooltip.qml",
+        "qml/hakuspace/components/ui/qmldir",
         "qml/hakuspace/components/wallpaper/WallpaperActionButton.qml",
         "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
         "qml/hakuspace/components/wallpaper/WallpaperCard.qml",
@@ -3904,7 +4004,7 @@
       ]
     },
     "dock/hakuspace-dock": {
-      "bytes": 501210,
+      "bytes": 502491,
       "files": [
         "qml/components/dock/hakuspace-dock/Main.qml",
         "qml/hakuspace/components/DockBar.qml",
@@ -3923,7 +4023,7 @@
       ]
     },
     "launcher/hakuspace-hakumenu": {
-      "bytes": 1062065,
+      "bytes": 1078078,
       "files": [
         "qml/components/launcher/hakuspace-hakumenu/Main.qml",
         "qml/components/shared/Utilities.qml",
@@ -3945,7 +4045,6 @@
         "qml/hakuspace/components/appbar/AppBarMenuContent.qml",
         "qml/hakuspace/components/base/FlarePanelWindow.qml",
         "qml/hakuspace/components/base/FloatingTooltip.qml",
-        "qml/hakuspace/components/base/HButton.qml",
         "qml/hakuspace/components/base/LifecycleLoader.qml",
         "qml/hakuspace/components/base/MenuContent.qml",
         "qml/hakuspace/components/base/MenuPage.qml",
@@ -3974,11 +4073,10 @@
         "qml/hakuspace/components/hakumenu/HakuMenuRoot.qml",
         "qml/hakuspace/components/hakumenu/HakuMenuTrigger.qml",
         "qml/hakuspace/components/hakumenu/ThemeList.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/PanelRevealGeometry.js",
         "qml/hakuspace/components/notification/NotificationCard.qml",
         "qml/hakuspace/components/notification/NotificationCenterContent.qml",
-        "qml/hakuspace/components/settings/SettingsActionButton.qml",
-        "qml/hakuspace/components/settings/SettingsTooltip.qml",
         "qml/hakuspace/components/sidebar/SidebarMorphButton.qml",
         "qml/hakuspace/components/sidebar/SidebarTempNote.qml",
         "qml/hakuspace/components/taskmanager/TaskManagerContent.qml",
@@ -3993,11 +4091,16 @@
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskWaterGauge.qml",
+        "qml/hakuspace/components/ui/Banner.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/ScrollBar.qml",
+        "qml/hakuspace/components/ui/Tooltip.qml",
+        "qml/hakuspace/components/ui/qmldir",
         "qml/hakuspace/services/ChromeSettingsState.qml"
       ]
     },
     "lockscreen/hakuspace-lock": {
-      "bytes": 484015,
+      "bytes": 485296,
       "files": [
         "qml/components/lockscreen/hakuspace-lock/Main.qml",
         "qml/hakuspace/components/lock/InkDropletField.qml",
@@ -4011,21 +4114,23 @@
       ]
     },
     "notification/hakuspace-notification": {
-      "bytes": 428491,
+      "bytes": 437203,
       "files": [
         "qml/components/notification/hakuspace-notification/Main.qml",
-        "qml/hakuspace/components/base/HButton.qml",
-        "qml/hakuspace/components/notification/NotificationCard.qml"
+        "qml/hakuspace/components/base/FloatingTooltip.qml",
+        "qml/hakuspace/components/notification/NotificationCard.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/qmldir"
       ]
     },
     "osd/hakuspace-osd": {
-      "bytes": 425821,
+      "bytes": 427102,
       "files": [
         "qml/components/osd/hakuspace-osd/Main.qml"
       ]
     },
     "overview/hakuspace-windows": {
-      "bytes": 450884,
+      "bytes": 452165,
       "files": [
         "qml/components/overview/hakuspace-windows/Main.qml",
         "qml/hakuspace/components/WindowNavigatorOverlay.qml",
@@ -4038,7 +4143,7 @@
       ]
     },
     "powerMenu/hakuspace-power": {
-      "bytes": 815773,
+      "bytes": 833794,
       "files": [
         "qml/components/powerMenu/hakuspace-power/Main.qml",
         "qml/components/shared/Utilities.qml",
@@ -4058,7 +4163,7 @@
         "qml/hakuspace/components/actionmenu/pages/RecordPage.qml",
         "qml/hakuspace/components/appbar/AppBarMenuContent.qml",
         "qml/hakuspace/components/base/FlarePanelWindow.qml",
-        "qml/hakuspace/components/base/HButton.qml",
+        "qml/hakuspace/components/base/FloatingTooltip.qml",
         "qml/hakuspace/components/base/LifecycleLoader.qml",
         "qml/hakuspace/components/base/MenuContent.qml",
         "qml/hakuspace/components/base/MenuPage.qml",
@@ -4072,6 +4177,7 @@
         "qml/hakuspace/components/flare/FlareHost.qml",
         "qml/hakuspace/components/flare/FlareMorph.qml",
         "qml/hakuspace/components/flare/FlareSurface.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
         "qml/hakuspace/components/motion/PanelRevealGeometry.js",
         "qml/hakuspace/components/notification/NotificationCard.qml",
         "qml/hakuspace/components/notification/NotificationCenterContent.qml",
@@ -4086,107 +4192,111 @@
         "qml/hakuspace/components/taskmanager/glassgrid/TaskManagerMotion.js",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessPane.qml",
         "qml/hakuspace/components/taskmanager/glassgrid/TaskProcessRow.qml",
-        "qml/hakuspace/components/taskmanager/glassgrid/TaskWaterGauge.qml"
+        "qml/hakuspace/components/taskmanager/glassgrid/TaskWaterGauge.qml",
+        "qml/hakuspace/components/ui/Banner.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/ScrollBar.qml",
+        "qml/hakuspace/components/ui/qmldir"
       ]
     },
     "preset/hakuspace-default": {
-      "bytes": 421460,
+      "bytes": 422741,
       "files": [
         "data/presets/hakuspace-default.json"
       ]
     },
     "preset/hakuspace-green": {
-      "bytes": 421592,
+      "bytes": 422873,
       "files": [
         "data/presets/hakuspace-green.json"
       ]
     },
     "preset/hakuspace-green-light": {
-      "bytes": 421593,
+      "bytes": 422874,
       "files": [
         "data/presets/hakuspace-green-light.json"
       ]
     },
     "preset/hakuspace-grey": {
-      "bytes": 421591,
+      "bytes": 422872,
       "files": [
         "data/presets/hakuspace-grey.json"
       ]
     },
     "preset/hakuspace-grey-light": {
-      "bytes": 421592,
+      "bytes": 422873,
       "files": [
         "data/presets/hakuspace-grey-light.json"
       ]
     },
     "preset/hakuspace-peach": {
-      "bytes": 421592,
+      "bytes": 422873,
       "files": [
         "data/presets/hakuspace-peach.json"
       ]
     },
     "preset/hakuspace-peach-light": {
-      "bytes": 421593,
+      "bytes": 422874,
       "files": [
         "data/presets/hakuspace-peach-light.json"
       ]
     },
     "preset/hakuspace-pink": {
-      "bytes": 421591,
+      "bytes": 422872,
       "files": [
         "data/presets/hakuspace-pink.json"
       ]
     },
     "preset/hakuspace-pink-light": {
-      "bytes": 421592,
+      "bytes": 422873,
       "files": [
         "data/presets/hakuspace-pink-light.json"
       ]
     },
     "preset/hakuspace-slate-blue": {
-      "bytes": 421597,
+      "bytes": 422878,
       "files": [
         "data/presets/hakuspace-slate-blue.json"
       ]
     },
     "preset/hakuspace-slate-blue-light": {
-      "bytes": 421598,
+      "bytes": 422879,
       "files": [
         "data/presets/hakuspace-slate-blue-light.json"
       ]
     },
     "preset/hakuspace-white": {
-      "bytes": 421592,
+      "bytes": 422873,
       "files": [
         "data/presets/hakuspace-white.json"
       ]
     },
     "preset/hakuspace-white-light": {
-      "bytes": 421593,
+      "bytes": 422874,
       "files": [
         "data/presets/hakuspace-white-light.json"
       ]
     },
     "preset/hakuspace-yellow": {
-      "bytes": 421593,
+      "bytes": 422874,
       "files": [
         "data/presets/hakuspace-yellow.json"
       ]
     },
     "preset/hakuspace-yellow-light": {
-      "bytes": 421594,
+      "bytes": 422875,
       "files": [
         "data/presets/hakuspace-yellow-light.json"
       ]
     },
     "settings/hakuspace-settings": {
-      "bytes": 431334,
+      "bytes": 432615,
       "files": [
         "data/settings/hakuspace-settings.json"
       ]
     },
     "sidebar/hakuspace-sidebar": {
-      "bytes": 447546,
+      "bytes": 448873,
       "files": [
         "qml/components/sidebar/hakuspace-sidebar/Main.qml",
         "qml/hakuspace/components/sidebar/SidebarControlCenter.qml",
@@ -4194,7 +4304,7 @@
       ]
     },
     "wallpaperPicker/hakuspace-wallpaper": {
-      "bytes": 620184,
+      "bytes": 626594,
       "files": [
         "qml/components/wallpaperPicker/hakuspace-wallpaper/Main.qml",
         "qml/hakuspace/components/WallpaperQuickOverlay.qml",
@@ -4207,8 +4317,10 @@
         "qml/hakuspace/components/flare/FlareHost.qml",
         "qml/hakuspace/components/flare/FlareMorph.qml",
         "qml/hakuspace/components/flare/FlareSurface.qml",
-        "qml/hakuspace/components/settings/SettingsActionButton.qml",
-        "qml/hakuspace/components/settings/SettingsTooltip.qml",
+        "qml/hakuspace/components/motion/HScrollBar.qml",
+        "qml/hakuspace/components/ui/Button.qml",
+        "qml/hakuspace/components/ui/Tooltip.qml",
+        "qml/hakuspace/components/ui/qmldir",
         "qml/hakuspace/components/wallpaper/WallpaperActionButton.qml",
         "qml/hakuspace/components/wallpaper/WallpaperBrowser.qml",
         "qml/hakuspace/components/wallpaper/WallpaperCard.qml",
